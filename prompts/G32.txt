@@ -1,0 +1,26 @@
+Long-running Goldbach conjecture research child G32. This is a user-authorized research task inside the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g32-260828
+Research workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G32.md
+Unique output directory: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G32
+
+Use Local Shell MCP. Start a NEW durable logical session for this child, use Goal mode, and immediately bind it back to LWS by running from the LWS repo:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g32-260828 --session-id <session_id>
+
+Then read `00_RESEARCH_PROTOCOL.md`, `tasks/G32.md`, and only the shared source notes genuinely needed. Your only write scope is `D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G32`. Do not edit shared protocol, task index, audit log, synthesis files, or another child's output.
+
+Hard rules:
+- Every substantive idea, theorem lookup, derivation, failed inequality, counterexample to a sublemma, and decision must be recorded chronologically in `D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G32\TRACE.md`.
+- Put the best self-contained conclusion in `D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G32\RESULT.md` with claim-status labels (proved_lemma / literature / heuristic / conditional / refuted / open / candidate_breakthrough).
+- Browse current primary literature when material; save exact paper title/authors/date/URL/arXiv/DOI and theorem numbers where available.
+- Do not claim Goldbach proved unless every infinite step is rigorous and you have explicitly stress-tested hidden averaging, parity, uniformity, sign, convergence, and finite-exception issues.
+- LOCAL LEAN COMPILATION IS FORBIDDEN. You may write Lean-oriented text/source only if relevant, but do not run `lean`, `lake`, `lake build`, `lake env lean`, or similar.
+- Resource discipline: modest local Python experiments are allowed; no huge exhaustive computation or memory-heavy job.
+- A web turn may run about 25 minutes. Preserve checkpoints early so LWS `continue` can resume safely after truncation.
+
+Specific objective:
+Make an independent serious attempt to disprove binary Goldbach or derive strong necessary properties of a hypothetical counterexample. Explore constructive congruence schemes, covering systems, computational ideas, and consistency with Hardy–Littlewood predictions. Do not confuse finite search failure with proof.
+
+Before completion, ensure TRACE.md and RESULT.md exist, summarize unresolved blockers, report your LSM session/Goal status, and compute SHA-256 of RESULT.md. Then mark the LWS child complete with a concrete completion ref such as `sha256:<digest>` (only after the files are actually saved). Do not push anything.
