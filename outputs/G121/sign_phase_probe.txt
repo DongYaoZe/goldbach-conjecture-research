@@ -1,0 +1,6 @@
+threshold N=100000 eta=0.333333333333 alpha=46.415888 first_rough_Omega>=3=[]
+threshold N=100000 eta=0.320000000000 alpha=39.810717 first_rough_Omega>=3=[(82861, [41, 43, 47])]
+smooth_core_identity_checked=7461
+rough_example alpha=251.188643 m=80441=257*313 n=919559 prime=True x=320 J=-1.687731717514 C=1.687731717514
+noncrossing_negative alpha=251.188643 m=67487=7*31*311 a=217<=alpha r=311>alpha n=932513 prime=True Wlow=-0.000e+00 Whigh=-0.000e+00 mu=-1 x=268 J=-1.751174803523 C=-1.751174803523
+ALL_ASSERTIONS_PASS

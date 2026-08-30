@@ -1,0 +1,42 @@
+=== G142 exact constants ===
+e^gamma = 1.781072417990198
+kappa1 = 1/11.49 = 0.087032201914708
+kappa2 = 1/6.18 = 0.161812297734628
+g = 1/2-3*kappa1 = 0.238903394255875
+Runbo D_1,2 lower constant = 1.9728000
+Runbo aggregate Wu-certificate lower constant = 7.8912000
+
+=== RIGOROUS: classical-BV shell capacities, normalized by M0 ===
+w=1 [0.087032201915,0.161812297735): count_cap=6.559418928681, certificate_cap=6.559418928681, moment_cap/(C N)=0.799074182776
+w=2 [0.161812297735,0.238903394256): count_cap=5.186662818161, certificate_cap=10.373325636322, moment_cap/(C N)=1.034842390799
+w=3 [0.238903394256,0.333333333333): count_cap=6.255827154132, certificate_cap=18.767481462397, moment_cap/(C N)=1.795578664142
+negative-bin certificate capacity = 35.700226027400 M0
+record guaranteed certificate       = 7.891200000000 M0
+
+=== RIGOROUS: two explicit feasible points of the relaxed source-LP ===
+negative-only witness: x_(g,1/3)=7.8912/3=2.630400000000, x_rough=0; cap in that bin=6.255827154132
+rough-only witness: x_rough=7.8912/4=1.972800000000, all negative bins=0; rough cap=8.000000000000
+Conclusion of relaxed LP: published aggregate certificate + classical upper caps force neither negative least-prime moment nor positive rough mass.
+
+=== RIGOROUS: least-prime moment upper envelope ===
+Integral int_0^(1/3) 8/(1-2u) du = 4 log 3 = 4.394449154672
+Thus the shellwise positive-sieve method only yields M_-(N) <= (4 log 3+o(1)) C(N) N, before any signed cross-sector gain.
+Combining Runbo's total lower count with S(N)=2C(N) gives only the formal lower envelope
+  T_sem >= 3.9456 C(N)^2 N/log N - (4 log 3+o(1)) C(N)N,
+which is far below the Route010 -e^gamma N/log N scale.
+
+=== COUNTERFACTUAL stress test: uniform theta=19101/32000 ===
+theta = 0.596906250000  [NOT a source-licensed moving-cutoff theorem]
+w=1: count_cap=5.218645715858, certificate_cap=5.218645715858, moment_cap/(C N)=0.634406962767
+w=2: count_cap=3.917823150619, certificate_cap=7.835646301238, moment_cap/(C N)=0.780084106717
+w=3: count_cap=4.284053907934, certificate_cap=12.852161723802, moment_cap/(C N)=1.224843640058
+negative-bin certificate capacity = 25.906453740898 M0
+moment cap 0<u<1/3 = 4 log(theta/(theta-1/3)) = 3.269720050369 C(N)N
+Even a fictitious perfect uniform theta=1 positive upper sieve leaves moment cap 4 log(3/2)=1.621860432433 C(N)N.
+
+=== HEURISTIC ONLY: Hardy--Littlewood main-scale calibration ===
+rough P2 count (u in [1/3,1/2]) / M0 ~ 2 log 2 = 1.386294361120
+negative least-prime Lambda-log moment / (C N) ~ 2 log(3/2) = 0.810930216216
+Wu certificate mass in negative bins / M0 ~ 6.148973941018
+Wu rough certificate mass / M0 ~ 5.545177444480
+HEURISTIC values are calibration only and are not used in any rigorous conclusion.

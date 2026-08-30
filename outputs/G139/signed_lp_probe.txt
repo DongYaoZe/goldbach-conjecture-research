@@ -1,0 +1,26 @@
+﻿SOURCE CONSTANTS
+kappa1=1/11.49=0.087032201914708
+kappa2=1/6.18=0.161812297734628
+theta_runbo=19101/32000=0.596906250000000
+s_runbo=3*theta=1.790718750000000
+lower_linear_f(s_runbo)=0.000000000000000
+Runbo D_1,2 lower constant=1.9728
+Runbo 4D_1,2 certificate constant=7.8912
+Route010 sharp reserve constant e^gamma=1.781072417990
+MZA equal original/switched level threshold=0.267000000000
+
+BOOLEAN SMOOTH-CORE EXAMPLES
+u=(0.2, 0.2), sum=0.400, B/logN=-0.400000, included_nonempty_subsets=2
+u=(0.12, 0.12, 0.12), sum=0.360, B/logN=+0.360000, included_nonempty_subsets=6
+u=(0.09, 0.09, 0.09, 0.09), sum=0.360, B/logN=-0.360000, included_nonempty_subsets=14
+u=(0.08, 0.08, 0.08, 0.08, 0.08), sum=0.400, B/logN=+0.400000, included_nonempty_subsets=30
+
+HEURISTIC-ONLY DENSITY CALIBRATION
+blind derivative integral 2*log(1/(1-kappa1))=0.182109338905
+full u in (0,1/3) derivative integral 2*log(3/2)=0.810930216216
+
+PARAMETRIC BLIND-DIRECTION LP
+band lower exponent u0=0.020: inf objective contribution = -0.020*U_B on normalized C(N)N scale
+band lower exponent u0=0.050: inf objective contribution = -0.050*U_B on normalized C(N)N scale
+band lower exponent u0=0.080: inf objective contribution = -0.080*U_B on normalized C(N)N scale
+required for Route010 target on C(N)N scale: U_B must be O(1/(C(N)*log N)) absent a positive cross-state coupling

@@ -1,0 +1,15 @@
+kappa1 = 0.087032201915
+kappa2 = 0.161812297735
+g       = 0.238903394256
+blind atom u0=kappa1/2 = 0.043516100957
+Wu main-scale RHS weight at u0 = 0
+Route006 centered coefficient / log N -> -u0 (because S(N)/log N -> 0)
+Runbo theta_max = 0.596906250000
+ordinary lower-sieve s=3*theta = 1.790718750000 < 2, hence f(s)=0
+logN=    1000  extremal S~ 12.303212  blind/positive ratio~3.941709e-01
+logN=   10000  extremal S~ 16.404283  blind/positive ratio~3.917378e-02
+logN=  100000  extremal S~ 20.505354  blind/positive ratio~4.734440e-03
+logN= 1000000  extremal S~ 24.606425  blind/positive ratio~5.657756e-04
+smooth-core child a=P2<=alpha, r=P1: B_alpha(a)=0, mu(ar)=-1, target=-S
+MZA switched observable uses |mu| W^+, so this parity sign is absent.
+PASS

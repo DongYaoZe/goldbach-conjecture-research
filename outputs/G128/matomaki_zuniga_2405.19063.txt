@@ -1,0 +1,1394 @@
+                                                           WEIGHTED SIEVES WITH SWITCHING
+
+                                                         KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+                                                   Abstract. Weighted sieves are used to detect numbers with at most S prime
+                                                   factors with S ∈ N as small as possible. When one studies problems with two
+arXiv:2405.19063v3 [math.NT] 14 Mar 2025
+
+
+
+
+                                                   variables in somewhat symmetric roles (such as Chen primes, that is primes p
+                                                   such that p + 2 has at most two prime factors), one can utilize the switching
+                                                   principle. Here we discuss how different sieve weights work in such a situation,
+                                                   concentrating in particular on detecting a prime along with a product of at
+                                                   most three primes.
+                                                       As applications, we improve on the works of Yang and Harman concerning
+                                                   Diophantine approximation with a prime and an almost prime, and prove that,
+                                                   in general, one can find a pair (p, P3 ) when both the original and the switched
+                                                   problem have level of distribution at least 0.267.
+
+
+
+
+                                                                               1. Introduction
+                                              Classical sieve methods can be used to study integers without small prime factors.
+                                           In particular, under certain hypotheses, they can give upper and lower bounds for
+                                           (1)                      S(A, z) := {n ∈ A : (n, P (z)) = 1},
+                                                                       Q
+                                           where A ⊆ N and P (z) = p<z p. Among other things, this allows one to detect
+                                           numbers that have only few prime factors — if A ⊆ [1, x] ∩ N and S(A, x1/v ) > 0,
+                                           then A necessarily contains numbers with at most ⌈v − 1⌉ distinct prime factors.
+                                                            first observed that if one attaches a weight W (n) to every n ∈ A,
+                                              Kuhn [11, 12] P
+                                           with W (n) = 1− p|n wp and suitable coefficients wp ≥ 0, then one can find integers
+                                           in A with even fewer prime factors than with the above argument. Weighted sieves
+                                           have then been developed by various authors, see e.g. [7, Chapters 9–10] and [5,
+                                           Chapter 5] for more information.
+                                              We shall reserve the letter p with or without subscripts for primes and the
+                                           notation Pk for numbers with at most k prime factors.
+                                              As an example, let us consider the twin prime conjecture. Take
+                                                                         A = {p + 2 : p prime, p ≤ x}.
+                                           Using the linear sieve (see Lemma 2.5 below), with level of distribution 1/2 −
+                                           ε/3 coming from the Bombieri-Vinogradov theorem (for the definition of level of
+                                           distribution, see Definition 2.4 below), one obtains
+                                                                                              x
+                                                                          S(A, x1/4−ε ) > c0 2
+                                                                                            log x
+                                           for some constant c0 = c0 (ε). This implies that p + 2 = P4 infinitely often. The
+                                           level of distribution 1/2 − ε/3 is sufficient to replace P4 by P3 if one uses a weighted
+                                           sieve with well-chosen weights wp , see for instance [7, Theorem 9.2].
+                                              Optimal weighted sieve coefficients are not known but there has been some work
+                                           surrounding them, see for instance [5, Chapter 5].
+                                              In 1973, Chen [2] made a breakthrough in the twin prime problem by showing
+                                           that p + 2 = P2 infinitely often. Primes of this form are often called Chen primes.
+                                           Chen had the ingenious idea of switching the roles of the variables in some parts
+                                           of the argument. He first proved a lower bound for the number of primes such
+                                                                                          1
+2                KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+that p + 2 = P3 (with the prime factors of P3 belonging to certain ranges). He
+then removed the contribution of products of three primes by applying an upper
+bound sieve to the sequence p1 p2 p3 − 2, thus sieving the prime p. Later Fouvry
+and Grupp [3] managed to show that p + 2 = P2 infinitely often without using
+switching, but a better level of distribution coming from deep estimates for sums
+of Kloosterman sums.
+   There has been some interest in optimizing weights in Chen’s set-up, see e.g.
+Wu [15, 16], which for instance leads to improved lower bounds for the number of
+Chen primes.
+   Chen’s switching idea [2] has also been utilized in finding pairs (p, Pk ) with k ≥ 3
+in various contexts like for instance the ones found in [14], [8] and [13]. However,
+it seems like little attention has been paid to the corresponding choice of weights.
+The aim of this note is to initiate the study of this subject, and set up the scene
+for further investigations. Most of what we do works in a very general setting for
+detecting pairs (p, Pk ) using flexible weights. Nonetheless, we will in particular
+study the case k = 3 and illustrate the effect of some weights, which we intend to
+keep rather simple. Using other weights might lead to improvements on our results.
+   The following application demonstrates how one can obtain stronger results by
+simple changes to the sieve weights.
+Theorem 1.1. Let λ0 ∈ R and let λ1 , λ2 ∈ R \ {0} be such that λ1 /λ2 is negative
+and irrational. Then there are infinitely many solutions to
+                               |λ0 + λ1 p + λ2 P3 | < p−ρ
+with ρ = 0.09.
+   This theorem improves on the work of Yang [17] that had exponent ρ = 1/131,
+which in turn improved on the work of Harman [8] with ρ = 1/300. Here, we
+use the same arithmetic information as in those previous works, but with different
+sieve weights — actually Harman [8] wrote that ρ could be improved “by using
+better weights (for example see Section 2 of [6]) and making more use of Chen’s
+technique”. What is perhaps surprising about Theorem 1.1 is the quality of the
+improvement and the fact that it is obtained using simpler sieve weights rather
+than more complicated ones. Unfortunately, despite the significant improvement
+on ρ, we are not able to replace P3 by P2 for any positive ρ, which would be the
+most desired result in this problem.
+   We will also show that if one has level of distribution 0.267 in both the original
+and the switched problem, then one can find pairs (p, P3 ). We will state this result
+formally only upon stating the needed assumptions precisely (see Theorem 3.2
+below). Note that in [13], where Vaughan’s method [14] was used, a stronger level
+of distribution 0.34096 was required (see Remark 3.3 below for more information).
+   The paper is organized in the following way. In Section 2, we recall some auxiliary
+results needed to carry out our work, specially those involving sums over primes
+and the linear sieve. In Section 3, we present and discuss the basic set-up and
+assumptions in our general sieving situation as well as apply the linear sieve to
+reduce our task of finding pairs (p, Pk ) to the task of finding a positive lower bound
+for the difference of two expressions Σ1 and Σ2 . Toward the end of Section 3 we
+state Theorem 3.2 mentioned above and provide Example 3.4, where we present
+three important specific choices of weights.
+   In Section 4, we find a lower bound for Σ1 , whereas in Section 5 we find an upper
+bound for Σ2 . In Section 6, we illustrate the effect of the weights from Example 3.4
+in the context of Theorem 1.1, and prove Theorem 1.1 in Section 6.3. In Section 7,
+we prove Theorem 3.2. Finally, in Section 8 we present a way to deal with more
+general weights than those needed for our theorems.
+                             WEIGHTED SIEVES WITH SWITCHING                                                     3
+
+
+  All the numerical calculations have been carried out using Mathematica and are
+available alongside the arXiv version of this work.
+
+                        2. Notation and auxiliary results
+   For n ∈ N, we write Ω(n) for the total number of prime factors of n and ω(n)
+for the number of distinct prime factors.
+2.1. Sums over primes. We will regularly utilize the standard device of using the
+prime number theorem to transform sums over primes to integrals. For convenience,
+we describe an example of this technique here. Indeed, letting v : [0, 1] → [1, 2] be
+a Lipschitz function, we have by the prime number theorem that
+           X                     v( log p1
+                                     log x )
+                            p1 p2 p3 log p1 px2 p3
+  x1/20 <p1 <p2 <p3 <x1/2
+    x1/4 <p1 p2 p3 ≤x3/4
+         p21 p2 ≤x2/3
+                        ZZZ                                   v( log t1
+                                                                  log x )
+   = (1 + o(1))                                                                                 dt1 dt2 dt3 .
+                                           (t1 log t1 )(t2 log t2 )(t3 log t3 ) log t1 tx2 t3
+                x1/20 <t1 <t2 <t3 <x1/2
+                  x1/4 <t1 t2 t3 ≤x3/4
+                       t21 t2 ≤x2/3
+
+Substituting tj = xαj , the above expression equals
+         1 + o(1)                               v(α1 )
+                         ZZZ
+                                                                 dα1 dα2 dα3 .
+           log x                    α1 α2 α3 (1 − α1 − α2 − α3 )
+                  1/20<α1 <α2 <α3 <1/2
+                   1/4<α1 +α2 +α3 ≤3/4
+                      2α1 +α2 ≤2/3
+
+2.2. Sums over rough numbers. We shall need asymptotic formulas for sums
+over rough numbers. Define first the Buchstab function ωB : R≥0 → R≥0 by
+ωB (u) = 0 if u ∈ [0, 1), ωB (u) = 1/u if u ∈ [1, 2] and (uωB (u))′ = ωB (u − 1)
+if u > 2.
+Lemma 2.1. Let ε > 0, x ≥ 2 and z ∈ [xε , x1−ε ]. Then
+                                                           
+                 X           x        log x             x
+                       1=        ωB           +O                .
+                           log z      log z          (log x)2
+                      n≤x
+                   (n,P (z))=1
+
+Proof. This follows from an inductive argument and the prime number theorem,
+see [9, Section 1.4].                                                     
+   For j ∈ N, we define the functions cj : R≥0 → R≥0 by recurrence as c1 (t) = 1t≥1
+and                                 Z max{j,t}
+                                               cj−1 (α − 1)
+                           cj (t) =                         dα.
+                                     j            α−1
+Similarly to the proof of Lemma 2.1, we use the prime number theorem and induc-
+tion to establish the following result, which is also stated in [18, Section 2] and [1,
+Lemma 2.2]. (Our Lemma 2.2 below corresponds to the special case β = 0 and
+q = a = 1 of [1, Lemma 2.2]). For completeness we sketch its proof.
+Lemma 2.2. Let ε > 0, j ∈ N, x ≥ 2, and z ∈ [xε , x/ log x]. Then
+                                                             
+                X             x       log x         x log log x
+                       1=        cj           +O                  .
+                           log x      log z           (log x)2
+                     n≤x
+                  (n,P (z))=1
+                    Ω(n)=j
+4                KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+Sketch of the proof. In case log x                                    log x
+                             log z ≤ j, the claim is trivial. In case log z > j, we
+induct on j. When j = 1, the claim follows immediately from the prime number
+theorem. Let us now assume that the claim holds for j − 1 ≥ 1 and establish it for
+j. We have
+                       X            X        X             x
+(2)                          1=                     1+O         .
+                                                             z
+                           n≤x         1/j  z<p≤x       n≤x/p
+                        (n,P (z))=1                   (n,P (p))=1
+                          Ω(n)=j                       Ω(n)=j−1
+                                                     1/j
+                                       x       1/j
+The contribution of the sum over p ∈ [ log x, x    ] to the right hand side of (2) is
+O(x log log x
+    (log x)2 ). In the remaining range we can apply the induction hypothesis to the
+innermost sum. Thus we obtain
+                                                                         
+           X             X           x            log(x/p)        log log x
+                   1=                      cj−1              +O x             .
+                                p log(x/p)          log p         (log x)2
+          n≤x               1/j
+                           z<p≤ x
+       (n,P (z))=1              log x
+         Ω(n)=j
+
+The claim follows by first using the prime number theorem to transform the sum
+over primes to an integral over t (similarly to Section 2.1), and then substituting
+t = x1/α .                                                                        
+   We are actually interested in rough numbers with at least a given number of
+prime factors. In light of the above, for J ∈ N, we define the function CJ : R≥1 →
+R≥0 via
+                                                J−1
+                                                X
+                             CJ (t) = tωB (t) −     cj (t).
+                                                           j=1
+On combining Lemmas 2.1 and 2.2 we obtain the following.
+Lemma 2.3. Let ε > 0, J ∈ N, x ≥ 2 and z ∈ [xε , x1−ε ]. Then
+                                                           
+                 X            x       log x              x
+                       1=        CJ           +O                .
+                           log x      log z          (log x)2
+                          ℓ≤x
+                      (ℓ,P (z))=1
+                        Ω(ℓ)≥J
+
+2.3. Level of distribution and linear sieve. We define now the level of distri-
+bution in case of a linear sieving problem.
+Definition 2.4 (Level of distribution of vn ). Let X ≥ 1, x ≥ 2, and θ ∈ (0, 1). Let
+(vn )n≤x be a sequence of complex numbers and let g : N → R≥0 be a multiplicative
+function such that g(p) < p for every prime p.
+   We say that the sequence (vn )n≤x has level of distribution θ with size X and
+density g if
+                                                                
+                 X           X          g(d)              X
+                      µ2 (d)     vdn −       X =O                  ,
+                    θ
+                                         d            (log x)100
+                     d≤x            n≤x/d
+
+and if we have, for all z > w ≥ 2,
+                   Y              −1            
+                              g(p)              1      log z
+(3)                       1−          ≤ 1+O                  .
+                               p              log w    log w
+                     w≤p<z
+
+    We extend the definition (1) to sequences, by writing, for A = (vn )n≤x ,
+                                            X
+                               S(A, z) =          vn .
+                                                       n≤x
+                                                    (n,P (z))=1
+                          WEIGHTED SIEVES WITH SWITCHING                             5
+
+
+We recall now that the linear sieve functions f, F : R+ → R≥0 are the continuous
+functions defined through the system of differential equations
+        (                                 (
+          sF (s) = 2eγ if 0 < s ≤ 3;        (sF (s))′ = f (s − 1) if s > 3;
+(4)
+          sf (s) = 0    if 0 < s ≤ 2;       (sf (s))′ = F (s − 1) if s > 2.
+Note that
+                      2eγ
+(5)             f (s) =    log(s − 1)                     if 2 ≤ s ≤ 4.
+                       s
+Now we are ready to state the linear sieve.
+Lemma 2.5 (The linear sieve). Let x ≥ z ≥ 2. Suppose that the sequence A =
+(vn )n≤x has level of distribution θ ∈ (0, 1) with density g : N → R≥0 and size X ≥ 1.
+Write
+                                            log xθ
+                                       s=          .
+                                             log z
+Then
+                                                       Y        g(p)
+                                                                        
+                                               −1/6
+               S(A, z) ≥ f (s) + O((log x)          ) ·X        1−
+                                                         p<z
+                                                                    p
+and
+                                                  Y     g(p)
+                                                                
+              S(A, z) ≤ F (s) + O((log x)−1/6 ) · X     1−        .
+                                                    p<z
+                                                            p
+Here the implied constants do not depend on the sequence A itself but they may
+depend on θ and the implied constants in Definition 2.4.
+Proof. See for instance [4, (12.12), (12.13)]. The lower bound there is stated only
+for s ≥ 2 but it is trivial for s ∈ (0, 2). The upper bound is only stated for s > 1
+but, when s ∈ (0, 1] we can estimate S(A, z) = S(A, xθ/s ) ≤ S(A, xθ/2 ), use the
+linear sieve with s = 2, and then reach the conclusion by using (3) and (4).      
+
+                            3. Set-up and assumptions
+   Let us now formalize the sieve set-up that we will consider. Let x ≥ 2 be
+sufficiently large, let S ∈ N, and let A ⊆ ([1, x] ∩ Z)2 be such that we wish to find
+pairs (p, PS ) ∈ A. For instance, in the case of the twin prime problem, we may take
+                          A = {(n, n + 2) ∈ Z2 : n ≤ x − 2}
+and, in the case of Theorem 1.1, we could take
+            A = {(n1 , n2 ) ∈ Z2 : n1 , n2 ≤ x, |λ0 + λ1 n1 + λ2 n2 | < n−ρ
+                                                                         1 },
+
+although, for technical reasons, our choice in Section 6 will be slightly different.
+   Next we discuss how we apply a weighted sieve with switching to the set A. Let
+                                          X
+(6)                                an =         1,
+                                            p≤x
+                                          (p,n)∈A
+
+and let v ≥ u > 2. We consider weights W : N → R of the form
+                                           X
+(7)                       W (n) := 1 −           wp ,
+                                                p|n
+                                           x1/v ≤p<x1/u
+                                                                    
+                                                               log p
+with coefficients wp ∈ [0, 1]. In fact, we will take wp = w log    x   for a Lipschitz
+function w : R≥0 → [0, 1] such that w(α) = 0 for α 6∈ [1/v, 1/u], and write Cw > 0
+for a fixed Lipschitz constant of the function w.
+6                   KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+     We immediately see that there exists some (p, PS ) ∈ A if
+                      X                      X
+                              an W (n) −              an W (n) > 0.
+                          n≤x                            n≤x
+                     (n,P (x1/v ))=1               (n,P (x1/v ))=1
+                                                     Ω(n)≥S+1
+
+
+In the above second sum, we may estimate the contribution of n with W (n) < 0
+trivially, and so, writing here and later W + (n) = max{W (n), 0}, it suffices to show
+that
+
+(8)                                         Σ1 − Σ′2 > 0,
+
+where
+                         X                                           X
+(9)         Σ1 :=                     an W (n) and Σ′2 :=                         an W + (n).
+                          n≤x                                         n≤x
+                    (n,P (x1/v ))=1                             (n,P (x1/v ))=1
+                                                                  Ω(n)≥S+1
+
+
+   Before stating the formal hypotheses (see Assumption 3.1 below), we discuss
+informally the assumptions we shall need. Thus (Ai*), i ∈ {1, ..., 5}, will denote an
+informal assumption and then (Ai) will be its corresponding formal assumption.
+   We shall apply the linear sieve (Lemma 2.5) to find a lower bound for Σ1 . For
+this, we assume
+    (A1*) The sequence an has level of distribution θ1 .
+  One typically chooses the weight W in such a way that Σ′2 does not count too
+many numbers. In particular W (n)1(n,P (x1/v ))=1 will be positive only when n does
+not have too many prime factors. We will assume
+    (A2*) The weight is non-positive when ω(n) > R.
+As we will work with numbers with (n, P (x1/v )) = 1, this always holds for R =
+⌈v − 1⌉.
+   We write now
+                               X
+                      Σ2 :=             |µ(n)|an W + (n).
+                                             n≤x
+                                       (n,P (x1/v ))=1
+                                       S+1≤Ω(n)≤R
+
+Note that when Assumption (A2*) holds, the sums in the definitions of Σ′2 and Σ2
+differ only for non-square-free n. Since (n, P (x1/v )) = 1 is a condition on those
+sums, such n form a very sparse set, and the contribution is typically negligible.
+Hence we assume
+    (A3*) Replacing Σ′2 by Σ2 introduces a negligible error.
+   With respect to Σ2 , we switch the roles of the variables before applying the linear
+sieve and also write n = p1 m, with p1 being the smallest prime factor of n. We
+take out the smallest prime factor because in some cases the level of distribution of
+the switched problem depends on the size of p1 . Thus
+                   X                               X
+(10)     Σ2 =               |µ(n)|W + (n) =                |µ(m)|W + (p1 m)1ℓ∈P .
+                     (p,n)∈A                              (ℓ,p1 m)∈A
+                        n≤x                                 p1 m≤x
+                  (n,P (x1/v ))=1                          p1 ≥x1/v
+                  S+1≤Ω(n)≤R                             p|m =⇒ p>p1
+                                                         S≤Ω(m)≤R−1
+                        WEIGHTED SIEVES WITH SWITCHING                                       7
+
+
+We shall sieve the variable ℓ. We split dyadically according to the size of p1 , and
+so, for any P ∈ [x1/v , x1/(S+1) ], we define the sequence (bP,ℓ )ℓ≤x via
+                                                                  
+                               X                             Cw
+(11)               bP,ℓ =                  |µ(m)|WP+ (m) +           ,
+                                                            log x
+                              p1 m≤x
+                            (ℓ,p1 m)∈A
+                             P <p1 ≤2P
+                           p|m =⇒ p>p1
+                           S≤Ω(m)≤R−1
+
+where
+                                                                                  
+                                      log P               X                  log p
+(12)           WP (m) := 1 − w                    −                  w                   .
+                                      log x                                  log x
+                                                           p|m
+                                                      x1/v ≤p<x1/u
+
+Note that since Cw is a Lipschitz constant for the function w, we have, for every
+p1 ∈ (P, 2P ] and every m ≤ x/p1 such that p1 ∤ m,
+                                                            Cw
+                              W (p1 m) ≤ WP (m) +                .
+                                                           log x
+   In order to apply the upper bound in the linear sieve (Lemma 2.5) to the sequence
+(bP,ℓ )ℓ≤x , we assume
+ (A4*) The sequence (bxα ,ℓ )ℓ≤x has level of distribution θ2 (α).
+   The switching trick can be used in cases where we are able to perform sieving in
+both coordinates in A — Assumption (A1*) allows us to sieve the second coordinate
+whereas Assumption (A4*) allows us to sieve the first coordinate. In order to be
+able to compare the main terms coming from Σ1 and Σ2 we assume
+ (A5*) The main terms coming from sieving (an )n≤x and (bP,ℓ )ℓ≤x are comparable
+         in a natural way.
+   Let us now formalize all our assumptions.
+Assumption 3.1. Let δ > 0, S ∈ N and v ≥ u ≥ 2 be fixed and such that
+v ≥ S + 1. Let also x ≥ 2 be sufficiently large in terms of δ and the implied
+constants in Definition 2.4. We assume that A ⊆ ([1, x] ∩ Z)2 ,
+                  θ1 ∈ [1/u + δ, 1),     θ2 : [1/v, 1/(S + 1)] → [δ, 1),
+                 X1 ≥ 1,      X2 : [1/v, 1/(S + 1)] → [1, ∞),
+                  w : R≥0 → [0, 1],      g1 , g2 : N → R≥0
+are such that θ2 and w are Lipschitz functions, w(α) = 0 for α 6∈ [1/v, 1/u], and all
+of the following hold, with Cw > 0 a fixed Lipschitz constant for the function w,
+                                                               
+                                  X                       log p
+                  W (n) = 1 −             wp , wp = w             ,
+                                                          log x
+                                     p|n
+                                x1/v ≤p<x1/u
+
+and WP (m) as in (12).
+(A1) The sequence (an )n≤x defined in (6) has level of distribution θ1 with size X1
+     and density g1 .
+(A2) We have W (n)1(n,P (x1/v ))=1 ≤ 0 whenever ω(n) > R.
+(A3) We have
+                        X          X                X1
+                                          anp2 ≤          .
+                          1/v         2
+                                                 (log x)2
+                        p≥x        n≤x/p
+                                (n,P (x1/v ))=1
+(A4) For every α ∈ [1/v, 1/(S + 1)], the sequence (bxα ,ℓ )ℓ≤x defined in (11) has
+     level of distribution θ2 (α) with size X2 (α) and density g2 .
+8                KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+(A5) For every α ∈ [1/v, 1/(S + 1)], we have
+                                                              
+                              X                           Cw       X1
+      X2 (α) = (1 + o(1))               |µ(m)|Wx+α (m) +         ·P      .
+                                                         log x     p≤x 1
+                               p1 m≤x
+                             xα <p1 ≤2xα
+                            p|m =⇒ p>p1
+                            S≤Ω(m)≤R−1
+
+   Now, we can state our general result about finding pairs (p, P3 ) when the level
+of distribution of the original problem is the same as that of the switched problem.
+Theorem 3.2. Let x ≥ 2 and A ⊂ ([1, x] ∩ Z)2 be such that Assumption 3.1 holds
+with S = 3, v = 20, u = 6, w(α) = 21 · 1α∈[1/v,1/u] , θ1 = θ2 (α) = 0.267, some g1 = g2
+and some X1 , X2 . Then
+                                   X             X1
+                                          1≫           .
+                                                log x
+                                  (p,P3 )∈A
+
+    The proof of Theorem 3.2 will be provided in Section 7.
+Remark 3.3. Li, Zhang, and Xue [13] studied Piatetski-Shapiro primes p such that
+(13)                                  p + 2 = P3 ,
+showing that, when γ ∈ (0.9989445, 1), there are infinitely many solutions to (13)
+with p = ⌊n1/γ ⌋ for some n ∈ N. Following Vaughan [14] they used Richert’s
+sieve with switching, using a trivial upper bound for W (n) in the switched term
+(similarly to Harman’s argument that we discuss in Section 6.1). This way they
+required level of distribution 0.34096 which is a much stronger assumption than we
+need in Theorem 3.2. Consequently, Theorem 3.2 can be used to improve upon the
+result concerning Piatetski-Shapiro primes in [13]. However, the level of distribution
+in this problem decreases so quickly with γ that the improvement would be very
+modest, replacing the range for γ by γ ∈ (0.996651, 1).
+   It would probably be possible to make a small further improvement to the range
+of γ using that the level of distribution of the switched problem is somewhat better
+for some parts of the sum, similarly to (A4) and Section 6 where the level of
+distribution of the switched sum depends on the smallest prime factor.
+   Recall from (8) that in order to find pairs (p, PS ) it suffices to show that Σ1 −Σ′2 >
+0. Applying Assumptions (A2) and (A3) we see that in fact it suffices to show that
+                                                 X1
+(14)                               Σ1 − Σ2 ≫          .
+                                                log x
+Before turning to lower bounding Σ1 and upper bounding Σ2 , let us discuss some
+choices for w that can be found from the literature.
+Example 3.4. (i) Taking w(α) = 0 and u = v, we obtain the trivial weights
+      WTrivial (n) = 1. Hence (A2) holds with R = ⌈v − 1⌉. Trivial weights with
+      switching were used at least in [10] and [18].
+ (ii) Taking v > u and w(α) = 21 · 1α∈[1/v,1/u] , we obtain the Kuhn type weights
+                                                 X       1
+                          WKuhn (n) = 1 −                  .
+                                                         2
+                                                    p|n
+                                               x1/v ≤p<x1/u
+
+       Here WKuhn (n)1(n,P (x1/v ))=1 ≤ 0 unless n has all its prime factors greater or
+       equal than x1/v and at most one distinct prime factor in [x1/v , x1/u ). Hence
+       (A2) holds with R = ⌈u(1 − 1/v)⌉. Kuhn type weights with switching have
+       been used for detecting P2 numbers, starting from the work of Chen [2].
+                            WEIGHTED SIEVES WITH SWITCHING                                       9
+
+
+(iii) Taking w(α) = λ(1 − uα) · 1α∈[1/v,1/u] for some λ > 0, we obtain Richert’s
+      weights
+                                                            
+                                         X             log p
+                 WRichert (n) = 1 − λ              1−u         .
+                                                       log x
+                                                       p|n
+                                                  x1/v ≤p<x1/u
+
+     In order to determine R notice that, for n ≤ x with (n, P (x1/v )) = 1, we have
+                              X        log p
+                                                      
+                                                                   log n
+                                                                         
+         WRichert (n) ≤ 1 − λ     1−u           = 1 − λ ω(n) − u
+(15)                                    log x                      log x
+                                     p|n
+
+                                                              ≤ 1 − λ(ω(n) − u).
+       Hence Assumption (A2) holds for R ≥ ⌈ λ1 + u − 1⌉. Switching with Richert’s
+       weights was first utilized by Vaughan [14] and then used for instance in [8]
+       and [13].
+   From now on we assume that Assumption 3.1 holds for some choices of param-
+eters. In the following two sections we shall lower bound Σ1 and upper bound Σ2
+in order to be in a position to prove (14).
+
+                                    4. Lower bounding Σ1
+  In this section we find a lower bound for Σ1 . From (9) and (7) we have
+                                                                      
+                     X                               X                           X          
+         Σ1 =                     an W (n) =                     an 1 −                  wp 
+                                                                                            
+                                                                                            
+                      n≤x                            n≤x                        p|n
+                (n,P (x1/v ))=1                (n,P (x1/v ))=1             x1/v ≤p<x1/u
+                     X                       X                    X
+            =                     an −                  wp                     amp .
+                      n≤x                x1/v ≤p<x1/u           m≤x/p
+                (n,P (x1/v ))=1                              (m,P (x1/v ))=1
+
+   Similarly to [4, Section 25.2], we can apply the lower bound in the linear sieve
+(Lemma 2.5) to the first term with s = θ1 v and the upper bound in the linear sieve
+to the inner sum of the second term with
+                                               θ1
+                                         log xp                  log p
+                                  s=                = θ1 v − v         .
+                                         log x1/v                log x
+This way, we obtain
+                                                                                    
+                                                                                 
+                                           Xg 1 (p)     log p                 log p
+          Σ1 ≥ X1 f (θ1 v) −                       w            F θ1 v − v          
+                                               p        log x                 log x
+                              x1/v ≤p<x1/u
+(16)                                                                           
+                        Y          g1 (p)
+                                                          Y         g 1 (p)
+                                                                              
+                     ·         1−             + o  X1            1−            .
+                          1/v
+                                      p                      1/v
+                                                                         p
+                           p<x                                     p<x
+
+  Notice first that since g1 satisfies (3), we have, for any z > w ≥ 2,
+                                                                                 
+    X g1 (p)                                  !          Y                 −1
+                            Y           g1 (p)                        g 1 (p)
+                 = log          exp               ≤ log          1−              
+             p                            p                              p
+   w≤p<z                  w≤p<z                           w≤p<z
+                                                                  
+                        log z          1          X 1            1
+                 ≤ log        +O               =         +O            .
+                       log w         log w             p       log w
+                                                         w≤p<z
+10                    KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+Now since w and F are Lipschitz functions in the relevant range, covering [x1/v , x1/u ]
+by ≪ logloglogx x intervals of the type [y, y log x], this implies that
+                                                              
+                  X        g1 (p)      log p               log p
+                                  w            F θ1 v − v
+                              p        log x               log x
+            x1/v ≤p<x1/u
+                                                                            
+                      X        1     log p               log p             1
+             ≤                   w            F θ1 v − v          +O               .
+                  1/v     1/u
+                               p     log x               log x         log log x
+              x         ≤p<x
+
+Furthermore, arguing as in Section 2.1, we see that
+                                                           
+                        X       1     log p             log p
+                                  w          F θ1 v − v
+                    1/v     1/u
+                                p     log x             log x
+                            x    ≤p<x
+                                               Z 1/u
+                                                         w(α)
+                            = (1 + o(1))                      F (v (θ1 − α)) dα.
+                                                   1/v    α
+Hence, by recalling the estimation (16), we derive
+(17)                                                      !
+                       Z 1/u                                Y             
+                             w(α)                                   g1 (p)
+  Σ1 ≥ X1 f (θ1 v) −              F (v (θ1 − α)) dα + o(1)       1−          .
+                        1/v   α                              1/v
+                                                                      p
+                                                                                   p<x
+
+
+                                          5. Upper bounding Σ2
+     We now turn our attention to Σ2 . By (10) and (11)
+                                     X        X
+                         Σ2 ≤                     bP,ℓ 1ℓ∈P .
+                                           x1/v ≤P ≤x1/(S+1) ℓ≤x
+                                               P =2j x1/v
+
+Applying the upper bound of the linear sieve with s = 2θ2 ( log  P
+                                                              log x ) ∈ (0, 2) and using
+Assumptions (A4) and (A5), we derive
+                                      2eγ
+                                                             Y                   
+                        X                              log P                 g2 (p)
+    Σ2 ≤ (1 + o(1))                              X 2                   1 −
+                    1/v    1/(S+1)
+                                   2θ2 ( log P
+                                         log x )
+                                                       log x      1/2
+                                                                               p
+                                                                                   p<x
+                            x    ≤P ≤x
+                                 P =2j x1/v
+                          X1     Y      g2 (p)
+                                                
+             γ
+          = e (1 + o(1)) P            1−
+                           p≤x 1  1/2
+                                           p
+                                            p<x
+                                                                                                    
+                            X                  1             X                                Cw
+              ·                                                            |µ(m)|WP+ (m) +               .
+                      1/v       1/(S+1)
+                                          θ2 ( log P
+                                               log x )      p1 m≤x
+                                                                                             log x
+                  x     ≤P ≤x
+                                                           P <p1 ≤2P
+                        P =2j x1/v
+                                                         p|m =⇒ p>p1
+                                                         S≤Ω(m)≤R−1
+
+Since θ2 : [1/v, 1/(S + 1)] → [δ, 1) is Lipschitz we have, for p1 ∈ (P, 2P ],
+                                                                              
+                                       log p1           log P
+      1               1          θ 2    log x   − θ 2   log x              1
+           −              =                            = O
+                                                                           2    .
+                                                                                   
+      log P          log p1              log P        log p1           log P
+  θ2 log x       θ2 log x          θ2 log x θ2 log x                θ2 log x log x
+
+Furthermore, since w is Lipschitz, we have, for p1 ∈ (P, 2P ], WP+ (m) = W + (pm) +
+O(1/ log x). Hence we obtain
+                                                                           
+                                                                        
+                 X1     Y           g2 (p)                Y          g2 (p) 
+(18) Σ2 ≤ eγ P                 1−            U 2 + o  X1         1−          ,
+                 p≤x 1    1/2
+                                      p                     1/2
+                                                                       p
+                                 p<x                                         p<x
+                            WEIGHTED SIEVES WITH SWITCHING                                                        11
+
+
+where
+                                           X                      W + (p1 m)
+(19)                       U2 :=                         |µ(m)|                   .
+                                      p1 m≤x
+                                                                  θ2 ( log p1
+                                                                        log x )
+                                     p1 ≥x1/v
+                                   p|m =⇒ p>p1
+                                   S≤Ω(m)≤R−1
+
+Now our main task in upper bounding Σ2 is understanding U2 .
+   The most convenient way to evaluate U2 depends on u, v, and w. In the following
+two subsections we study U2 in two important cases, first when R is rather small
+and second when all prime divisors of m are at least x1/u . In the first case we end
+up with (R − 1) -fold integrals that can be numerically calculated whereas in the
+second case we have W + (p1 m) = W + (p1 ) and we can evaluate the sum over m
+using Lemma 2.3. In Section 8, we will evaluate U2 in a way that is useful in some
+more general cases.
+   In Sections 5.2 and 8, it is important to make the following observation: for
+some weights wp it is helpful to write m = kℓ, where all prime factors of k are
+strictly smaller than x1/u and all prime factors of ℓ are at least x1/u . Noticing that
+W (p1 m) = W (p1 k), we see that
+                         X               W + (p1 k)                 X
+(20)       U2 =                                                                           |µ(p1 kℓ)|.
+                        p1 k≤x
+                                         θ2 ( log p1
+                                               log x )          ℓ≤x/(p1 k)
+                       p1 ≥x1/v                           p|ℓ =⇒ p≥max{x1/u ,p1 }
+                  p|k =⇒ p∈(p1 ,x1/u )                   S−Ω(k)≤Ω(ℓ)≤R−1−Ω(k)
+
+
+5.1. Evaluating U2 when R is small. We will present a way to calculate U2 that
+holds in general but is most efficient numerically when R is small, as it involves the
+calculation of an (R − 1) -fold integral. It should be compared to the analysis of
+Section 8.
+   We write in (19) m = p2 · · · pJ with pJ > . . . > p2 > p1 and J ∈ {S + 1, . . . , R},
+so that
+                                                                        +
+                                                 P                log p
+                       XR          X         1 − p|p1 ···pJ w( log    x )
+               U2 =                                      log p1
+                                                                            ,
+                     J=S+1     p1 ···pJ ≤x
+                                                     θ2 ( log x )
+                                pJ >···>p1 ≥x1/v
+
+where (y)+ = max{y, 0}. Rearranging, we obtain
+(21)
+                                                                                                           +
+                                                                                                          
+           R                                                                                    
+           X            X                   1              X
+                                                                        1 −
+                                                                                      X             log p 
+  U2 =                                                                                      w                 .
+         J=S+1 p1 ···pJ−1 ≤x/pJ−1
+                                     θ2 ( log p1
+                                           log x ) pJ ≤          x
+                                                                               p|p1 ···pJ
+                                                                                                    log x
+                                                           p1 ···pJ−1
+               pJ−1 >···>p1 ≥x1/v                        pJ >pJ−1
+
+   Let us show that, now that we have added the condition p1 · · · pJ−1 ≤ x/pJ−1 ,
+removing the condition pJ > pJ−1 yields an error of size O(x/(log x)2 ). Indeed by
+the prime number theorem and rearranging,
+ R                                                   R
+ X             X                X                    X                  X                       X               pJ−1
+                                            1≪
+                                   x                                                                            log x
+J=S+1 p1 ···pJ−1 ≤x/pJ−1 pJ ≤ p ···p               J=S+1 p1 ···pJ−2 ≤x/p2J−2                       x
+                                                                                                              1
+                               1     J−1                                              pJ−1 ≤( p ···p         )2
+      pJ−1 >···>p1 ≥x1/v pJ ≤pJ−1                            pJ−2 >···>p1 ≥x1/v
+                                                                                                1      J−2
+
+
+       R
+       X           X                       x                x
+≪                                                      ≪          .
+                                p1 · · · pJ−2 (log x)2   (log x)2
+    J=S+1 p1 ···pJ−2 ≤x/p2J−2
+           pJ−2 >···>p1 ≥x1/v
+12                  KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+   Observe also that pJ ≤ x/(p1 · · · pJ−1 log x) makes a contribution O(x/(log x)2 )
+to U2 . On the other hand, when x/(p1 · · · pJ−1 log x) < pJ ≤ x/(p1 · · · pJ−1 ), since
+w is Lipschitz, we may approximate
+                                               x
+                                                     !
+                   
+                     log pJ
+                                    log p1 ···p J−1
+                                                          
+                                                            log log x
+                                                                      
+(22)             w            =w                       +O               .
+                      log x              log x                log x
+   Hence, by using (22) and then the prime number theorem, the sum over pJ
+in (21) (with the condition pJ > pJ−1 removed) equals
+                                                    x
+                                                            +
+                                           log p ···p
+          P                  log p                 1
+ x · 1 − p|p1 ···pJ−1 w log x − w                 log x
+                                                        J−1
+                                                                                            
+                                                                           x log log x
+                                        x                       + O                            .
+                p1 · · · pJ−1 log p1 ···p J−1
+                                                                      (log x)2 p1 · · · pJ−1
+Substituting the above expression into (21) and arguing as in Section 2.1 we obtain
+that
+(23)
+                                                                            +
+                                  1 − α∈{α1 ,...,αJ−1 ,1−PJ−1 αj } w (α)
+                                       P
+              R
+        x    X      Z      Z
+                                                                j=1
+U2 =                   ···                                       PJ−1           dα1 · · · dαJ−1
+      log x                          θ 2 (α1 )α1 · · · αJ−1 (1 −    j=1 αj )
+            J=S+1    α    >...>α1 >1/v
+                     PJ−1
+                       J−1
+                       j=1 αj ≤1−αJ−1
+                                
+                   x log log x
+          +O                         .
+                    (log x)2
+We shall use this formula in Section 6.1.
+5.2. Evaluating U2 when k = 1. Recall that in (20) we have p1 ≥ x1/v and all the
+prime factors of k are from the interval (p1 , x1/u ). Therefore, in Example 3.4(i)–(ii),
+W + (p1 k) 6= 0 only when k = 1. In such case, Lemma 2.3 gives
+                         W + (p1 )                log px1
+                                                                                      
+             X                                                      x              x
+U2 ≤                                   CS                                  +O              .
+       1/v       1/(S+1)
+                         θ2 ( log p1
+                               log x )
+                                            log max{x1/u , p1 } p1 log px1      (log x)2
+      x   ≤p1 ≤x
+
+Arguing as in Section 2.1, we see that
+                      (1 − w(α))CS min{u(1 − α), 1−α
+            Z 1/(S+1)                                 
+                                                  α }
+                                                                         
+        x                                                           x
+ U2 =                                                   dα + O              .
+      log x 1/v                   θ2 (α)α(1 − α)                 (log x)2
+In case u ≥ S + 1, we obtain
+(24)
+                                                                             !
+                                                               CS 1−α
+               Z 1/u                              Z 1/(S+1)            
+           x         (1 − w(α))CS (u(1 − α))                        α
+   U2 =                                      dα +                          dα
+         log x  1/v        θ2 (α)α(1 − α)          1/u      θ2 (α)α(1 − α)
+                             
+                        x
+               +O               .
+                     (log x)2
+We shall use this formula in Sections 6.2, and 6.3.
+
+     6. Case study: Diophantine approximation with a prime and an
+                              almost-prime
+   In this section we demonstrate what different choices of weights give in the
+problem addressed in Theorem 1.1. We will assume ρ ∈ (0, 1/5) — in any case
+larger ρ are out of reach.
+   Following Harman [8, Section 2], we first rationalize the problem. Recall we want
+to find infinitely many solutions to
+                                         |λ0 + λ1 p + λ2 P3 | < p−ρ
+                             WEIGHTED SIEVES WITH SWITCHING                                 13
+
+
+with λ0 ∈ R and λ1 , λ2 ∈ R \ {0} such that λ1 /λ2 is negative and irrational. By
+dividing by −λ2 , we can clearly assume that λ1 > 0 and λ2 = −1 if we increase ρ
+by ε′ > 0. Hence we look for solutions to
+
+(25)                                 |λ0 + λ1 p − P3 | < p−ρ .
+
+    Moreover, let a/q be a convergent to the continued fraction for λ1 and let X =
+q 8/5 . We assume that q is large in terms of λ0 , λ1 , 1/λ1 . We can write λ0 = qb + ν
+with b ∈ Z and |ν| < 1/q. We set x = max{X, aX+b             q } and focus on finding
+(p, P3 ) ∈ ([1, x] ∩ Z)2 such that (25) holds.
+                                                              1
+    With our choices of parameters |1/q + p/q 2 | ≪ X − 4 for p ≤ X and thus it
+suffices to show that the number of solutions to
+
+                                      b a          X −ρ
+                                        + p − P3 <
+                                      q  q          2
+
+tends to infinity with X, where p ≤ X and P3 ≤ aX+b
+                                                 q . Thereupon, we define
+
+
+                                                                  X −ρ
+                                                                      
+                                                    b a
+               A :=    (n1 , n2 ) ∈ (Z ∩ [1, x])2 :   + n1 − n2 <        .
+                                                    q  q           2
+
+   Let us write now kyk for the distance from y to the nearest integer(s) and [y] for
+the nearest integer to y when kyk = 6 1/2. As our aim is to find a pair (p, P3 ) ∈ A,
+we set S = 3. Notice that
+                      (           h     i
+            X           1 if n = b+pa q   for some p ≤ X with k b+pa       X −ρ
+                                                                   q k < 2 ;
+     an =         1=
+          (p,n)∈A       0 otherwise,
+
+so that an is the characteristic function of the set A introduced in [8, Section 2].
+   We use the letters η and ε for arbitrarily small positive numbers and allow
+implied constants to depend on them. Thus, [8, Lemma 9]Ptells us that assumption
+(A1) holds with θ1 = 1/3 − ρ − ε, g1 = 1, and X1 = X −ρ p≤X 1.
+   Let us next verify Assumption (A3). First note that by estimating trivially
+anp2 ≤ 1, we have
+
+                X            X                      X        x        1      X1
+(26)                                      anp2 ≤              2
+                                                                ≪ x1− 3 ≤           ,
+                                                             d            2(log x)2
+               p≥x1/3      n≤x/p2                  d≥x   1/3
+
+                        (n,P (x1/v ))=1
+
+
+where we have used that x ≍ X and that ρ < 1/5. On the other hand
+               X              X
+                                          anp2
+        x1/v ≤p<x1/3       n≤x/p2
+                        (n,P (x1/v ))=1
+
+                                                                 X −ρ
+                                                                                       
+                 X                                b a      2
+         ≤                (m, n) ∈ ([1, x] ∩ Z) :   + m − p2 n <
+                                                  q   q           2
+           x1/v ≤p<x1/3
+
+                                                     X −ρ
+                                                         
+                X                     b      a
+         ≤                m ≤ x:        2
+                                          + 2m <            .
+            1/v     1/3
+                                    qp      qp       2p2
+           x    ≤p<x
+14                      KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+Splitting b + am into residue classes (mod qp2 ), we see that this is
+                X           X              X
+          ≤                                           1
+                     x1/v ≤p<x1/3 |k|≤qp2 · X −ρ          m≤x
+                                            2p2      b+am≡k (mod qp2 )
+                                                                 
+                         X                                x               X          X      x
+                                     qX −ρ + 1
+                                                 
+                 ≤                                          2
+                                                              + 1   +
+                                                         qp                                 q
+                     x1/v ≤p<x1/3                                     1/v
+                                                                      x     1/3
+                                                                          ≤p<x    |k|≤ qX2
+                                                                                         −ρ
+
+                          p∤a                                             p|a        p|k−b
+
+                                         xX −ρ                         qX −ρ
+                                                                             
+                           X
+                                                    −ρ
+                                                               X                  x
+                 ≤2                         2
+                                               + qX      +                   +1
+                                          p                              p        q
+                      x1/v ≤p<x1/3                         1/v   1/3
+                                                                  x   ≤p<x
+                                                                      p|a
+                                                                             x      X1
+                 ≤ x1−1/v X −ρ + qx1/3 X −ρ + vx1−1/v X −ρ + v                 ≤           .
+                                                                             q   2(log x)2
+Now Assumption (A3) follows by combining this with (26).
+  On the other hand, we write, for α ∈ [1/v, 1/(S + 1)] and n ≤ aX+b
+                                                                  q ,
+                                                      α          α
+          
+          |µ(m)|W +α (m) + Cw if n = p1 m with x < p1 ≤ 2x ,
+          
+                   x         log x
+  v(α)n =                                p | m =⇒ p > p1 , S ≤ Ω(m) ≤ R − 1;
+          0
+          
+                                    otherwise.
+so that
+                                                     
+                     X
+                                       +         Cw
+b   xα ,ℓ   =                   |µ(m)|Wxα (m) +         = 1k(b+ℓa)/qk<X −ρ /2 v(α)[(b+ℓa)/q] .
+                                                log x
+                    p1 m≤x
+                  (ℓ,p1 m)∈A
+                 xα <p1 ≤2xα
+                p|m =⇒ p>p1
+                S≤Ω(m)≤R−1
+
+Now bxα ,ℓ is a slight variant of A∗ (α) in [8, Lemma 10] — the difference is that
+instead of the set N (α) in [8], we have a sequence (v(α)n ). However the structure
+is similarly bilinear, with support on numbers n = p1 m with p1 ∈ (X α , 2X α ] and
+coefficients of the type
+                                 ν(α)n = ν(α)p1 m = 1p1 ∈P∩(X α ,2X α ] am
+with am ≪ 1 (as in [8], there is additionally a mild cross-condition p | m =⇒ p > p1
+but it can be easily removed for instance by using Perron’s formula, see e.g. [9,
+Section 3.2]). Hence, similarly to [8, Lemma 10], we have that (A4) holds with
+θ2 (α) = 21 (1 − α) − ρ − 2η, g2 = 1. Also,
+                                       X −ρ q X
+                            X2 (α) =                 v(α)n ,
+                                         a      aX+b
+                                                             n≤   q
+
+
+and by the prime number theorem, we see that
+                    q X                         X
+                             v(α)n = (1 + o(1))   v(α)n ,
+                    a   aX+b
+                                    n≤                                n≤X
+                                         q
+
+
+since X is large in terms of the size of a/q. Thus, we see that Assumption (A5)
+holds.
+   Next, recall that our aim is to show that
+                                              X1
+(27)                              Σ1 − Σ2 ≫
+                                             log x
+with ρ < 1/5 as large as possible. In the following sections, we are going to
+experiment with different weights, inspired by Example 3.4.
+                             WEIGHTED SIEVES WITH SWITCHING                                            15
+
+
+   Before dealing with (27), observe that (17) gives
+                                    Z 1/u                               !
+                X1 −γ                     w(α)
+(28)     Σ1 ≥        e v f (θ1 v) −             F (v (θ1 − α)) dα + o(1) ,
+               log x                  1/v   α
+                                                            
+where we have used Mertens’ third theorem p<x1/v 1 − p1 = elog xv (1 + o(1)).
+                                             Q                     −γ
+
+
+
+
+6.1. Richert’s weights and Harman’s argument. Harman [8] used Richert’s
+weights (Example 3.4(iii)) with parameters
+                           4        1+η         1
+(29)                 v= , u=             , λ=       ,
+                           θ1        θ1       5−u−η
+where η > 0 is small. With the above choice of parameters, we have θ1 v = 4 and
+v(θ1 − α) ≤ 3 for α ∈ [1/v, 1/u]. Thus, by applying (4) and (5) and recalling that
+w(α) = λ(1 − uα) · 1α∈[1/v,1/u] , we derive from (28) that
+                                       Z 1/u                     !
+                       2X1 log 3              λ(1 − uα)
+                Σ1 ≥                 −                  dα + o(1) .
+                      log x      θ1     1/v α(θ1 − α)
+
+According to Example 3.4(iii), we can take R = ⌈ λ1 + u − 1⌉ = 4. Thus, upon
+using (18) and (23), we obtain
+(30)
+                                                                       P3    +
+       2X1
+                   ZZZ           1 − w(α1 ) − w(α2 ) − w(α3 ) − w(1 − j=1 αj )
+Σ2 ≤                                                                             dα1 dα2 dα3
+       log x                               θ2 (α1 )α1 α2 α3 (1 − 3j=1 αj )
+                                                                P
+           α3 >α2 >α1 >1/v
+           α1 +α2 +2α3 ≤1
+                                             
+                                       X1
+                            +o                    .
+                                      log x
+   Instead of evaluating this integral, Harman [8, Section 3] bounded Σ2 using
+a pointwise upper bound for WRichert (n), so his treatment of Σ2 corresponds to
+the use of trivial weights (Example 3.4(i)). Harman obtained the pointwise upper
+bound by noticing that (15) implies that, when n ≤ x is square-free and such that
+(n, P (x1/v )) = 1 and Ω(n) = 4, we have
+                                                           
+                                                 1
+            WRichert (n) ≤ 1 − λ(Ω(n) − u) = λ     − (4 − u) = λ(1 − η).
+                                                 λ
+Harman [8, Section 3] used this pointwise upper bound to obtain alternatively
+(31)
+                                                                                                      
+     2X1                                              λ                                        X1
+                    ZZZ
+Σ2 ≤                                                      P3          dα1 dα2 dα3 + O                      .
+     log x                       θ2 (α1 )α1 α2 α3 (1 −     j=1 αj )
+                                                                                            (log x)2
+               α3 >α2 >α1 >1/v
+               α1 +α2 +2α3 ≤1
+
+This way, he obtained that (27) holds when ρ = 1/300 and in fact ρ = 1/150 would
+be still admissible.
+   By using the formula (30) instead of (31), thus using Richert’s weights instead
+of the trivial ones also for Σ2 , one obtains that (27) holds when ρ = 1/25 keeping
+the choice of parameters (29). It turns out to be better to choose
+                                                           1
+                     v = 19.2, u = 4.1, and λ =                   .
+                                                      5.5 − u − η
+With these choices, we have that (S, R) = (3, 5) instead of (3, 4), so that the upper
+bound for Σ2 following from (18) and (23) contains now a four-dimensional integral,
+and we obtain ρ = 0.075.
+16                 KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+6.2. Trivial weights. As per Example 3.4(i), we have u = v and w(α) = 0, so
+that by (28)
+                              X1 −γ
+                        Σ1 ≥       e v (f (θ1 v) + o(1)) .
+                             log x
+Suppose now that v > S + 1 = 4. Then, by using (18) and (24), we derive
+                      2X1 1/4 C3 1−α
+                                                               
+                                                            X1
+                           Z
+                                        α
+                Σ2 ≤                            dα + o             .
+                      log x 1/v θ2 (α)α(1 − α)             log x
+Evaluating the integrals shows that (27) holds when ρ = 1/16 and v = 10.8.
+6.3. Kuhn’s weights and the proof of Theorem 1.1. As per Example 3.4(ii),
+we have w(α) = 12 · 1α∈[1/v,1/u] , so that by (28)
+                                        Z 1/u                            !
+               X1 −γ                           1
+         Σ1 ≥        e v f (θ1 v) −              F (v (θ1 − α)) dα + o(1) .
+              log x                      1/v 2α
+
+Further, by (18) and (24), we have, when u ≥ S + 1 = 4,
+                                                                         !
+                                                    C3 1−α
+                  Z 1/u                     Z 1/4           
+           2X1           C3 (u(1 − α))                   α
+    Σ2 ≤                               dα +                     dα + o(1) .
+           log x   1/v 2θ2 (α)α(1 − α)       1/u θ2 (α)α(1 − α)
+
+   Evaluating the above two integrals and taking u = 6.6 and v = 23 shows that (27)
+holds when ρ = 0.092, which implies Theorem 1.1.
+
+                                 7. Proof of Theorem 3.2
+  Write θ = 0.267 and let parameters be as in Theorem 3.2 (in particular we apply
+Kuhn’s weights). Similarly to Section 6.3
+                                     Z 1/u                          !
+                 X1 −γ                     1
+          Σ1 ≥        e v f (θv) −           F (v (θ − α)) dα + o(1) ,
+                log x                 1/v 2α
+
+and (since u > S + 1 = 4),
+                                                                      !
+                                                    C3 1−α
+                     Z 1/u                    Z 1/4        
+              2X1          C3 (u(1 − α))                α
+        Σ2 ≤                             dα +                dα + o(1) .
+              log x   1/v   2θα(1 − α)         1/u θα(1 − α)
+
+Evaluating the integrals with u = 6 and v = 20 we see that (14) holds.
+
+                               8. Evaluating U2 in general
+     We return once more to evaluating
+                    X              W + (p1 m)
+           U2 =             |µ(m)|
+                   p1 m≤x
+                                   θ2 ( log p1
+                                         log x )
+                     p1 ≥x1/v
+                   p|m =⇒ p>p1
+                   S≤Ω(m)≤R−1
+(32)
+                          X               W + (p1 k)                X
+               =                                                                     |µ(p1 kℓ)|.
+                         p1 k≤x
+                                          θ2 ( log p1
+                                                log x )          ℓ≤x/(p1 k)
+                        p1 ≥x1/v                           p|ℓ =⇒ p≥max{x1/u ,p1 }
+                   p|k =⇒ p∈(p1 ,x1/u )                   S−Ω(k)≤Ω(ℓ)≤R−1−Ω(k)
+
+The analysis in Section 5.1 was most efficient when R is quite small. In Section 5.2
+R was allowed to be large as long as only k = 1 is contained in the sum. Here
+we consider the case when k might have a few prime factors, and work under the
+following extra assumption.
+   (A6) We have W (n)1(n,P (x1/v ))=1 ≤ 0 whenever n has more than R0 prime
+        factors in the interval [x1/v , x1/u ).
+                             WEIGHTED SIEVES WITH SWITCHING                                                                 17
+
+
+   Now Section 5.2 handles the cases R0 ∈ {0, 1} whereas the analysis in this section
+stays efficient as long as R0 is rather small, which is often the case when we look
+for PS numbers with a small S.
+   Using Lemma 2.3 to the inner sum on the right hand side of (32) and separating
+the contribution of ℓ = 1, we have U2 ≤ U2,1 + U2,2 , where
+                 X               W + (p1 k)
+U2,1 :=                                        |µ(p1 k)|
+                 p1 k≤x
+                                 θ2 ( log p1
+                                       log x )
+             x1/v ≤p1 ≤x1/u
+          p|k =⇒ p∈(p1 ,x1/u )
+            S≤Ω(k)≤R0 −1
+
+                                             W + (p1 k)                          log px1 k
+                                                                                                   
+                 X                                                                                            x
+U2,2 :=                          |µ(p1 k)|                   CS−Ω(k)
+                                             θ2 ( log p1
+                                                   log x )
+                                                                           log max{x1/u , p1 }          p1 k log px1 k
+                p1 k≤x
+               p1 ≥x1/v
+          p|k =⇒ p∈(p1 ,x1/u )
+              Ω(k)≤R0 −1
+                                                          !
+                           X                       x
+           + O                                             .
+                                             p1 k(log x)2
+                         p1 k≤x
+                        p1 ≥x1/v
+                   p|k =⇒ p∈(p1 ,x1/u )
+
+   In principle we could evaluate also the sums over k by looking for a recursive
+asymptotic formula for the number of integers with all prime factors in a given
+interval, and using partial summation — however, the outcome would look quite
+formidable. Instead, we recall that the functions CS−Ω(k) are defined through
+recursion in Section 2.2 and can be evaluated quite fast. With that numerical
+remark at hand, we may work out an asymptotic formula via splitting U2,1 and U2,2
+according to the number of prime factors of k and then using the prime number
+theorem.
+   We write k = p2 · · · pJ and obtain
+                                                            +
+                                       P              log p
+         XR0           X            1 − p|p1 ···pJ w( log x )
+U2,1 =                                        log p1
+       J=S+1       p1 ···pJ ≤x
+                                         θ2 ( log x )
+                 x1/v ≤p1 <...<pJ <x1/u
+
+                                                                                                                       +
+                                                                                                                      
+           R0                                                                                               
+           X                X                         1              X
+                                                                                 1 −
+                                                                                                X               log p 
+     =                                                                                                  w                 .
+         J=S+1      p1 ···pJ−1 ≤x/pJ−1
+                                                θ2 ( log p1
+                                                      log x ) pJ ≤        x
+                                                                                           p|p1 ···pJ
+                                                                                                                log x
+                                                                    p1 ···pJ−1
+                 x1/v ≤p1 <...<pJ−1 <x1/u                      pJ−1 <pJ <x1/u
+
+
+  Here adding the condition p1 · · · pJ−1 ≥ x1−1/u introduces an error of the size
+                             X           X             x
+                     ≪                          1≪           .
+                              1−1/u         1/u
+                                                    (log x)2
+                                     n≤x           pJ <x
+                                   (n,P (x1/v ))=1
+
+Using similar arguments to Section 5.1 it is not difficult to see that we can, with
+a negligible error, also remove the condition pJ−1 < pJ and make the approxima-
+tion (22). Hence, U2,1 equals
+   R0
+                                          (1 − F (p1 , ..., pJ−1 ))+
+                                                                                                                   
+   X                  X                                                          X                            x
+                                                                                                1+o                     ,
+  J=S+1 x1−1/u ≤p1 ···pJ−1 ≤x/pJ−1
+                                                    θ2 ( log p1
+                                                          log x )                     x
+                                                                            pJ ≤ p ···p
+                                                                                                            log x
+                                                                                  1       J−1
+            x1/v ≤p1 <...<pJ−1 <x1/u
+18                    KAISA MATOMÄKI AND SEBASTIAN ZUNIGA-ALTERMAN
+
+
+where
+                                                                                             x
+                                                                                                     !
+                                             X              
+                                                                log p
+                                                                                  log p1 ···p J−1
+                F (p1 , ..., pJ−1 ) :=                  w                   +w                           .
+                                                                log x                  log x
+                                         p|p1 ···pJ−1
+
+Arguing as in Section 2.1 we see that
+                                                   x
+                                        U2,1 =         (M1 + o(1)),
+                                                 log x
+where M1 equals
+                                                                                              +
+                                                                            PJ−1
+                                             P
+     R0
+     X            Z         Z           1−     α∈{α1 ,...,αJ−1 ,1− j=1 αj } w (α)
+                      ···                                            PJ−1                            dα1 · · · dαJ−1 .
+J=S+1       1                 1
+                                           θ2 (α1 )α1 · · · αJ−1 (1 − j=1   αj )
+            v <α1 <...<αJ−1 < u
+                P
+             1
+          1− u ≤ J−1
+                  j=1 αj ≤1−α J−1
+
+
+  In U2,2 we separate the case p1 ≥ x1/u (in which case k = 1) and argue similarly.
+We obtain
+                                           x
+                                U2,2 =         (M2 + o(1)),
+                                         log x
+where
+                   CS α1 (1 − α)
+       Z 1/(S+1)                   
+M2 :=
+        1/u       θ2 (α1 )α1 (1 − α1 )
+                                                     +
+                         1 − α∈{α1 ,...,αJ } w (α) CS+1−J (u(1 − Jj=1 αj ))
+                              P                                        P
+  XR0    Z      Z
++           ···                                              PJ             dα1 · · · dαJ .
+  J=11               1
+                                     θ2 (α1 )α1 · · · αJ (1 − j=1 αj )
+          v <α1 <...<αJ < u
+          P J          S−J
+            j=1 αj ≤1− u
+
+Note that our work in Section 5.2 corresponds to the case R0 = 1 and, naturally,
+the result is the same in this case.
+
+                                         Acknowledgements
+   The authors would like to thank the anonymous referee for very careful reading
+of the paper. Both authors were supported by the Finnish Centre of Excellence in
+Randomness and Structures (Research Council of Finland grants no. 346307 and
+364214), and the first author was additionally supported by Research Council of
+Finland grant no. 333707.
+
+                                               References
+ [1] J. Brüdern and K. Kawada. Ternary problems in additive prime number theory. In Analytic
+     number theory (Beijing/Kyoto, 1999), volume 6 of Dev. Math., pages 39–91. Kluwer Acad.
+     Publ., Dordrecht, 2002.
+ [2] J.R. Chen. On the representation of a larger even integer as the sum of a prime and the
+     product of at most two primes. Sci. Sinica, 16:157–176, 1973.
+ [3] É. Fouvry and F. Grupp. Weighted sieves and twin prime type equations. Duke Math. J.,
+     58(3):731–748, 1989.
+ [4] J. Friedlander and H. Iwaniec. Opera de cribro, volume 57 of American Mathematical Society
+     Colloquium Publications. American Mathematical Society, Providence, RI, 2010.
+ [5] G. Greaves. Sieves in number theory, volume 43 of Ergebnisse der Mathematik und ihrer
+     Grenzgebiete (3) [Results in Mathematics and Related Areas (3)]. Springer-Verlag, Berlin,
+     2001.
+ [6] H. Halberstam, D.R. Heath-Brown, and H.E. Richert. Almost-primes in short intervals. In
+     Recent progress in analytic number theory, Vol. 1 (Durham, 1979), pages 69–101. Academic
+     Press, London-New York, 1981.
+ [7] H. Halberstam and H.E. Richert. Sieve methods, volume No. 4 of London Mathematical
+     Society Monographs. Academic Press [Harcourt Brace Jovanovich, Publishers], London-New
+     York, 1974.
+                           WEIGHTED SIEVES WITH SWITCHING                                   19
+
+
+ [8] G. Harman. Diophantine approximation with a prime and an almost-prime. J. London Math.
+     Soc. (2), 29(1):13–22, 1984.
+ [9] G. Harman. Prime-detecting sieves, volume 33 of London Mathematical Society Monographs
+     Series. Princeton University Press, Princeton, NJ, 2007.
+[10] K. Kawada. Note on the sum of cubes of primes and an almost prime. Arch. Math. (Basel),
+     69(1):13–19, 1997.
+[11] P. Kuhn. Zur Viggo Brun’schen Siebmethode. I. Norske Vid. Selsk. Forh., Trondhjem,
+     14(39):145–148, 1941.
+[12] P. Kuhn. Neue Abschätzungen auf Grund der Viggo Brunschen Siebmethode. In Tolfte Skan-
+     dinaviska Matematikerkongressen, Lund, 1953, pages 160–168. Lunds Universitets Matema-
+     tiska Institution, Lund, 1954.
+[13] J. Li, M. Zhang, and F. Xue. An additive problem over Piatetski-Shapiro primes and almost-
+     primes. Ramanujan J., 57(4):1307–1333, 2022.
+[14] R.C. Vaughan. Diophantine approximation by prime numbers. III. Proc. London Math. Soc.
+     (3), 33(1):177–192, 1976.
+[15] J. Wu. Chen’s double sieve, Goldbach’s conjecture and the twin prime problem. Acta Arith.,
+     114(3):215–273, 2004.
+[16] J. Wu. Chen’s double sieve, Goldbach’s conjecture and the twin prime problem. II. Acta
+     Arith., 131(4):367–387, 2008.
+[17] L. Yang. Diophantine inequalities involving a prime and an almost-prime. J. Number Theory,
+     170:347–367, 2017.
+[18] L. Zhao. On products of primes and almost primes in arithmetic progressions. Acta Arith.,
+     204(3):253–267, 2022.
+
+   Department of Mathematics and Statistics, University of Turku, 20014 Turku, Fin-
+land
+   Email address: ksmato@utu.fi
+
+   Department of Mathematics and Statistics, University of Turku, 20014 Turku, Fin-
+land
+   Email address: szualt@utu.fi
+
