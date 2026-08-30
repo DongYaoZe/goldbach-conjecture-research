@@ -1,0 +1,18 @@
+﻿G233 exact coefficient audit: PASS (8450 Q checks; 8450 selector checks; 142 real-cutoff n<=R endpoints).
+Ordinary negative-support implication: PASS (372801 additive pairs; 26222 negative pairs inspected).
+Centered nonboundary classification: PASS (34555 cases; 5440 positive synthetic-S cases).
+Finite Fourier factorization nu=b*a: PASS (48 phase/range cases).
+Reciprocal-mass rows (R, sum|mu|/s, 1+log R):
+  (10, 2.4428571428571426, 3.302585092994046)
+  (30, 3.1030691415024014, 4.401197381662156)
+  (100, 3.835567134428023, 5.605170185988092)
+  (300, 4.51048742031124, 6.703782474656201)
+  (1000, 5.242393128925835, 7.907755278982137)
+Macroscopic uniformity rows (L, ell^3/L, lower log(X/s)/L for c=1/2):
+  (100000.0, 0.015260089442201072, 0.4847399105577989)
+  (1000000.0, 0.002636943455612345, 0.49736305654438767)
+  (100000000.0, 6.250532635525562e-05, 0.49993749467364473)
+  (1000000000000.0, 2.109554764489876e-08, 0.49999997890445236)
+Explicit multi-small centered exception: R=10, y=2*3*11*13, s_R=6, mu=+1, Q_R=0, Q_R^G=S>0.
+Repeated-power attacks passed: 2^5*11, 2^5*3^2*11, 11^3.
+

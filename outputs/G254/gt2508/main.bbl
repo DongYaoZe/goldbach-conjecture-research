@@ -1,0 +1,142 @@
+\begin{thebibliography}{10}
+
+\bibitem{chen}
+J.~R. Chen.
+\newblock On the representation of a larger even integer as the sum of a prime and the product of at most two primes.
+\newblock {\em Sci. Sinica}, 16:157--176, 1973.
+
+\bibitem{DI}
+J.-M. Deshouillers and H.~Iwaniec.
+\newblock Kloosterman {Sums} and {Fourier} {Coefficients} of {Cusp} {Forms.}
+\newblock {\em Invent. Math.}, 70:219--219, 1982/83.
+
+\bibitem{drappeau}
+S.~Drappeau.
+\newblock {Sums of Kloosterman sums in arithmetic progressions, and the error term in the dispersion method}.
+\newblock {\em {Proc. London Math. Soc.}}, 114(4):684--732, 2017.
+
+\bibitem{cribro}
+J.~Friedlander and H.~Iwaniec.
+\newblock {\em Opera de {Cribro}}, volume~57 of {\em American Mathematical Society Colloquium Publications}.
+\newblock American Mathematical Society, Providence, RI, 2010.
+
+\bibitem{Gal}
+P.~X. Gallagher.
+\newblock A large sieve density estimate near $\sigma=1$.
+\newblock {\em Invent. Math.}, 11(4):329--339, 1970.
+
+\bibitem{green-roth}
+B.~Green.
+\newblock Roth's theorem in the primes.
+\newblock {\em Ann. of Math.}, 161(3):1609--1636, 2005.
+
+\bibitem{green-sarkozy}
+B.~Green.
+\newblock On {S}\'ark\"ozy's theorem for shifted primes.
+\newblock {\em J. Amer. Math. Soc.}, 37(4):1121--1201, 2024.
+
+\bibitem{grimmelt-nonneg}
+L.~Grimmelt.
+\newblock Goldbach numbers in short intervals.
+\newblock {\em Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)}, 23(3):1395--1416, 2022.
+
+\bibitem{grimmelt-teravainen}
+L.~{Grimmelt} and J.~{Ter{\"a}v{\"a}inen}.
+\newblock {The Exceptional Set in Goldbach's Problem with Almost Twin Primes}.
+\newblock {\em arXiv e-prints}, page arXiv:2207.08805, July 2022.
+
+\bibitem{harman2007}
+G.~Harman.
+\newblock {\em Prime-Detecting Sieves}, volume~33 of {\em London Mathematical Society Monographs}.
+\newblock Princeton University Press, Princeton, NJ, November 2007.
+
+\bibitem{henriot}
+K.~Henriot.
+\newblock Nair-{T}enenbaum bounds uniform with respect to the discriminant.
+\newblock {\em Math. Proc. Cambridge Philos. Soc.}, 152(3):405--424, 2012.
+
+\bibitem{iw-kow}
+H.~Iwaniec and E.~Kowalski.
+\newblock {\em Analytic number theory}, volume~53 of {\em American Mathematical Society Colloquium Publications}.
+\newblock American Mathematical Society, Providence, RI, 2004.
+
+\bibitem{leng}
+J.~{Leng}.
+\newblock {Efficient Equidistribution of Nilsequences}.
+\newblock {\em arXiv e-prints}, page arXiv:2312.10772, December 2023.
+
+\bibitem{matomaki}
+K.~Matom\"aki.
+\newblock A {B}ombieri-{V}inogradov type exponential sum result with applications.
+\newblock {\em J. Number Theory}, 129(9):2214--2225, 2009.
+
+\bibitem{matoalmost}
+K.~Matom\"aki.
+\newblock Almost primes in almost all very short intervals.
+\newblock {\em J. Lond. Math. Soc. (2)}, 106(2):1061--1097, 2022.
+
+\bibitem{MRSTT}
+K.~{Matom{\"a}ki}, M.~{Radziwi{\l}{\l}}, X.~{Shao}, T.~{Tao}, and J.~{Ter{\"a}v{\"a}inen}.
+\newblock {Higher uniformity of arithmetic functions in short intervals II. Almost all intervals}.
+\newblock {\em arXiv e-prints}, page arXiv:2411.05770, November 2024.
+
+\bibitem{matomaki-shao}
+K.~Matom\"{a}ki and X.~Shao.
+\newblock Vinogradov's three primes theorem with almost twin primes.
+\newblock {\em Compos. Math.}, 153(6):1220--1256, 2017.
+
+\bibitem{MSTT}
+K.~Matom\"aki, X.~Shao, T.~Tao, and J.~Ter\"av\"ainen.
+\newblock Higher uniformity of arithmetic functions in short intervals {I}. {A}ll intervals.
+\newblock {\em Forum Math. Pi}, 11:Paper No. e29, 97, 2023.
+
+\bibitem{MatoMeri}
+K.~Matomäki and J.~Merikoski.
+\newblock Siegel zeros, twin primes, goldbach’s conjecture, and primes in short intervals.
+\newblock {\em International Mathematics Research Notices}, 2023(23):20337--20384, 04 2023.
+
+\bibitem{meng}
+X.~M. Meng.
+\newblock The {G}oldbach problems with prime numbers of special type.
+\newblock {\em Acta Math. Sinica (Chin. Ser.)}, 50(2):255--260, 2007.
+
+\bibitem{mv}
+H.~L. Montgomery and R.~C. Vaughan.
+\newblock The exceptional set in {G}oldbach's problem.
+\newblock {\em Acta Arith.}, 27:353--370, 1975.
+
+\bibitem{MV-book}
+H.~L. Montgomery and R.~C. Vaughan.
+\newblock {\em Multiplicative number theory. {I}. {C}lassical theory}, volume~97 of {\em Cambridge Studies in Advanced Mathematics}.
+\newblock Cambridge University Press, Cambridge, 2007.
+
+\bibitem{pintz2018}
+J.~Pintz.
+\newblock A new explicit formula in the additive theory of primes with applications {II}. the exceptional set in goldbach's problem, 2018.
+
+\bibitem{polymath}
+D.~H.~J. Polymath.
+\newblock Variants of the {S}elberg sieve, and bounded intervals containing many primes.
+\newblock {\em Res. Math. Sci.}, 1:Art. 12, 83, 2014.
+
+\bibitem{selberg}
+A.~Selberg.
+\newblock Sieve methods.
+\newblock In {\em 1969 {N}umber {T}heory {I}nstitute ({P}roc. {S}ympos. {P}ure {M}ath., {V}ol. {XX}, {S}tate {U}niv. {N}ew {Y}ork, {S}tony {B}rook, {N}.{Y}., 1969)}, pages 311--351, 1971.
+
+\bibitem{tt-jems}
+T.~Tao and J.~Ter\"av\"ainen.
+\newblock Quantitative bounds for {G}owers uniformity of the {M}\"obius and von {M}angoldt functions.
+\newblock {\em J. Eur. Math. Soc. (JEMS)}, 27(4):1321--1384, 2025.
+
+\bibitem{tera-goldbach}
+J.~Ter\"{a}v\"{a}inen.
+\newblock The {G}oldbach problem for primes that are sums of two squares plus one.
+\newblock {\em Mathematika}, 64(1):20--70, 2018.
+
+\bibitem{tolev}
+D.~I. Tolev.
+\newblock Additive problems with prime numbers of special type.
+\newblock {\em Acta Arith.}, 96(1):53--88, 2000.
+
+\end{thebibliography}

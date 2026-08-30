@@ -1,0 +1,4 @@
+multiplicity L1 bound: PASS (3841 (t,A) groups; max ratio 0.5000)
+same-A endpoint variation witness: [(1, 5, 0, 9.166666666666666), (2, 10, 0, 8.333333333333334), (3, 15, 0, 7.5), (6, 30, 0, 5.0)]
+direct vs repaired (A,g) regrouping: PASS
+overlap example z=12, base p=2 decompositions: [(2, 6), (4, 3)]
