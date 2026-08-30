@@ -1,0 +1,27 @@
+Long-running Goldbach conjecture adversarial research child G34. This is a user-authorized research task inside the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g34-260828
+Research workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G34.md
+Unique output directory: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G34
+
+Use Local Shell MCP. Start a NEW durable logical session for this child, use Goal mode, and bind it back to LWS by running from the LWS repo:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g34-260828 --session-id <session_id>
+
+Then read 00_RESEARCH_PROTOCOL.md, tasks/G34.md, and only the shared source notes and primary papers needed for this audit. Your only write scope is D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G34. Do not edit shared protocol, synthesis, audit, task index, or another child's output.
+
+Hard rules:
+- Be adversarial: try to refute the parent repair before accepting it.
+- Record every derivation, source lookup, failed estimate, counterexample, and decision in outputs/G34/TRACE.md.
+- Put the final self-contained verdict in outputs/G34/RESULT.md with claim-status labels.
+- Browse current primary literature and cite exact versions/theorem/equation numbers where material.
+- Never infer theorem truth from proof completeness or vice versa.
+- LOCAL LEAN COMPILATION IS FORBIDDEN.
+- Modest independent Python sanity checks are allowed, but finite numerics are not proofs.
+- Preserve checkpoints early; the web conversation may continue automatically after this front-end window is reused.
+
+Specific objective:
+Audit Sections 5–8 of PARENT_ROUTE_005: wedge main term, b<=B to b<infinity extension with dK, Euler-product coefficient, Huang–Li Lemma 2 plus Abel summation uniformity, and whether Cantarini Theorem 7 can or cannot control the missing wedge from endpoint-only diagonal assumptions. Search for updates/corrections.
+
+Before completion ensure TRACE.md and RESULT.md exist, compute SHA-256 of RESULT.md, and mark the LWS child complete with sha256:<digest>. Do not push anything.

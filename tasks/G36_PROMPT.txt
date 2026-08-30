@@ -1,0 +1,16 @@
+Long-running Goldbach conjecture adversarial research child G36. This is a user-authorized research task inside the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g36-260828
+Research workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G36.md
+Unique output directory: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G36
+
+Use Local Shell MCP. Start a NEW durable logical session, use Goal mode, and bind it back to LWS:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g36-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md and tasks/G36.md. Your only write scope is outputs/G36. Be adversarial. Record all derivations/lookups/failures in TRACE.md and final verdict in RESULT.md. Browse current primary literature where material. No local Lean compilation. Finite numerics are only sanity checks.
+
+Specific objective: independently audit Sections 5–8 of synthesis/PARENT_ROUTE_005_huang_li_eq18_repair.md: the wedge main term, the b<=B to b<infinity extension with extra dK, Euler-product coefficient, Huang–Li Lemma 2 plus Abel summation, and whether Cantarini Theorem 7 can control the missing wedge from endpoint-only diagonal assumptions. Search for updates/corrections and formulate any weaker sufficient wedge hypothesis you find.
+
+Before completion compute SHA-256 of RESULT.md and mark LWS child complete with sha256:<digest>. Do not push anything.

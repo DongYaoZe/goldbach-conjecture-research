@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture research child G54.
+
+Durable LWS child task id: goldbach-g54-260829
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G54.md
+Only write under outputs/G54.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g54-260829 --session-id <session_id>
+
+Read protocol, G54, G39 TRACE, Routes006/019/025/026/027/028, and Wu/Li primary sources. Reconstruct the exact ordered-factor Chen/Wu switching map for the critical semiprime layer and decide whether higher-Omega signed cells can supply the missing logarithm that generic quadratic semiprime large sieve cannot. Be adversarial to all pointwise sieve-weight interpretations and constant heuristics. Preserve TRACE.md and RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

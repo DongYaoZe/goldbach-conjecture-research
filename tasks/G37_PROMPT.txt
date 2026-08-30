@@ -1,0 +1,14 @@
+Long-running Goldbach conjecture adversarial research child G37. This is a user-authorized research task inside the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g37-260828
+Research workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G37.md
+Unique output directory: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G37
+
+Use Local Shell MCP. Start a NEW durable logical session, use Goal mode, and bind it back to LWS:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g37-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G37.md, and synthesis/PARENT_ROUTE_006_exact_triangular_signed_criterion.md. Your only write scope is outputs/G37. Be hostile to the parent argument: try to refute every step. Record all substantive derivations, source checks, failed inequalities, and decisions in TRACE.md and give a self-contained verdict in RESULT.md. Browse current primary literature where material. Do not run Lean, lake, or any local formalization compile. No push.
+
+Before completion compute SHA-256 of RESULT.md and mark this LWS child complete with sha256:<digest>.

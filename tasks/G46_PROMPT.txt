@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G46.
+
+Durable LWS child task id: goldbach-g46-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G46.md
+Only write under outputs/G46.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g46-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G46.md, synthesis/PARENT_ROUTE_013_one_hole_extremizer.md, and Route010 as needed. Be hostile: try to refute the one-hole support reduction, p~q^2 threshold, 2e^gamma constant, and 4e^gamma log2 dyadic consequence. Preserve every derivation/failure in TRACE.md and produce self-contained RESULT.md. No local Lean/lake compile. No push. Hash RESULT and mark LWS child complete.

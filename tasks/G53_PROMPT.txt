@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G53.
+
+Durable LWS child task id: goldbach-g53-260829
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G53.md
+Only write under outputs/G53.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g53-260829 --session-id <session_id>
+
+Read protocol, G53, Route020, repaired Route022, Route023, Route025, G52 RESULT, and Lichtman primary source as needed. Be hostile: independently enumerate all within-j regroupings and semiprime slot assignments, restore epsilon slack, and actively seek Fundamental/DoubleDivisor/complement-variable/N-M swapping loopholes. Preserve TRACE.md and self-contained RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

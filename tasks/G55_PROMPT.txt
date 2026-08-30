@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G55.
+
+Durable LWS child task id: goldbach-g55-260829
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G55.md
+Only write under outputs/G55.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g55-260829 --session-id <session_id>
+
+Read protocol, G55, Routes021/025/031/032, G51 RESULT/TRACE, G53 RESULT, and ABL/Bettin-Chandee primary sources. Be hostile. Independently verify or refute the medium-gap sieve, fine-cell separability, and especially the full ABL-normalized published Bettin-Chandee MP-AM estimate at nu<=1/100, including diagonals, gcds, norms, smoothing, and every outer factor. Do not use Wright packaged AP theorem for the Goldbach residue. Preserve TRACE.md and RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

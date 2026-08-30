@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G43.
+
+Durable LWS child task id: goldbach-g43-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G43.md
+Only write under outputs/G43.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g43-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G43.md, and synthesis/PARENT_ROUTE_010_exact_joint_margin_extremizer.md. Be hostile: try to refute the exact optimizer, e^gamma constant, and 2 e^gamma log 2 Route007 consequence. Preserve every derivation/failure in TRACE.md and produce self-contained RESULT.md. Search current primary literature where material. No local Lean/lake compile. No push. Hash RESULT.md and mark LWS child complete.

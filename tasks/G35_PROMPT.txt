@@ -1,0 +1,16 @@
+Long-running Goldbach conjecture adversarial research child G35. This is a user-authorized research task inside the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g35-260828
+Research workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G35.md
+Unique output directory: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\outputs\G35
+
+Use Local Shell MCP. Start a NEW durable logical session, use Goal mode, and bind it back to LWS:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g35-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md and tasks/G35.md. Your only write scope is outputs/G35. Be adversarial: try to refute the candidate repair before accepting it. Record all derivations/lookups/failures in TRACE.md and final verdict in RESULT.md. Browse current primary literature when material. No local Lean compilation. Finite numerics are only sanity checks.
+
+Specific objective: independently audit Sections 1–4 of synthesis/PARENT_ROUTE_005_huang_li_eq18_repair.md: exact triangular/rectangular algebra, wedge identity, squarefree expansion, b-tail/noncoprime tail, and whether Huang–Li full ordinary EH with max_y really controls the two-endpoint interval error. Search for errata/corrections.
+
+Before completion compute SHA-256 of RESULT.md and mark LWS child complete with sha256:<digest>. Do not push anything.

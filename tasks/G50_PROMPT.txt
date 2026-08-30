@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G50.
+
+Durable LWS child task id: goldbach-g50-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G50.md
+Only write under outputs/G50.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g50-260828 --session-id <session_id>
+
+Read protocol, G50, Route020, Route019, and Lichtman primary source as needed. Be hostile: independently rederive every MainProp inequality/parameter interpretation and attack the claim that nu=1/5 universally excludes every direct beyond-square-root semiprime modulus box. Check all slot assignments and loopholes about oversized slots/artificial factor splitting/proof decomposition. Preserve TRACE.md and self-contained RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

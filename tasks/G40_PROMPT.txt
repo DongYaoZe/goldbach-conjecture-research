@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture research child G40. User-authorized adversarial research in the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g40-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G40.md
+Only write under outputs/G40.
+
+Use Local Shell MCP. Start a NEW durable logical session, use Goal mode, and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g40-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md and tasks/G40.md, then recover Pan 1982 and relevant Huang–Li/modern literature. Revisit the high-high remainder R3 using post-1982 bilinear/spectral/distribution tools, with exact hypotheses and fixed target N. Try one-sided bounds, not only asymptotics. Record every derivation, source, failed theorem match and blocker in TRACE.md; final self-contained verdict in RESULT.md. No local Lean/lake compile. No push. Before completion hash RESULT.md and mark LWS child complete with sha256:<digest>.

@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G45.
+
+Durable LWS child task id: goldbach-g45-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G45.md
+Only write under outputs/G45.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g45-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G45.md, synthesis/PARENT_ROUTE_012_margin_support_coupling.md, and the repaired synthesis/PARENT_ROUTE_011_high_k_BV_wedge.md as needed. Be hostile: try to refute the exact least-missing-prime lower bound, support exclusion, dyadic count, and the support-coupled counterexample witness. Preserve every derivation/failure in TRACE.md and produce self-contained RESULT.md. No local Lean/lake compile. No push. Hash RESULT and mark LWS child complete.

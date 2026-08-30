@@ -1,0 +1,12 @@
+﻿Long-running Goldbach conjecture adversarial child G41.
+
+Durable LWS child task id: goldbach-g41-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G41.md
+Only write under outputs/G41.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g41-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G41.md, and synthesis/PARENT_ROUTE_008_joint_margin.md. Be hostile: try to refute the claimed joint lower bound and its Route007 consequence. Preserve every derivation/failure in TRACE.md; give a self-contained RESULT.md. No local Lean/lake compile. No push. Hash RESULT.md and mark LWS child complete.

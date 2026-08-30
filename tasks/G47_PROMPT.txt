@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G47.
+
+Durable LWS child task id: goldbach-g47-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G47.md
+Only write under outputs/G47.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g47-260828 --session-id <session_id>
+
+Read protocol, G47 packet, Route014, Route013, and Route010/012 as needed. Be hostile: try to refute the budget-preserving support reduction, feasible-prefix global minimization, theta-budget endpoint, min(q^2,log N) cutoff, and two-parameter margin. Preserve all derivations/failures in TRACE.md and produce self-contained RESULT.md. No Lean/lake compile. No push. Hash RESULT and mark child complete.

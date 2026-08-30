@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G49.
+
+Durable LWS child task id: goldbach-g49-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G49.md
+Only write under outputs/G49.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g49-260828 --session-id <session_id>
+
+Read protocol, G49, Route018, Route006 and repaired Route011 as needed. Be hostile: independently rederive the m=dk shell coefficient, all signs/endpoints/coprimalities, and attack the PNT unique-shell construction for every 1/3<eta<1/2. Check carefully whether choosing the reflected prime before defining N is genuinely noncircular. Reproduce finite examples. Preserve TRACE.md and self-contained RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

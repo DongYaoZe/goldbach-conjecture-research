@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture adversarial child G51.
+
+Durable LWS child task id: goldbach-g51-260829
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G51.md
+Only write under outputs/G51.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g51-260829 --session-id <session_id>
+
+Read protocol, G51, Route021, ABL/DFI/BC primary sources as needed. Be hostile and independently rederive all mappings, gcds, sparse norms and exponent thresholds; search for loopholes and current published improvements. Do not use the withdrawn DRZ improvement as a theorem. Preserve TRACE.md and self-contained RESULT.md. No Lean/lake. No push. Hash RESULT and mark child complete.

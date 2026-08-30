@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture research child G39. User-authorized adversarial research in the ChatGPT project Goldbach conjecture.
+
+Durable LWS child task id: goldbach-g39-260828
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G39.md
+Only write under outputs/G39.
+
+Use Local Shell MCP. Start a NEW durable logical session, use Goal mode, and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g39-260828 --session-id <session_id>
+
+Read 00_RESEARCH_PROTOCOL.md, tasks/G39.md, outputs/G05/RESULT.md and outputs/G27/RESULT.md as needed. Audit the exact Li 2026 record Chen certificate, not the superficial 1.9728≈2 comparison. Build a configuration-level prime/semiprime parity decomposition and isolate the weakest exact missing one-sided lemma. Browse primary/current literature. Record every step/failure in TRACE.md, final verdict in RESULT.md. No local Lean/lake compile. No push. Before completion hash RESULT.md and mark LWS child complete with sha256:<digest>.
