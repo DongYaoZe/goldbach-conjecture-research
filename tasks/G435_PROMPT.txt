@@ -1,0 +1,6 @@
+﻿Long-running Goldbach conjecture child G435.
+Durable LWS child task id: goldbach-g435-260830
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G435.md
+Only write outputs/G435. New Goal session + bind. Obey blindness. TRACE+RESULT. No Lean/lake. No push. Freeze read-only, SHA-256, scope validate, durable complete.

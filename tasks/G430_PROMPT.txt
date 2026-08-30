@@ -1,0 +1,6 @@
+﻿Long-running Goldbach conjecture replacement child G430.
+Durable LWS child task id: goldbach-g430-260830
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G430.md
+Only write under outputs/G430. Use Local Shell MCP, NEW Goal session, bind durable child, obey blindness, TRACE+RESULT, no Lean/lake/no push, freeze/hash/scope-validate/durable-complete.
