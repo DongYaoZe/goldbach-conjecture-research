@@ -1,0 +1,7 @@
+Wright strict M1 exponent grid: PASS
+completion identity checks: 784
+Kloosterman second-moment checks: 44
+centered Fourier-to-Kloosterman identity: PASS
+induced Gauss/Mobius cancellation checks: 4
+Korolev scale ledger Q=M^rho, rho in (6/7,7/8): PASS
+pointwise restoration needs an H=M^lambda saving, lambda in (1/8,1/7): PASS

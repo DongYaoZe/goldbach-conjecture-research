@@ -1,0 +1,7 @@
+Q-scale regime identities: PASS
+lift-twist block exponent Q^2 H S^-2: PASS
+finite CRT-to-literal-diagonal check: PASS 18
+coprimality is structurally essential: PASS
+Burgess threshold remains >1/4 for fixed k: PASS
+polylog tail compression inequality: PASS
+ALL G478 EXACT CHECKS PASSED
