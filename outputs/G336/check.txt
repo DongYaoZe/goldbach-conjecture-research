@@ -1,0 +1,8 @@
+G336 exact gcd/sign decomposition: PASS (50653 squarefree triples)
+Wright conductor identity theta*H/(X*Rr)=s1: PASS
+Wright five-term fixed-s ledger: PASS
+Full fixed-s family restoration adds sigma coefficients: [Fraction(5, 8), Fraction(1, 2), Fraction(1, 2), Fraction(7, 20), Fraction(1, 8)]
+At alpha=1/2, fixed-s Wright R=1 wall = 21/40 < BC wall 10/19: PASS
+At BC wall, free fixed-s repair threshold sigma=1/494; hypothetical L2-family threshold sigma=1/114: PASS
+Optimistic direct Deng signed-s exponent at BC wall = 97/95 > 1: PASS
+Restricted signed convolution recombination: PASS (1500 cells)

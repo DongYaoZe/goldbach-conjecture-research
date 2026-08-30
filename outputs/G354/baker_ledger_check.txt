@@ -1,0 +1,7 @@
+squarefree prime-peel checks: 305
+exact primitive-phase descent cases: 107070
+generic descended E_B1 algebra: PASS
+generic descended E_B2 algebra: PASS
+optimized P~Q exponents: PASS
+alpha=1/2 thresholds: E1 beta<11/20, E2 beta<13/24
+binding boundary = 13/24; positive descent sigma improves both optimized exponents

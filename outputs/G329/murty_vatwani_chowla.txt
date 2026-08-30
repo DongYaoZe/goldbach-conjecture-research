@@ -1,0 +1,657 @@
+J. Ramanujan Math. Soc. 33, No.2 (2018) 111–123
+
+
+
+
+A remark on a conjecture of Chowla
+
+M. Ram Murty1 and Akshaa Vatwani2
+1 Department of Mathematics, Queen’s University, Kingston, Ontario K7L 3N6,
+
+Canada
+e-mail: murty@mast.queensu.ca
+2 Department of Pure Mathematics, University of Waterloo, Waterloo, Ontario N2L
+
+3G1, Canada
+e-mail: avatwani@uwaterloo.ca
+
+Communicated by: Dr. Sujatha Ramdorai
+
+
+Received: January 15, 2017
+
+      Abstract. We make some remarks on a special case of a conjecture of
+      Chowla regarding the Möbius function μ(n).
+
+      2010 Mathematics Subject Classification: 1N36, 11N56.
+
+
+
+                                 1. Introduction
+The Möbius function μ(n) is defined as
+             ⎧
+             ⎪
+             ⎪          if n = 1,
+             ⎨1
+     μ(n) = (−1)r if n = p1 · · · pr , where pi are distinct primes,
+             ⎪
+             ⎪
+             ⎩0         if p 2 |n for any prime p.
+
+In 1965, Sarvadaman Chowla [1] made the following conjecture.
+
+Conjecture 1 (Chowla). Let h 1 < · · · < h k be non-negative integers and
+a1 , . . . , ak be positive integers with at least one of the ai odd. Then, as
+x → ∞, we have
+                     
+                          μ(n + h 1 )a1 · · · μ(n + h k )ak = o(x).
+                   n≤x
+
+    Research of the first author was partially supported by an NSERC Discovery
+grant.
+
+                                                                              111
+112                      M. Ram Murty and Akshaa Vatwani
+
+
+   This conjecture is known only in the case k = 1, where the statement is
+equivalent to the prime number theorem. A more general conjecture along
+these lines was formulated by P. D. T. A. Elliott [2]. Recently, K. Matomäki,
+M. Radziwiłł and T. Tao [5,11] formulated a slightly modified, “corrected”
+form of Elliott’s conjecture. They also succeeded in proving, for k = 2, the
+averaged and logarithmically averaged versions of the Chowla and Elliott
+conjectures. Variants of such conjectures are important in the context of the
+twin prime problem since they encode what is known as the parity principle
+in sieve theory. This is elaborated upon in more detail by the authors in [8].
+It does not seem that sieve methods alone are enough to resolve the twin prime
+problem. Indeed, this led the second author to find an error in [3] (cf. [4]).
+   In this note, we consider the following special case of Chowla’s conjecture:
+
+Conjecture 2. Let h 1 , . . . , h k be distinct non-negative integers. As x → ∞,
+we have
+           
+              μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k ) = o(x).
+            n≤x
+
+   In his blog, Tao [10] remarks that this special case is “essentially the
+prime number theorem in arithmetic progressions after some sieving.”
+For the benefit of non-experts, we indicate in section 2 how to deduce this.
+This is instructive since we are interested in sharper error terms and by
+applying unconditional results for the prime number theorem for arithmetic
+progressions, the elementary sieving argument would only yield an error
+term of
+                                                 
+                                      x
+                         O                          .
+                             (log x)1/2 log log x
+
+  The purpose of this paper is to show that one can derive a stronger
+unconditional theorem. We prove:
+
+Theorem 1. Let k ≥ 2 and h 1 , . . . , h k be distinct non-negative integers.
+We have for any A > 0,
+                                                                      x
+                μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k )              ,
+          n≤x
+                                                                   (log x) A
+
+as x → ∞. The implied constant above depends upon k, A as well as
+h1, . . . , hk .
+
+  If we invoke the generalized Riemann hypothesis in the case k ≥ 2, we can
+deduce an error of O(x βk ) for some 1 > βk > 1/2. More precisely, we obtain:
+                   A remark on a conjecture of Chowla                        113
+
+
+Theorem 2. Let k ≥ 2 and h 1 , . . . , h k be distinct non-negative integers.
+Assuming the generalized Riemann hypothesis for Dirichlet L-functions, we
+have
+           
+              μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k ) k x βk ,
+            n≤x
+
+for any βk > 1 − (1/2k). The implied constant above may depend on
+h1, . . . , hk .
+
+   We believe that it should be possible to improve the exponent in Theorem 2.
+We expect to investigate this in a future work. It seems reasonable to expect
+that any β > 1/2 is permissible and it would be of considerable interest to
+prove such a result on the generalized Riemann hypothesis. Such a result
+will (conditionally) establish a stronger version of Chowla’s conjecture
+(formulated by Nathan Ng in [9]) for the special case considered here. The
+following predicts stronger upper bounds for the sum in Conjecture 1.
+
+Conjecture 3 (Ng, [9]). Let h 1 < · · · < h k be non-negative integers and
+a1 , . . . , ak be positive integers with at least one of the ai odd. Then, there
+exists β0 ∈ (1/2, 1), independent of k, such that as x → ∞, we have
+                      
+                           μ(n + h 1 )a1 · · · μ(n + h k )ak  x β0 ,
+                   n≤x
+
+uniformly for all h i ≤ x.
+
+   It would be of interest to determine how small β0 can be taken to be in
+this conjecture, at least in the case considered in this paper. We note that the
+Riemann hypothesis implies the above conjecture for k = 1, with β0 = 12 + ,
+for any  > 0.
+
+
+                      2. An elementary sieving argument
+The elementary sieving argument alluded to in the introduction proceeds as
+follows. We will outline the main ideas since the details can be easily filled in
+by the reader. Let pn denote the n-th prime. Fix t (which will be chosen later)
+and define for each 1 ≤ i ≤ t,
+
+         Ai = {n ≤ x : pi2 |n + h j for some j with 1 ≤ j ≤ k − 1}.
+
+Let us first consider the sum
+                                 
+                                           μ(n + h k ).
+                                 n≤x
+                                 / Ai ∀i
+                                n∈
+114                        M. Ram Murty and Akshaa Vatwani
+
+
+Let A∅ = {n ≤ x}. If we let S = {1, 2, ..., t} and for each I ⊆ S, we set
+                                       A I = ∩i∈I Ai ,
+then the inclusion-exclusion principle gives that the above sum is
+                                     
+                             (−1)|I |     μ(n + h k ).
+                             I ⊆S            n≤x
+                                             n∈ A I
+
+It is now easy to see that the innermost sum is again a sum of sums each of
+the form
+                                 
+                                       μ(n + h k )
+                                    n≤x
+                                n≡a (mod q 2 )
+
+for some q which divides the product p1 · · · pt . It is well-known (see for
+example page 385 of [6]) that for any A > 0, and q ≤ (log x) A , we have for
+some c > 0 (independent of q) that
+                   
+                            μ(n) = O(x exp(−c log x)),
+                         n≤x
+                      n≡a (mod q)
+
+for all a. The sum under consideration in our main theorem, that is,
+                 
+                    μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k ),
+                  n≤x
+is then
+                                                     
+                      μ(n + h k ) −                                       μ(n + h k ).
+            n≤x                                      n≤x
+            / Ai ∀i
+           n∈                         ∃ p> pt : p2 |n+h j for some j <k
+
+The latter sum is clearly O(x/ pt ). By choosing pt arbitrarily large, we deduce
+the o(x) result which was deemed elementary. To refine the error term, one
+can choose pt as a function of x. Indeed, it is clear that the sum is
+                                                     x
+                          2t x exp(−c log x) + .
+                                                     pt
+To exploit the unconditional error term to its fullest, we need to choose
+t = c1 log x for a suitably small constant c1 < c which gives a final error
+term of
+                                                   
+                                         x
+                           O                          ,
+                               (log x)1/2 log log x
+since pt ∼ t log t as t goes to infinity. This proves that
+                                                                            
+                                                                  x
+      μ (n + h 1 ) · · · μ (n + h k−1 )μ(n + h k ) = O
+       2                  2
+                                                                                ,
+  n≤x
+                                                         (log x)1/2 log log x
+as claimed in the introduction.
+                      A remark on a conjecture of Chowla                                 115
+
+
+                                    3. Preliminary results
+We will make use of the following result by Siebert and Wolke [12], which can
+be thought of as a Bombieri-Vinogradov type theorem for the Möbius funtion.
+
+Proposition 3 (c.f. Corollary 1 of [12]).                 Given any A > 0, there exists
+B > 0 (depending on A) such that
+                                                                             x
+                                 max max                          μ(n)              .
+                               a (mod q) y≤x
+                                                   n≤y
+                                                                           (log x) A
+          q≤x 1/2 /(log x) B
+                                                n≡a (mod q)
+
+  Recall that the square of the Möbius function μ2 (n) detects whether n is
+square-free. The following identity will be useful in our discussion.
+
+Proposition 4.      For any positive integer n, we have
+                                          
+                               μ2 (n) =      μ(d).
+                                                 d 2 |n
+
+Proof. See Exercise 1.1.7 of Murty and Esmonde [7].                                       2
+   For k ≥ 1, let tk (n) denote the number of ordered tuples (d1 , . . . , dk ) of
+positive integers such that the lcm [d1 , d2 , . . . , dk ] = n. The function tk (n) is
+very close to the divisor function τ (n), which counts the number of positive
+divisors of n. Indeed, we have the following bound.
+
+Proposition 5.      For k ≥ 1, we have tk (n) ≤ kτ (n)k−1 .
+
+Proof. Fix k ∈ N. It can be checked that tk (n) is a multiplicative function of
+n and hence it is enough to bound tk ( p a ) for a prime p and a ∈ N. From the
+equation
+
+                                     [d1 , . . . , dk ] = p a ,
+
+we see that all the di are powers p b with 0 ≤ b ≤ a. Moreover, at least one of
+the di must be exactly p a and there are k ways to make this choice. This gives
+tk ( p a ) ≤ k(a + 1)k−1 = kτ ( p a )k−1 . This completes the proof.         2
+
+
+                               4. Proof of Theorem 1 for k = 2
+If k = 2, then by a suitable translation, we may consider the sum
+                                   
+                         S(x) :=       μ2 (n)μ(n + h),
+                                          n≤x
+
+where h is a fixed positive integer.
+116                            M. Ram Murty and Akshaa Vatwani
+
+
+  Using Proposition 4 and interchanging summation, we obtain
+                                                      
+  S(x) =      μ(d)              μ(n + h) =      μ(d)                                        μ(m)
+               √               n≤x                              √
+             d≤ x                                             d≤ x           m≤x+h
+                           n≡0 (mod d 2 )                                  m≡h (mod d 2 )
+                                     
+       =                 μ(d)                    μ(m)
+             d≤x 1/4−            m≤x+h
+                                m≡h (mod d 2 )
+                                              
+             +                      μ(d)                    μ(m)
+                            √
+                 x 1/4− <d≤    x            m≤x+h
+                                           m≡h (mod d 2 )
+
+       = S1 (x) + S2 (x)                (say),
+for some fixed small  > 0.
+   The following lemmas give us estimates for the sums S1(x) and S2 (x).
+Lemma 6.         We have, for any A > 0, as x → ∞,
+                                               x
+                                S1 (x)  A           .
+                                           (log x) A
+Proof. Writing d 2 as q, we see that
+                                                                             
+S1(x)            |μ(d)|             μ(m)                                                  μ(m) .
+         q≤x 1/2−                    m≤x+h                    q≤x 1/2−     m≤x+h
+                                    m≡h (mod q)                            m≡h (mod q)
+          q=d 2
+
+By Proposition 3, the above expression is of the order x/(log x) A for any
+A > 0.                                                                  2
+Lemma 7.         For any  > 0, we have, as x → ∞,
+                                        S2 (x)  x 3/4+ .
+Proof. We have the trivial estimate
+                                                                      x
+                           μ(m)                                   1      + 1.
+                                                                        d2
+                     m≤x+h                         m≤x+h
+                   m≡h (mod d 2 )                m≡h (mod d 2 )
+
+This gives
+                                                    x
+                      S2(x)                            + 1  x 3/4+ ,
+                                                √    d2
+                                     x 1/4− <d≤ x
+
+using known elementary estimates.                                                                  2
+   Combining Lemmas 6 and 7 gives S(x)  A x/(log x) A , for any A > 0, as
+required.
+                      A remark on a conjecture of Chowla                                             117
+
+
+                          5. Proof of Theorem 1 for k > 2
+                                           5.1 A special case
+
+Let us begin with the case k = 3. For the sake of simplicity, consider the sum
+                             
+                    S(x) :=     μ2 (n)μ2 (n + 1)μ(n + 2)
+                                        n≤x
+
+As done before, using Proposition 4, we can write
+                                          
+           S(x) =       μ(n + 2)      μ(d)       μ(e)
+                        n≤x                      d 2 |n        e2 |n+1
+                                                                          
+                   =            μ(d)                           μ(n + 2)              μ(e).
+                          √                       n≤x
+                        d≤ x                                               e2 |n+1
+                                              n≡0 (mod d 2 )
+
+Let η ∈ (0, 1/2) (to be chosen later). We can split the sum S(x) into
+S1 (x) + S2(x), where
+                                            
+          S1(x) =     μ(d)           μ(n + 2)       μ(e),
+                      d≤x η                   n≤x                        e2 |n+1
+                                          n≡0 (mod d 2 )
+                                                                             
+          S2(x) =                       μ(d)                     μ(n + 2)               μ(e),        (1)
+                                √
+                      x η <d≤       x               n≤x                       e2 |n+1
+                                                n≡0 (mod d 2 )
+
+We first estimate S2(x) as follows.
+Lemma 8.       As x → ∞, we have S2(x)  x 1−η+ , for any  > 0.
+Proof. Clearly,
+                                                                                  
+        |S2 (x)| ≤                      |μ(d)|                      μ(n + 2)                 μ(e)
+                              √
+                      x η <d≤     x                    n≤x                         e2 |n+1
+                                                   n≡0 (mod d 2 )
+                                                         
+                  ≤                                              1.
+                              √
+                      x η <d≤     x     n≤x        e2 |n+1
+                                    n≡0 (mod d 2 )
+
+The inner most sum is bounded by the number of divisors of n + 1. As n ≤ x,
+this is O (x  ) for any  > 0. This gives
+                                                                                 x      x 1+
+     S2(x)  x                                          1  x                              ,
+                             √                                               √      d2      xη
+                      x η <d≤ x             n≤x                       x η <d≤ x
+                                        n≡0 (mod d 2 )
+
+as required.                                                                                          2
+118                      M. Ram Murty and Akshaa Vatwani
+
+
+  Since the above lemma shows that S2 (x)  A x/(log x) A for any A > 0,
+we can now focus our attention on S1(x). By interchanging summation in (1),
+we obtain
+                                                     
+          S1(x) =          μ(e)              μ(n + 2)      μ(d).
+                        √
+                      e≤ x+1                 n≤x                          d≤x η
+                                         n≡−1 (mod e2 )                   d 2 |n
+Letting δ ∈ (0, 1/2) (to be chosen later), we can split the sum S1 (x) into
+S11 (x) + S12 (x), where
+                                               
+         S11 (x) =      μ(e)            μ(n + 2)      μ(d),
+                     e≤x δ             n≤x                       d≤x η
+                                   n≡−1 (mod e2 )                d 2 |n
+                                                                           
+         S12 (x) =                     μ(e)                    μ(n + 2)               μ(d).   (2)
+                             √
+                     x δ <e≤     x+1              n≤x                        d≤x η
+                                              n≡−1 (mod e2 )                 d 2 |n
+We first estimate S12 (x) as follows.
+Lemma 9.     As x → ∞, we have S12 (x)  x 1−δ+ , for any  > 0.
+Proof. We have,
+                                                                 
+                  S12 (x)                                                  1.
+                                          √
+                                   x δ <e≤    x+1     n≤x       d≤x η
+                                                  n≡−1 (mod e2 ) d 2 |n
+
+The inner most sum is at most the number of divisors of n, which is O (x  )
+for any  > 0. Hence,
+                                             
+                  S12 (x)  x                        1.
+                                                √
+                                         x δ <e≤ x+1       n≤x
+                                                       n≡−1 (mod e2 )
+Since the inner sum counts the number of integers n + 1 ≤ x + 1 which are
+divisible by e2 , we have
+                                           x      x 1+
+                    S12 (x)  x                      ,
+                                   δ
+                                      √    e2       xδ
+                                         x <e≤ x+1
+as needed.                                                                                     2
+  We are now left to estimate S11 (x), which we do as follows.
+Lemma 10. Choose η, δ ∈ (0, 1/2) such that 2(δ + η) < 1/2. Then, for any
+A > 0, we have
+                                       x
+                       S11 (x)  A           ,
+                                   (log x) A
+as x → ∞.
+                  A remark on a conjecture of Chowla                                 119
+
+
+Proof. Interchanging the order of summation in (2), we have
+                                                         
+           S11 (x) =           μ(d)           μ(e)                      μ(n + 2)
+                       d≤x η          e≤x δ                n≤x
+                                                       n≡0 (mod d 2 )
+                                                      n≡−1 (mod e2 )
+
+                                                            
+                                     |μ(d)μ(e)|                            μ(m) ,   (3)
+                       d≤x η e≤x δ                         m≤x+2
+                                                        m≡a (mod d 2 e2 )
+
+where we have used the Chinese remainder theorem to combine the
+congruence conditions for the co-prime moduli d 2 and e2 into a single
+congruence condition a modulo d 2 e2 . We denote d 2 e2 by q. Then the above
+sum over d and e can be thought of as a sum over q ≤ x 2(η+δ) , with each q
+appearing ≤ τ (q) times, since
+
+               #{(d, e) : d 2 e2 = q, d ≤ x η , e ≤ x δ } ≤ τ (q),
+
+where τ (q) denotes the number of divisors of q. Thus, we have
+                                                     
+             S11 (x)                 τ (q)                    μ(m)
+                         q≤x 2(η+δ)              m≤x+2
+                                               m≡a (mod q)
+                                                                         1/2
+                                         τ (q)   2
+                                                                    μ(m)
+                             q≤x 2(η+δ)                 m≤x+2
+                                                      m≡a (mod q)
+                                                                     1/2
+                         ×                                    μ(m)             ,
+                                 q≤x 2(η+δ)      m≤x+2
+                                               m≡a (mod q)
+
+by applying the Cauchy-Schwarz inequality. As the average order of the
+function τ (x)2 is (log x)c for some fixed constant c, using crude estimates,
+the first term in parenthesis is  x 1/2 (log x)c . To bound the second term,
+since 2(η + δ) < 1/2, we use Proposition 3 to obtain
+             ⎛                                         ⎞1/2
+             ⎜                                   ⎟                  x 1/2
+             ⎜                                μ(m) ⎟          A              ,
+             ⎝                                     ⎠                (log x) A
+               q≤x 2(η+δ)      m≤x+2
+                             m≡a (mod q)
+
+for any A > 0. This completes the proof.                                              2
+120                        M. Ram Murty and Akshaa Vatwani
+
+
+                                       5.2 The general case
+
+For the case k = 3, we may consider in general, the sum
+                       
+               S(x) :=    μ2 (n + h 1 )μ2 (n + h 2 )μ(n + h 3 ),
+                             n≤x
+
+for some fixed non-negative integers h 1 < h 2 < h 3 . Then S(x) can be written
+as S11 + S12 + S2 as in Section 5. The previous argument can be repeated
+with Lemmas 8 and 9 going through as before. In the proof of Lemma 10,
+the Chinese remainder theorem now gives us a single congruence condition
+modulo [d 2 , e2 ] instead of d 2 e2 in (3), as d, e may no longer be co-prime.
+Writing [d 2 , e2 ] = q, the sum over d and e can be thought of as a sum over
+q ≤ x 2(η+δ) , with each q now appearing T (q) times, where
+
+       T (q) = #{ordered pairs (d 2 , e2 ) : [d 2 , e2 ] = q, d ≤ x η , e ≤ x δ }.
+
+We obtain
+                                                             
+                     S11 (x)                   T (q)                  μ(m) .
+                                  q≤x 2(η+δ)               m≤x+2
+                                                         m≡a (mod q)
+
+Clearly, T (q) ≤ t2 (q) where t2 (q) is as defined prior to Proposition 5. Using
+Proposition 5, we see that T (q) has average order  (log x)c for some fixed
+constant c, so that the remainder of the proof of Lemma 10 goes through. This
+gives S(x)  A x/(log x) A for any A > 0.
+   It is also evident that this argument would work for any k ≥ 3. Indeed, for
+fixed non-negative integers h 1 < · · · < h k , consider the sum
+                 
+        S(x) =      μ2 (n + h 1 )μ2 (n + h 2 ) · · · μ2 (n + h k−1 )μ(n + h k ).
+                    n≤x
+
+We write
+                                       
+             μ2 (n + h j ) =                   μ(d j )       ( j = 1, . . . , k − 1),
+                                 d 2j |n+h j
+
+and take η1 , . . . , ηk−1 ∈ (0, 1/2) to be chosen later. We interchange the sums
+over d1 and n, and then split the range of d1 into d1 < x η1 and x η1 < d1 ≤
+x + h 1 . Then the tail sum
+                                                               
+                  μ(d1 )         μ(n + h k )        μ(d2 ) · · ·        μ(dk−1 )
+           √
+ x η1 <d1 ≤ x+h 1            n≤x                     d22 |n+h 2            2 |n+h
+                                                                          dk−1    k−1
+                          d12 |n+h 1
+                                                                                        (4)
+                          A remark on a conjecture of Chowla                            121
+
+
+can be shown to be O (x 1−η j + ) for any  > 0, by absolutely bounding
+the sums over d2 , . . . dk−1 by divisor functions, as done in Lemma 8. The
+same argument works in turn for each of the other tails x η j < d j ≤ x + h j ,
+2 ≤ j ≤ k − 1.
+   In this way, the range of each d j has effectively been shortened to d j < x η j
+and after using the Chinese remainder theorem, we are left to estimate the sum
+                                               
+                    μ(d1 ) · · · μ(dk−1 )                   μ(n + h k ).      (5)
+                η                                           n≤x
+           d j <x j ,
+          1≤ j ≤k−1                                 n≡a (mod [d12 ,...,dk−1
+                                                                        2 ])
+
+
+                               2 ] = q, the sums over d can be thought of as a
+Again, writing [d12 , . . . , dk−1                     i
+                         k−1
+sum over q ≤ x
+                    2(    j =1 η j )   , with each q now appearing Tk−1 (q) times, where
+
+      Tk−1 (q) = #{ ordered pairs (d12 , . . . , dk−1
+                                                  2
+                                                      ) : [d12 , . . . , dk−1
+                                                                          2
+                                                                              ] = q,
+                     di ≤ x ηi , i = 1, . . . , k}.
+
+We obtain
+                                                                  
+               S11 (x)                             Tk−1 (q)                   μ(m) .
+                                       
+                                     2( k−1 η j )                m≤x+2
+                                 q≤x     j =1                  m≡a (mod q)
+
+Since Tk−1 (q) ≤ tk−1 (q), we can  invoke Proposition 5. We see that so long
+                               k−1
+as η j are chosen to satisfy 2 j =1 η j < 1/2, the proof of Lemma 10 follows
+mutatis mutandis. This proves Theorem 1.
+
+
+                                         6. Proof of Theorem 2
+Assuming a generalized Riemann hypothesis (for Dirichlet L-functions), one
+has the bound
+                        
+                              μ(n) = O (x 1/2 q  ),                   (6)
+                                   n≤x
+                                n≡a (mod q)
+
+for any  > 0, where the implied O-constant does not depend on the
+modulus q.
+   Using this instead of Proposition 3 in our analysis for the case k = 2 would
+give
+                        
+                            μ2 (n)μ(n + h)  x 3/4+ ,
+                                n≤x
+
+for any  > 0, conditional upon GRH.
+122                     M. Ram Murty and Akshaa Vatwani
+
+
+  Similarly, we can use (6) in place of Proposition 3 to analyze the sum
+                    
+            S(x) =      μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k ),
+                      n≤x
+
+with k ≥ 3. Recall the argument of Section 5.2. Choosing η j = η (say), for
+all 1 ≤ j ≤ k − 1, we see (as done in Lemmas 8 and 9) that all the tail sums of
+the type (4) are unconditionally O (x 1−η+ ) for any  > 0. Assuming GRH,
+the remaining sum (5) can be seen to be
+                         
+               x 1/2                     
+                                d1 · · · dk−1  x 1/2+(k−1)η(1+)
+                         d j <x η ,
+                        1≤ j ≤k−1
+
+for any  > 0, after applying (6). Choosing  = (k) sufficiently small and
+putting everything together, we have under GRH,
+                                  1
+                  S(x) ,k x 2 +(k−1)η+ + (k − 1)x 1−η+ ,
+
+for any  > 0. The implied constant above may also depend upon h 1 , . . . , h k .
+   Optimizing this estimate yields the choice η = 1/2k. Thus, for k ≥ 3,
+under GRH we have the stronger result
+            
+                μ2 (n + h 1 ) · · · μ2 (n + h k−1 )μ(n + h k ) k x βk ,
+            n≤x
+
+for any βk > 1 − 2k
+                  1
+                    .
+
+
+                                  Acknowledgment
+We thank the referee for giving detailed comments and pointing out an
+improvement to the value of βk obtained by a previous version of this paper.
+
+
+                                      References
+ [1] S. Chowla, The Riemann hypothesis and Hilbert’s tenth problem, Mathematics
+     and its Applications, Vol. 4, Gordon and Breach Science Publishers,
+     New York-London-Paris (1965).
+ [2] P. D. T. A. Elliott, On the correlation of multiplicative and the sum of additive
+     arithmetic functions, Mem. Amer. Math. Soc., 112 (1994) no. 538.
+ [3] H. Li and H. Pan, Bounded gaps between primes of a special form, International
+     Mathematics Research Notices, 23 (2015) 12345–65.
+ [4] H. Li and H. Pan, Erratum to “Bounded gaps between primes of a special form”,
+     International Mathematics Research Notices, 21 (2016) 6732–6734.
+ [5] K. Matomäki, M. Radziwiłl and T. Tao, An averaged form of Chowla’s conjecture,
+     Algebra Number Theory, 9 (2015) no. 9, 2167–2196.
+                    A remark on a conjecture of Chowla                            123
+
+ [6] H. Montgomery and R. Vaughan, Multiplicative number theory I, classical theory,
+     Cambridge Studies in Advanced Mathematics, Vol. 97, Cambridge University Press
+     (2007).
+ [7] M. Ram Murty and J. Esmonde, Problems in algebraic number theory, Second
+     edition, Graduate Texts in Mathematics, Springer-Verlag, New York (2005) 190.
+ [8] M. Ram Murty and A. Vatwani, Twin primes and the parity problem, Journal of
+     Number Theory, 180 (2017) 643–659.
+ [9] Nathan Ng, The Möbius function in short intervals, Anatomy of integers, CRM Proc.
+     Lecture Notes, Amer. Math. Soc., Providence, RI, Edited by Jean-Marie De Koninck,
+     Andrew Granville, Florian Luca 46 (2008) 247–257.
+[10] T. Tao, The Chowla conjecture and the Sarnak conjecture, available at
+     https://terrytao.wordpress.com/2012/10/14/the-chowla-conjecture-and-the-sarnak-
+     conjecture/
+[11] T. Tao, The logarithmically averaged Chowla and Elliott conjectures for two-point
+     correlations, Forum Math. Pi, 4 (2016) e8, 36pp.
+[12] H. Siebert and D. Wolke, Über einige Analoga zum Bombierischen Primzahlsatz,
+     Math. Z., 122 (1971) no. 4, 327–341.
+
