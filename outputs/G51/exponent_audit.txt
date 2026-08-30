@@ -1,0 +1,10 @@
+﻿DFI2 569/480 gap 89/480 threshold 1/94
+DFI1_second 6/5 gap 1/5
+BC1 267/200 gap 27/200 threshold 1/32
+BC2 21/16 gap 9/80 threshold 1/14
+Wright t1 gap 11/80 threshold 1/16
+Wright t2 gap 9/80 threshold 1/14
+Wright t3 gap 31/200 threshold 1/36
+Wright t4 gap 21/200 threshold 1/26
+Wright t5 gap 3/80 threshold 1/8
+Wright overall threshold 1/36

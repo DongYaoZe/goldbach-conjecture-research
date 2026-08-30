@@ -1,0 +1,9 @@
+p=3: character identity verified for N=1..6
+p=5: character identity verified for N=1..10
+p=7: character identity verified for N=1..14
+p=11: character identity verified for N=1..22
+p=13: character identity verified for N=1..26
+p=17: character identity verified for N=1..34
+p=19: character identity verified for N=1..38
+f_z coefficient identity verified for every even N=4..200
+These are finite sanity checks only; the identities are proved algebraically in TRACE/RESULT.

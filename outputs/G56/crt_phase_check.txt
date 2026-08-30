@@ -1,0 +1,4 @@
+q1=5 q2=7 s1=2 s2=3 a=11 mu=13 diff=1 ok=True
+q1=11 q2=13 s1=3 s2=5 a=17 mu=123 diff=20 ok=True
+q1=17 q2=19 s1=5 s2=7 a=23 mu=25 diff=2 ok=True
+q1=23 q2=29 s1=7 s2=11 a=31 mu=103 diff=82 ok=True

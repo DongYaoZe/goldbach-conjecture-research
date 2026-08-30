@@ -1,0 +1,13 @@
+﻿reciprocal identities checked: 899
+Omega3 full=-9.249849505071, mutual=-2.333134484717, low=-6.916715020354
+G80 PNT coefficient before averaging: 1.6e-07
+N/X interval: [1.189000, 1.209226]
+even-N count coefficient: 0.010113
+pigeonhole lower coefficient in X units: 1.58212202116e-05
+conservative coefficient in N units using N<=N_hi X: 1.30837578845e-05
+same-dyadic semiprime-A lower coefficient: 0.000790011003936
+same-dyadic |log(p3/A)| lower bound: 0.093090423066
+swapped-interval negative log(p3/A) upper bound: -0.093090423066
+same-dyadic N/X interval: [1.180000, 1.198600]
+same-dyadic mutual paired average coefficient in N units: 1.16426879087e-06
+all assertions passed

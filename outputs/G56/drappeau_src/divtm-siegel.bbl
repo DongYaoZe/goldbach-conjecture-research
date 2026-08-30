@@ -1,0 +1,269 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{BHM07b}
+
+\bibitem[ABSR15]{ABR}
+J.~C. Andrade, L.~Bary-Soroker, and Z.~Rudnick, \emph{Shifted convolution and
+  the {T}itchmarsh divisor problem over~{${\mathbb F}_q[t]$}}, Philos. Trans. A
+  Roy. Soc. London \textbf{373} (2015), no.~2040, to appear.
+
+\bibitem[BFI86]{BFI}
+E.~Bombieri, J.~B. Friedlander, and H.~Iwaniec, \emph{Primes in arithmetic
+  progressions to large moduli}, Acta Math. \textbf{156} (1986), no.~3-4,
+  203--251.
+
+\bibitem[BFI87]{BFI2}
+\bysame, \emph{Primes in arithmetic progressions to large moduli. {II}}, Math.
+  Ann. \textbf{277} (1987), no.~3, 361--393.
+
+\bibitem[BHM07a]{BHM}
+V.~Blomer, G.~Harcos, and P.~Michel, \emph{Bounds for modular {$L$}-functions
+  in the level aspect}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{40} (2007),
+  no.~5, 697--740.
+
+\bibitem[BHM07b]{BHM-Burgess}
+\bysame, \emph{A {B}urgess-like subconvex bound for twisted {$L$}-functions},
+  Forum Math. \textbf{19} (2007), no.~1, 61--105, Appendix 2 by Z. Mao.
+
+\bibitem[BM15a]{BM}
+V.~Blomer and D.~Mili{\'c}evi{\'c}, \emph{Kloosterman sums in residue classes},
+  J. Eur. Math. Soc. \textbf{17} (2015), no.~1, 51--69.
+
+\bibitem[BM15b]{BM2}
+\bysame, \emph{The second moment of twisted modular {$L$}-functions}, Geom.
+  Func. Anal. (2015), to appear.
+
+\bibitem[BV69]{BarbanVekhov}
+M.~B. Barban and P.~P. Vehov, \emph{Summation of multiplicative functions of
+  polynomials}, Mat. Zametki \textbf{5} (1969), 669--680.
+
+\bibitem[BV87]{BV}
+V.~A. Bykovski{\u\i} and A.~I. Vinogradov, \emph{Inhomogeneous convolutions},
+  Zap. Nauchn. Sem. Leningrad. Otdel. Mat. Inst. Steklov. (LOMI) \textbf{160}
+  (1987), no.~Anal. Teor. Chisel i Teor. Funktsii. 8, 16--30, 296.
+
+\bibitem[CG01]{CG}
+J.~B. Conrey and S.~M. Gonek, \emph{High moments of the {R}iemann
+  zeta-function}, Duke Math. J. \textbf{107} (2001), no.~3, 577--604.
+
+\bibitem[dB62]{deBruijn}
+N.~G. de~Bruijn, \emph{On the number of integers {$\leq x$} whose prime factors
+  divide {$n$}.}, Illinois J. Math. \textbf{6} (1962), 137--141.
+
+\bibitem[Del74]{Deligne}
+P.~Deligne, \emph{La conjecture de {W}eil. {I}}, Inst. Hautes \'Etudes Sci.
+  Publ. Math. (1974), no.~43, 273--307.
+
+\bibitem[Des82]{Deshouillers}
+J.-M. Deshouillers, \emph{Majorations en moyenne de sommes de {K}loosterman},
+  Seminar on {N}umber {T}heory, 1981/1982, Univ. Bordeaux I, Talence, 1982,
+  pp.~Exp. No. 3, 5.
+
+\bibitem[DFI02]{DFI}
+W.~Duke, J.~B. Friedlander, and H.~Iwaniec, \emph{The subconvexity problem for
+  {A}rtin {$L$}-functions}, Invent. Math. \textbf{149} (2002), no.~3, 489--577.
+
+\bibitem[DI82a]{DI-BinDiv}
+J.-M. Deshouillers and H.~Iwaniec, \emph{An additive divisor problem}, J.
+  London Math. Soc. (2) \textbf{26} (1982), no.~1, 1--14.
+
+\bibitem[DI82b]{DI}
+\bysame, \emph{Kloosterman sums and fourier coefficients of cusp forms},
+  Invent. Math. \textbf{70} (1982), no.~2, 219--288.
+
+\bibitem[Dra15]{Drappeau}
+S.~Drappeau, \emph{Théorèmes de type {F}ouvry--{I}waniec pour les entiers
+  friables}, Compos. Math. (2015), to appear.
+
+\bibitem[ES34]{ErdosSzekeres}
+P.~Erd{\H{o}}s and G.~Szekeres, \emph{{\"Uber die Anzahl der Abelschen Gruppen
+  gegebener Ordnung und \"uber ein verwandtes zahlentheoretisches Problem}},
+  {Acta Litt. Sci. Szeged} \textbf{7} (1934), 95--102.
+
+\bibitem[Fel12]{Felix}
+A.~T. Felix, \emph{Generalizing the {T}itchmarsh divisor problem}, Int. J.
+  Number Theory \textbf{8} (2012), no.~3, 613--629.
+
+\bibitem[FG92]{FG}
+J.~B. Friedlander and A.~Granville, \emph{Relevance of the residue class to the
+  abundance of primes}, Proceedings of the {A}malfi {C}onference on {A}nalytic
+  {N}umber {T}heory ({M}aiori, 1989), Univ. Salerno, Salerno, 1992,
+  pp.~95--103.
+
+\bibitem[FI83]{FI}
+É.~Fouvry and H.~Iwaniec, \emph{Primes in arithmetic progressions}, Acta Arith.
+  \textbf{42} (1983), no.~2, 197--218.
+
+\bibitem[FI85]{FrIw3}
+J.~B. Friedlander and H.~Iwaniec, \emph{Incomplete {K}loosterman sums and a
+  divisor problem}, Ann. of Math. (2) \textbf{121} (1985), no.~2, 319--350,
+  With an appendix by B. J. Birch and E. Bombieri.
+
+\bibitem[FI05]{FrIw2}
+\bysame, \emph{Summation formulae for coefficients of {$L$}-functions}, Canad.
+  J. Math. \textbf{57} (2005), no.~3, 494--505.
+
+\bibitem[Fio12a]{Fiorilli2}
+D.~Fiorilli, \emph{On a theorem of {B}ombieri, {F}riedlander, and {I}waniec},
+  Canad. J. Math. \textbf{64} (2012), no.~5, 1019--1035.
+
+\bibitem[Fio12b]{Fiorilli}
+\bysame, \emph{Residue classes containing an unexpected number of primes}, Duke
+  Math. J. \textbf{161} (2012), no.~15, 2923--2943.
+
+\bibitem[Fou82]{Fouvry82}
+\'E. Fouvry, \emph{R\'epartition des suites dans les progressions
+  arithmétiques}, Acta Arith. \textbf{41} (1982), no.~4, 359 382.
+
+\bibitem[Fou85]{FouvryTit}
+{\'E}.~Fouvry, \emph{Sur le probl\`eme des diviseurs de {T}itchmarsh}, J. Reine
+  Angew. Math. \textbf{357} (1985), 51--76.
+
+\bibitem[FT85]{FT-Piltz}
+{\'E}.~Fouvry and G.~Tenenbaum, \emph{Sur la corr\'elation des fonctions de
+  {P}iltz}, Rev. Mat. Iberoamericana \textbf{1} (1985), no.~3, 43--54.
+
+\bibitem[GR07]{GR}
+I.~S. Gradshteyn and I.~M. Ryzhik, \emph{Table of integrals, series, and
+  products}, seventh ed., Elsevier/Academic Press, Amsterdam, 2007, Translated
+  from the Russian, Translation edited and with a preface by A. Jeffrey and D.
+  Zwillinger.
+
+\bibitem[Hal67]{Halberstam}
+H.~Halberstam, \emph{Footnote to the {T}itchmarsh-{L}innik divisor problem},
+  Proc. Amer. Math. Soc. \textbf{18} (1967), 187--188.
+
+\bibitem[Har11]{Harper-AB}
+A.~J. Harper, \emph{On finding many solutions to {S}-unit equations by solving
+  linear equations on average}, preprint (2011), arXiv,
+  \url{http://arxiv.org/abs/1108.3819}.
+
+\bibitem[HB82]{HB3}
+D.~R. Heath-Brown, \emph{Prime numbers in short intervals and a generalized
+  {V}aughan identity}, Canad. J. Math. \textbf{34} (1982), no.~6, 1365--1377.
+
+\bibitem[HB86]{HB}
+\bysame, \emph{The divisor function {$d_3(n)$} in arithmetic progressions},
+  Acta Arith. \textbf{47} (1986), no.~1, 29--56.
+
+\bibitem[Hen12]{Henriot}
+K.~Henriot, \emph{Nair-{T}enenbaum bounds uniform with respect to the
+  discriminant}, Math. Proc. Cambridge Philos. Soc. \textbf{152} (2012), no.~3,
+  405--424.
+
+\bibitem[IK04]{IK}
+H.~Iwaniec and E.~Kowalski, \emph{Analytic number theory}, vol.~53, Cambridge
+  Univ. Press, 2004.
+
+\bibitem[Iwa82]{Iwaniec-MV}
+H.~Iwaniec, \emph{Mean values for {F}ourier coefficients of cusp forms and sums
+  of {K}loosterman sums}, Number theory days, 1980 ({E}xeter, 1980), London
+  Math. Soc. Lecture Note Ser., vol.~56, Cambridge Univ. Press, Cambridge-New
+  York, 1982, pp.~306--321.
+
+\bibitem[Iwa95]{Iwaniec-Book-Automorphic}
+\bysame, \emph{Introduction to the spectral theory of automorphic forms},
+  Biblioteca de la Revista Matem\'atica Iberoamericana., Revista Matem\'atica
+  Iberoamericana, Madrid, 1995.
+
+\bibitem[Iwa97]{Iwaniec-Book-Topics}
+\bysame, \emph{Topics in classical automorphic forms}, Graduate Studies in
+  Mathematics, vol.~17, American Mathematical Society, Providence, RI, 1997.
+
+\bibitem[Iwa02]{Iwaniec-Book-Spectral}
+\bysame, \emph{Spectral methods of automorphic forms}, second ed., Graduate
+  Studies in Mathematics, vol.~53, American Mathematical Society, Providence,
+  RI; Revista Matem\'atica Iberoamericana, Madrid, 2002.
+
+\bibitem[Kim03]{Kim}
+H.~H. Kim, \emph{Functoriality for the exterior square of {${\rm GL}_4$} and
+  the symmetric fourth of {${\rm GL}_2$}}, J. Amer. Math. Soc. \textbf{16}
+  (2003), no.~1, 139--183, With appendix 1 by D. Ramakrishnan and appendix 2 by
+  H. H. Kim and P. Sarnak.
+
+\bibitem[KL13]{KL}
+A.~Knightly and C.~Li, \emph{Kuznetsov's trace formula and the {H}ecke
+  eigenvalues of {M}aass forms}, Mem. Amer. Math. Soc. \textbf{224} (2013),
+  no.~1055, vi+132.
+
+\bibitem[Lin63]{Linnik}
+Ju.~V. Linnik, \emph{The dispersion method in binary additive problems},
+  Translated by S. Schuur, American Mathematical Society, Providence, R.I.,
+  1963.
+
+\bibitem[May15]{Maynard}
+J.~Maynard, \emph{Small gaps between primes}, Ann. of Math. (2) \textbf{181}
+  (2015), no.~1, 383--413.
+
+\bibitem[Mot76]{Motohashi}
+Y.~Motohashi, \emph{An induction principle for the generalization of
+  {B}ombieri's prime number theorem}, Proc. Japan Acad. \textbf{52} (1976),
+  no.~6, 273--275.
+
+\bibitem[MV07]{MontgomeryVaughan}
+H.~L. Montgomery and R.~C. Vaughan, \emph{Multiplicative number theory. {I}.
+  {C}lassical theory}, Cambridge Studies in Advanced Mathematics, vol.~97,
+  Cambridge University Press, Cambridge, 2007.
+
+\bibitem[PCF{\etalchar{+}}14]{Polymath}
+D.~H.~J. Polymath, W.~Castryck, {\'E}.~Fouvry, G.~Harcos, E.~Kowalski,
+  P.~Michel, P.~Nelson, E.~Paldi, J.~Pintz, A.~V. Sutherland, T.~Tao, and X.-F.
+  Xie, \emph{New equidistribution estimates of {Z}hang type}, Algebra Number
+  Theory \textbf{8} (2014), no.~9, 2067--2199.
+
+\bibitem[Pit13]{Pitt}
+N.~J.~E. Pitt, \emph{On an analogue of {T}itchmarsh's divisor problem for
+  holomorphic cusp forms}, J. Amer. Math. Soc. \textbf{26} (2013), no.~3,
+  735--776.
+
+\bibitem[Pro03]{Proskurin}
+N.~V. Proskurin, \emph{On general {K}loosterman sums}, Zap. Nauchn. Sem.
+  S.-Peterburg. Otdel. Mat. Inst. Steklov. (POMI) \textbf{302} (2003),
+  no.~Anal. Teor. Chisel i Teor. Funkts. 19, 107--134, 200.
+
+\bibitem[Rod65]{Rodriquez}
+G.~Rodriquez, \emph{Sul problema dei divisori di {T}itchmarsh}, Boll. Un. Mat.
+  Ital. (3) \textbf{20} (1965), 358--366.
+
+\bibitem[Sar95]{Sarnak}
+P.~Sarnak, \emph{Selberg's eigenvalue conjecture}, Notices Amer. Math. Soc.
+  \textbf{42} (1995), no.~11, 1272--1277.
+
+\bibitem[Shi80]{Shiu}
+P.~Shiu, \emph{A {B}run-{T}itchmarsh theorem for multiplicative functions}, J.
+  Reine Angew. Math. \textbf{313} (1980), 161--170.
+
+\bibitem[Ten95]{Tenenbaum-Intro}
+G.~Tenenbaum, \emph{Introduction to analytic and probabilistic number theory},
+  Cambridge Studies in Advanced Mathematics, vol.~46, Cambridge University
+  Press, Cambridge, 1995, Translated from the second French edition (1995) by
+  C. B. Thomas.
+
+\bibitem[Tit30]{Titchmarsh}
+E.~C. Titchmarsh, \emph{{A divisor problem.}}, {Rend. Circ. Mat. Palermo}
+  \textbf{54} (1930), 414--429.
+
+\bibitem[Tit86]{TM-zeta}
+\bysame, \emph{The theory of the {R}iemann zeta-function}, second ed., The
+  Clarendon Press, Oxford University Press, New York, 1986, Edited and with a
+  preface by D. R. Heath-Brown.
+
+\bibitem[Top15]{Topacogullari}
+B.~Topacogullari, \emph{The shifted convolution of divisor functions}, preprint
+  (2015), arXiv, \url{http://arxiv.org/abs/1506.02608v1}.
+
+\bibitem[Wei48]{Weil}
+A.~Weil, \emph{On some exponential sums}, Proc. Nat. Acad. Sci. U. S. A.
+  \textbf{34} (1948), 204--207.
+
+\bibitem[Zha14]{Zhang}
+Y.~Zhang, \emph{Bounded gaps between primes}, Ann. of Math. (2) \textbf{179}
+  (2014), no.~3, 1121--1174.
+
+\end{thebibliography}

@@ -1,0 +1,2747 @@
+                                              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH
+                                                                     NUMBERS
+
+                                                                                           ALEXANDRU PASCADI
+
+
+                                                  Abstract. We show that both primes and smooth numbers are equidistributed in arithmetic
+                                                  progressions to moduli up to x5/8−o(1) , using triply-well-factorable weights for the primes (we
+                                                  also get improvements for the well-factorable linear sieve weights). This completely eliminates the
+arXiv:2505.00653v2 [math.NT] 29 Jun 2025
+
+
+
+
+                                                  dependency on Selberg’s eigenvalue conjecture in previous works of Lichtman and the author, which
+                                                  built in turn on results of Maynard and Drappeau. We rely on recent large sieve inequalities for
+                                                  exceptional Maass forms of the author for additively-structured sequences, and on a related result
+                                                  of Watt for multiplicatively-structured sequences. As applications, we prove refined upper bounds
+                                                  for the counts of twin primes and consecutive smooth numbers up to x.
+
+
+                                                                                               Contents
+                                             1.   Introduction                                                                                           1
+                                             2.   Overview                                                                                               5
+                                             3.   Preliminaries and the exceptional spectrum                                                             8
+                                             4.   Primes with triply-well-factorable weights                                                            13
+                                             5.   Primes with linear sieve weights                                                                      23
+                                             6.   Smooth numbers with arbitrary weights                                                                 32
+                                             7.   Smooth numbers with weights on smooth moduli                                                          39
+
+
+                                                                                            1. Introduction
+
+                                           Let q be a large positive integer, a ∈ Z have (a, q) = 1, and A > 0. The Siegel–Walfisz theorem
+                                           gives a pointwise asymptotic for the number of primes up to x which are congruent to a modulo q,
+                                                                                π(x)
+                                                                   π(x, q; a) ∼      ,    as x → ∞, for q ≤ (log x)A ,
+                                                                                φ(q)
+                                           where π(x) := #{prime p ≤ x} and π(x, q; a) := #{prime p ≤ x : p ≡ a (mod q)}. The small range
+                                           of moduli q ≤ (log x)A is an obstruction to many applications, and can be improved substantially
+                                           to q ≤ x1/2 (log x)−B assuming the Generalized Riemann Hypothesis (GRH). Unconditionally, the
+                                           celebrated Bombieri–Vinogradov theorem [3, 44] achieves the same range of moduli in an on-average
+                                           setting: for B = B(A) large enough in terms of A, one has
+                                                                          X                     π(x)         x
+                                                                                   π(x; q, a) −      ≪A           .                    (1.1)
+                                                                        1/2     −B
+                                                                                                φ(q)     (log x)A
+                                                                        q≤x      (log x)
+                                                                              (q,a)=1
+
+                                           (In fact, a stronger statement holds true, with a maximum over a ∈ (Z/qZ)× inside the sum.) This
+                                           result has been critical to sieve theory methods and their applications, for instance to results on
+                                           small gaps between primes [35, 41]. Overcoming the square-root barrier at q < x1/2 , i.e., going
+                                           “beyond GRH” on average, remains a central open problem in analytic number theory. Elliot–
+                                           Halberstam [13] conjectured that the same estimate holds true in the optimal range of moduli
+                                           q ≤ x1−ε , and Polymath8b [41] showed that a generalization of this conjecture would imply the
+                                           existence of infinitely many pairs of primes with distance at most 6.
+                                                                                                   1
+2                                         ALEXANDRU PASCADI
+
+
+Since the pioneering work of Fouvry [15, 17, 16, 14], Fouvry–Iwaniec [18, 19], and Bombieri–
+Friedlander–Iwaniec [4, 5, 6], we have been able to overcome this square-root barrier in special
+settings [48, 36, 37, 38, 43] – in particular, by replacing the absolute values in (1.1) with special
+weights (λq ) that arise in sieve theory applications. If such an analogue of (1.1) holds with a
+weighted sum over all q ≤ xϑ , for any fixed residue a, then we say that the primes have exponent of
+distribution ϑ ∈ (0, 1) (or level of distribution xϑ ) with respect to the weights (λq ).
+Motivated by a ‘well-factorable’ variant of the linear sieve weights [28, 19], Bombieri–Friedlander–
+Iwaniec [4, Theorem 10] considered sequences (λq ) that can be expressed as a Dirichlet convolution
+of two sequences of any pre-specified lengths, and achieved an exponent of distribution of 47 − ε in
+this setting. More recently, Maynard [37] considered the refined setting of ‘triply-well-factorable’
+weights, which we recall from [37, Definition 2].
+Definition 1.1 (Triply-well-factorable weights [37]). A complex sequence (λq )q≤Q is said to be
+triply-well-factorable of level Q iff for any Q1 , Q2 , Q3 ≥ 1 with Q1 Q2 Q3 = Q, there exist 1-bounded
+complex sequences (αq1 ), (βq2 ), (γq3 ) supported on qi ≤ Qi , such that for all q,
+                                                 X
+                                          λq =          αq1 βq2 γq3 .
+                                              q1 q2 q3 =q
+
+
+For such weights, which arise in a slight variant of the β-sieve with β ≥ 2, Maynard [37, Theorem
+1.1] achieved the exponent of distribution 53 − ε (i.e., with a level Q = x3/5−ε ). His results also
+                                   7
+implied an improved exponent of 12    − ε for the well-factorable variant of the upper-bound linear
+sieve weights (the case β = 1), which are close to being triply-well-factorable.
+Essentially all such results are based on equidistribution estimates for convolutions of sequences
+in arithmetic progressions, proven using Linnik’s dispersion method [34]. Ultimately, these rely
+on bounding sums of Kloosterman sums via the spectral theory of automorphic forms, following
+Deshouillers–Iwaniec [10]. In this context, Lichtman [32] used optimized Deshouillers–Iwaniec-style
+estimates, via Kim–Sarnak’s bound [30], to improve the exponent of distribution for triply-well-
+                       66
+factorable weights to 107 − ε ≈ 0.6168 unconditionally, and up to 58 − ε = 0.625 − ε assuming:
+Conjecture 1.2 (Selberg, 1965 [42]). All eigenvalues of the hyperbolic Laplacian on Maass forms
+for congruence subgroups Γ0 (q) are at least equal to 1/4.
+
+Our goal in this work is to completely eliminate the dependency on Selberg’s conjecture in several
+exponent-of-distribution results. For the primes, parts (i) and (ii) of the result below improve on
+                           66                                      7
+the previous exponents of 107  due to Lichtman [32], respectively 12 due to Maynard [35].
+Theorem 1.3 (Primes in APs to large moduli). Let a ∈ Z \ {0}, A, ε > 0, x ≥ 2. Assume either:
+
+     (i). Q ≤ x5/8−ε , and (λq ) are triply-well-factorable weights of level Q, or
+    (ii). Q ≤ x3/5−ε , and (λq ) are the upper-bound well-factorable linear sieve weights of level Q.
+(See Definition 5.1 for part (ii).) Then one has
+                                                       
+                             X                     π(x)              x
+                                   λq π(x; q, a) −        ≪ε,A,a          .                        (1.2)
+                                                   φ(q)          (log x)A
+                              q≤Q
+                            (q,a)=1
+
+
+Moreover, in Theorem 5.4, we obtain a similar result applicable to both the upper-bound and the
+lower-bound well-factorable linear sieve weights, with a variable exponent of distribution depending
+on the factorization of the modulus q; this refines [32, Proposition 6.6]. As a consequence, we deduce
+a sharper upper bound for the number of twin primes up to x.
+             ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                          3
+
+
+Corollary 1.4 (Count of twin primes). As x → ∞, one has
+                         #{p ≤ x : p, p + 2 are prime} ≤ (3.203 + o(1)) Π2 (x),
+                               1−2/p
+where Π2 (x) := (log2xx)2 p>2 (1−1/p)
+                         Q
+                                     2 is the asymptotic predicted by Hardy–Littlewood [25].
+
+
+
+This improves the constant of 3.229 from [32, Theorem 1.1]; we point the reader to [32, p. 2] for a
+table of previous results. Once again, the key qualitative feature of Corollary 1.4 is that it cannot
+be improved directly by assuming Selberg’s conjecture.
+The analogous equidistribution problem for smooth (friable) numbers [21, 11] concerns the quantities
+   Ψ(x, y) := #{n ≤ x : P + (n) ≤ y},        Ψq (x, y) := #{n ≤ x : P + (n) ≤ y, (n, q) = 1},
+                                                                                                (1.3)
+                    Ψ(x, y; a, q) := #{n ≤ x : P + (n) ≤ y, n ≡ a (mod q)},
+where P + (n) denotes the largest prime factor of n; here y ≤ x1/C , with C large. In this context,
+Granville [23, Theorem 2] proved a suitable analogue of the Bombieri–Vinogradov theorem, achiev-
+ing the exponent of distribution 21 − ε (see also [46, 47, 20, 24]). Relying on a triple convolution
+estimate of Bombieri–Friedlander–Iwaniec [4, Theorem 4], Fouvry–Tenenbaum [21] raised the expo-
+nent to 35 − ε, with an upper bound of x(log x)−A as in (1.1). Drappeau later [11] strengthened the
+bound back to Ψ(x, y)(log x)−A , with the same exponent of 53 −ε. We remark that all of these results
+use absolute values (i.e., arbitrary 1-bounded weights λq ), which is possible beyond the square-root
+barrier due to the flexible factorization properties of smooth numbers.
+Using a different arrangement of exponential sums and optimized Deshouillers–Iwaniec-style esti-
+                                                                                          66
+mates, the author [39] recently showed that smooth numbers have exponent of distribution 107 −ε ≈
+                   5
+0.6168, and up to 8 − ε = 0.625 − ε assuming Selberg’s eigenvalue conjecture. As in the case of
+primes, we can now fully close the gap between the conditional and unconditional results.
+Theorem 1.5 (Smooth numbers in APs to large moduli). Let a ∈ Z \ {0} and A, ε > 0, x ≥ 2.
+Then there exists a large enough C = C(a, A, ε) > 0 such that for any y ∈ [(log x)C , x1/C ] and
+Q ≤ x5/8−ε , one has
+                          X                    Ψq (x, y)        Ψ(x, y)
+                               Ψ(x, y; a, q) −           ≪ε,A,a          .
+                                                φ(q)            (log x)A
+                            q≤Q
+                          (q,a)=1
+
+Remark. Following Drappeau–Granville–Shao [12], one can deduce a similar result for smooth-
+supported multiplicative functions in arithmetic progressions, using a slight extension of our triple
+convolution estimate (Proposition 6.3).
+
+Moreover, in Theorem 7.1, we prove a similar result with a slightly-better saving when the sum
+over q is supported on smooth moduli; this refines a result of de la Bretèche–Drappeau [7, (2.1)].
+As a consequence, we improve the exponent of 35 in [7, Théorème 4.1] to 85 in Corollary 7.2, which
+includes the following upper bound for the number of consecutive smooth numbers up to x.
+Corollary 1.6 (Count of consecutive smooth numbers). For any ε > 0 there exists C > 0 such
+that for any x ≥ 2 and y ∈ [(log x)C , x1/C ], one has
+                       #{n ≤ x : P + (n), P + (n + 1) ≤ y} ≪ε xϱ(u)1+5/8−ε ,
+where u := (log x)/ log y and ϱ denotes the Dickman function [27].
+
+We note that 85 − ε is now the best exponent of distribution for both primes and smooth numbers,
+in essentially any setting relevant for sieve theory. In fact, there does not appear to be a slightly
+more flexible setting which allows for a better exponent with current methods (e.g., primes with
+quadruply-well-factorable weights, or smooth numbers with well-factorable weights).
+4                                          ALEXANDRU PASCADI
+
+
+Our improvements stem mainly from a recent large sieve inequality for exceptional Maass forms of
+the author [40, Theorem 3], combined, in the case of primes, with a large sieve inequality of Watt
+[45, Theorem 2]. These results act as on-average substitutes for Selberg’s eigenvalue conjecture, by
+improving the dependency on X in bounds for sums of the shape
+                                                                   2
+                                      X              X
+                                                θf
+                                            X              an ρf (n) ,                          (1.4)
+                                       f             n∼N
+
+where f ranges over certain families of automorphic forms, with Fourier coefficients ρf (n) and
+spectral parameters θf ∈ [0, 7/32]; here θf > 0 only when f fails Selberg’s conjecture, and the
+                   7
+uniform bound of 32  is due to Kim–Sarnak [30, Appendix 2]. Importantly, both [40, Theorem 3]
+and [45, Theorem 2] use special sequences (an ) that arise in applications, roughly of the form
+
+                            1hℓ−h′ ℓ′ =n ,                                    1hk=n .
+                       X                                                 X
+               an :=                          respectively         an :=                        (1.5)
+                      h,h′ ∼H                                            h∼H
+                                                                         k∼K
+
+The first sequence in (1.5) comes from an additive convolution, and its additive structure is man-
+ifested through a sparse Fourier transform, which was crucial for the large sieve inequalities in
+[40]. By contrast, the second sequence above comes from a multiplicative convolution, and Watt’s
+argument [45, Section 2] crucially relied on its multiplicative structure. Both arguments use the
+smoothness of the variables h, h′ , k, which come from Fourier completion.
+
+Remark. For some applications, it would be interesting to obtain improved large sieve inequalities
+for sequences which display a mix of additive and multiplicative structure, such as
+
+                                                 1hkℓ−h′ k′ ℓ′ =n .
+                                            X
+                                    an :=
+                                             h,h′ ∼H
+                                             k,k′ ∼K
+
+In particular, this would be relevant for improving the total length in a mean-value estimate for the
+squared zeta function times a product of two Dirichlet polynomials, due to Deshouillers–Iwaniec
+[9, Theorem 2] (and refined to an asymptotic by Bettin–Chandee–Radziwill [2]). For an optimal
+choice of unbalanced ranges M > N , assuming Selberg’s eigenvalue conjecture, one should reach
+the threshold M N ≤ T 5/8 ; the presence of the exponent 85 here is not a coincidence, since these
+results rely on bounds for exponential sums of the shape in (2.5).
+
+Remark. Although we will focus on equidistribution results with fixed (or small) residues a, similar
+results are possible in the range a ≪ x1+ε ; this is relevant, e.g., to upper-bounding counts of
+Goldbach representations [32]. However, working with large values of a ultimately has the effect
+of replacing some of the dependency on (progress towards) Selberg’s eigenvalue conjecture with its
+non-Archimedean counterpart, the Ramanujan–Petersson conjecture at primes dividing a. In [32],
+Lichtman incorporates technology of Assing–Blomer–Li [1] to explicitate the dependency on the
+Ramanujan–Petersson conjecture; with this approach, the final exponent of distribution decreases
+with a. However, using appropriate non-Archimedean analogues of the large sieve inequalities [40,
+Theorem 3] and [45, Theorem 2], one should be able to match the exponent of distribution 58 − ε in
+a larger range of a, and in the full range a ≪ x1+ε if a is well-factorable.
+
+1.1. Acknowledgements. We thank James Maynard, Sary Drappeau, Jori Merikoski, Lasse Grim-
+melt, and Jared Duker Lichtman for many helpful comments. The author is sponsored by the
+EPSRC Scholarship at University of Oxford.
+               ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                                       5
+
+
+                                                           2. Overview
+
+Our proofs of Theorems 1.3 and 1.5 build on the arguments of Maynard [37] and Lichtman [32],
+respectively Drappeau [11] and the author [39], with new inputs in the exceptional automorphic
+spectrum. Here we give an informal outline of our arguments, ignoring various technical details
+such as smooth weights, common divisors, and some xo(1) factors.
+
+2.1. Reduction to sums of Kloosterman fractions. Let Q ∈ (x1/2+o(1) , x5/8−o(1) ), and fix the
+residue a = 1 for simplicity. In the critical ranges, Theorem 1.3.(i), respectively Theorems 1.5
+and 7.1, rely on bounding sums of the form
+                                                                          1(mn,q1 q2 q3 )=1
+                                                                                           
+                                               βm 1mn≡1 (mod q1 q2 q3 ) −
+      X         X       X        X       X
+           λq1      µq2      νq3    αn                                                        , (2.1)
+                                                                            φ(q1 q2 q3 )
+     q1 ∼Q1     q2 ∼Q2        q3 ∼Q3        n∼N         m∼x/N
+
+respectively
+                                                                                                    1(n1 n2 n3 ,q)=1
+                                                                                                                      
+                                                                           1n1 n2 n3 ≡1 (mod q) −
+               X           X              X              X
+                     λq            αn1            βn2            γn3                                                       ,   (2.2)
+                                                                                                          φ(q)
+               q∼Q        n1 ∼N1         n2 ∼N2         n3 ∼N3
+                                                Q             Q
+for certain ranges of Qi , Q, Ni , N with Qi ≍ Q and Ni ≍ x, and for arbitrary divisor-bounded
+coefficients (λq ), (µq ), (αn ), (βn ), (γn ). The goal in both cases is to beat the trivial bound of size
+about x, while making Q as large as possible.
+In (2.1) (for primes,
+               Q      with triply-well-factorable weights in the modulus), we are essentially free to
+factorize Q = Qi as we wish in terms of x and N , and we will roughly choose
+                                                                       Q2                     x
+                                    Q1 ≈ N,                 Q2 ≈          ,           Q3 ≈      .                              (2.3)
+                                                                       x                     QN
+
+               Q (for smooth numbers, with arbitrary weights in the modulus), we are free to
+Similarly, in (2.2)
+factorize N = Ni as we wish in terms of x and Q, and we will roughly choose
+                                           x                            Q2                          x
+                                   N1 ≈      ,               N2 ≈          ,              N3 ≈        .                        (2.4)
+                                           Q                            x                           Q
+
+There is a certain duality between the two problems, partly due to the correspondence of sizes
+Q2 ≈ N2 , N Q3 ≈ N3 ; indeed, the two convolution estimates above reduce to bounding the same
+sum of Kloosterman fractions, given below in (2.5). This is why the final exponents of distribution
+are the same – both in previous works [37, 11], [32, 39], and in our Theorems 1.3 and 1.5. Both
+proofs rely on Linnik’s dispersion method [34, 4, 5, 6], which begins with an application of Cauchy–
+Schwarz in q1 , m, respectively q, n1 ; expanding the square will duplicate the other variables. The
+main dispersion sums will contain smooth sums over q1 , m, respectively q, n1 , as well as congruences
+           
+                   ′
+           n ≡ n (mod q1 ),
+                                                                (
+                                                                  n2 n3 ≡ n′2 n′3 (mod q),
+           
+             m ≡ n (mod q1 q2 q3 ),          respectively
+                                                                  n1 ≡ n2 n3 (mod q).
+             m ≡ n′ (mod q2′ q3′ ),
+           
+           
+
+One can Fourier-complete the sums in m mod q1 q2 q3 q2′ q3′ , respectively n1 mod q, which introduces
+a smooth variable h of size
+                            Q1 (Q2 Q3 )2   Q2                                                         Q    Q2
+                  |h| ≤                  ≈    ,                    respectively              |h| ≤       ≈    ,
+                                x/N        x                                                          N1   x
+and the contribution of the principal frequency at h = 0 simplifies with other main terms. Moreover,
+                                                                            ′               n2 n3 −n′2 n′3
+one can pass from q1 , respectively q, to the complementary divisors n−n  q1 , respectively       q        ,
+6                                                 ALEXANDRU PASCADI
+
+
+which have size ≍ 1 (so we can ignore them for the moment). In the critical ranges, it essentially
+remains to bound
+                                                         
+                             X      X        X         ℓd
+                                         vℓ        e h      < Q2 ,                          (2.5)
+                                       2       2
+                                                        c
+                                       c∼Q ℓ∼Q /x         h∼Q /x
+                                      d∼x/Q
+
+where the (c, d, ℓ) variables correspond to (nq2′ q3′ , n′ q3 , q2 ), respectively (n′2 n′3 , n3 , n2 ), and (vℓ ) are
+divisor-bounded coefficients. Note that we need to save a factor of roughly Q2 /x over the trivial
+bound, corresponding to the loss from Fourier completion.
+
+2.2. Reaching the exceptional spectrum. We may now forget about the original structure from
+(2.1) and (2.2), and focus on the exponential sum in (2.5). After applying Cauchy–Schwarz once
+again and swapping sums, one is left with proving that
+                                             X                   ′      Q4
+                                                                     
+                                                            ′ ′ ℓℓ d
+                         X             X
+                              vℓ ′ v ℓ            e (hℓ − h ℓ )        <    .             (2.6)
+                        ′  2           ′ 2
+                                                                 c       x
+                           ℓ,ℓ ∼Q /x          h,h ∼Q /x    c∼Q
+                                                          d∼x/Q
+
+The diagonal terms with hℓ = h′ ℓ′ are barely acceptable. In the off-diagonal terms, denoting r := ℓℓ′ ,
+n := hℓ − h′ ℓ′ , and1
+                                                     1hℓ−h′ ℓ′ =n ,
+                                                X
+                                     an,r :=                                                     (2.7)
+                                                      h,h′ ∼Q2 /x
+
+and completing Kloosterman sums (passing from d to a variable m of dual size Q(x/Q)−1 ), it
+remains to show that
+                                 X            X      X               X                     Q6
+                                                              an,r         S(mr, n; c) <      .                      (2.8)
+                                                                                           x2
+                              r∼Q4 /x2     m∼Q2 /x n∼Q4 /x2          c∼Q
+
+At this point, applying the Kuznetsov trace formula [31, 10] to the inner sum over c brings in the
+Fourier coefficients ρf (m), ρf (n) of automorphic forms f for the congruence subgroup Γ0 (r). The
+contribution of Maass cusp forms is the most difficult to bound; after moving the sums over m, n
+inside, we are left to bound
+                                     Γ0 (r)
+                             X       X√ θ           X                  X                        Q3
+                                       xf                   ρf (m)              an,r ρf (n) <      ,                 (2.9)
+                                                                                                x
+                          r∼Q4 /x2     f          m∼Q2 /x            n∼Q4 /x2
+
+where θf ∈ [0, 7/32] measures the failure of Selberg’s eigenvalue conjecture as in (1.4), and ρf (m),
+ρf (n) have size about r−1/2 on average. Following Deshouillers–Iwaniec [10], one can now apply
+Cauchy–Schwarz a third time, so that it remains to bound
+                                        2                                              2
+       X ΓX   0 (r) 
+                      Q6
+                         θf X                          Γ0 (r)  4 θf
+                                                                x                                6
+                                                                                           < Q .
+                                                 X      X               X
+                                ρ f (m)                                    an,r ρf (n)
+        4  2
+                      x3      2                    4  2
+                                                                Q6       4  2
+                                                                                               x2
+      r∼Q /x      f              m∼Q /x                    r∼Q /x      f               n∼Q /x
+                                                                                           (2.10)
+The reason for this arrangement is that the large sieve inequalities from [10] obtain square-root
+cancellation in the sums over m, n. Moreover, in the exceptional spectrum where θf > 0, [10,
+Theorem 7] can incorporate the factor of (Q6 /x3 )θf from the first sum with no losses.
+
+    1Really, a                       ′                                             ′
+               n,r depends on n, ℓ, ℓ since there may be more factorizations r = ℓℓ , but let us ignore this here.
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                             7
+
+
+However, for the exceptional factor of (x4 /Q6 )θf in the second sum, all previous works [37, 32, 11, 39]
+essentially use an L∞ bound. Denoting θ := max θf and using the aforementioned spectral large
+sieve inequalities, this would leave us with
+                                 4 θ 4 4
+                        Q4 Q2     x     Q Q        Q6                         5−4θ
+                              ·                <            ⇐⇒        Q  <  x 8−6θ ,
+                        x2 x     Q6     x2 x2      x2
+where we really need a power-saving in the final bound. Plugging in Selberg’s bound θ ≤ 1/2
+(which was the state of the art in [8]), one reaches the exponent of distribution 53 − o(1) from the
+                                                                              7
+works of Maynard [37] and Drappeau [11]. Using the celebrated bound θ ≤ 32       of Kim–Sarnak [30,
+                                          66
+Appendix 2], one reaches the exponent 107 − o(1) from the works of Lichtman [32] and the author
+[39]. Conditionally on Selberg’s conjecture that θ = 0, the resulting exponent is 85 − o(1).
+
+2.3. Our improvements. Naturally, one can hope to win more in the exceptional spectrum using a
+suitable large sieve inequality for the second sum in (2.10); but until very recently, it was impossible
+to obtain any savings in the θ-aspect for sequences like (an,r ) which depend on the level r, when
+n and r have the same size. This is now possible using the author’s work [40], provided that the
+sequence (an,r ) has enough additive structure. Indeed, for the shape of an,r from (2.7), which
+matches the left-hand side of (1.5), [40, Theorem 3] saves an additional factor of (Q2 /x)θf in (2.10).
+This leads to a final bound of
+                             5 θ 4 4
+                   Q4 Q2      x      Q Q       Q6                        5−5θ
+
+                     2
+                          ·     8      2  2
+                                            <    2
+                                                       ⇐⇒         Q < x 8−8θ = x5/8 ,
+                    x x       Q      x x       x
+and thus to the unconditional exponent of distribution of 85 − o(1).
+This concludes the outline of our results on smooth numbers from Theorems 1.5 and 7.1, up to
+various technical details. However, the case of primes from Theorem 1.3.(i) presents a significant
+additional challenge: the triply-well-factorable condition from Definition 1.1 can only really guaran-
+                           2
+tee that Q1 ≤ N , Q2 ≤ Qx and Q3 ≤ QN    x
+                                            , as opposed to the double-sided bounds implied in (2.3).
+The potential gap between Q1 and N creates a large complementary-divisor factor
+                                              n − n′        N
+                                       f :=          ≪ F :=    ,
+                                                q1          Q1
+which ultimately alters the shape of the coefficients (an,r ) from (2.7) to
+                                                        1f (hℓ−h′ ℓ′ )=n .
+                                       X        X
+                               an,r ≈
+                                        f ∼F h,h′ ∼Q2 /(xF )
+
+This sequence displays a mix of additive and multiplicative structure, and we do not know how to
+prove a corresponding large sieve inequality in the exceptional spectrum, generalizing [40, Theorem
+3] with a good dependency on F . This is a significant issue, since the previous argument could only
+barely reach the unconditional exponent of 85 − o(1).
+We overcome this issue by moving f -variable to the other entry of the Kloosterman sums, by a
+variant of the identity
+                                S(mr, f n; c) = S(f mr, n; c),
+which holds when (f, c) = 1; working around the latter coprimality constraint is a nontrivial ar-
+gument in itself, within the proof of Lemma 4.2. In the n-aspect from (2.10), this leaves us with
+coefficients (an,r ) as in the left-hand side of (1.5), which can be handled by [40, Theorem 3]. In
+the m-aspect from (2.10), we are left with a multiplicative convolution of two smooth sequences, as
+in the right-hand side of (1.5). For such sequences, Watt’s large sieve inequality [45, Theorem 2],
+incorporated into our Proposition 3.8, produces nearly-optimal savings when an average over the
+8                                       ALEXANDRU PASCADI
+
+
+level r is available. The final dependency of the resulting bounds on F is acceptable, partly because
+the m-variable is much smaller than the level (so there is enough ‘room’ for the f -variable).
+For Theorem 1.3.(ii) and Theorem 5.4, we mention that Iwaniec’s well-factorable linear sieve weights
+are not very far from being triply-well-factorable – in fact, such results still depend on bounding
+the sum in (2.1), but with less freedom in choosing the parameters Q1 , Q2 , Q3 . This lower degree of
+flexibility leads to fairly complicated (but purely elementary) combinatorial optimization problems,
+which we treat in Section 5. Once again, the final levels of distribution match the best conditional
+results (that one would obtain by assuming Selberg’s eigenvalue conjecture in our proofs).
+
+2.4. Structure of paper. In Section 3, we establish some notation and preliminaries; in particular,
+we reiterate the large sieve inequalities for exceptional Maass forms of the author [40, Theorem 3]
+and Watt [45, Theorem 2] in Propositions 3.4 and 3.5, and give bounds for multilinear forms of
+Kloosterman sums in Propositions 3.7 and 3.8. We use these results to prove:
+     • Theorem 1.3 (parts (i) and (ii), resp.) in Sections 4 and 5.1, building on Maynard [37];
+     • Theorem 5.4 and Corollary 1.4 in Section 5.2, building on Lichtman [32];
+     • Theorem 1.5 in Section 6, building on Drappeau [11];
+     • Theorem 7.1 and Corollary 1.6 in Section 7, building on de la Bretèche–Drappeau [7].
+The figure below summarizes the relationships between the results in this paper.
+
+                   Proposition 3.5
+
+                   Proposition 3.8         Proposition 3.4          Proposition 3.7
+
+                     Lemma 4.1                                        Lemma 6.1
+
+                     Lemma 4.2                                        Lemma 6.2
+
+                   Proposition 4.4                                  Proposition 6.3
+
+           Theorem 1.3       Theorem 5.4                     Theorem 1.5       Theorem 7.1
+
+                             Corollary 1.4                                     Corollary 1.6
+
+                 Figure 1. Structure of proofs (arrows represent logical implications).
+
+
+                      3. Preliminaries and the exceptional spectrum
+
+3.1. Analytic and combinatorial notation. We use the standard asymptotic notation f = o(g),
+f = O(g), f ≪ g, f ≍ g, indicating dependencies of implicit constants through subscripts (e.g, f =
+Oε (g) means |f | ≤ Cε |g| for some Cε > 0 depending only on ε). Statements like f (x) ≪ xo(1) g(x)
+should be read as ∀ε > 0, f (x) ≪ε xε g(x). We use n ∼ N for the range of integers n ∈ (N, 2N ], 1S
+for the truth value (0 or 1) of a statement S, and ∥an ∥q for the ℓq norm of a sequence (an ). We let
+τk (n) := d1 ···dk =n 1, τ := τ2 , say that a sequence (an ) is divisor-bounded iff an ≪ τ (n)O(1) .
+          P
+
+We write Z+ for the set of positive integers, P + (n) for the greatest prime factor of n, (a, b) =
+gcd(a, b), [a, b] = lcm(a, b), and x for the inverse of x modulo c, where c depends on the context.
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                            9
+
+
+For α ∈ R, we denote ∥α∥ := minn∈Z |α −n|, which induces a norm on R/Z. Following [40, Notation
+5] (up to a constant), for α ∈ R/Z and N > 0 we use the notation
+                                     TN (α) := min (t + N ∥tα∥) ,                                  (3.1)
+                                               t∈Z+
+
+which is nondecreasing in N , and measures the quality of rational approximations to α with small
+          √ t. In particular, we have TN (α) ≤ 1 + N ∥α∥, TN (α + β) ≪ (1 + N ∥β∥)TN (α), and
+denominators
+TN (α) ≪ N by a pigeonhole argument [40, Lemma 7].
+We denote e(α) := e2πiα for α ∈ R/Z, and use the Fourier transform normalization
+                                            Z
+                                   f (ξ) :=
+                                    b         f (t)e(−ξt)dt,
+                                                R
+for absolutely integrable functions f : R → C. We recall a truncated version of Poisson summation:
+Lemma 3.1 (Truncated Poisson with separation of variables). Let x ≫ 1 and 1 ≪ N, Q ≪ xO(1) ,
+a ∈ Z, q ∈ Z+ with q ≍ Q, and Φ : (0, ∞) → C be a smooth function, Φ(t) supported in t ≍ 1, with
+Φ(k) ≪k 1 for k ≥ 0. Then for any A, δ > 0 and H := xδ N −1 Q, one has
+            X          n N
+                                     + OA,δ x−A
+                                                 
+                     Φ    = Φ(0)b
+                        N     q
+         n≡a (mod q)
+                                Z   X X                             
+                             N         uq                    uN        |h|    ah
+                          +       Φ                  e −h         Ψj       e        du,
+                             Q         Q        j
+                                                              Q        Hj      q
+                                               Hj =2 h∈Z
+                                              1≤Hj ≤H
+                                                                         (k)
+where Ψj : ( 12 , 2) → C are some compactly supported functions with Ψj ≪k 1 for k ≥ 0. Note that
+the integrand is supported in u ≍ 1, and that one can rewrite
+                                        
+                      N     uq       N e uq du
+                        Φ       du = Φ             ,     where     Φ(t)
+                                                                    e   := tΦ(t).
+                      Q     Q        q      Q    u
+
+Proof. This is [40, Lemma 4], which follows quickly from the Poisson summation formula and a
+smooth dyadic partition of unity. Note that the variables h and q are separated at the cost of a
+slowly-varying exponential phase e(hω) where ω = −uN/Q ≪ xδ H −1 .                            □
+
+3.2. Automorphic forms and large sieve inequalities. For a level q ∈ Z+ , we recall that Γ0 (q)
+is the congruence subgroup of PSL2 (Z) consisting of all matrices with bottom-left entry divisible
+by q. The fundamental domain Γ0 (q)\H has finitely many cusps, equivalent to fractions u/w with
+w | q, (u, w) = 1, and u ≤ (w, wq ); in particular, the cusp at ∞ is equivalent to 1/q. To a cusp a
+we associate the parameter µ(a) := (w, wq )/q, which will always equal q −1 in this paper – in other
+words, we will only use cusps equivalent to 1/s where q = rs, (r, s) = 1. For such a cusp a = τ (1/s),
+with τ ∈ Γ0 (q), we will use the choice of scaling matrix
+                            √         !
+                              r − √sr
+                σa := τ · √        √    ,          for some r, s ∈ Z with rr + ss = 1,           (3.2)
+                           s r r r
+as in [40, (3.9)]; this matters in the Fourier-expansion of automorphic forms around a. In particular,
+σ∞ is the identity matrix.
+We use notation and normalization consistent with Deshouillers–Iwaniec [10] for automorphic forms
+on Γ0 (q)\H, and refer the reader to [40, 3.3] for details. As outlined in Section 2.3, the improvements
+in our final results come from the treatment of the exceptional spectrum, i.e., of the Maass cusp
+forms f : Γ0 (q)\H → C which are eigenforms of the hyperbolic Laplacian with eigenvalues λf < 1/4.
+Conjecture 1.2 predicts that there are no such eigenvalues, but unconditionally, they arise in the
+10                                               ALEXANDRU PASCADI
+
+
+Kuznetsov trace formula [8, 31] and its consequences through factors of X θf , where θf =
+                                                                                              p
+                                                                                               1 − 4λf
+                                                                 √
+and X is typically large in applications; recall (2.9), where X ≈ x. Thus letting
+                                             Γ0 (q)
+                                                    q
+                                θmax := sup sup max(0, 1 − 4λf ),
+                                                   q   f
+
+Selberg’s conjecture asserts that θmax = 0, while the best (pointwise) unconditional result is due to
+Kim–Sarnak [30, Appendix 2]:
+                                                       7
+                                               θmax ≤ .                                           (3.3)
+                                                       32
+Following Deshouillers–Iwaniec [10], the factors X θf can be tempered, in expressions like (2.10),
+through large sieve inequalities for the Fourier coefficients of exceptional Maass forms, of the shape
+in (1.4). The goal is to incorporate factors of X θf with X as large as possible, while matching the
+essentially-optimal upper bound for the regular-spectrum large sieve inequalities [10, Theorem 2].
+Below we recall [40, Assumption 14], which is just a framework to state large sieve inequalities and
+their corollaries succinctly. On a first read, one should pretend that ξ = 0 and A = ∥an ∥2 .
+Assumption 3.2 (Exceptional large sieve). We say that a tuple (q, N, Z, (an )n∼N , A, Y ), with
+q ∈ Z+ , N ≥ 1/2, Z ≫ 1, A ≫ ∥an ∥2 , Y > 0, satisfies this assumption iff the following holds.
+For any ε > 0, ξ ∈ R, any cusp a of Γ0 (q) with µ(a) = q −1 , and any orthonormal    p basis of
+exceptional Maass cusp forms f for Γ0 (q), with Laplacian eigenvalues λf , θf := 1 − 4λf , and
+Fourier coefficients ρf a (n) (using the choice of scaling matrix in (3.2)), one has
+                    Γ0 (q)                              2               
+                     X                X n                            N
+                                 θf                               ε
+                             X         e   ξ an ρf a (n) ≪ε (qN Z) 1 +     A2 ,
+                                         N                             q
+                      f               n∼N
+                   λf <1/4
+
+for all
+                                                    q Y
+                                            X ≪ max 1,            .                                (3.4)
+                                                       N 1 + |ξ|2
+
+The reason for this notation is that a result of Deshouillers–Iwaniec [10], reiterated below, incorpo-
+rates a factor of X = max(1, q/N ) for an arbitrary sequence (an ); in fact, this is still the best-known
+                                                                √
+result for general sequences and individual levels, when N ≫ q. Therefore, Y in (3.4) represents
+the additional saving over this result, achieved using the special structure of the sequence (an ).
+Proposition 3.3 (Large sieve with general sequences [10]). Let q ∈ Z+ , N ≥ 1/2, and (an )n∼N be
+an arbitrary complex sequence. Then the tuple (q, N, 1, (an )n∼N , ∥an ∥2 , 1) satisfies Assumption 3.2.
+
+Proof. This follows immediately from [10, Theorems 2 and 5].                                           □
+
+We now recall a large sieve inequality of the author, concerning the first type of sequence from (1.5).
+This is the main ingredient behind the improvements in Theorems 1.3 and 1.5.
+Proposition 3.4 (Large sieve with additive convolutions [40]). Let N ≥ 1/2, L, H ≫ 1, α1 , α2 ∈
+R/Z, and q, ℓ1 , ℓ2 ∈ Z+ , a ∈ Z be such that q ≫ L2 , ℓ1 , ℓ2 ≍ L, and (ℓ1 , ℓ2 ) = 1. Let Φi (t) :
+                                                           (j)
+(0, ∞) → C be smooth functions supported in t ≪ 1, with Φi ≪j 1 for all j ≥ 0, and
+                                               
+                                X             h1      h2
+                      an :=             Φ1       Φ2          e(h1 α1 + h2 α2 ).
+                                              H        H
+                                      h1 ,h2 ∈Z
+                                  a(h1 ℓ1 −h2 ℓ2 )=n
+                ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                        11
+
+
+Then the tuple (q, N, H, (an )n∼N , A, Y ) satisfies Assumption 3.2, where
+                      s 
+                                    H2
+                                                                                          
+                              H                                            NH
+       A := ∥an ∥2 + N          + 2 ,                Y := max 1,                              .
+                              L     L                             |a|(H + L)L mini TH (αi )
+
+Proof. This follows from [40, Theorem 3] with an ← an/|a| , N ← N/|a|, a ← |a|, as in [40, (5.18)]
+(we note that the statement is trivial unless N ≪ |a|HL, and recall our notation (3.1)). One can
+in fact replace TH (αi ) with the smaller quantity TN/(|a|L) (αi ) (up to a constant), which is helpful
+in incorporating the phase ξ from Assumption 3.2 via the bound
+                                                    
+                             aℓi ξ           N |aℓi ξ|
+             TN/(|a|L) αi ±          ≪ 1+                TN/(|a|L) (αi ) ≪ (1 + |ξ|)TH (αi ).
+                              N             |a|L N
+                                                                                                     □
+
+Finally, we recall a large sieve inequality of Watt [45], concerning the second type of sequence from
+(1.5). We note that this result requires averaging over levels q ∼ Q with the same sequence (an ),
+while an important feature of Propositions 3.3 and 3.4 is that (an ) may depend on q.
+Proposition 3.5 (Large sieve with multiplicative convolutions [45]). Let ε, X > 0, Q ≥ 1/2,
+                                                                                 (j)
+N1 , N2 , Z ≫ 1, and Ψ1 (t), Ψ2 (t) be smooth functions supported t ≍ 1, with Φi ≪j Z j for j ≥ 0.
+Let q ∈ Z+ and ∞q be the cusp at ∞ of Γ0 (q). Then using the same notation as in Assumption 3.2,
+                                                                 2
+          X ΓX 0 (q)
+                           X       
+                                    n1
+                                             
+                                              n2
+                       θf
+                     X         Ψ1        Ψ2        ρf ∞q (n1 n2 ) ≪ε Qε Z 5 (Q + N1 N2 ) N1 N2
+                          n ,n
+                                    N 1       N 2
+        q∼Q      f       1   2
+              λf <1/4
+
+holds for any
+                                                     Q2
+                                             X≪            .                                      (3.5)
+                                                    N12 N2
+
+Proof. This is [45, Theorem 2] with H = N1 and K = N2 . In fact, [45, Theorem 2] is stated
+for functions Ψ1 (t), Ψ2 (t) supported on t ∈ [1, 2], but the same proof extends to any support t ≍ 1
+(alternatively, one can use a smooth partition of unity to reduce to functions supported in [1, 2]). □
+
+3.3. Kloostermania. We recall the classical Kloosterman sums, given for m, n ∈ Z and c ∈ Z+ by
+                                                              
+                                            X          mx + nx
+                          S(m, n; c) :=            e             ,
+                                                 ×
+                                                          c
+                                              x∈(Z/cZ)
+
+where xx ≡ 1 (mod c). These can be bounded pointwise using:
+Lemma 3.6 (Weil and Ramanujan bounds). For any m, n ∈ Z and c ∈ Z+ ,
+                                  S(m, n; c) ≪ τ (c) (m, n, c)1/2 c1/2 ,
+                                 |S(0, n; c)| ≤ (n, c).
+
+Proof. The first bound is due to Weil, and uses algebraic geometry; see [29, Corollary 11.12]. The
+second bound is classical and follows from Möbius inversion.                                    □
+
+Following Deshouillers–Iwaniec [10], multilinear forms of Kloosterman sums (crucially, with a smooth
+sum over the modulus c) can also be bounded using the spectral theory of automorphic forms. We
+state the necessary bounds using the framework of Assumption 3.2 for the exceptional spectrum;
+we will combine these with the large sieve inequalities from Propositions 3.3 and 3.4 to remove the
+dependency on Selberg’s eigenvalue conjecture in our results.
+12                                                   ALEXANDRU PASCADI
+
+
+Proposition 3.7 (Sums of incomplete Kloosterman sums [40]). Let R, S, N ≥ 1/2, C, D, Z ≫ 1,
+and Y, ε > 0. For all r ∼ R, s ∼ S with (r, s) = 1, let:
+      • wr,s ∈ C;
+      • Φr,s : (0, ∞)3 → C be smooth, with Φr,s (x, y, z) supported in x, y, z ≍ 1, and
+                                ∂xj ∂yk ∂zℓ Φq (x, y, z) ≪j,k,ℓ,ε Z jε ,           ∀j, k, ℓ ≥ 0;
+      • (rs, N, Z, (an,r,s )n∼N , Ar,s , Y ) be a tuple satisfying Assumption 3.2.
+Then with a consistent choice of the sign ±, it holds that
+                                                      
+  X        X           X            n d c             rd
+      wr,s     an,r,s        Φr,s     , ,      e ±n        ≪ε (RSN CDZ)O(ε) ∥wr,s Ar,s ∥2 I , (3.6)
+                                    N D C             sc
+   r∼R      n∼N             c,d
+   s∼S                   (rd,sc)=1
+ (r,s)=1
+
+where
+                                                                 θmax
+                                                         C2
+                                   
+                       I := D N R + 1 +
+                          2         2
+                                                                          CS(C + DR)(RS + N ).
+                                                        R2 SY
+
+Proof. This is [40, Corollary 18].                                                                                □
+
+Finally, we use Proposition 3.5 to deduce a close variant of [40, Corollary 17], where the coefficient
+at m is given by a multiplicative convolution of two smooth sequences.
+Proposition 3.8 (Sums of Kloosterman sums with multiplicative convolutions). Let R, S, N ≥ 1/2,
+M1 , M2 , C, Z ≫ 1, M ≍ M1 M2 , and Y, ε > 0. For all r ∼ R, s ∼ S with (r, s) = 1, let:
+      • wr,s ∈ C;
+      • Φr,s : (0, ∞)4 → C be smooth, with Φr,s (x1 , x2 , y, z) supported in x1 , x2 , y, z ≍ 1, and
+                ∂xj11 ∂xj22 ∂yk ∂zℓ Φq (x1 , x2 , y, z) ≪j1 ,j2 ,k,ℓ,ε Z (j1 +j2 +k)ε ,    ∀j1 , j2 , k, ℓ ≥ 0;
+      • (rs, N, Z, (an,r,s )n∼N , Ar,s , Y ) be a tuple satisfying Assumption 3.2.
+Then with a consistent choice of the sign ±, it holds that
+                                                         
+ X          X X               X           m1 m2 n c
+      wr,s             an,r,s      Φr,s      ,    , ,       S(m1 m2 r, ±n; sc) ≪ε (RSM N CZ)O(ε)
+                                          M1 M 2 N C
+  r∼R       m1 ,m2 ∈Z n∼N            (c,r)=1
+  s∼S
+(r,s)=1
+                           √   θ                                               1/2
+                                                √
+                                                      2
+                          C M1 max
+                         
+                                                      C
+                      × 1+ √       ∥wr,s Ar,s ∥2 RSM     (M + RS)(N + RS) + M N      .
+                          R SY                        R
+                                                                                 (3.7)
+
+Proof. We closely follow the proof of [39, Corollary 17], with minor changes. We start by inserting
+coefficients Ψi (mi /Mi ) in the sum S from the left-hand side of (3.7); here Ψi (t) are smooth functions
+        (j)
+with Ψi ≪j 1, supported in t ≍ 1, and equal to 1 on the supports of x1 , x2 ≍ 1 in Φr,s (x1 , x2 , y, z).
+We then separate variables using the Fourier inversion formula
+                                                                     √         
+                                       √                                x1 x2 y
+               Ψr,s (x1 , x2 , y; z) := x1 x2 y Φr,s x1 , x2 , y,
+                                                                          z
+                                       ZZZ
+                                     =       Ψb r,s (ζ1 , ζ2 , ξ; z) e(x1 ζ1 + x2 ζ2 + yξ) dζ1 dζ2 dξ,
+                                                R3
+               ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                              13
+
+
+where the Fourier transform is taken in the first three variables. Thus
+                     √
+       m1 m2 n c            M1 M 2 N
+Φr,s     ,    , ,       = √
+       M1 M2 N C            m1 m2 n
+                          ZZZ                      √                             
+                                                  C m1 m2 n        m1      m2     n
+                        ×        Ψr,s ζ1 , ζ2 , ξ; √
+                                 b                             e      ζ1 +    ζ2 + ξ dζ1 dζ2 dξ.
+                              R2                  c M 1 M2 N       M1      M2     N
+Similarly as in [40, (5.21)], this yields
+                                O(ε)
+                                        √ ZZZ                           S(ζ1 , ζ2 , ξ) dζ1 dζ2 dξ
+                       S ≪ε Z        CS R                                 100          100        100 )
+                                                                                                        ,             (3.8)
+                                                                 R2 (1 + ζ1 )(1 + ζ2 )(1 + ξ
+
+where
+                                                                                                     X
+                         X                    X                  m1                m2       m1      m2            n 
+    S(ζ1 , ζ2 , ξ) :=             |wr,s |               Ψ1                Ψ2             e     ζ1 +    ζ2    bn e    ξ
+                                                                 M1                M2       M1      M2             N
+                          r∼R               m1 ,m2 ∈Z                                                       n∼N
+                          s∼S
+                        (r,s)=1
+
+                                                           X S(m1 m2 r, ±n; sc)                 √         
+                                                                                                4π m1 m2 n
+                                                         ×          √           φζ1 ,ζ2 ,ξ,r,s               ,
+                                                                  cs r                             c
+                                                             (c,r)=1
+
+                                                                                        (ℓ)
+and φζ1 ,ζ2 ,ξ,r,s (z) is supported in z ≍ X −1 , and satisfies φζ1 ,ζ2 ,ξ ≪ℓ X ℓ for
+                                                          √
+                                                       CS R
+                                                 X := √        .                                                      (3.9)
+                                                         MN
+                                                                                                                    (j)
+We can incorporate the factors e(tζi ) into the functions Ψi (t), incurring derivative bounds Ψi ≪j
+1 + |ζi |j . From here on, the proof is analogous to that of [40, Corollary 17] (starting with an
+application of the Kuznetsov formula for the cusps ∞ and 1/s), except that we apply Proposition 3.5
+instead of [40, Theorem J] in the exceptional spectrum; we use Z = maxi (1+|ζi |) in Proposition 3.5,
+which disappears in the integral over ζ1 , ζ2 from (3.8). Importantly, instead of [39, (5.33)] we use
+                                                                        Q2
+                                                             X1 :=            ,
+                                                                       M12 M2
+as in (3.5). Combining this with the value of X from (3.9) and the value of X2 (ξ) from (3.4) (with
+q = rs) leads to a total exceptional factor of
+                                    !θmax             √         √     √     !θmax
+                            X                      CS R M1 M2           N
+                   1+ p                   ≪ 1+ √                    √
+                          X1 X2 (0)                M 1 M2 N     Q      RSY
+                                                  √    θmax
+                                                 C M1
+                                          = 1+ √              ,
+                                                R SY
+as in (3.7). Other than this, the right-hand side of (3.7) is identical to that of [40, (5.31)], after
+inserting the follow-up bound from [40, (5.32)].                                                    □
+
+
+                           4. Primes with triply-well-factorable weights
+
+Here we prove Theorem 1.3.(i) rigorously, building on the arguments of Maynard [37]. Compared
+to the outline in Section 2, we will essentially work in reverse, starting from bounds for multilinear
+forms of Kloosterman sums and building up to a convolution estimate in Proposition 4.4.
+We begin with a bound for a sum like in (2.8), which follows from Propositions 3.4 and 3.8.
+14                                                             ALEXANDRU PASCADI
+
+
+Lemma 4.1. Let ε > 0, a ∈ Z\{0}, 1 ≪ S, F, K, C, H ≪ xO(1) , Φi (t) be smooth functions supported
+               (j)
+in t ≍ 1 with Φi ≪j 1, and
+                                             
+                                           h1     h2
+                        ϕ(h1 , h2 ) := Φ1     Φ2     e(h1 α1 + h2 α2 ),
+                                           H      H
+where αi ∈ R/Z have mini TH (αi ) ≪ε xε (recall (3.1)). Then for any smooth function Φ(x1 , x2 , z)
+supported in xi , z ≍ 1, satisfying ∂xj11 ∂xj22 ∂zℓ Φ(x1 , x2 , z) ≪j1 ,j2 ,ℓ,ε x(j1 +j2 )ε , one has
+
+                                                                                              
+       X         X            X                               X                   f k c
+                                             ϕ(h1 , h2 )                  Φ        , ,             S(f ks1 s2 , aℓ; c)
+                                                                                  F K C
+     s1 ,s2 ∼S    f,k        h1 ,h2                        (c,s1 s2 )=1
+                        ℓ=h1 s1 −h2 s2 ̸=0
+                                  √           θmax
+                                                                                                                                          1/2
+                                                                                               C2
+                                                                                           
+                 O(ε)            C F                  p
+                                                                                                  F K + S 2 (H + S) + F KHS
+                                                                                                           
+     ≪ε,a x                 1+    q                    H 2 S 3 (H + S)F K                                                                       .
+                                 S2      H2                                                    S
+                                        H+S
+
+
+Proof. Let K0 denote the sum in the left-hand side. We first let s0 := (s1 , s2 ), change variables
+si ← s0 si , ℓ ← s0 ℓ for i ∈ {1, 2}, and put s0 into dyadic ranges. This yields
+                                                            K0 ≪ xo(1) sup K1 (S0 ),                                                         (4.1)
+                                                                                  S0 ≪S
+
+where after simplifying S(f ks20 s1 s2 , as0 ℓ; c) = S(f ks0 s1 s2 , aℓ; c),
+                                                                                  
+          X      X       X           X                        X              f k c
+  K1 :=                                          ϕ(h1 , h2 )             Φ    , ,    S(f ks0 s1 s2 , aℓ; c) .
+                                                                             F K C
+                 s0 ∼S0 s1 ,s2 ∼S/s0     f,k        h1 ,h2                           (c,s0 s1 s2 )=1
+                         (s1 ,s2 )=1           ℓ=h1 s1 −h2 s2 ̸=0
+
+We then put n = |aℓ| and r = s0 s1 s2 in dyadic ranges n ∼ N , r ∼ R, insert coefficients Ψ(n/N )
+where Ψ(j) ≪j 1 and ψ ≡ 1 on [1, 2], and use the divisor bound to write
+                                                     K1 ≪ xo(1)               sup         K2 (N , R),                                        (4.2)
+                                                                          N ≪a HS/S0
+                                                                           R≍S 2 /S0
+
+for
+                                                                                                        n                  
+            X                      XX                      X                               X                          f k c
+K2 :=                   max                                               ϕ(h1 , h2 )               Ψ         Φ        , ,        S(f kr, ±n; c) ,
+                   s0 ∼S0                                                                               N             F K C
+           r∼R s1 ,s2 ∼S/s0           f,k n∼N           h1 ,h2                            (c,r)=1
+                (s1 ,s2 )=1                     a(h1 s1 −h2 s2 )=±n
+                s0 s1 s2 =r
+                                                                                           (4.3)
+where the supremum in (4.2) includes the choice of the ± sign. If the maximum above is attained
+at some s1 (r), s2 (r), we let
+                                                                  
+                    X                           X                h1       h2
+  an,r :=                      ϕ(h1 , h2 ) =                Φ1        Φ2     e(h1 α1 + h2 α2 ).
+                                                                 H        H
+                          h1 ,h2 ∈Z                                       h1 ,h2 ∈Z
+                 a(h1 s1 (r)−h2 s2 (r))=±n                        ±a(h1 s1 (r)−h2 s2 (r))=n
+
+If the maximum is empty, we let an,r := 0. Then we can rewrite (4.3) as
+                    X XX               X       n  f k c 
+              K2 =               an,r       Ψ      Φ     , ,       S(f kr, ±n; c) .
+                                               N       F K C
+                                   r∼R       f,k n∼N           (c,r)=1
+               ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                                       15
+
+
+By Proposition 3.4, the tuple (r, N , x, (an,r )n∼N , Ar , Y ) satisfies Assumption 3.2, where
+                                                                             !1/2     r
+                       NH                                      X                   √    HS0 H 2 S02
+   Y :=                                      ,      Ar :=           |an,r |2      + N        +      .
+        |a|(H + S/S0 )(S/S0 ) mini TH (αi )                                              S     S2
+                                                                          n∼N
+
+Since mini TH (αi ) ≪ε    xε , we further have
+                                                                   N HS0
+                                                Y ≫ε,a x−ε                 .
+                                                                  (H + S)S
+We can now apply Proposition 3.8; specifically, by (3.7), we obtain
+                         √       θmax
+                                                                                      1/2
+                                                √
+                                                          2
+                        C F                                C
+   K2 ≪ε,a xO(ε) 1 + q                 ∥Ar ∥2 RF K          (F K + R)(N + R) + F KN      .
+                     R N HS0                               R
+                                   (H+S)S
+
+We claim that
+                                          ∥Ar ∥22 ≪ xo(1) N (HS + H 2 S0 ).                                                     (4.4)
+Indeed, this follows from the definition of Ar and the two bounds
+               X  HS0 H 2 S 2  S 2  HS0 H 2 S 2 
+                   N         +       0
+                                        ≍      N        +     0
+                                                                 ≍ N (HS + H 2 S0 ),
+                         S       S2         S0      S      S2
+                r∼R
+                                                                                    2
+         X X                     X X              X                   X
+                    |an,r |2 ≪
+                                                                                     
+                                                           
+                                                                                    1
+                                                                                      
+        r∼R n∼N                  n∼N s0 ∼S0 s1 ,s2 ∼S/s0             h1 ,h2 ≍H
+                                             (s1 ,s2 )=1        h1 s1 −h2 s2 =±n/a
+                                 X X              X                 X                      X
+                           ≪                                                                               1
+                                 n∼N s0 ∼S0 s1 ,s2 ∼S/s0      h1 ,h2 ≍H             h′1 ,h′2 ≍H
+                                             (s1 ,s2 )=1 h1 s1 −h2 s2 =±n/a s1 (h1 −h′1 )=s2 (h2 −h′2 )
+                                 X X            X               X                 X                      X
+                           ≪                                                                                                1
+                                 n∼N s0 ∼S0 s1 ∼S/s0        s2 ∼S/s0              h′1 ≍H               h′2 ≍H
+                                             h1 ≍H            h2 ≍H         h′1 ≡h1 (mod s2 ) s1 (h1 −h′1 )=s2 (h2 −h′2 )
+                                                        h2 s2 =h1 s1 ∓n/a
+                                          
+                                  S
+                                  o(1) HS0
+                        ≪ x N S0 H 1 +                                    = xo(1) N (HS + H 2 S0 ).
+                                  S0    S
+Using (4.4), we can further bound
+  K2 ≪ε,a xO(ε)
+              √     θmax
+                                                2                         1/2
+             C   F         p
+                                     2
+                                                C
+      × 1 + q             N (HS + H S0 )RF K     (F K + R)(N + R) + F KN      ,
+               N HS0
+            R (H+S)S                            R
+
+where the right-hand side is increasing in N ≪a HS/S0 . Substituting this value of N and R ≍
+S 2 /S0 , it follows from (4.2) that
+                                  √ θmax
+                                 C F 
+          K1 ≪ε,a xO(ε) 1 + q
+                                  S2      H2
+                                  S0     H+S
+               s                                                                              1/2
+                                    S2                 C 2 S0         S2    HS S 2
+                                                                                
+                   HS                                                                   F KHS
+           ×          (HS + H 2 S0 ) F K                         FK +          +      +            .
+                   S0               S0                  S2            S0    S0   S0       S0
+16                                                  ALEXANDRU PASCADI
+
+
+Since θmax < 1/2, the right-hand side is seen to be decreasing in S0 ≫ 1; substituting S0 with 1
+and plugging this into (4.1), we obtain the desired bound for K0 .                            □
+
+We use Lemma 4.1 to deduce a power-saving bound for an exponential sum like in (2.5) (before
+passing to the complementary divisor). This improves [37, Lemma 7.1] by allowing larger ranges of
+Q, R, S in (4.5); as a technical difference, we require that h lies in a smooth dyadic range. We note
+in passing that the case h < 0 follows immediately by changing a ↔ −a.
+Lemma 4.2 (Exponential sum bound for well-factorable weights). Let a ∈ Z \ {0}, d ∈ Z+ with
+(a, d) = 1, ε, C > 0, and M, N, x, Q, R, S ≫ 1 satisfy M N ≍ x and, with θ := 7/32,
+                                                                N 2 R2 S ≤ x1−8ε ,
+                                                          2+θ         4−5θ
+                                                    N 2−2θ RS 2−2θ ≤ x1−16ε ,                                     (4.5)
+                                                    1+θ       1−3θ
+                                             N      1−θ   Q    1−θ   R2 S 5 ≤ x2−32ε .
+
+Let Q′ ∈ [Q, 2Q], 1 ≪ H ≤ xo(1) QR2 S 2 /M , Bi ≫ 1, and let N ⊂ Z2+ be such that if (u; v), (u′ ; v ′ ) ∈
+N , then (u, v ′ ) = (u′ , v) = 1. Finally, let (γr ), (λs ), (αn ) be 1-bounded sequences, ω ∈ R/Z with
+TH (ω) ≪ xo(1) , and Φ(t) be a smooth function supported in t ≍ 1, with Φ(j) ≪j 1 for j ≥ 0. Then
+            X        X              X               γr1 λs1 γr2 λs2              X
+                                                                                                 αn1 αn2
+                                                     r1 r2 s1 s2 q
+          Q≤q≤Q′ r1 ,r2 ∼R         s1 ,s2 ∼S                                    n1 ,n2 ∼N
+           (q,a)=1            (r1 s1 ,ar2 s2 )=1                           n1 ≡n2 (mod qd)
+                             (r2 s2 ,aqdr1 s1 )=1                          (n1 ,n2 qdr1 s1 )=1
+                                   ri si ≤Bi                               (n2 ,n1 qdr2 s2 )=1
+                                                                            (n1 r2 s2 ;n2 )∈N
+                                                                         |n1 −n2 |≥N/(log x)C
+
+                                                                                                          N2
+                                                                                              
+                                       X                        h        ah(n1 − n2 )n2 r1 s1 dq
+                                   ×         e(hω) Φ                  e                            ≪a,ε,C     .
+                                                                H              n1 r2 s2                   Qxε
+                                       h∈Z
+
+
+Proof. We closely follow the proof of [37, Lemma 7.1], taking Q ≪ N without loss of generality
+(otherwise the sum over n1 , n2 vanishes). After the substitution f dq = n1 − n2 , a separation of
+variables and an application of Cauchy–Schwarz in f, n1 , n2 , r1 , r2 , s2 , we reach the sum
+                                         X X                                         2
+                X          b        c        f          ′                      h1      ahf bs
+         W4 :=       Ψ0        Ψ0       Ψ0            λs        e(hω) Φ            e             ,
+                          B        C0        F0                                H         c
+                 b,c,f                                                   s∼S    h∈Z
+                (b,c)=1
+
+similar to [37, p. 23, third display]. Here we also inserted a smooth majorant in the f variable,
+                                                                      (j)
+where Ψ0 is a compactly-supported nonnegative function satisfying Ψ0 ≪j 1. As in [37, p. 23,
+second display], the ranges B, C0 , F0 satisfy
+                                                                                            N
+                                   B ≪ N R,                   C0 ≪ N RS,            F0 ≪      ,                   (4.6)
+                                                                                            Q
+and as in [37, (7.4)], we need to show that W4 ≪ε,a x−6ε N 2 R2 S 3 . Normally at this stage, we would
+expand the square in W4 , leading to a sum like in (2.6), and then complete Kloosterman sums. But
+as outlined in Section 2.3, to achieve good savings in the complementary divisor (f ∼ F ) aspect,
+we will need to ‘move’ f to the other entry of the resulting Kloosterman sums. Towards this goal,
+we split the sum according to the value of d = (f, c):
+                                                X
+                                         W4 ≤         W5 (d),                                     (4.7)
+                                                                1≤d≪x
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                                                            17
+
+
+where, after relaxing the constraint (b, c) = 1 to (b, c/d) = 1, substituting (f, c) ← (f d, cd), and
+letting
+                                                                C0                                 F0
+                                                   C :=            ,                      F :=        ,                                             (4.8)
+                                                                d                                  d
+we have
+                                                                                                                                               2
+                                                                                                                              
+                    X                 b            c                f            X             X                     h1     ahf bs
+          W5 :=              Ψ0               Ψ0            Ψ0                             λ′s         e(hω) Φ             e           .
+                                      B            C                  F                                                H        c
+                    b,c,f                                                         s∼S            h∈Z
+                  (bf,c)=1                                                      (s,c)=1
+
+                     P        1
+Due to (4.7) and        1≤d≪x d ≪ log x, it is enough to show that
+
+                                                                                    N 2 R2 S 3
+                                                        W5 ≪ε,a x−7ε                           .                                                    (4.9)
+                                                                                        d
+Now let
+                                                                                                            
+                                                        X             X                          h1       ahxs
+                                  W (x; c) :=                   λ′s            e(hω) Φ                 e         ,
+                                                                                                 H          c
+                                                      s∼S             h∈Z
+                                                    (s,c)=1
+
+for x ∈ (Z/cZ)× , so we can write
+                                  c X                               X                         
+                       X                                         f                             b
+             W5 =            Ψ0                         Ψ0                           Ψ0                |W (bf ; c)|2
+                        c
+                                      C                          F                             B
+                                              (f,c)=1                     (b,c)=1
+                                  c X                                                                                             
+                       X                                        f              X
+                                                                                                          2       b
+                                                                                                                  X
+                   =         Ψ0                         Ψ0                          |W (x; c)|              Ψ0
+                        c
+                                      C                         F                                                B
+                                              (f,c)=1                     x∈(Z/cZ)×            b≡xf (mod c)
+                                   c X                                                                      
+                       X                                    f             X                     X              b
+                   ≤         Ψ0                    Ψ0                            |W (x; c)|2            Ψ0          ,
+                        c
+                                      C                     F                  ×
+                                                                                                              B
+                                               f                     x∈(Z/cZ)                           b≡xf (mod c)
+
+
+where we dropped the restriction (f, c) = 1 in the last line. Expanding the square and swapping
+sums, we get
+                                                             X
+                       X
+                               ′
+                                      X               X      f             c
+               W5 ≤                ′
+                              λs1 λs2     ϕ(h1 , h2 )   Ψ0              Ψ0
+                                                             F               C
+                              s1 ,s2 ∼S                 h1 ,h2                        f                    (c,s1 s2 )=1
+                             (s1 s2 ,a)=1
+                                                                                                                                    
+                                                             X                     aℓs1 s2 x              X                        b
+                                                    ×                      e                                           Ψ0                  ,
+                                                                                      c                                            B
+                                                        x∈(Z/cZ)×                                    b≡xf (mod c)
+
+
+where
+                                                                                                                                   
+                                                                                                                  h1               h2
+                    ℓ := h1 s1 − h2 s2 ,                ϕ(h1 , h2 ) := e((h1 − h2 )ω) Φ                                    Φ            .          (4.10)
+                                                                                                                  H                H
+Splitting the sum above into the terms with ℓ = 0 and ℓ ̸= 0, we have
+
+                                                            W5 ≤ Wℓ=0 + Wℓ̸=0 .                                                                    (4.11)
+18                                                ALEXANDRU PASCADI
+
+
+In light of (4.6) and (4.8), the diagonal terms contribute at most
+                                                                   1b≡xf (mod c)
+                                X       X XXX X
+                     Wℓ=0 ≪
+                                     s1 ,s2 ∼S h1 ,h2 ≍H f ≍F c≍C b≍B x∈(Z/cZ)×
+                                              h1 s1 =h2 s2
+                                       X          X            XXX
+                                 ≪                                       (b, c, f )
+                                     s1 ,s2 ∼S h1 ,h2 ≍H f ≍F c≍C b≍B                                                              (4.12)
+                                              h1 s1 =h2 s2
+
+                                 ≪ xo(1) SHF CB
+                                              QR2 S 2 N N RS      N 4 R4 S 4
+                                 ≪ xo(1) S                   N R ≪ 2 1−ε ,
+                                               x/N dQ d            d x
+and this is acceptable in (4.9) provided that
+                                                      N 2 R2 S ≪ε x1−8ε ,
+which we assumed in (4.5). For the off-diagonal terms, which roughly correspond to (2.6), we
+complete the inner sum over b via Lemma 3.1 to obtain
+                            Wℓ̸=0 ≪ |W6 | + O(x−90 ) + xo(1)               sup            |W7 (K, u)|,
+                                                                     K≪xo(1) B −1 C                                                (4.13)
+                                                                      Ψ(k) ≪k 1
+                                                                        u≍1
+
+where Ψ is a smooth function supported in ( 21 , 2),
+                                                                                                                               
+              X
+                     ′
+                           X              X          f                    X               c          X             aℓs1 s2 x
+    W6 :=               ′
+                   λs1 λs2    ϕ(h1 , h2 )   Ψ0                                       Ψ0                      e
+                                                     F                                     C                            c
+              s1 ,s2 ∼S            h1 ,h2                  f          (c,s1 s2 )=1               x∈(Z/cZ)×
+             (s1 s2 ,a)=1
+                                                                                                                       Bc
+                                                                                                                 ×       Ψ0 (0)
+                                                                                                                       c
+is the contribution of the principal frequency, and
+                                                                                                                                       
+          X
+                   ′
+                             X                    X     f                       X               c        X                  aℓs1 s2 x
+ W7 :=                  ′
+                 λ s1 λ s2            ϕ(h1 , h2 )   Ψ0                                     Ψ0                         e
+                                                        F                                         C                              c
+        s1 ,s2 ∼S                 h1 ,h2                       f            (c,s1 s2 )=1                x∈(Z/cZ)×
+       (s1 s2 ,a)=1          ℓ=h1 s1 −h2 s2 ̸=0
+                                                                                                                    
+                                                                    B    uc  X                 |k|         uB     xf k
+                                                                   × Ψ0          Ψ                      e −k     e         .
+                                                                    C     C                      K            C      c
+                                                                                      k
+
+We first bound W6 using the Ramanujan sum bound (see Lemma 3.6), (4.6) and (4.8):
+                                                X
+             X
+                   ′
+                           X             X     f           c             Bc
+    W6 =          λs1 λ′s2   ϕ(h1 , h2 )   Ψ0           Ψ0      S(0, aℓ; c) Ψ 0 (0)
+                                               F            C              c
+             s1 ,s2 ∼S           h1 ,h2                f             (c,s1 s2 )=1
+            (s1 s2 ,a)=1
+              X            X     XX                   B
+        ≪                                   (aℓ, c)
+                                                      c                                                                            (4.14)
+            s1 ,s2 ∼S h1 ,h2 ≍H f ≍F c≍C
+
+        ≪a xo(1) S 2 H 2 F B
+                           2 2 2 N            QR5 S 6 N 4
+                             
+           o(1) 2 QR S
+        ≪x S                        N R ≪ε xε             .
+                        x/N      dQ             dx2
+This is acceptable in (4.9) (i.e., ≪ε x−7ε N 2 R2 S 3 /d) provided that
+                                                      N 2 QR3 S 3 ≪ x2−8ε ,
+               ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                             19
+
+
+which follows from Q ≪ N and the first and third assumptions in (4.5):
+              N 2 QR3 S 3 ≪ N 3 R3 S 3
+                                      4/3            1/3         4/3 2−32ε 1/3
+                          ≤ N 2 R2 S       · N R2 S 5      ≤ x1−8ε      x          < x2−8ε .
+We are left to consider W7 , which roughly corresponds to the sum in (2.8), and can be rewritten as
+                                                            
+                B X           ′
+                                      X     f      |k|        uB        X
+         W7 =                      ′
+                            λ s1 λ s2   Ψ0     Ψ        e −k                     ϕ(h1 , h2 )
+                C                           F      K           C
+                     s1 ,s2 ∼S         f,k                                                    h1 ,h2
+                    (s1 s2 ,a)=1                                                         ℓ=h1 s1 −h2 s2 ̸=0
+                                                             X                c         uc 
+                                                      ×                  Ψ0         Ψ0            S(f ks1 s2 , aℓ; c).
+                                                                              C            C
+                                                          (c,s1 s2 )=1
+
+We can now apply Lemma 4.1 with the smooth weight
+                                                              
+                                                           uKB
+                 Φ (x1 , x2 , z) := Ψ0 (x1 ) Ψ (x2 ) e ∓x2       Ψ0 (z) Ψ0 (uz) ,
+                                                            C
+once for each choice of the ± sign (corresponding to the sign of k; note that S(−f ks1 s2 , aℓ; c) =
+S(f ks1 s2 , −aℓ; c), so one can transfer the sign change to a without loss of generality). This Φ is
+compactly supported and satisfies ∂xj11 ∂xj22 ∂zℓ Φ(x1 , x2 , z) ≪j1 ,j2 ,k,ℓ (KB/C)j2 ≪ xo(j2 ) , where we used
+K ≪ xo(1) B −1 C by (4.13). Since θmax ≤ 32     7
+                                                   = θ, we can bound
+                                             √      θ
+                               B          C      F
+                  W7 ≪a xo(1) 1 + q                 
+                               C        S2        H2
+                                                  H+S
+                                                                                                       1/2
+                                                      C2
+                                                  
+                         p
+                                                         F K + S 2 (H + S) + F KHS
+                                                                  
+                     ×       H 2 S 3 (H + S)F K                                                               .
+                                                      S
+At this point we note that by (4.5),
+                                           N QR2 S 2         N 2 R2 S
+                               H ≤ xo(1)             ≪ xo(1)          S ≪ xo(1) S.
+                                              x                 x
+Using this and the fact that K ≪ xo(1) B −1 C from (4.13), our bound for W7 simplifies to
+                                 √ !θ
+                 o(1) B       C F                                                     1/2
+         W7 ≪a x
+                                       p
+                                          H 2 S 4 F C/B C 2 F C/B + S 2 + F CHS/B
+                                                                       
+                          1 + 3/2
+                      C       S H
+                             √ !θ
+                           C   F   √                                  1/2
+            ≪ xo(1) 1 + 3/2          H 2 S 4 F C F C + BS 2 + F HS
+                                                             
+                                                                           .
+                           S H
+
+Plugging in the bounds for B, C, F from (4.8) and (4.6), we are left with
+                        √ θ
+         xo(1)       C0 F0 √ 2 4
+               
+                                                                   1/2
+ W7 ≪a                           H S F C0 F C + BS 2 + F0 HS
+                                                        
+                 1 + 3/2
+           d         S H
+                            p     !θ
+         xo(1)       N RS N/Q p 2 4                                                1/2
+                                         H S N/Q N RS (N/Q)N RS + N RS 2 + (N/Q)HS
+                                                                          
+    ≪a           1+        3/2
+           d            S H
+                             !θ
+       xo(1)        N 3/2 R     HS 5/2 N                      1/2
+    =          1+ √                       N R2 S (N + QS) + H      .
+         d          H SQ          Q
+20                                        ALEXANDRU PASCADI
+
+
+Finally, noting that the right-hand side is increasing in H ≤ xo(1) N QR2 S 2 /x, we get
+                              √     !θ                                                  1/2
+            xo(1)                      N 2 R2 S 9/2                           N QR2 S 2
+                                                    
+                            x N
+    W7 ≪a          1+                                  2 2
+                                                     N R S + N QR S +   2 2
+              d         RS 5/2 Q3/2         x                                    x
+                              √     !θ
+            xo(1)           x N        N 5/2 R3 S 5
+        ≪a         1+                               (N + QS)1/2
+              d         RS 5/2 Q3/2         x
+                                     √ !θ                                        √       !θ 
+              xε  N 3 R3 S 5       x N             N 5/2 Q1/2 R3 S 11/2          x    N
+        ≪ε,a                    1+             +                         1 +                   ,
+              d        x             RS 5/2                   x                  RS 5/2 Q3/2
+
+where we omitted a factor of Q−3θ/2 in the first term of the expansion. For this to be acceptable in
+(4.9) (i.e., ≪ε,a x−7ε N 2 R2 S 3 /d), we need the following restrictions:
+
+                      N RS 2 ≪ x1−8ε ,            N 2+θ R2−2θ S 4−5θ ≪ x2−2θ−16ε ,
+                 N QR2 S 5 ≪ x2−16ε ,            N 1+θ Q1−3θ R2−2θ S 5−5θ ≪ x2−2θ−16ε .
+All of these restrictions follow from (4.5), Q ≪ N , and θ ≤ 1/2, as shown below:
+                                                           1/3                  1/3
+                              N RS 2 ≤ N 2 R2 S · N R2 S 5      ≤ x1−8ε · x2−32ε      < x1−8ε ,
+                                         2θ
+                                 2 5     N 1−θ                    1+θ  1−3θ
+                          N QR S ≪                N QR2 S 5 = N 1−θ Q 1−θ R2 S 5 < x2−16ε ,
+                                         Q
+                                                   4−5θ 2−2θ
+                                       2+θ            
+                  N 2+θ R2−2θ S 4−5θ = N 2−2θ RS 2−2θ          ≤ (x1−16ε )2−2θ ≤ x2−2θ−16ε ,
+                                       1+θ 1−3θ            1−θ
+           N 1+θ Q1−3θ R2−2θ S 5−5θ = N 1−θ Q 1−θ R2 S 5         ≤ (x2−32ε )1−θ ≤ x2−2θ−16ε .
+
+In light of (4.11) to (4.14), this establishes (4.9) and completes our proof.                          □
+
+Our next result is a convolution estimate corresponding to (2.1), which improves [37, Proposition
+7.2]; to state it, we recall the Siegel–Walfisz condition from [37, Definition 3].
+Definition 4.3 (Siegel–Walfisz sequences). A complex sequence (an )n∼N is said to obey the Siegel–
+Walfisz condition iff one has
+                                             1(n,q)=1
+                                                     
+                                                                         N
+                           an 1n≡a (mod q) −
+                       X
+                                                        ≪A τ (d)O(1)           ,
+                                              φ(q)                   (log N )A
+                      n∼N
+                     (n,d)=1
+
+for all d, q ∈ Z+ , a ∈ Z with (a, q) = 1, and all A > 1.
+Proposition 4.4 (Triply-well-factorable convolution estimate). Let a ∈ Z \ {0}, A, ε > 0, and
+M, N, x, Q1 , Q2 , Q3 ≫ 1 satisfy M N ≍ x and
+                                                        N
+                                                 Q1 ≤      ,
+                                                        xε
+                                           N 2 Q2 Q23 ≤ x1−15ε ,                                  (4.15)
+
+                                           N 2 Q52 Q23 ≤ x2−40ε .
+
+Let (αn ), (βm ) be 1-bounded complex sequences, such that (αn ) is supported on P − (n) ≥ z0 :=
+              3
+x1/(log log x) and satisfies the Siegel–Walfisz condition from Definition 4.3. Then for any 1-bounded
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                              21
+
+
+complex sequences (γq1 ), (λq2 ), (νq3 ) supported on (qi , a) = 1, one has
+                                                                         1(mn,q)=1
+                                                                                  
+                                                                                                x
+                                                 βm 1mn≡a (mod q) −
+     X        X         X           X        X
+          γq1     λq2         νq3        αn                                          ≪ε,A,a          .
+                                                                            φ(q)            (log x)A
+    q1 ∼Q1    q2 ∼Q2       q3 ∼Q3        n∼N        m∼M
+
+
+Proof. From (4.15) we can deduce the slightly-weaker system of inequalities (with θ := 7/32)
+                                                                           N
+                                                                       Q1 ≤   ,
+                                                                           xε
+                                                              N 2 Q2 Q23 ≤ x1−9ε ,
+                                                        2+θ     4−5θ                                (4.16)
+                                                                2−2θ            1−17ε
+                                                   N   2−2θ   Q2       Q3 ≤ x           ,
+                                                   1+θ    1−3θ
+                                               N   1−θ    1−θ
+                                                         Q1        Q52 Q23 ≤ x2−33ε ,
+
+which will be enough for this proof. Indeed, the third bound in (4.16) follows from (4.15) and
+(2 + θ)/(2 − 2θ) = 71/50, (4 − 5θ)/(2 − 2θ) = 93/50 < 187/100, since
+                          2+θ     4−5θ
+                       N 2−2θ Q22−2θ Q3 ≤ (N 2 Q2 Q23 )21/50 (N 2 Q52 Q23 )29/100 ≤ x1−17.9ε .
+Similarly, the fourth bound in (4.16) follows from (4.15) since
+                          1+θ     1−3θ                   1+θ       1−3θ
+                       N 1−θ Q11−θ Q52 Q23 ≤ N 1−θ N 1−θ Q52 Q23 = N 2 Q52 Q23 ≤ x2−40ε .
+
+We now closely follow the proof of [37, Proposition 7.2], which begins by factoring out the z0 -
+smooth parts of q2 and q3 and applying [37, Proposition 5.8] (at that step we use N ≥ Q1 xε ). With
+                                                                                     N2
+y0 := x1/ log log x , D ≤ y02 and DR ≍ Q2 Q3 , it remains to bound |E1 | + |E2 | ≪ DQ  1 y0
+                                                                                            , where Ei are
+the exponential sums from [37, p. 26]. As in [37, p. 27], the contribution of E1 is acceptable provided
+that
+                                  N 3/2 Q2 Q3 ≤ x1−2ε ,                   Q1 Q2 Q3 ≤ x1−2ε ,
+both of which follow easily from (4.16). As in [37, p. 27], to handle E2 it suffices to bound another
+exponential sum E3 by E3 ≪ε N 2 /(Q1 xε/10 ). We note that the range of the h variable can be
+extended to all h ∈ Z \ {0}, since the contribution of |h| > H2 := (log x)5 QDR2 /M is negligible.
+We apply a close variant of [37, Lemma 5.9] (which is [36, Lemma 14.5]) to E3 . Specifically, in
+the proof of [36, Lemma 14.5], we omit the step of applying partial summation in the h variable;
+instead, we follow the proof of Lemma 3.1 and put |h| in smooth dyadic ranges Ψ(|h|/H ′ ), bound
+the contribution of H ′ > H2 using the decay of ψ0 , separate the variables h and qdr1 r2 variables
+via a Fourier integral, and fix the integration variable u ≍ 1. This produces a smooth factor
+ψe0 (uqdr1 r2 /(QDR2 )), which we eliminate by partial summation in q, r1 , r2 , leading to the expo-
+nential sum E ′ below. But first, we need to verify the conditions [37, (5.1), (5.2)] from [37, Lemma
+5.9],
+                                Q1 Q2 Q3 ≤ x2/3 ,                      Q1 (Q2 Q3 )2 ≪ M x1−2ε ,
+both of which follow from (4.16). Indeed, recalling that M N ≍ x, we have
+                                         1−3θ
+                                                     1/8
+                                    1+θ
+                           2 3/8
+                      2                         5  2
+                                                                  3/8 2−33ε 1/8
+                                                          ≤ x1−9ε                 < x5/8 ,
+                                         1−θ
+       Q1 Q2 Q3 ≤ N Q2 Q3         N 1−θ Q1 Q2 Q3                       x
+                                                                          2                        (4.17)
+               2  (N Q2 Q3 )2   x2−18ε   N 2 Q2 Q23                                     1−18ε
+    Q1 (Q2 Q3 ) ≤             ≤        ≪                                       ≪ Mx             .
+                      N           N          N
+22                                               ALEXANDRU PASCADI
+
+
+As in [37, p. 27], it remains to bound an exponential sum E ′ (roughly corresponding to (2.5), before
+passing to the complementary divisor of q) by
+                                                                 N2
+                                                      E ′ ≪ε            ,                                                   (4.18)
+                                                                Q1 xε/2
+but we now have
+                                                                                                                            
+        X       X               λr1 λr2         X                           X                   |h|       ahn2 qdr1 (n1 − n2 )
+E ′ :=                                                        αn1 αn2             e(hω) Ψ              e                         ,
+                                qdr1 r2                                                         H′               n1 r2
+      Q1 ≤q≤Q′1 R≤r1 ≤R1                      n1 ,n2 ∼N                     h∈Z
+       (q,a)=1   R≤r2 ≤R2                 n1 ≡n2 (mod qd)
+                (r1 ,ar2 )=1               (n1 ,qdr1 n2 )=1
+               (r2 ,aqdr1 )=1              (n2 ,qdr2 n1 )=1
+                                            (n1 r2 ,n2 )∈N
+
+where Ψ : ( 21 , 2) → C is compactly-supported with Ψ(j) ≪j 1, Q′1 ≤ 2Q1 , R1 , R2 ≤ 2R, H ′ ≤ H2 =
+(log x)5 QDR2 /M , and
+                                 M
+                      ω := u         ≪ xo(1) H2−1                       ⇒             TH ′ (ω) ≪ xo(1) .
+                                QDR2
+All that changed from the sum E ′ from [37, p. 27] is that h now lies in a smooth dyadic range, which
+is ultimately required by our large sieve inequality in Proposition 3.4. After expanding (λr ) and
+fixing one of xo(1) choices of q2′′ , q3′′ , Lemma 4.2 gives the desired bound in (4.18) provided that
+                                                                    2
+                                                           N 2 Q′3 Q′2 ≤ x1−9ε ,
+                                                     2+θ            4−5θ
+                                                N 2−2θ Q3 Q′2 2−2θ ≤ x1−17ε ,
+                                               1+θ    1−3θ
+                                                                2       5
+                                            N 1−θ Q11−θ Q′3 Q′2 ≤ x2−33ε ,
+for all Q′2 ≤ Q2 and Q′3 ≤ Q3 . These bounds follow directly from (4.16), completing our proof. □
+
+We are now ready to establish a Type II estimate for triply-well-factorable weights, improving [37,
+Proposition 4.1]; recall the triply-well-factorable condition from Definition 1.1.
+Remark. The system of inequalities in (4.16) is significantly more flexible than the triply-well-
+factorable condition from Definition 1.1. In particular, in Section 5, we will need to use Proposi-
+tion 4.4 directly rather than the result below.
+Proposition 4.5 (Triply-well-factorable Type II estimate). Let a ∈ Z \ {0}, A, ε > 0, and (λq ) be
+triply-well-factorable of level Q ≤ x5/8−100ε . Let M, N, x ≫ 1 with M N ≍ x and
+                                                      xε ≤ N ≤ x3/8 .
+Let (αn ), (βm ) be divisor-bounded complex sequences, such that (αn ) is supported on P − (n) ≥ z0 :=
+                    3
+z0 := x1/(log log x) and satisfies the Siegel–Walfisz condition from Definition 4.3. Then for any
+interval I ⊂ [x, 2x], one has
+                                                       1(mn,q)=1
+                                                                
+                                                                                x
+                               αn βm 1mn≡a (mod q) −
+                    X      X
+                       λq                                          ≪ε,A,a            .
+                                                         φ(q)               (log x)A
+                  q≤Q      m∼M
+                           n∼N
+                           mn∈I
+
+
+Proof. We follow the proof on [37, p. 28], reducing to the case of 1-bounded coefficients via [37,
+Lemma 5.1] and separating the variables mn (from the condition mn ∈ I) via [37, Lemma 5.2]. We
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                              23
+
+
+may assume that x1/2−ε ≤ Q ≤ x5/8−100ε , since the Bombieri–Vinogradov theorem yields the result
+for Q ≤ x1/2−ε . The only difference is that we choose the ranges
+                                   N                      Q2                x1−20ε
+                           Q1 :=      ,     Q2 :=               ,   Q3 :=          ,
+                                   xε                 x   1−21ε              NQ
+where we note that Qi ≥ 1 since x1/2−ε ≤ Q ≤ x5/8−100ε and xε ≤ N ≤ x3/8 .
+We claim that any Q′1 ≤ Q1 , Q′2 ≤ Q2 , Q′3 ≤ Q3 obey the constraints in (4.15); indeed, using
+Q ≤ x5/8−100ε , we have
+                                 N 2 Q2 Q23 = x1−19ε ≤ x1−15ε ,
+                                                          Q8
+                                      N 2 Q52 Q23 =  ≤ x2−40ε .
+                                              x3−65ε
+After decomposing the triply-well-factorable weights as in Definition 1.1 and putting qi in dyadic
+ranges, Proposition 4.4 yields the result.                                                      □
+
+Proof of Theorem 1.3.(i). This is completely analogous to the proof on [37, p. 10], decomposing the
+von Mangoldt function via the Heath-Brown identity [37, Lemma 4.3], and noting that x1/3 ≤ x3/8 .
+After Proposition 4.5 handles the critical ranges where some Mi or Ni lies in [xε , x3/8 ], [37, Lemma
+4.4] handles the case of one large smooth factor Ni > x3/8 , while [37, Proposition 4.2] handles the
+case of two large smooth factors Ni > x3/8 .                                                         □
+
+
+                              5. Primes with linear sieve weights
+
+Here we work with the upper-bound and lower-bound linear sieve weights, using Proposition 4.4.
+We first recall some definitions from [37, 32].
+Definition 5.1 (Linear sieve support). For D ≥ 1, consider the sets of positive integers
+    D+ (D) := p1 · · · pr : p1 ≥ · · · ≥ pr primes, p1 · · · pj−1 p3j ≤ D for odd j ≤ r ,
+              
+
+    D− (D) := p1 · · · pr : p1 ≥ · · · ≥ pr primes, p1 · · · pj−1 p3j ≤ D for even j ≤ r, p21 ≤ D ,
+              
+                                                                                                      (5.1)
+  Dwell (D) := p1 · · · pr : p1 ≥ · · · ≥ pr primes, p1 · · · pj−1 p2j ≤ D for j ≤ r ,
+              
+
+which have
+                                           D± (D) ⊂ Dwell (D).
+Similarly, for r ∈ Z+ , we define the sets of vectors
+     D+                                                                  3
+                 
+       r (D) := (P1 , . . . , Pr ) : P1 ≥ · · · ≥ Pr ≥ 1, P1 · · · Pj−1 Pj ≤ D for odd j ≤ r ,
+     D−                                                                  3                      2
+                 
+       r (D) := (P1 , . . . , Pr ) : P1 ≥ · · · ≥ Pr ≥ 1, P1 · · · Pj−1 Pj ≤ D for even j ≤ r, P1 ≤ D ,
+                                                                         2
+   Dwell
+                 
+     r (D) := (P1 , . . . , Pr ) : P1 ≥ · · · ≥ Pr ≥ 1, P1 · · · Pj−1 Pj ≤ D for j ≤ r ,
+                                                                                                      (5.2)
+which have
+                                               D±          well
+                                                 r (D) ⊂ Dr (D).
+
+The standard upper-bound (+) and lower-bound (−) linear sieve weights of level D are given by
+
+                                           d := µ(d) · 1d∈D± (D) .
+                                          λ±
+                                        e± of these weights due to Iwaniec (see [22, Chapter 12.7],
+There is also a well-factorable variant λd
+[28], [37, Chapter 8]), which produces results of essentially the same strength in sieve problems.
+24                                       ALEXANDRU PASCADI
+
+                                 e± = λ
+Given small parameters υ, η > 0, λ     e± (υ, η) is a sum of Oυ,η (1) sequences of the form
+                                   d     d
+                             (
+                                     r                            1+η
+                    e± := (−1) , d = p1 · · · pr , pj ∈ (Pj , Pj ] primes,
+                    λ  ⃗
+                     d,P      0,        otherwise,
+                                                                                            j
+where P⃗ = (P1 , . . . , Pr ) ∈ D±
+                                 r (D
+                                      1/(1+η) ) and P are part of the sequence (D υ(1+η) )
+                                                     i                                    j≥0 . Each
+such sequence is supported on d ∈ D± (D), and well-factorable in the sense that for any choice of
+D1 D2 = D with Di ≥ 1, one can write
+                                                    X
+                                           e± =
+                                           λ           αd β d ,
+                                            ⃗
+                                          d,P                1     2
+                                                  d1 d2 =d
+for some 1-bounded sequences (αd1 ), (βd2 ) supported on di ≤ Di . This is inherited from the fact
+that every d ∈ Dwell (D) can be greedily factorized as d = d1 d2 , for some positive integers di ≤ Di .
+However, the weights λe± are not triply-well-factorable in the sense of Definition 1.1, since not every
+                       d
+d ∈ D± (D) can be factorized as d = d1 d2 d3 with di ≤ Di , given any choice of D1 D2 D3 = D.
+Fortunately, to apply our Proposition 4.4, it will suffice to use a particular choice of D1 , D2 , D3
+which obey the system in (4.15). Specifically, following [37, 32], it will be enough to show that every
+modulus d of interest has a factorization d = d1 d2 d3 into positive integers obeying the system
+                                                      N
+                                                 d1 ≤ δ ,
+                                                      x
+                                          N d2 d3 ≤ x1−δ ,
+                                             2    2                                                (5.3)
+
+                                            N 2 d52 d23 ≤ x2−δ ,
+for some small δ > 0 (compare this with (4.15)).
+
+5.1. The upper-bound linear sieve weights. Here we deduce Theorem 1.3.(ii) for the upper-
+                                           e+ (υ, η), where υ is chosen to be sufficiently small in terms
+bound well-factorable linear sieve weights λ d
+of ε, and η is sufficiently small in terms of ε, υ (if one allows arbitrarily small values of υ, η, the
+implicit constant in (1.2) should also depend on υ, η). Our key factorization result is the following.
+Proposition 5.2 (Factorization in the upper-bound linear sieve support). Let 0 < δ < 10−5 ,
+D = x3/5−50δ , x2δ ≤ N ≤ x1/3+δ , and d ∈ D+ (D). Then there exists a factorization d = d1 d2 d3
+into positive integers obeying (5.3).
+Remark. The level D = x3/5−o(1) in Proposition 5.2 is optimal, as seen by taking N = x1/5 and
+p1 ≈ p2 ≈ x1/5 . There are various other limiting cases, but essentially all situations where D ≤
+x3/5−o(1) can be handled by an interpolation of the ranges
+                                                                              x2/5+o(1)
+                     d1 ≤ N x−o(1) ,        d2 ≤ x1/5−o(1) ,           d3 ≤             ,
+                                                                                 N
+and
+                                                                      x1/3+o(1)
+                     d1 ≤ N x−o(1) ,       d2 ≤ x4/15−o(1) ,           d3 ≤     ,
+                                                                         N
+both of which are acceptable in (5.3) (up to a good choice of the o(1) exponents in terms of δ).
+
+Proof of Theorem 1.3.(ii) assuming Proposition 5.2. This follows analogously as in [37, Chapter 8],
+using Proposition 4.4 instead of [37, Proposition 7.2], and Proposition 5.2 instead of [37, Proposition
+8.1].                                                                                                 □
+
+Our proof of Proposition 5.2 is structured differently from Maynard’s computations in [37, Chapter
+8], to accommodate a new range of limiting cases. We start with a preliminary result concerning
+the greatest 6 prime factors of the elements of D+ (D).
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                            25
+
+
+Lemma 5.3 (Placing the first 6 prime factors). Let 0 < δ < 10−5 , D = x3/5−50δ , x2δ ≤ N ≤ x1/3+δ ,
+and d ∈ D+ (D) have 6 prime factors, counting multiplicities. Then there exists a factorization
+d = d1 d2 d3 into positive integers such that
+                                                                                  x2/5+2δ
+             d1 ≤ D1 := N x−δ ,           d2 ≤ D2 := x4/15−5δ ,            d3 ≤ D3 :=      .    (5.4)
+                                                                                     N
+Remark. The values of D1 , D2 , D3 in (5.4) do not multiply up to D, and do not (yet) obey the
+conditions on Q1 , Q2 , Q3 from Proposition 4.4. So Lemma 5.3 does not directly imply Proposition 5.2
+(not even for integers with 6 primes factors), but it will be a crucial step in its proof.
+
+Proof of Lemma 5.3. We first observe that D1 , D2 , D3 ≥ xδ by the conditions on N and δ. Now let
+d ∈ D+ (D) have prime factorization d = p1 · · · p6 , with p1 ≥ · · · ≥ p6 ; in particular, we have
+                         p31 ≤ D,          p1 p2 p33 ≤ D,         p1 p2 p3 p4 p35 ≤ D.
+We claim that it is impossible for the following system of inequalities to hold true simultaneously:
+                                            p1 p4 p5 > D2 ,
+                                            p2 p3 p5 > D2 ,
+                                          p1 p2 p3 p4 p45 > D1 D2 D3 .
+Indeed, by multiplying all three inequalities, one would obtain
+                             x6/5−14δ = D1 D23 D3 < (p1 p2 p3 p4 p35 )2 ≤ D2 ,
+which is a contradiction. Thus at least one of these inequalities fails, which leads us to three cases.
+Case 1: p1 p4 p5 ≤ D2 . Then, we fix d2 := p1 p4 p5 . We will construct d1 ≤ D1 and d3 ≤ D3 such
+that d1 d3 = p2 p3 p6 ; for now, we set d1 = d3 := 1. Since
+                                    p22 ≤ p21 ≤ D2/3 ≤ x2/5 ≤ D1 D3 ,
+we must have p2 ≤ D1 or p2 ≤ D3 ; we set d1 ← p2 if p2 ≤ D1 , and d3 ← p2 otherwise. We also have
+                                   1/2 1/2    1/2        1/2
+                   p2 p23 = p2 p43     p2 ≤ p1 p1 p2 p33         ≤ x1/10+3/10 ≤ D1 D3 ,
+       p
+so p3 ≤ D1 D3 /(d1 d3 ), which forces p3 ≤ D1 /d1 or p3 ≤ D3 /d3 ; we set d1 ← d1 p3 if p3 ≤ D1 /d1 ,
+and d3 ← d3 p3 otherwise. Finally, we note that
+                           1/2         1/2    1/2               1/2
+             p2 p3 p26 = p2 p2 p23 p46      ≤ p1 p1 p2 p3 p4 p35      ≤ x1/10+3/10 ≤ D1 D3 ,
+       p
+so p6 ≤ D1 D3 /(d1 d3 ), which forces p6 ≤ D1 /d1 or p6 ≤ D3 /d3 ; we set d1 ← d1 p6 if p6 ≤ D1 /d1 ,
+and d3 ← d3 p6 otherwise. At this point, we have d1 d2 d3 = p1 · · · p6 and di ≤ Di for i ∈ {1, 2, 3}, as
+we wanted.
+Case 2: p2 p3 p5 ≤ D2 . Then, we fix d2 := p2 p3 p5 , and construct d1 ≤ D1 , d3 ≤ D3 such that
+d1 d3 = p1 p4 p6 . The process is completely analogous to the previous case (with p1 , p4 taking the
+places of p2 , p3 ), using the bounds
+                    p1 ≤ D2/3 ≤ x2/5 ≤ D1 D3 ,
+                                 1/2 1/2     1/2       1/2
+                 p1 p24 = p1 p44     p1 ≤ p1 p1 p2 p33        ≤ x1/10+3/10 ≤ D1 D3 ,               (5.5)
+                           1/2          1/2    1/2               1/2
+              p1 p4 p26 = p1 p1 p24 p46      ≤ p1 p1 p2 p3 p4 p35      ≤ x1/10+3/10 ≤ D1 D3 .
+
+Case 3: p1 p2 p3 p4 p45 ≤ D1 D2 D3 . We can also assume without loss of generality that we are not in
+the previous case, so p2 p3 p5 > D2 . Then, we fix d2 := p2 p3 , noting that
+                                    1/3
+                          p2 p3 ≤ p1 (p1 p2 p33 )1/3 ≤ D4/9 ≤ x4/15−5δ = D2 .
+26                                          ALEXANDRU PASCADI
+
+
+We will construct d1 ≤ D1 and d3 ≤ D3 such that d1 d3 = p1 p4 p5 p6 . We start by placing the primes
+p1 , p4 , p6 into d1 and d3 exactly as in the previous case, using the bounds in (5.5).
+At this point, we have d1 d3 = p1 p4 p6 , and it remains to place p5 . Since
+                                                    p1 p2 p3 p4 p45   D1 D2 D3
+                       p1 p4 p6 p25 ≤ p1 p4 p35 =                   ≤          = D1 D3 ,
+                                                       p2 p3 p5          D2
+               p
+we have p5 ≤ D1 D3 /(d1 d3 ), which forces p5 ≤ D1 /d1 or p5 ≤ D3 /d3 . Then we are done by setting
+di ← di p5 for some i ∈ {1, 3}.                                                                  □
+
+We can now prove Proposition 5.2, thus completing the proof of Theorem 1.3.
+
+Proof of Proposition 5.2. Let d ∈ D+ (D) have prime factorization d = p1 · · · pr with p1 ≥ p2 ≥ . . ..
+We recall from (5.1) that this implies
+                       p1 · · · p2j p32j+1 ≤ D          and           p1 · · · pk−1 p2k ≤ D,
+for all 0 ≤ j < r/2 and 1 ≤ k ≤ r. We aim to place the primes p1 , . . . , pr into d1 , d2 , d3 such that
+the bounds in (5.3) hold.
+We begin by setting d1 = d2 = d3 := 1, and perform the following iterative greedy process. At step
+1 ≤ j ≤ r, we do the following:
+ j.(i). If j ≤ 6, we place pj in the corresponding factor di from the factorization in Lemma 5.3
+        (i.e., we set di ← di pj ). If j ≥ 7, we act greedily and place pj into any factor di such that
+        after substituting di ← di pj , we have the same system of inequalities
+                                                                       x2/5+2δ
+                       d1 ≤ N x−δ ,              d2 ≤ x4/15−5δ ,           d3 ≤,
+                                                                         N
+         as in (5.4). We terminate unsuccessfully if this is impossible.
+ j.(ii). Having placed pj into some di , we check whether either of the lower bounds
+                                                                 x1/3+2δ
+                              d2 > x1/5−5δ ,             or        d3 >  ,
+                                                                    N
+        holds; if so, we terminate unsuccessfully. Otherwise, we continue with step j+1 (or terminate
+        successfully if j = r).
+Case 1: The process terminates successfully; this is the easier case.
+We are left with a factorization d = d1 d2 d3 satisfying
+                                                                                  x1/3+2δ
+                        d1 ≤ N x−δ ,             d2 ≤ x1/5−5δ ,           d3 ≤            ,
+                                                                                    N
+which actually forces d ≤ x8/15−4δ (significantly smaller than D = x9/15−50δ ). Then we can verify
+the conditions in (5.3), with room to spare:
+                                 N 2 d2 d23 ≤ x2(1/3+2δ)+(1/5−5δ) < x1−δ ,
+                                  N 2 d52 d23 ≤ x2(1/3+2δ)+(1−25δ) ≤ x2−δ .
+
+Case 2: The process terminates unsuccessfully in substep j.(i); we show that this cannot happen.
+Indeed, we must have j ≥ 7 since Lemma 5.3 handles all j ≤ 6. We are left with a factorization
+p1 · · · pj−1 = d1 d2 d3 , which must satisfy
+                                                 d2 pj > x4/15−5δ ,
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                          27
+
+
+in order to terminate in substep j.(i). Moreover, since we did not terminate in substep (j − 1).(ii),
+we must have
+                                           d2 ≤ x1/5−5δ .
+But since j ≥ 7, we have
+                     x4/15−5δ   d2 pj                        1/9
+                       1/5−5δ
+                              <       ≤ p7 ≤ p1 · · · p6 p37      ≤ D1/9 < x1/15 ,
+                      x          d2
+which gives a contradiction.
+Case 3: The process terminates unsuccessfully in substep j.(ii); this is the main case.
+We are left with a factorization p1 · · · pj = d1 d2 d3 satisfying
+                                                                                     x2/5+2δ
+                        d1 ≤ N x−δ ,               d2 ≤ x4/15−5δ ,            d3 ≤           ,    (5.6)
+                                                                                       N
+and either d2 > x1/5−5δ or d3 > x1/3+2δ /N (we cannot have both, since we should have terminated
+in a previous substep (ii) in that case; note that both of these bounds fail at the very beginning of
+the greedy process because N ≤ x1/3+δ , and that only one di gets updated in each substep (i)).
+Case 3.1: One has d2 > x1/5−5δ and d3 ≤ x1/3+2δ /N . In this case, we set D1 := N x−δ , D2 := d2 ,
+and D3 := x3/5−3δ /(N d2 ), which have Di ≥ di (in light of (5.6)) and D1 D2 D3 ≥ D. We then run a
+greedy process to place the remaining primes pk with k ≥ j + 1 into either d1 or d3 , while preserving
+the inequalities di ≤ Di . This works because at step k, before placing pk , we have
+                                                                                D       D1 D3
+                      p1 · · · pk−1 p2k ≤ D            ⇒             p2k ≤            ≤       ,
+                                                                             d1 d2 d3   d1 d3
+so pk ≤ max(D1 /d1 , D3 /d3 ) (i.e., there is “enough room” for pk in d1 or d3 ). In the end, we have
+d = d1 d2 d3 with di ≤ Di , and we can verify the bounds in (5.3) using x1/5−5δ < d2 ≤ x4/15−5δ :
+                                                       !2
+                              2   2      2     x3/5−3δ      x6/5−6δ
+                            N d2 d3 ≤ N d2                =         < x1−δ ,
+                                                 N d2         d2
+                                                              !2
+                                                    x3/5−3δ
+                           N 2 d52 d23 ≤ N 2 d52                   = d32 x6/5−6δ ≤ x2−δ .
+                                                     N d2
+Case 3.2: One has d2 ≤ x1/5−5δ and d3 > x1/3+2δ /N . Then we set D1 := N x−δ , D2 :=
+x3/5−3δ /(N d3 ), and D3 := d3 , which have Di ≥ di (in light of (5.6)) and D1 D2 D3 ≥ D. We
+run a similar greedy process to place the remaining primes pk with k ≥ j + 1 into either d1 or d2 ,
+while preserving the bounds di ≤ Di . This works because at step k, before placing pk , we have
+                                                                                D       D1 D2
+                      p1 · · · pk−1 p2k ≤ D            ⇒             p2k ≤            ≤       ,
+                                                                             d1 d2 d3   d1 d2
+so pk ≤ max( D  1 D2
+               d1 , d2 ). In the end, we have d = d1 d2 d3 with di ≤ Di , and we can verify the bounds
+in (5.3) using x1/3+2δ /N < d3 ≤ x2/5+2δ /N :
+                                              x3/5−3δ 2
+                            N 2 d2 d23 ≤ N 2          d = N d3 x3/5−3δ ≤ x1−δ ,
+                                               N d3 3
+                                                        !5
+                                               x 3/5−3δ          x3−15δ
+                            N 2 d52 d23 ≤ N 2              d23 =          ≤ x2−δ .
+                                                 N d3            (N d3 )3
+We have now covered all cases.                                                                       □
+28                                                    ALEXANDRU PASCADI
+
+
+5.2. The linear sieve weights with special factors. From the work of Bombieri–Friedlander–
+Iwaniec [4, Theorem 10] and our work in the previous subsection, we have exponents of distribution
+of 47 − ε and 35 − ε for the weights λ e− and λe+ , respectively. Here we obtain a better level of
+                                        d       d
+                 e± , up to 5 − ε, when more information about the factorization of d is available.
+distribution for λd         8
+We adapt the computations from [32, Section 6] using our Proposition 4.4 instead of [32, Proposition
+5.2]. More precisely, our Theorem 5.4, Propositions 5.5 and 5.9, and Lemmas 5.7 and 5.8 correspond
+respectively to [32, Proposition 6.6, Proposition 6.1, Lemma 6.3, Lemma 6.4, Proposition 6.5];
+additionally, we use Lemma 5.6 to fix a small error in the argument from [32, Section 6]. For t ≥ 0,
+we let                                                                      
+                                                     1 + t 2 − 3t          1 5
+                                   ϑ(t) := min              ,         ∈      ,   ,                                (5.7)
+                                                       2        2          2 8
+which achieves its maximum (only) at t = 14 . For 14 ≥ t1 ≥ t2 ≥ t3 ≥ 0 and δ > 0, we also define
+                              
+       ϑ(t1 , t2 , t3 ) := max ϑ(t1 ), ϑ(t2 ), ϑ(t1 + t2 ), ϑ(t1 + t2 + t3 ), w(t1 , t2 , t3 ), w(t2 , t1 , t3 ),
+                                                                                                                  (5.8)
+                                       ψ(ϑ(t1 + t3 ), t1 + 2t2 + t3 ), ψ(ϑ(t2 + t3 ), 2t1 + t2 + t3 ) ,
+where ψ(x, y) := x1x≥y+2δ and
+                                                                                 
+                                                    5 − 3t3                  1 + t1
+                         w(t1 , t2 , t3 ) = ψ min           , 1 − 2t2 − 2δ ,          .
+                                                       8                       2
+Our main result in this subsection, which will imply Corollary 1.4, is the following.
+Theorem 5.4 (Primes in APs with linear sieve weights). Let ε = 10δ > 0 be sufficiently small
+and A > 0. Let (P1 , . . . , Pr ) ∈ Dwell                    ϑ0 and P = xti , where t are part of the
+                                     r (D) with 1 ≤ D = x            i                i
+           2      9 j
+sequence (ε (1 + ε ) )j≥1 . Then provided that ϑ0 ≤ ϑ(t1 ) − ε, for any choice of the sign ±, we have
+                                                                 
+                       X            X
+                                            ±
+                                          e (d) π(x; d, a) − π(x)              x
+                                          λ                         ≪a,A,ε          .
+                                                             φ(d)          (log x)A
+                        b=p1 ···pr       d=bc≤D
+                                     9    c|P (pr )
+                     Di <pi ≤Di1+ε
+                                         (d,a)=1
+
+Moreover, if t1 ≤ 14 and r ≥ 3, then the same holds provided that ϑ0 ≤ ϑ(t1 , t2 , t3 ) − ε.
+
+Much like Theorem 1.3.(ii) stems from the factorization result in Proposition 5.2, Theorem 5.4
+depends on the factorization result below.
+Proposition 5.5 (Factorization in the well-factorable support). Let 0 < δ < 10−5 , 1 ≤ D = xϑ0 ,
+x2δ ≤ N ≤ x1/3+δ , and d ∈ Dwell (D). Write d = p1 · · · pr where p1 ≥ · · · ≥ pr are primes with
+pi = xti . Then there exists a factorization d = d1 d2 d3 into positive integers obeying (5.3), provided
+that ϑ0 ≤ ϑ(t1 ) − 2δ, as in (5.7).
+Moreover, if t1 ≤ 41 and r ≥ 3, then it suffices that ϑ0 ≤ ϑ(t1 , t2 , t3 ) − 2δ, as in (5.8).
+
+Proof of Theorem 5.4 assuming Proposition 5.5. This is almost identical to the proof of [33, Propo-
+sition 5.4], using Proposition 4.4 instead of [33, Theorem 2.5], and Proposition 5.5 instead of [33,
+Proposition 3.3].                                                                                 □
+
+To prove Proposition 5.5, we will need a few lemmas.
+Lemma 5.6 (Two-factor greedy algorithm). Let 0 < δ < 10−5 , ϑ ∈ [ 21 , 58 ], x2δ ≤ N ≤ x1/3+δ ,
+1 ≤ D ≤ xϑ−2δ , and suppose that
+                                            5ϑ−2
+                                           x 3 −δ ≤ N.
+Then, any d ∈ Dwell (D) has a factorization d = d1 d2 d3 into positive integers satisfying (5.3).
+               ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                       29
+
+
+Proof. Let (D1 , D2 ) := (N x−δ , xϑ−δ /N ), so that D ≤ D1 D2 and Di ≥ 1. Let d1 = d2 = 1 and
+d = p1 · · · pr , where p1 ≥ · · · ≥ pr are primes. We will run a greedy algorithm to append each of
+these primes to one of d1 or d2 , while preserving the bounds d1 ≤ D1 , d2 ≤ D2 . At step j ≥ 1, the
+definition of Dwell (D) implies
+                                      p1 · · · pj−1 p2j         D         D1 D2
+                              p2j =                     ≤               ≤       ,
+                                       p1 · · · pj−1      p1 · · · pj−1   d1 d2
+so pj ≤ max(D1 /d1 , D2 /d2 ), and we can append pj to one of d1 and d2 . In the end, we take d3 = 1,
+and obtain d = d1 d2 d3 with d1 ≤ D1 , d2 ≤ D2 . To verify the system (5.3), we write
+                                                      N
+                                           d1 ≤ D1 = δ ,
+                                                      x
+                       N 2 d2 d23 ≤ N 2 D2 = N xϑ−δ ≤ x1/3+δ+2/3−2δ = x1−δ ,
+and, using the hypothesis in the form D2 = xϑ−δ /N ≤ x(2−2ϑ)/3 ,
+                           N 2 d52 d23 ≤ (N D2 )2 D23 ≤ x2(ϑ−δ) x2−2ϑ ≤ x2−δ ,
+as required.                                                                                       □
+Lemma 5.7 (General factorization criterion). Let 0 < δ < 10−5 , ϑ ∈ [ 12 , 58 ], x2δ ≤ N ≤ x1/3+δ ,
+1 ≤ D ≤ xϑ−2δ , and
+                                                 1               2 − 2ϑ
+                             v := 2ϑ − 1 <            < u :=            .                    (5.9)
+                                                 4                  3
+Suppose d ∈ Dwell (D) has a factorization d = d1 d2 d3 into positive integers satisfying
+                                                                       xϑ−δ
+                                                                           
+                            N               v u
+                      d1 ≤ δ ,       d2 ∈ [x , x ],     d3 ≤ max 1,            .
+                            x                                          d2 N
+Then, d has a (potentially different) factorization obeying the system (5.3).
+                        ϑ−δ
+Proof. First, if max(1, xd2 N ) = 1, then xϑ−δ ≤ d2 N ≤ xu N , and we can apply Lemma 5.6. Other-
+wise, we may assume d2 d3 ≤ xϑ−δ /N , and we will use the given factorization d = d1 d2 d3 .
+The first bound in (5.3) is reiterated in the hypothesis here. For the second and third bounds, note
+that
+                                     (N d2 d3 )2      x2ϑ−δ
+                        N 2 d2 d23 =               ≤        = x2ϑ−δ−2ϑ+1 = x1−δ ,
+                                          d2           xv
+                     N 2 d52 d23 = (N d2 d3 )2 d32 ≤ x2ϑ−δ x3u = x2ϑ−δ+2−2ϑ = x2−δ .
+                                                                                                  □
+                                             4
+Remark. When ϑ = 35 , we have v = 15 and u = 15 , which gave a relevant interval for the construction
+of d2 in Section 5.1.
+Lemma 5.8 (Three-factor greedy algorithm). Let δ, ϑ, u, v, N be as in Lemma 5.7, r ≥ 3, 1 ≤
+D ≤ xϑ−2δ , and d ∈ Dwell (D). Write d = p1 · · · pr where p1 ≥ · · · ≥ pr are primes. Suppose that
+p3 ≤ xu−v . Also, assume that (p1 ≤ xv , p22 ≤ x1−ϑ−2δ ) or (p2 ≤ xv , p21 ≤ x1−ϑ−2δ ). Then there
+exists a factorization d = d1 d2 d3 into positive integers satisfying (5.3).
+
+Proof. Let (D1 , D2 , D3 ) := (N x−δ , xv , x1−ϑ−δ /N ), so that D ≤ D1 D2 D3 and Di ≥ 1. Note that
+any tuple (d1 , d2 , d3 ) with di ≤ Di satisfies (5.3), since
+                                  N 2 D2 D32 = xv+2−2ϑ−2δ = x1−2δ ,
+and using ϑ ≤ 58 ,
+                           N 2 D25 D32 = x5v+2−2ϑ−2δ = x8ϑ−3−2δ ≤ x2−2δ .
+30                                              ALEXANDRU PASCADI
+
+
+By assumption, we have (p1 ≤ D2 and p22 ≤ D1 D3 ) or (p2 ≤ D2 and p21 ≤ D1 D3 ), so for some choice
+{d1 , d2 , d3 } = {1, p1 , p2 } we must have di ≤ Di for all i. We keep this choice, and run a greedy
+algorithm to append the primes pj , for j ≥ 3, to one of d1 , d2 , d3 (i.e., di ← di pj ), while preserving
+the bounds di ≤ Di . If this algorithm terminates after appending all primes p3 , . . . , pr , then we
+obtain a factorization d = d1 d2 d3 which satisfies di ≤ Di , and thus also (5.3).
+Otherwise, there must be some index 3 ≤ j ≤ r such that the prime pj cannot be appended to any
+di , where d1 d2 d3 = p1 · · · pj−1 ; thus we have di pj > Di for all i. By our assumption, we thus have
+                                    xv = D2 < d2 pj ≤ D2 p3 ≤ xv xu−v = xu ,
+so d′2 := d2 pj ∈ [xv , xu ], and
+                                                 d1 d2 d3 p2j      D       D1 D2 D3
+                                D1 < d1 pj =                  ≤          ≤          ,
+                                                  d2 d3 pj      d2 d3 pj    d′2 d3
+so D3′ := D2 D3 /d′2 ≥ d3 . By the definition of Dwell (D) we have that for each k > j,
+                                      D              D1 D2 D3                   D1 D3′
+                        p2k ≤                 ≤                        =                       .
+                                p1 · · · pk−1   d1 d2 d3 pj · · · pk−1   d1 d3 pj+1 · · · pk−1
+Using this bound, we can greedily construct a factorization d′1 d′3 = d1 d3 pj+1 · · · pr (starting from
+d′1 = d1 , d′3 = d3 and appending each pk at a time) such that d′1 ≤ D1 and d′3 ≤ D3′ . Therefore, we
+have d′1 d′2 d′3 = d and
+                     N                                                                   xϑ−δ
+             d′1 ≤ D1 =,    d ′
+                              2 =   d 2 p  j ∈  [x v u
+                                                    , x ],    d ′ ′
+                                                                2 d3 ≤ d′ ′
+                                                                        2 D3 = D 2 D 3 =      .
+                    xδ                                                                    N
+By Lemma 5.7, we conclude that d′1 , d′2 , d′3 satisfy (5.3).                                            □
+Proposition 5.9 (Factorization depending on the anatomy). Let δ, ϑ, u, v, N be as in Lemma 5.7,
+1 ≤ D ≤ xϑ−2δ , and d ∈ Dwell (D). Write d = p1 · · · pr where p1 ≥ · · · ≥ pr are primes. Assume
+that p1 ≤ xu , and that one of the following holds (statements involving pj implicitly assume r ≥ j):
+    (i). d2 ∈ [xv , xu ] for some d2 ∈ {p1 , p2 , p1 p2 , p1 p2 p3 };
+   (ii). d2 := p1 p3 ∈ [xv , xu ] and p22 ≤ xϑ−2δ /d2 ;
+  (iii). d2 := p2 p3 ∈ [xv , xu ] and p21 ≤ xϑ−2δ /d2 ;
+  (iv). p3 ≤ xu−v , and (p1 ≤ xv , p22 ≤ x1−ϑ−2δ ) or (p2 ≤ xv , p21 ≤ x1−ϑ−2δ ).
+Then there exists a factorization d = d1 d2 d3 into positive integers satisfying (5.3).
+
+Proof. Assuming (iv), the conclusion follows immediately from Lemma 5.8. So let us assume that
+one of (i), (ii), (iii) holds. Let D1 := N x−δ , d2 be the corresponding value from (i), (ii), or (iii)
+(say, the first of these that holds), and
+                                                        xϑ−δ
+                                                            
+                                        D3 := max 1,           .
+                                                        N d2
+Note that D ≤ D1 d2 D3 and D1 , D3 ≥ 1. If we can find a factorization d = d1 d2 d3 with d1 ≤ D1
+and d3 ≤ D3 , then Lemma 5.7 will complete the proof.
+Suppose for a start that d2 = p1 · · · pi ∈ [xv , xu ] for some i ∈ {1, 2, 3} as in (i). For each j ∈
+{i + 1, · · · , r}, by the definition of Dwell we have
+                                                      D            D1 D3
+                                        p2j ≤                 ≤                 .
+                                                p1 · · · pj−1   pi+1 · · · pj−1
+Using this bound, we can greedily construct a factorization d1 d3 = pi+1 · · · pr (starting from d1 = 1,
+d3 = 1 and appending each pj at a time) such that d1 ≤ D1 and d3 ≤ D3 , so we are done.
+                ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                   31
+
+
+Otherwise, we have p1 , p1 p2 , p1 p2 p3 ̸∈ [xv , xu ]; in particular, p1 ≤ xu and p1 ̸∈ [xv , xu ] imply p1 < xv ,
+so p2 < xv as well; thus (i) cannot hold.
+
+      • If (ii) holds, so d2 := p1 p3 ∈ [xv , xu ] and p22 ≤ xϑ−2δ /d2 ≤ D1 D3 , then we have p2 ≤ D1 or
+        p 2 ≤ D3 .
+      • If (iii) holds, so d2 := p2 p3 ∈ [xv , xu ] and p21 ≤ xϑ−2δ /d2 ≤ D1 D3 , then we have p1 ≤ D1 or
+        p 1 ≤ D3 .
+
+In either case, we can factor p1 p2 p3 = d1 d2 d3 where d1 ≤ D1 and d3 ≤ D3 . Then for each
+j ∈ {4, . . . , r} (if any), we have
+                                           D          D1 d2 D3       (D1 /d1 )(D3 /d3 )
+                             p2j ≤                 ≤               ≤                    ,
+                                     p1 · · · pj−1   p1 · · · pj−1     p4 · · · pj−1
+so we can greedily append pj to one of d1 and d3 until we have d = d1 d2 d3 with d1 ≤ D1 , d3 ≤ D3 . □
+
+Proof of Proposition 5.5. Let d = p1 · · · pr where p1 ≥ · · · ≥ pr are primes with pi = xti . We want
+to show that d has a factorization obeying (5.3), under one of the following assumptions:
+
+   (a). d ∈ Dwell (xϑ(t1 )−2δ ) where ϑ(t1 ) is as in (5.7), or
+   (b). t1 ≤ 14 , r ≥ 3, and d ∈ Dwell (xϑ(t1 ,t2 ,t3 )−2δ ), where ϑ(t1 , t2 , t3 ) is as in (5.8).
+
+Applying Proposition 5.9 for some ϑ ∈ [ 21 , 58 ] and letting u = u(ϑ), v = v(ϑ) be as in (5.9), we
+deduce that d has a factorization obeying (5.3) provided that d ∈ Dwell (xϑ−2δ ), t1 ≤ u, and that
+one of the following holds:
+
+    (i). t ∈ [v, u] for some t ∈ {t1 , t2 , t1 + t2 , t1 + t2 + t3 };
+   (ii). t1 + t3 ∈ [v, u] and t1 + 2t2 + t3 ≤ ϑ − 2δ;
+  (iii). t2 + t3 ∈ [v, u] and 2t1 + t2 + t3 ≤ ϑ − 2δ;
+  (iv). t3 ≤ u − v and t1 ≤ v, 2t2 ≤ 1 − ϑ − 2δ;
+   (v). t3 ≤ u − v and t2 ≤ v, 2t1 ≤ 1 − ϑ − 2δ.
+
+Note that from (5.9), (5.7) and a short computation, we have the equivalence
+                                                                                 
+                               2 − 2ϑ                                  1 + t 2 − 3t
+          t ∈ [v, u] = 2ϑ − 1,              ⇐⇒        ϑ ≤ ϑ(t) = min         ,        .
+                                  3                                      2     2
+Now suppose assumption (a) holds. Then we can use ϑ = ϑ(t1 ), which implies t1 ∈ [v, u]. So
+d ∈ Dwell (xϑ−2δ ), t1 ≤ u, and (i) holds for t = t1 , and thus d has a factorization as required.
+Next, suppose assumption (b) holds. Then we can use ϑ = ϑ(t1 , t2 , t3 ), which also lies in [ 21 , 58 ].
+Moreover, we have t1 ≤ 14 ≤ 2−2ϑ
+                               3    = u. So d ∈ Dwell (xϑ−2δ ), t1 ≤ u, and it suffices to verify one of
+conditions (i)-(v) above; we split into cases based on the maximum from (5.8):
+
+• If ϑ ∈ {ϑ(t1 ), ϑ(t2 ), ϑ(t1 + t2 ), ϑ(t1 + t2 + t3 )}, then (i) holds;
+• If ϑ = ψ(ϑ(t1 + t3 ), t1 + 2t2 + t3 ), so ϑ = ϑ(t1 + t3 ) and t1 + 2t2 + t3 + 2δ ≤ ϑ(t1 + t3 ), then (ii)
+  holds;
+• If ϑ = ψ(ϑ(t2 + t3 ), 2t1 + t2 + t3 ), so ϑ = ϑ(t2 + t3 ) and 2t1 + t2 + t3 + 2δ ≤ ϑ(t2 + t3 ), then (iii)
+  holds;
+• If ϑ = w(t1 , t2 , t3 ), so ϑ = min 5−3t                           1+t1
+                                        
+                                            8 , 1 − 2t2 − 2δ and       2 + 2δ ≤ ϑ, then (iv) holds (noting
+                                              3
+
+                  5−8ϑ
+  that u − v = 3 );
+• If ϑ = w(t2 , t1 , t3 ), so ϑ = min 5−3t                          1+t2
+                                       
+                                           8 , 1 − 2t1 − 2δ and 2 + 2δ ≤ ϑ, then (v) holds.
+                                             3
+
+
+
+This completes our proof.                                                                                       □
+32                                              ALEXANDRU PASCADI
+
+
+Proof of Corollary 1.4. We very closely follow the sieve computations in [32, Sections 7.1 and 7.2],
+using our Theorem 5.4 instead of [32, Proposition 6.6]. By comparing the exponents ϑ(t), ϑ(t1 , t2 , t3 )
+from (5.7) and (5.8) with [32, (6.2) and (6.4), with α = 0], this simply amounts to taking θ = 0
+rather than θ = 7/32, and correcting the typo w(t1 , t3 , t2 ) → w(t2 , t1 , t3 ) in [32, (6.4)]. Adapting the
+Mathematica file ‘PrimeAPTwinTheta.nb’ from [32] with these quick changes, we obtain adjusted
+values for the sieve integrals on [32, p. 30] as below (to be compared with the table on [32, p. 32]).
+
+                                            n    Gn    n    Gn
+                                            1 38.8989 5 1.84027
+                                            2 -5.88606 6 0.628688
+                                            3 -4.13106 7 0.420003
+                                            4 -5.20164 8 0.913626
+
+This results in an improvement of [32, (7.13)] to
+
+                               {p ≤ x : p, p + 2 are prime} ≤ 3.20254 Π2 (x),
+
+as we claimed. Note that we have omitted various parameter optimizations for simplicity.                                    □
+
+
+                           6. Smooth numbers with arbitrary weights
+
+Here we prove Theorem 1.5, building on the arguments of Drappeau [11]. As in Section 4, we will
+work in reverse compared to the outline in Section 2, gradually building up to a triple convolution
+estimate in Proposition 6.3.
+We start with a bound for multilinear forms of incomplete Kloosterman sums as in (2.6), which
+follows from Propositions 3.4 and 3.7, and plays a similar role to Lemma 4.1.
+
+Lemma 6.1. Let ε > 0, 1 ≪ N, T, H, K, L ≪ x with T H ≪ N , a, d ∈ Z \ {0} with 1 ≤ |a| ≤ xε ,
+                                                                   (j)
+1 ≤ d ≤ x2ε , Φi (t) be smooth functions supported in t ≍ 1 with Φj ≪j 1, and
+                                                
+                                              h1      h2
+                           ϕ(h1 , h2 ) := Φ1     Φ2        e(h1 α1 + h2 α2 ),
+                                              H       H
+
+where αi ∈ R/Z have mini TH (αi ) ≪ x2ε (recall (3.1)). Then for any smooth function Φ(x1 , x2 , z)
+supported in xi , z ≍ 1, satisfying ∂xj11 ∂xj22 ∂zℓ Φ(x1 , x2 , z) ≪j1 ,j2 ,ℓ,ε 1, one has
+
+
+
+                                                                                                    ednn′ ℓ
+                                                                                                         
+                X         X              X
+                                                              ′
+                                                                      X                   ℓ k
+                                                        ϕ(h, h )                  Φ        ,     e
+                                                                                          L K         k
+              n,n′ ∼N    1≤|t|≤T         h,h′                           k,ℓ
+                        (t,nn′ )=1 e=at(n′ h−nh′ )̸=0              (k,dnn′ ℓ)=1                                          (6.1)
+                          t|n−n′
+                                                                         θmax                                !1/2
+                                                              K2
+                                           
+                ≪ε x6ε T HN         2    3                                                         2
+                                                                                                         N2
+                                                                                                     
+                                   L T HN + 1 +                                   K K + LN                           .
+                                                            N 3T H 2
+
+Proof. Let K denote the sum in question; we begin by splitting
+
+                                          K = K(n = n′ ) + K(n ̸= n′ ),                                                  (6.2)
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                              33
+
+
+where after a rescaling of the e variable,
+
+                                                                                                             
+                     ′
+                               X      X         X
+                                                                         ′
+                                                                               X                 ℓ k       ednℓ
+           K(n = n ) :=                                     ϕ(h, h )                     Φ        ,     e         .
+                                                                                                 L K        k
+                              n∼N 1≤|t|≤T      h,h′                              k,ℓ
+                                  (t,n)=1 e=at(h−h′ )̸=0                     (k,dnℓ)=1
+
+
+The dominant contribution will come from K(n ̸= n′ ), but let us first bound the simpler sum
+K(n = n′ ). Setting e ← |e|, putting e and q = dn in dyadic ranges and denoting
+
+                                   ae,q := 1d|q
+                                                 X
+                                                        ϕ(h, h′ ),
+                                                          1≤|t|≤T
+                                                         (t,q/d)=1
+                                                           h,h′ ∈Z
+                                                        ±at(h−h′ )=e
+
+we get
+                                     K(n = n′ ) ≪ xo(1)          sup          K1 (E, Q),                              (6.3)
+                                                             E≪|a|T H
+                                                              Q≍dN
+
+where
+                                                                                      
+                                     X X                X                ℓ k        ±eqℓ
+                              K1 =             ae,q              Φ        ,      e         .
+                                                                         L K         k
+                                     q∼Q e∼E             k,ℓ
+                                                      (k,qℓ)=1
+
+We recall that by Proposition 3.3, the tuple (q, E, 1, (ae,q )e∼E , ∥(ae,q )e∼E ∥2 , 1) satisfies Assump-
+tion 3.2. So by Proposition 3.7 with S = 1 (which uses none of our new large sieve technology in
+this instance), we have
+                                                            θ                    !1/2
+                                                         K 2 max
+                                                     
+                   o(1)                         2
+          K1 ≪ x          ∥(ae,q )e∼E,q∼Q ∥2   L EQ + 1 + 2      K(K + LQ)(Q + E)      .
+                                                         Q
+
+Recalling that ϕ(h, h′ ) is supported on h, h′ ≍ H, we can bound ae,q ≪ xo(1) H by the divisor bound,
+                            √
+and thus ∥ae,q ∥2 ≪ xo(1) EQH. The resulting bound for K1 is non-decreasing in E, Q, so we can
+plug this into (6.3) to bound
+                                                                              !1/2
+                                 √                2 θmax
+                                                  
+                                               K
+         K(n = n′ ) ≪ε x6ε H T HN L2 T HN + 1 + 2        K(K + LN )(N + T H)
+                                               N
+                                                                       !1/2
+                                  2 HN           2 θmax
+                                                  
+                                L        1     K
+                    ≪ x6ε T HN         + 2   1+ 2        K(K + LN )N 2      ,
+                                    T   T N    N
+
+where in the second line we multiplied and divided by T , then used the assumption T H ≪ N . Since
+θmax ≤ 1/3, we have
+                                  θ           θmax            θmax
+                               K 2 max      K2            K2
+                                                    
+                    1
+                    2
+                             1+ 2      ≪ 1+ 5        ≪ 1+ 3           ,
+                   T N         N           N T           N T H2
+
+so the contribution of K(n = n′ ) is acceptable in (6.1).
+34                                                 ALEXANDRU PASCADI
+
+
+To bound K(n ̸= n′ ), we let n0 := (n, n′ ), substitute (n, n′ , e) ← (n0 n, n0 n′ , n0 e), and use the
+triangle inequality in t to obtain
+
+                                                                                                                 edn0 nn′ ℓ
+                                                                                                                         
+            ′
+                       X            X              X
+                                                                        ′
+                                                                                   X                   ℓ k
+     K(n ̸= n ) ≪                                              ϕ(h, h )                        Φ        ,     e               .
+                                                                                                       L K          k
+                      n0 ≤2N    1≤|t|≤T         h,h′                               k,ℓ
+                    n,n′ ∼N/n0 t|n−n′ ̸=0 e=at(n′ h−nh′ )̸=0                 (k,dn0 nn′ ℓ)=1
+                     (n,n′ )=1
+
+We then put n0 , e ← |e|, and q = dn0 nn′ in dyadic ranges, and use the divisor bound to write
+                                   K(n ̸= n′ ) ≪ xo(1)          sup            K2 (N0 , E, Q),                              (6.4)
+                                                           N0 ≪N
+                                                         E≪|a|T HN/N0
+                                                          Q≍dN 2 /N0
+
+where
+                                                                                                 
+                  X                  X          X
+                                                                    ′
+                                                                            X           ℓ    k   ±eqℓ
+          K2 :=          max                              ϕ(h, h )                  Φ0    Φ0   e
+                        n0 ≤2N                                                          L    K    k
+                  q∼Q n,n′ ∼N/n0 e∼E        h,h′                           k,ℓ
+                            ′        at(n′ h−nh′ )=±e                   (k,qℓ)=1
+                       (n,n )=1
+                       1≤|t|≤T
+
+                                                           
+                  X X                X            ℓ    k   ±eqℓ
+             =              ae,q              Φ0    Φ0   e        .
+                                                  L    K    k
+                 q∼Q e∼E              k,ℓ
+                                   (k,qℓ)=1
+
+Above, we denoted                                          X
+                                         ae,q :=                                  ϕ(h, h′ )
+                                                  h,h′ ∈Z
+                                         ±at(q)(n′ (q)h−n(q)h′ )=e
+if the maximum on the first line is attained at some n(q), n′ (q), t(q); if the maximum is empty, we let
+ae,q = 0. Then by Proposition 3.4, we know that (q, E, x, (ae,q )e∼E , Aq , Y ) satisfies Assumption 3.2,
+where
+                                                                     !1/2           r
+                        EH                              X
+                                                                   2
+                                                                              √         HN0 H 2 N02
+   Y :=                                      , Aq :=        |ae,q |        + TE              +       .
+         |a|(H + N/N0 )(N/N0 ) mini TH (αi )                                             N      N2
+                                                                            e∼E
+
+Since mini TH (αi ) ≪ x2ε , we further have
+                                                                EHN0
+                                                Y ≫ε x−2ε                .
+                                                            |a|(H + N )N
+From Proposition 3.7, we conclude that
+                                                                           !θmax                                1/2
+                                                               K2
+           K2 ≪ε,a x2ε ∥Aq ∥2 L2 EQ +              1+       EHN0
+                                                                                     K(K + LQ)(Q + E)                  .
+                                                         Q2 (H+N )N
+
+Now by the same computation as in (4.4) (incorporating a sum over 1 ≤ |t| ≤ T , t | e), we have
+                                          ∥Aq ∥22 ≪ε x2ε T E(HN + H 2 N0 ),
+so that (using |a| ≤ xε )
+                                                                                !1/2
+                                               2 (H + N )N θmax
+                                                         
+              p                              K
+     K2 ≪ε x4ε T E(HN + H 2 N0 ) L2 EQ + 1 +                    K(K + LQ)(Q + E)     .
+                                               Q2 EHN0
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                            35
+
+
+Since this right-hand side is non-decreasing in E (due to θmax ≤ 1), we may use the bounds
+E ≪ |a|T HN/N0 , Q ≍ dN 2 /N0 from (6.4), and d ≤ x2ε to obtain
+                 r
+              5ε     T HN
+     K2 ≪ε x       T      (HN + H 2 N0 )
+                       N0
+                                               θmax                           1/2
+         T HN N 2             K 2 (H + N )N                  N2     N 2 T HN 
+                                                                             
+     × L2              + 1 +  2                    K K +L             +       .
+               N0 N0                                            N0     N0    N0
+                                                 
+                                N2    T HN
+                                N0     N0  HN  0
+
+Since θmax ≤ 1/2, this bound is seen to be non-increasing in the N0 ≫ 1 parameter; plugging this
+into (6.4) and using the assumption T H ≪ N , we conclude that
+                                                            θmax                 !1/2
+                                                      K2
+                                              
+                  ′      6ε        2      3                                 2
+                                                                               2
+         K(n ̸= n ) ≪ε x T HN L T HN + 1 + 3                      K K + LN N           ,
+                                                    N T H2
+which gives the right-hand side of (6.1).                                                              □
+
+We now deduce a power-saving bound for an exponential sum as in (2.5) (before passing to the
+complementary divisor), which improves the first set of conditions in [11, Proposition 1].
+Lemma 6.2 (Exponential sum bound for convolutions). Let ε > 0 be small enough, a ∈ Z \ {0},
+v, d1 , d2 ∈ Z+ , θ := 7/32, and 1 ≪ M, K, N, L, H, R ≪ x satisfy
+                                                                                      R
+     |avd1 d2 | ≪ xε ,     N L ≪ xε K,    R ≪ K ≪ min(x−3ε M N, LN 2 ),         H ≪ xε ,
+                              √                                                       M  (6.5)
+                   K ≪ x−25ε M N R,         K 3+θ N 2−3θ ≪ x−200ε M 2−2θ R2+θ L.
+Let (uk )K<k≤4K , (βn )n∼N , (λℓ )ℓ∼L be complex sequences such that |uk | ≤ τ (k), |βn | ≤ 1, |λℓ | ≤ 1,
+and
+                  (k, vd1 d2 ) > 1 ⇒ uk = 0,              (nℓ, vd1 ) > 1 ⇒ βn λℓ = 0.
+Then for any smooth functions Φ(t), Ψ(t) supported in t ≍ 1 with Φ(j) , Ψ(j) , ≪j 1, and any ω ∈ R/Z
+with TH (ω) ≪ xε , one has
+                                                                                         
+             X        M r             X                 X              h     −havd1 d2 k
+                         Ψ                       uk βn λℓ     e(hω) Φ      e
+                       r      R                                          H           r
+               r∼R                       k,n,ℓ             h∈Z
+          (r,avd1 d2 )=1         d1 k≡d2 nℓ (mod r)                                                (6.6)
+                                    (d1 k,d2 nℓ)=1
+                                                                            KM N L
+                                                                          ≪ε x−10ε    .
+                                                                                R
+Remark. As is common for exponential sum estimates with a variable h ∼ H coming from Poisson
+summation, Lemma 6.2 needs to win a factor of H (times an extra xε ) over the trivial bound; the
+same was true for Lemma 4.2.
+
+Proof of Lemma 6.2. We closely follow the proof of [11, Proposition 1]. We denote the exponential
+sum considered in (6.6) by R; it is essentially identical to the sum in [11, Section 3.5], except that
+h lies in a smooth dyadic range. As in [11, Section 3.5], we denote
+                                                       max(d1 K, d2 N L)       K
+                  ν := vd1 d2 ≪ xε        and           T :=             ≪ x2ε .
+                                                              R                R
+Following through the computations in [11, p. 844–846] with minor changes, we obtain
+                                                                          
+                           5ε    −1                 5ε   −1        1/2 1/2
+                    R ≪ε x KM + max                x M R (KLT ) B            ,                     (6.7)
+                                               σ|a
+                                            w (mod v)
+36                                                     ALEXANDRU PASCADI
+
+
+where
+
+
+                                                                                                                        ′
+                                                                              X                                       
+         X          X    X             ℓ              X                     k                    ′       ′      ′ νd2 nn ℓ
+ B :=                              Φ0                              Φ0                     ϕ(h, h ) e at(n h − nh )           ,
+                                       L                                    K                                        k
+        n,n′ ∼N    1≤|t|≤T ℓ                     (k,νd2 nn′ ℓ)=1                h,h′ ∈Z
+                  (t,nn′ )=1
+                    t|n−n′
+
+with                                    ′
+                                         
+                                    h      h                                    aw
+                     ϕ(h, h′ ) := Φ            e (h − h′ )ω ′ ,      ω ′ := ω +
+                                                             
+                                       Φ                                           .
+                                    H      H                                     v
+This corresponds to the sum on top of [11, p. 847]; note that we broke up the coefficients β(n, h) in
+[11, p. 846] and ignored the phases in n, n′ via absolute values. We note at this point that by (3.1),
+                           TH (ω ′ ) ≤ min tv + H∥tvω ′ ∥
+                                                          
+                                                   t∈Z+
+                                                 = min (tv + H∥tvω∥)
+                                                   t∈Z+
+
+                                                 ≤ min v (t + H∥tω∥) = vTH (ω) ≪ x2ε .
+                                                   t∈Z+
+
+Letting e := at(n′ h − nh′ ), the contribution of e = 0 is bounded by
+                                                   B(e = 0) ≪ε xε KLN HT,
+just as in [11, (3.24)]. Since by (6.5),
+                                            K R           K
+                                             T H ≪ x3ε
+                                                  ≪ x3ε      ≪ N,
+                                            RM           M
+Lemma 6.1 applies directly to the contribution of e ̸= 0, giving
+                                                               θ                !1/2
+                                                           2
+                                               
+                                                        K
+         B(e ̸= 0) ≪ε x6ε T HN L2 T HN 3 + 1 + 3                  K K + LN 2 N 2
+                                                                            
+                                                                                      .
+                                                      N T H2
+Plugging these bounds and K ≤ LN 2 (from (6.5)) into (6.7), we obtain
+                                       √
+           R ≪ε x5ε KM −1 + x10ε M R−1 KLT
+                                                                           !1/4 
+                                                                   θ
+                  √           √                                2
+                                                    
+                                                             K
+              ×  KLN HT + T HN L2 T HN 3 + 1 + 3                     KLN 4      .
+                                                           N T H2
+
+Combining T H ≪ N with L ≤ N L ≪ xε K (from (6.5)), we see that
+                                             L2 T HN 3 ≪ L2 N 4 ≪ xε KLN 4 ,
+so
+                                                                                                           θ/4                 !
+                                             √            √                     √                  K2
+                                                                                            
+           5ε      −1        11ε        −1                                                                              4 1/4
+                                                                                                                         
+ R ≪ε x KM              +x         MR            KLT          KLN HT +              T HN        1+ 3              KLN               .
+                                                                                                  N T H2
+Since this bound is non-decreasing in H and T , we can plug in H ≤ xε R/M (from (6.5)) and
+T ≤ x2ε K/R to obtain
+                                 r          r          r                    θ/4              !
+                                    K 2L                               KM 2
+                                                                
+               5ε   −1     15ε M                LN         KN                           4 1/4
+                                                                                         
+       R ≪ε x KM + x                      K          +            1+ 3           KLN
+                               R      R         M          M           N R
+                               2
+                                  √               7/4 L3/4 M 1/2 N 3/2
+                                                                                 θ/4
+                                                                            KM 2
+                                                                       
+             5ε    −1    15ε K L M N        15ε K
+         = x KM + x                      +x                             1+ 3          .
+                                 R3/2                   R3/2                N R
+              ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                                 37
+
+
+This is acceptable in (6.6) (i.e., ≪ε x−10ε KM N L/R) provided that
+                                                                √
+                          R ≪ x−15ε M 2 N L,         K ≪ x−25ε M N R,
+               K 3 N 2 ≪ x−100ε M 2 R2 L,          K 3+θ N 2−3θ ≪ x−100ε M 2−2θ R2+θ L.
+                                                                        √
+The first of these conditions follows easily from R ≪ K ≪ x−25ε M N R, while the second and
+fourth conditions are part of (6.5). It remains to verify the third condition which can be deduced
+from (6.5) as follows:
+                                             3θ  ε θ                       ! 1
+                                   1                                            1−θ
+                    
+                                   1−θ        K          x K
+          K 3 N 2 = K 3−3θ N 2−2θ      ≪                         K 3−3θ N 2−2θ
+                                              R          NL
+                                           θε                      1
+                                                                  1−θ
+                                             x
+                                       =           K 3+θ N 2−3θ
+                                            R3θ Lθ
+                                                                             1
+                                               1      (θ−200)ε   2−2θ 2+θ
+                                                                               1−θ
+                                       ≪      3θ  θ
+                                                    x          M      R L
+                                            R L
+                                                                       1
+                                       ≪ x−100ε M 2−2θ R2−2θ L1−θ            = x−100ε M 2 R2 L.
+                                                                         1−θ
+
+
+
+This completes our proof.                                                                                                   □
+
+We can now deduce an estimate on the equidistribution in arithmetic progressions of convolutions of
+three sequences, corresponding to (2.2) and improving [11, Théorème 3]. For r ∈ Z+ and k (mod r),
+we recall Drappeau’s notation
+                                                   X
+                                     ωε (k; r) :=         χ(k)                                (6.8)
+                                                          χ primitive
+                                                          cond(χ)≤xε
+                                                           cond(χ)|r
+
+from [11, (3.1)]. Separating all the Dirichlet characters of conductors ≤ xε was crucial to obtaining
+                                                                    1
+power-saving convolution estimates in [11]. In a certain sense, (k,r)=1
+                                                                      φ(r) ωε (k; r) gives a better ap-
+                                                                    1(k,r)=1               1(k,r)=1
+proximation to the function 1k≡1 (mod r) than the crude                 φ(r)   ; indeed,    φ(r)      ωε (k; r) interpolates
+between the latter two quantities as ε varies in [0, ∞).
+The relevant constraints on the ranges of the convolved sequences are gathered in (6.9). We note
+that the conditions on the top row of (6.9) also appear in [11, Théorème 3].
+Proposition 6.3 (Triple convolution estimate). For any small enough ε > 0, there exists δ > 0
+such that the following holds. Let M, N, L ≫ 1, x := M N L, a1 , a2 ∈ Z \ {0} satisfy |a1 a2 | ≤ xδ ,
+(a1 , a2 ) = 1, and (αm )m∼M , (βn )n∼N , (γℓ )ℓ∼L be 1-bounded complex sequences. Suppose that with
+θ := 7/32, one has
+   xε ≤ N,       N L ≤ x2/3−5ε ,             L ≤ x−ε M,         M ≤ R ≤ x−ε N L,               N 2 L3 ≤ x1−ε R,
+                                                                                                                         (6.9)
+                                          N 7−4θ L4−θ ≤ x2−2θ−ε R2+θ .
+Then one has
+
+                                                               1(mnℓ,r)=1
+                                                                                               
+                                        1mnℓ≡a1 a2 (mod r) −
+        X        X
+                         αm βn γℓ                                           ωε (mnℓa1 a2 ; r)         ≪ε,a1 ,a2 x1−δ .
+                                                                 φ(r)
+          r∼R      m∼M
+      (r,a1 a2 )=1 n∼N
+                   ℓ∼L
+38                                                  ALEXANDRU PASCADI
+
+
+Remark. The inequalities R ≤ x−o(1) N L, N 2 L3 ≤ x1−o(1) R, and N 7−4θ L4−θ ≤ x2−2θ−o(1) R2+θ
+imply R ≤ x5/8−o(1) , which corresponds to the level from Theorem 1.5. We note that for R =
+x−o(1) N L, the last inequality in (6.9) is equivalent to N 7 L4 ≤ x−o(1) R2 , which explains why our
+final exponent of distribution does not depend on the θ parameter.
+
+Proof of Proposition 6.3. We closely follow the proof of [11, Théroème 3], which applies Cauchy–
+Schwarz in r, m (and inserts a smooth majorant f (m) = Φ(m/M )) to obtain three dispersion sums
+[11, Section 3.1]. We change nothing in the treatment of the second and third dispersion sums from
+[11, Sections 3.2, 3.3], noting that the conditions on the top row of (6.9) are sufficient here.
+We also begin treating the first dispersion sum similarly as in [11, Section 3.4], with the technical
+change that we Poisson complete via Lemma 3.1 rather than [11, Lemme 2]. Instead of [11, (3.12)],
+we thus obtain
+                                       Z 10 X
+                             X                                            du
+       S1 = fb(0)X1 +                             Rj,u (v; d1 , e1 , e2 )    + Oη (x1−η/4 KR−1 ),
+                                    η   0.1                               u
+                             v,d1 ,e1 ,e2 ≤x    j      Hj =2
+                          d1 |v ∞ ,e1 |a∞
+                                        2 ,e2 |a2     1≤Hj ≤H
+
+where X1 is the main term from [11, (3.12)], H = xη RM −1 , Ψj are as in Lemma 3.1, and
+                                                                                        
+                             X M e  ur  X                X              |h|   −ha1 a2 k1
+  Rj,u (v; d1 , e1 , e2 ) :=      Φ                uk1 uk2    e (hω) Ψj       e              ,
+                                r      R                                  Hj         r
+                              r∼R                       (k1 ,k2 )∈K     h∈Z
+                          (r,a1 a2 v)=1
+              P
+where uk :=      nℓ=k βn γℓ , K is as in [11, p. 841], and
+                               uM
+                            ω :=     ≪ H −1 xη        ⇒          TH (ω) ≪ xη .
+                                R
+We then develop and bound Rj,u as in [11, p. 843], with the only major change that we use our
+Lemma 6.2 instead of [11, Proposition 1]. To apply Lemma 6.2 (with η > 0 in place of ε), we need
+to verify the conditions in (6.5); thus instead of the third-to-last display on [11, p. 843], we require
+that |a1 a2 | ≤ xη/10 and
+                      R ≪ x−100η N L,                  L ≪ x−100η M,          1 ≪ x−100η N,
+                    √             √
+                      N L ≪ x−200η M R,                     N 5−2θ L2+θ ≪ x−300η M 2−2θ R2+θ .
+Here, we implicitly used that in Drappeau’s computations near [11, bottom of p. 843], one has
+vd1 d2 ≪ x5η , H = xη RM −1 , and x10η N L ≪ K ≪ x−10η N L. Since M N L ≍ x, these conditions
+follow from (6.9) provided η is chosen sufficiently small in terms of ε.                   □
+
+Finally, we prove a direct generalization of Theorem 1.5, in a form analogous to [11, Théorème 1].
+We recall the notation specific to smooth numbers,
+                                                                       
+                               log x                             u
+                         u :=        ,      H(u) := exp                   ,
+                               log y                      (log(u + 1))2
+from [11], as well as the definitions of Ψq (x, y) and Ψ(x, y; a, q) from (1.3).
+Theorem 6.4 (Smooth numbers in APs to large moduli, refined). For any ε > 0, there exist
+δ, C > 0 such that the following holds. Let x ≥ 2 and a1 , a2 ∈ Z \ {0} satisfy (a1 , a2 ) = 1 and
+|a1 a2 | ≤ xδ . Then for any y ∈ [(log x)C , x1/C ] and A ≥ 0, one has
+                X                           Ψq (x, y)                                    
+                       Ψ(x, y; a1 a2 , q) −           ≪ε,A Ψ(x, y) H(u)−δ (log x)−A + y −δ .
+                 5/8−ε
+                                             φ(q)
+            q≤x
+           (q,a1 a2 )=1
+
+The implicit constant is effective if A < 1.
+                ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                  39
+
+
+Proof. We assume without loss of generality that ε > 0 is small enough, and choose η to be a
+small multiple of ε. As in [11, p. 855–856], Harper’s result [11, Lemme 5] (see also [26]) handles the
+contribution of Dirichlet characters with conductors ≤ xη , so it suffices to prove the bound
+
+                                                             1(n,q)=1
+                                                                                        
+                                        1n≡a1 a2 (mod q) −
+                      X       X
+                                                                        ωη (n; a1 a2 )       ≪ε x1−δ/2 ,   (6.10)
+                                                               φ(q)
+                  q≤x5/8−ε      n≤x
+                               +
+                 (q,a1 a2 )=1 P (n)≤y
+
+for some δ = δ(ε) > 0. Such a power-saving is enough up to a final rescaling of δ, due to the bound
+x1−δ/2 ≪δ Ψ(x, y)y −δ/4 for sufficiently large C (see [11, p. 856]).
+The proof of (6.10) is completely analogous to that of [11, Proposition 2], except that we use our
+triple convolution estimate from Proposition 6.3 instead of [11, Théorème 3]. The key point is that
+the indicator function of smooth numbers can be approximated by convolutions of three sequences
+with pre-specified ranges, due to their flexible factorization. Specifically, we rescale ε ← 100ε, take
+C = ε−1 so that y ≤ x1/C ≤ xε , and put q ← r in dyadic ranges r ∼ R. Then instead of the
+parameters on the bottom of [11, p. 852], we pick
+                                  x1−10ε                     R2                          x1−30ε
+                          M0 :=          ,       N0 :=       1−40ε
+                                                                   ,         L0 :=              ,
+                                    R                    x                                 R
+in the range x(1/2)−(ε/10) ≤ R ≤ x5/8−100ε (smaller values of R are covered by previous results [11]).
+Any resulting values of M, N, L with
+                                M0                       L0
+                      M0 ≤ M ≤ y    ,        L0 ≤ L ≤ y ,            y −2 N0 ≤ N ≤ N0
+                                 2                        2
+are seen to satisfy the conditions in (6.9). In particular, for the last two conditions in (6.9), we note
+that
+                xR                             x2−2θ R2+θ      x5(1−θ)−(160−130θ)ε
+                 2 3 = x10ε        and           7−4θ 4−θ
+                                                            =          8(1−θ)
+                                                                                   ≥ x100ε ,
+              N0 L0                            N0     L0             R
+since R ≤ x5/8−100ε ; this gives enough xo(1) room when replacing M0 , N0 , L0 by M, N, L, since
+y ≤ xε . Following through the combinatorial decompositions and separations of variables in [11,
+p. 852–854], we can apply Proposition 6.3 for the sequences (αm )(j) , (βm )(j) , (λℓ )(j) on [11, p. 854],
+which recovers the desired bound.                                                                        □
+
+
+                       7. Smooth numbers with weights on smooth moduli
+
+Here we quickly prove a variant (and in fact, a generalization) of Theorem 1.5 when the sum over
+q is restricted to smooth moduli, which improves the first exponent of distribution in [7, Théorème
+2.1] from 53 − ε to 85 − ε. Recall again the notation from (1.3).
+Theorem 7.1 (Smooth numbers in APs to smooth moduli). For any ε, A > 0 and k ≥ 1, there
+exist δ, C > 0 such that the following holds. Let x ≥ 2 and a1 , a2 ∈ Z \ {0} satisfy (a1 , a2 ) = 1 and
+|a1 a2 | ≤ xδ . Then for any y1 ∈ [(log x)C , x1/C ], y2 ∈ [(log x)C , x], Q ≤ x5/8−ε , and q0 ∈ Z+ with
+q0 ≤ xδ , (q0 , a1 a2 ) = 1, P + (q0 ) ≤ y2 , one has
+           X                                        Ψq q (x, y1 )        Ψ(x, y1 ) Ψ(Q, y2 ) Ok (u2 )
+                    τk (q) Ψ(x, y1 ; a1 a2 , q0 q) − 0            ≪ε,A,k                    e         , (7.1)
+                                                     φ(q0 q)             (log x)A φ(q0 )Q
+          q∼Q
+       P + (q)≤y2
+       (q,a1 a2 )=1
+
+where u2 := (log x)/ log y2 .
+40                                                  ALEXANDRU PASCADI
+
+
+Proof. Again, we assume without loss of generality that ε > 0 is small enough, and we will pick η, δ
+to be small enough in terms of ε, A, k. It suffices to prove our claim with δ replaced by δ/10.
+Let S denote the left-hand side of (7.1). Recalling the notation in (6.8), we separate the contribution
+of Dirichlet characters of small conductors by writing
+                                                    |S| ≤ Ssmall + Slarge ,
+where
+
+                                                                                      1(n,q0 q)=1
+                                                                                                               
+                                                             1n≡a1 a2 (mod q0 q) −
+                           X                       X
+            Slarge :=                  τk (q)                                                       ωη (n; q0 q) ,
+                                                                                       φ(q0 q)
+                           q∼Q                     n≤x
+                        P + (q)≤y2              P + (n)≤y1
+                        (q,a1 a2 )=1
+
+
+                           X           τk (q)        X            X
+           Ssmall :=                                                         χ(n) .
+                                       φ(q0 q)
+                           q∼Q                       n≤x      χ (mod q0 q)
+                        P + (q)≤y2                P + (n)≤y1 1<cond(χ)≤xη
+                        (q,a1 a2 )=1
+For Ssmall , we use the triangle inequality for the sum over χ, and then proceed identically as in [7,
+after (2.3)]; this gives the desired bound when δ is sufficiently small and C is sufficiently large.
+For Slarge , we drop the smoothness condition on q, use the pointwise divisor bound τk (q) ≪k q o(1) ,
+group q0 q into a new variable, and drop its divisibility constraint by q0 . Combined with (6.10)
+(which followed from Proposition 6.3), this gives
+                                                      Slarge ≪ε,k x1−δ/3 ,
+provided δ is sufficiently small and C is sufficiently large in terms of ε. This is acceptable once
+                                                                                              −δ/20
+C is chosen to be large enough in terms of δ, A, due to the bounds x1−δ/10 ≪δ Ψ(x, y1 )y1           ,
+Q1−δ/10 ≪δ Ψ(Q, y2 ), and y1 ≥ (log x)C , q0 ≤ xδ/10 .                                            □
+Corollary 7.2 (Smooth values of factorable quadratic polynomials). For any ε > 0, there exist
+C, δ > 0 such that the following holds. Let x ≥ 2 and a, b, c, d ∈ Z satisfy (a, c) = 1, ad − bc ̸= 0,
+and |a|, |b|, |c|, |d| ≤ xδ . Then for any (log x)C ≤ y1 ≤ y2 ≤ x with y2 ≤ y1C , one has
+               #{n ≤ x : P + (an + b) ≤ y1 , P + (cn + d) ≤ y2 } ≪ε Ψ(x, y1 )ϱ(u2 )5/8−ε ,
+where u2 := (log x)/ log y2 .
+
+Proof. This is identical to the proof of [7, Théorème 4.1], using Theorem 7.1 instead of [7, Théorème
+2.1]. When applying Theorem 7.1, q will be a divisor of cn + d coming from an upper-bound sieve
+[7, Proposition 3.1], while q0 = a, a1 = −(ad − bc), and a2 = c; note that
+                          q | cn + d                ⇐⇒             an + b ≡ a1 a2 (mod q0 q),
+and P + (an + b) ≤ y1 , P + (q) ≤ y2 .                                                                               □
+
+Proof of Corollary 1.6. Take (a, b, c, d) = (1, 0, 1, 1), y1 = y2 in Corollary 7.2, and use Ψ(x, y1 ) =
+xϱ(u)eO(u) where u := (log x)/ log y (see [7, (1.7)] and [27, (2.6) and (2.7)]).                      □
+
+                                                        References
+ [1] Edgar Assing, Valentin Blomer, and Junxian Li. Uniform Titchmarsh divisor problems. Adv. Math., 393:Paper
+     No. 108076, 51, 2021.
+ [2] Sandro Bettin, Vorrapan Chandee, and Maksym Radziwiłł. The mean square of the product of the Riemann
+     zeta-function with Dirichlet polynomials. J. Reine Angew. Math., 729:51–79, 2017.
+                ON THE EXPONENTS OF DISTRIBUTION OF PRIMES AND SMOOTH NUMBERS                                      41
+
+
+ [3] Enrico Bombieri. On the large sieve. Mathematika, 12:201–225, 1965.
+ [4] Enrico Bombieri, John B. Friedlander, and Henryk Iwaniec. Primes in arithmetic progressions to large moduli.
+     Acta Math., 156(3-4):203–251, 1986.
+ [5] Enrico Bombieri, John B. Friedlander, and Henryk Iwaniec. Primes in arithmetic progressions to large moduli.
+     II. Math. Ann., 277(3):361–393, 1987.
+ [6] Enrico Bombieri, John B. Friedlander, and Henryk Iwaniec. Primes in arithmetic progressions to large moduli.
+     III. J. Amer. Math. Soc., 2(2):215–224, 1989.
+ [7] Régis de la Bretèche and Sary Drappeau. Niveau de répartition des polynômes quadratiques et crible majorant
+     pour les entiers friables. J. Eur. Math. Soc., 22(5):1577–1624, 2020.
+ [8] J.-M. Deshouillers and H. Iwaniec. On the greatest prime factor of n2 + 1. Ann. Inst. Fourier (Grenoble),
+     32(4):1–11, 1982.
+ [9] J.-M. Deshouillers and H. Iwaniec. Power mean-values for Dirichlet’s polynomials and the Riemann zeta-function.
+     II. Acta Arith., 43(3):305–312, 1984.
+[10] Jean-Marc Deshouillers and Henryk Iwaniec. Kloosterman sums and Fourier coefficients of cusp forms. Invent.
+     Math., 70(2):219–288, 1982.
+[11] Sary Drappeau. Théorèmes de type Fouvry-Iwaniec pour les entiers friables. Compos. Math., 151(5):828–862,
+     2015.
+[12] Sary Drappeau, Andrew Granville, and Xuancheng Shao. Smooth-supported multiplicative functions in arith-
+     metic progressions beyond the x1/2 -barrier. Mathematika, 63(3):895–918, 2017.
+[13] Peter D.T.A. Elliott and Heini Halberstam. A conjecture in prime number theory. In Symposia Mathematica,
+     Vol. IV (INDAM, Rome, 1968/69), pages 59–72. Academic Press, London-New York, 1968.
+[14] Étienne Fouvry. Répartition des suites dans les progressions arithmétiques. Acta Arith., 41(4):359–382, 1982.
+[15] Étienne Fouvry. Autour du théorème de Bombieri-Vinogradov. Acta Math., 152(3-4):219–244, 1984.
+[16] Étienne Fouvry. Sur le problème des diviseurs de Titchmarsh. J. Reine Angew. Math., 357:51–76, 1985.
+[17] Étienne Fouvry. Autour du théorème de Bombieri-Vinogradov. II. Ann. Sci. École Norm. Sup. (4), 20(4):617–640,
+     1987.
+[18] Étienne Fouvry and Henryk Iwaniec. On a theorem of Bombieri-Vinogradov type. Mathematika, 27(2):135–152,
+     1980.
+[19] Étienne Fouvry and Henryk Iwaniec. Primes in arithmetic progressions. Acta Arith., 42(2):197–218, 1983.
+[20] Étienne Fouvry and Gérald Tenenbaum. Entiers sans grand facteur premier en progressions arithmetiques. Proc.
+     London Math. Soc. (3), 63(3):449–494, 1991.
+[21] Étienne Fouvry and Gérald Tenenbaum. Répartition statistique des entiers sans grand facteur premier dans les
+     progressions arithmétiques. Proc. London Math. Soc. (3), 72(3):481–514, 1996.
+[22] John Friedlander and Henryk Iwaniec. Opera de cribro, volume 57 of American Mathematical Society Colloquium
+     Publications. American Mathematical Society, Providence, RI, 2010.
+[23] Andrew Granville. Integers, without large prime factors, in arithmetic progressions. I. Acta Math., 170(2):255–
+     273, 1993.
+[24] Andrew Granville. Integers, without large prime factors, in arithmetic progressions. II. Philos. Trans. Roy. Soc.
+     London Ser. A, 345(1676):349–362, 1993.
+[25] G. H. Hardy and J. E. Littlewood. Some problems of ‘Partitio numerorum’; III: On the expression of a number
+     as a sum of primes. Acta Math., 44(1):1–70, 1923.
+[26] Adam J. Harper. Bombieri–Vinogradov and Barban–Davenport–Halberstam type theorems for smooth numbers.
+     arXiv preprint arXiv:1208.5992, 2012.
+[27] Adolf Hildebrand. On the number of positive integers ≤ x and free of prime factors > y. J. Number Theory,
+     22(3):289–307, 1986.
+[28] Henryk Iwaniec. A new form of the error term in the linear sieve. Acta Arith., 37:307–320, 1980.
+[29] Henryk Iwaniec and Emmanuel Kowalski. Analytic number theory, volume 53. American Mathematical Society,
+     Providence, RI, 2021.
+[30] Henry H. Kim. Functoriality for the exterior square of GL4 and the symmetric fourth of GL2 . J. Amer. Math.
+     Soc., 16(1):139–183, 2003. With appendix 1 by Dinakar Ramakrishnan and appendix 2 by Kim and Peter Sarnak.
+[31] Nikolai V. Kuznetsov. The Petersson conjecture for cusp forms of weight zero and the Linnik conjecture. Sums
+     of Kloosterman sums. Mat. Sb. (N.S.), 111(153)(3):334–383, 479, 1980.
+[32] Jared Duker Lichtman. Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root
+     barrier. Preprint, arXiv:2309.08522v1, 2023.
+[33] Jared Duker Lichtman. A modification of the linear sieve, and the count of twin primes. Algebra Number Theory,
+     19(1):1–38, 2025.
+[34] Ju.Ṽ. Linnik. The dispersion method in binary additive problems. American Mathematical Society, Providence,
+     RI, 1963. Translated by S. Schuur.
+[35] James Maynard. Small gaps between primes. Ann. of Math. (2), 181(1):383–413, 2015.
+42                                            ALEXANDRU PASCADI
+
+
+[36] James Maynard. Primes in Arithmetic Progressions to Large Moduli I: Fixed Residue Classes. Mem. Amer.
+     Math. Soc., 306(1542), 2025.
+[37] James Maynard. Primes in Arithmetic Progressions to Large Moduli II: Well-Factorable Estimates. Mem. Amer.
+     Math. Soc., 306(1543), 2025.
+[38] James Maynard. Primes in Arithmetic Progressions to Large Moduli III: Uniform Residue Classes. Mem. Amer.
+     Math. Soc., 306(1544), 2025.
+[39] Alexandru Pascadi. Smooth numbers in arithmetic progressions to large moduli. Compos. Math., to appear.
+     Preprint, arXiv:2304.11696, 2023.
+[40] Alexandru Pascadi. Large sieve inequalities for exceptional maass forms and the greatest prime factor of n2 + 1.
+     Preprint, arXiv:2404.04239v2, 2025.
+[41] D. H. J. Polymath. Variants of the Selberg sieve, and bounded intervals containing many primes. Res. Math.
+     Sci., 1:Art. 12, 83, 2014.
+[42] Atle Selberg. On the estimation of Fourier coefficients of modular forms. In Proc. Sympos. Pure Math., Vol.
+     VIII, pages 1–15. Amer. Math. Soc., Providence, RI, 1965.
+[43] Julia Stadlmann. On primes in arithmetic progressions and bounded gaps between many primes. Adv. Math.,
+     468:Paper No. 110190, 2025.
+[44] A. I. Vinogradov. The density hypothesis for Dirichet L-series. Izv. Akad. Nauk SSSR Ser. Mat., 29:903–934,
+     1965.
+[45] N. Watt. Kloosterman sums and a mean value for Dirichlet polynomials. J. Number Theory, 53(1):179–210, 1995.
+[46] Dieter Wolke. über die mittlere Verteilung der Werte zahlentheoretischer Funktionen auf Restklassen. I. Math.
+     Ann., 202:1–25, 1973.
+[47] Dieter Wolke. über die mittlere Verteilung der Werte zahlentheoretischer Funktionen auf Restklassen. II. Math.
+     Ann., 204:145–153, 1973.
+[48] Yitang Zhang. Bounded gaps between primes. Ann. of Math. (2), 179(3):1121–1174, 2014.
+
+Mathematical Institute, Radcliffe Observatory quarter, Woodstock Road, Oxford OX2 6GG, Eng-
+land
+Email address: alexpascadi@gmail.com
+

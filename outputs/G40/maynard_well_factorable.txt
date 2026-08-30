@@ -1,0 +1,1571 @@
+                                                PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE
+                                                   MODULI II: WELL-FACTORABLE ESTIMATES
+arXiv:2006.07088v1 [math.NT] 12 Jun 2020
+
+
+
+
+                                                                               JAMES MAYNARD
+
+
+                                                   Abstract. We establish new mean value theorems for primes of size x in arith-
+                                                   metic progressions to moduli as large as x3/5−ǫ when summed with suitably
+                                                   well-factorable weights. This extends well-known work of Bombieri, Fried-
+                                                   lander and Iwaniec, who handled moduli of size at most x4/7−ǫ . This has
+                                                   consequences for the level of distribution for sieve weights coming from the
+                                                   linear sieve.
+
+
+
+
+                                                                              1. Introduction
+
+                                           The Bombieri-Vinogradov Theorem [1, 17] states that for every A > 0 and B =
+                                           B(A) sufficiently large in terms of A we have
+                                                                X                            π(x)        x
+                                           (1.1)                            sup π(x; q, a) −      ≪A          ,
+                                                              1/2       B (a,q)=1
+                                                                                             φ(q)    (log x)A
+                                                           q≤x    /(log x)
+
+                                           where π(x) is the number of primes less than x, and π(x; q, a) is the number of
+                                           primes less than x congruent to a (mod q). This implies that primes of size x are
+                                           roughly equidistributed in residue classes to moduli of size up to x1/2−ǫ , on average
+                                           over the moduli. For many applications in analytic number theory (particularly
+                                           sieve methods) this estimate is very important, and serves as an adequate substitute
+                                           for the Generalized Riemann Hypothesis (which would imply a similar statement
+                                           for each individual arithmetic progression).
+                                           We believe that one should be able to improve (1.1) to allow for larger moduli, but
+                                           unfortunately we do not know how to establish (1.1) with the summation extended
+                                           to q ≤ x1/2+δ for any fixed δ > 0. The Elliott-Halberstam Conjecture [7] is the
+                                           strongest statement of this type, and asserts that for any ǫ, A > 0
+                                                              X                        π(x)             x
+                                           (1.2)                      sup π(x; q, a) −        ≪ǫ,A           .
+                                                                1−ǫ (a,q)=1
+                                                                                       φ(q)         (log x)A
+                                                              q≤x
+
+                                           Quantitatively stronger variants of (1.1) such as (1.2) would naturally give quanti-
+                                           tatively stronger estimates of various quantities in analytic number theory relying
+                                           on (1.1).
+                                           In many applications, particularly those coming from sieve methods, one does not
+                                           quite need to have the full strength of an estimate of the type (1.1). It is often
+                                           sufficient to measure the difference between π(x; q, a) and π(x)/φ(q) only for a
+                                           fixed bounded integer a (such as a = 1 or a = 2) rather than taking the worst
+                                           residue class in each arithmetic progression. Moreover, it is also often sufficient
+                                           to measure the difference between π(x; q, a) and π(x)/φ(q) with ‘well-factorable’
+                                                                                        1
+2                                        JAMES MAYNARD
+
+
+weights (which naturally appear in sieve problems) rather than absolute values.
+With these technical weakenings we can produce estimates analogous to (1.1) which
+involve moduli larger than x1/2 . Formally, we define ‘well-factorable’ weights as
+follows.
+Definition 1 (Well factorable). Let Q ∈ R. We say a sequence λq is well fac-
+torable of level Q if, for any choice of factorization Q = Q1 Q2 with Q1 , Q2 ≥ 1,
+                           (1)   (2)
+there exist two sequences γq1 , γq2 such that:
+           (1)     (2)
+    (1) |γq1 |, |γq2 | ≤ 1 for all q1 , q2 .
+          (i)
+    (2) γq is supported on 1 ≤ q ≤ Qi for i ∈ {1, 2}.
+    (3) We have                              X
+                                   λq =        γq(1)
+                                                  1
+                                                     γq(2)
+                                                        2
+                                                           .
+                                             q=q1 q2
+
+
+The following celebrated result of Bombieri-Friedlander-Iwaniec [2, Theorem 10]
+then gives a bound allowing for moduli as large as x4/7−ǫ in this setting.
+Theorem A (Bombieri, Friedlander, Iwaniec). Let a ∈ Z and A, ǫ > 0. Let λq be
+a sequence which is well-factorable of level Q ≤ x4/7−ǫ . Then we have
+                    X                    π(x)              x
+                         λq π(x; q, a) −         ≪a,A,ǫ           .
+                                          φ(q)           (log x)A
+                           q≤Q
+                         (q,a)=1
+
+
+In this paper we consider weights satisfying a slightly stronger condition of being
+‘triply well factorable’. For these weights we can improve on the range of moduli.
+Definition 2 (Triply well factorable). Let Q ∈ R. We say a sequence λq is triply
+well factorable of level Q if, for any choice of factorization Q = Q1 Q2 Q3 with
+                                               (1)   (2)   (3)
+Q1 , Q2 , Q3 ≥ 1, there exist three sequences γq1 , γq2 , γq3 such that:
+           (1)     (2)      (3)
+    (1) |γq1 |, |γq2 |, |γq3 | ≤ 1 for all q1 , q2 , q3 .
+          (i)
+    (2) γq is supported on 1 ≤ q ≤ Qi for i ∈ {1, 2, 3}.
+    (3) We have                           X
+                                 λq =             γq(1)
+                                                      1
+                                                         γq(2)
+                                                            2
+                                                               γq(3)
+                                                                  3
+                                                                     .
+                                          q=q1 q2 q3
+
+
+With this definition, we are able to state our main result.
+Theorem 1.1. Let a ∈ Z and A, ǫ > 0. Let λq be triply well factorable of level
+Q ≤ x3/5−ǫ . Then we have
+                   X                  π(x)             x
+                       λq π(x; q, a) −        ≪a,A,ǫ          .
+                                       φ(q)          (log x)A
+                          q≤Q
+                         (a,q)=1
+
+
+The main point of this theorem is the quantitative improvement over Theorem A
+allowing us to handle moduli as large as x3/5−ǫ (instead of x4/7−ǫ ). Theorem 1.1
+has the disadvantage that it has a stronger requirement that the weights be triply
+well factorable rather than merely well-factorable, but we expect that Theorem 1.1
+            PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                         3
+
+
+(or the ideas underlying it) will enable us to obtain quantitative improvements to
+several problems in analytic number theory where the best estimates currently rely
+on Theorem A.
+It appears that handling moduli of size x3/5−ǫ is the limit of the current method. In
+particular, there appears to be no further benefit of imposing stronger constraints
+on the coefficients such as being ‘quadruply well factorable’.
+As mentioned above, the main applications of such results come when using sieves.
+Standard sieve weights are not well-factorable (and so not triply well factorable),
+but Iwaniec [14] showed that a slight variant of the upper bound β-sieve weights of
+level D (which produces essentially identical results to the standard β-sieve weights)
+is a linear combination of sequences which are well-factorable of level D provided
+β ≥ 1. In particular, Theorem A applies to the factorable variant of the upper
+bound sieve weights for the linear (β = 1) sieve, for example.
+The factorable variant of the β-sieve weights of level D are a linear combination
+of triply well factorable sequences of level D provided β ≥ 2, and so Theorem 1.1
+automatically applies to these weights. Unfortunately it is the linear (β = 1) sieve
+weights which are most important for many applications, and these are not triply
+well factorable of level D (despite essentially being well-factorable). Despite this,
+the linear sieve weights have good factorization properties, and turns out that linear
+sieve weights of level x7/12 are very close to being triply well factorable of level x3/5 .
+In particular, we have the following result.
+Theorem 1.2. Let a ∈ Z and A, ǫ > 0. Let λ+       d be the well-factorable upper bound
+sieve weights for the linear sieve of level D ≤ x7/12−ǫ . Then we have
+                    X                        π(x)             x
+                            λ+
+                             q   π(x; q, a) −        ≪a,A,ǫ          .
+                     7/12−ǫ
+                                              φ(q)          (log x)A
+                  q≤x
+                   (q,a)=1
+
+
+This enables us to get good savings for the error term weighted by the linear sieve
+for larger moduli than was previously known. In particular, Theorem 1.2 extends
+the range of moduli we are able to handle from the from the Bombieri-Friedlander-
+Iwaniec result [2, Theorem 10] handling moduli of size x4/7−ǫ to dealing with moduli
+of size x7/12−ǫ .
+It is likely Theorem 1.2 directly improves several results based on sieves. It doesn’t
+directly improve upon estimates such as the upper bound for the number of twin
+primes, but we expect the underlying methods to give a suitable improvement for
+several such applications when combined with technique such as Chen’s switching
+principle or Harman’s sieve (see [12, 4, 8, 9, 18]). We intend to address this and
+related results in future work. Moreover, we expect that there are other upper
+bound sieves closely related to the linear sieve which are much closer to triply well
+factorable, and so we expect technical variants of Theorem 1.2 adapted to these
+sieve weights to give additional improvements.
+Remark. Drappeau [6] proved equidistribution for smooth numbers in arithmetic
+progressions to moduli x3/5−ǫ . The advantage of flexible factorizations of smooth
+numbers allows one to use the most efficient estimates on convolutions (but one
+has to overcome additional difficulties in secondary main terms). Since our work
+4                                      JAMES MAYNARD
+
+
+essentially reduces to the original estimates of Bombieri–Friedlander–Iwaniec in
+these cases, it provides no benefit in this setting, but partially explains why we have
+the same limitiation of x3/5−ǫ .
+
+
+                                     2. Proof outline
+
+The proof of Theorem 1.1 is a generalization of the method used to prove The-
+orem A, and essentially includes the proof of Theorem A as a special case. As
+with previous approaches, we use a combinatorial decomposition for the primes
+(Heath-Brown’s identity) to reduce the problem to estimating bilinear quantities in
+arithmetic progressions. By Fourier expansion and several intermediate manipula-
+tions this reduces to estimating certain multidimensional exponential sums, which
+are ultimately bounded using the work of Deshouillers-Iwaniec [5] coming from the
+spectral theory of automorphic forms via the Kuznetsov trace formula.
+To obtain an improvement over the previous works we exploit the additional flexi-
+bility of factorizations of the moduli to benefit from the fact that now the weights
+can be factored into three pieces rather than two. This gives us enough room to
+balance the sums appearing from diagonal and off-diagonal terms perfectly in a
+wide range.
+More specifically, let us recall the main ideas behind Theorem A. A combinatorial
+decomposition leaves us to estimate for various ranges of N, M, Q, R
+          X X              X        X                      1(nm,qr)=1 
+               γq      λr       βm     αn 1nm≡a (mod qr) −               ,
+                                                              φ(qr)
+           q∼Q     r∼R       m∼M       n∼N
+
+for essentially arbitrary 1-bounded sequences γq , λr , βm , αn . Applying Cauchy-
+Schwarz in the m, q variables and then Fourier expanding the m-summation and
+using Bezout’s identity reduces this to bounding something like
+         X        X                X             X  ahn2 qr1 (n1 − n2 ) 
+                          αn1 αn2        λr1 λr2    e                      ,
+                                                               n1 r2
+        q∼Q      n1 ,n2 ∼N             r1 ,r2 ∼R        h∼H
+              n1 ≡n2 (mod q)
+
+where H ≈ N QR2 /x. Writing n1 − n2 = qf and switching the q-summation to an
+f -summation, then applying Cauchy-Schwarz in the n1 , n2 , f, r2 variables leaves us
+to bound
+               X         X       X X           X  ahf r1 n2  2
+                                          γr 1    e                  .
+                                                        n1 r2
+                 f ∼N/Q      n1 ,n2 ∼N    r2 ∼R r1 ∼R   h∼H
+                          n1 ≡n2 (mod f )
+
+Bombieri-Friedlander-Iwaniec then drop the congruence condition on n1 , n2 , com-
+bine n1 , r2 into a new variable c and then estimate the resulting exponential sums
+via the bounds of Deshouillers-Iwaniec. This involves applying the Kuznetsov trace
+formula for the congruence subgroup Γ0 (r1 r1′ ). This is a large level (of size R2 ),
+which means that the resulting bounds deteriorate rapidly with R. We make use
+of the fact that if the moduli factorize suitably, then we can reduce this level at the
+cost of worsening the diagonal terms slightly.
+In particular, if the above λr coefficients were of the form κs ⋆ νt , then instead we
+could apply the final Cauchy-Schwarz in f , n1 , n2 , r2 and s1 , leaving us instead to
+            PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                        5
+
+
+bound
+             X            X          X X X                     X  ahf s1 t1 n2  2
+                                                         νt1    e                   .
+                                                                     n1 r2
+            f ∼N/Q      n1 ,n2 ∼N    r2 ∼R s1 ∼S t1 ∼T         h∼H
+                     n1 ≡n2 (mod f )
+
+(Here ST ≈ R). Here we have increased the diagonal contribution by a factor S,
+but now the level of the relevant congruence subgroup has dropped from R2 to T 2 .
+By dropping the congruence condition, combining c = n1 r2 and d = n2 s1 , we can
+then apply the Deshouillers-Iwaniec estimates in a more efficient manner, giving
+an additional saving over the previous approach in all the important regimes. This
+ultimately allows us to handle moduli as large as x3/5−ǫ in Theorem 1.1. On its
+own this approach doesn’t quite cover all relevant ranges for N , but combining it
+with known estimates for the divisor function in arithmetic progressions (based on
+the Weil bound) allows us to cover the remaining ranges.
+We view the main interest of Theorem 1.1 and Theorem 1.2 as their applicability
+to sieve problems. It is therefore unfortunate that Theorem 1.1 doesn’t apply
+directly to the (well-factorable variant of the) linear sieve weights. To overcome
+this limitation, it is therefore necessary for us to exploit the fact that our main
+technical result on convolutions (Proposition 8.2) actually gives a stronger estimate
+than what is captured by Theorem 1.1. Moreover, it is necessary to study the precise
+construction of the linear sieve weights to show that they enjoy good factorization
+properties. Indeed, we recall the support set for the upper bound linear sieve
+weights of level D is
+             n                                                                         o
+  D+ (D) = p1 · · · pr : p1 ≥ p2 ≥ · · · ≥ pr , p1 · · · p2j p32j+1 ≤ D for 0 ≤ j < r/2 .
+If p1 · · · pr is close to D, we must have the most of the pi ’s are very small, and so
+the weights are supported on very well factorable numbers. It is only really the
+largest few prime factors pi which obstruct finding factors in given ranges, and so
+by explicitly handling them we can exploit this structure much more fully.
+Proposition 9.1 is a technical combinatorial proposition showing that the the linear
+sieve weights enjoy rather stronger factorization properties that simply what is
+captured through being well-factorable. Although these are not sufficient for triple
+well-factorability, they are sufficient for our more technical conditions coming from
+Proposition 8.2. This ultimately leads to Theorem 1.2.
+
+                                 3. Acknowledgements
+
+I would like to thank John Friedlander, Ben Green, Henryk Iwaniec and Kyle Pratt
+for useful discussions and suggestions. JM is supported by a Royal Society Wolfson
+Merit Award, and this project has received funding from the European Research
+Council (ERC) under the European Unions Horizon 2020 research and innovation
+programme (grant agreement No 851318).
+
+                                        4. Notation
+
+We will use the Vinogradov ≪ and ≫ asymptotic notation, and the big oh O(·)
+and o(·) asymptotic notation. f ≍ g will denote the conditions f ≪ g and g ≪ f
+6                                  JAMES MAYNARD
+
+
+both hold. Dependence on a parameter will be denoted by a subscript. We will
+view a (the residue class (mod q)) as a fixed positive integer throughout the paper,
+and any constants implied by asymptotic notation will be allowed to depend on a
+from this point onwards. Similarly, throughout the paper, we will let ǫ be a single
+fixed small real number; ǫ = 10−100 would probably suffice. Any bounds in our
+asymptotic notation will also be allowed to depend on ǫ.
+The letter p will always be reserved to denote a prime number. We use φ to
+denote the Euler totient function, e(x) := e2πix the complex exponential, τk (n) the
+k-fold divisor function, µ(n) the Möbius function. We let P − (n), P + (n) denote
+the smallest and largest prime factorsRof n respectively, and fb denote the Fourier
+                                         ∞
+transform of f over R - i.e. fb(ξ) = −∞ f (t)e(−ξt)dt. We use 1 to denote the
+indicator function of a statement. For example,
+                                      (
+                                        1, if n ≡ a (mod q),
+                       1n≡a (mod q) =
+                                        0, otherwise.
+
+For (n, q) = 1, we will use n to denote the inverse of the integer n modulo q; the
+modulus will be clear from the context. For example, we may write e(an/q) - here
+n is interpreted as the integer m ∈ {0, . . . , q − 1} such that mn ≡ 1 (mod q).
+Occasionally we will also use λ to denote complex conjugation; the distinction of
+the usage should be clear from the context. For a complex sequence αn1 ,...,nk , kαk2
+                                 P
+will denote the ℓ2 norm kαk2 = ( n1 ,...,nk |αn1 ,...,nk |2 )1/2 .
+Summations assumed to be over all positive integers unless noted otherwise. We
+use the notation n ∼ N to denote the conditions N < n ≤ 2N .
+                               3
+We will let z0 := x1/(log log x) and y0 := x1/ log log x two parameters depending on
+x, which we will think of as a large quantity. We will let ψ0 : R → R denote a
+fixed smooth function supported on [1/2, 5/2] which is identically equal to 1 on the
+                                                         (j)
+interval [1, 2] and satisfies the derivative bounds kψ0 k∞ ≪ (4j j!)2 for all j ≥ 0.
+(See [3, Page 368, Corollary] for the construction of such a function.)
+We will repeatedly make use of the following condition.
+Definition 3 (Siegel-Walfisz condition). We say that a complex sequence αn sat-
+isfies the Siegel-Walfisz condition if for every d ≥ 1, q ≥ 1 and (a, q) = 1 and
+every A > 1 we have
+                     X                 1       X                N τ (d)O(1)
+(4.1)                          αn −                     αn ≪A               .
+                                      φ(q)                      (log N )A
+                    n∼N                        n∼N
+                 n≡a (mod q)                 (n,dq)=1
+                   (n,d)=1
+
+
+We note that αn satisfies the Siegel-Walfisz condition if αn = 1 or if αn = µ(n).
+
+
+                           5. Proof of Theorem 1.1
+
+In this section we establish Theorem 1.1 assuming two propositions, namely Propo-
+sition 5.1 and Proposition 5.2, given below.
+              PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                   7
+
+
+Proposition 5.1 (Well-factorable Type II estimate). Let λq be triply well factorable
+of level Q ≤ x3/5−10ǫ , let N M ≍ x with
+                                        xǫ ≤ N ≤ x2/5 .
+Let αn , βm be complex sequences such that |αn |, |βn | ≤ τ (n)B0 and αn satisfies the
+Siegel-Walfisz condition (4.1) and is supported on P − (n) ≥ z0 . Then we have that
+for every choice of A > 0 and every interval I ⊆ [x, 2x]
+       X      X        X                        1(nm,q)=1               x
+           λq     αn       βm 1nm≡a (mod q) −                  ≪A,B0           .
+                                                    φ(q)              (log x)A
+        q≤Q     n∼N      m∼M
+                         mn∈I
+
+
+Proposition 5.1 is our key new ingredient behind the proof, and will be established
+in Section 8.
+Proposition 5.2 (Divisor function in arithmetic progressions). Let N1 , N2 ≥ x3ǫ
+and N1 N2 M ≍ x and
+                                        x 2/3−3ǫ
+                                  Q≤               .
+                                         M
+Let I ⊂ [x, 2x] be an interval, and let αm a complex sequence with |αm | ≤ τ (m)B0 .
+Then we have that for every A > 0
+X      X         X        X                            1(mn1 n2 ,q)=1            x
+                                αm 1mn1 n2 ≡a (mod q) −                  ≪A,B0          .
+                                                           φ(q)                (log x)A
+q∼Q     n1 ∼N1     n2 ∼N2    m∼M
+      P − (n)≥z0 P − (n)≥z0 mn1 n2 ∈I
+
+Moreover, the same result holds when the summand is multiplied by log n1 .
+
+Proposition 5.2 is essentially a known result (due to independent unpublished work
+of Selberg and Hooley, but following quickly from the Weil bound for Kloosterman
+sums), but for concreteness we give a proof in Section 7.
+Finally, we require a suitable combinatorial decomposition of the primes.
+Lemma 5.3 (Heath-Brown identity). Let k ≥ 1 and n ≤ 2x. Then we have
+               Xk                X
+                          k
+        Λ(n) =     (−1)j                        µ(m1 ) · · · µ(mj ) log n1 .
+               j=1
+                          j n=n1 ···nj m1 ···mj
+                                        m1 ,...,mj ≤2x1/k
+
+
+Proof. See [13].                                                                    
+Lemma 5.4 (Consequence of the fundamental lemma of the sieve). Let q, t, x ≥ 2
+                                                              3
+satisfy qxǫ ≤ t and let (b, q) = 1. Recall z0 = x1/(log log x) . Then we have
+                     X              1     X                     t    
+                              1=                1 + OA              A
+                                                                       .
+                                  φ(q)                      q(log x)
+                        n≤t                   n≤t
+                    n≡b (mod q)            P − (n)≥z0
+                     P − (n)≥z0
+
+
+Proof. This is an immediate consequence of the fundamental lemma of sieve meth-
+ods - see, for example, [11, Theorem 6.12].                                  
+8                                       JAMES MAYNARD
+
+
+Proof of Theorem 1.1 assuming Proposition 5.1 and 5.2. By partial summation (not-
+ing that prime powers contribute negligibly and retaining the conditon P − (n) ≥ z0 ),
+it suffices to show that for all t ∈ [x, 2x]
+             X         X                          1(n,q)=1          x
+                    λq         Λ(n) 1n≡a (mod q) −            ≪A           .
+                                                     φ(q)         (log x)A
+         q≤x  3/5−ǫ      x≤n≤t
+                       P − (n)≥z0
+
+We now apply Lemma 5.3 with k = 3 to expand Λ(n) into various subsums, and put
+each variable into one of O(log6 x) dyadic intervals. Thus it suffices to show that for
+all choices of N1 , N2 , N3 , M1 , M2 , M3 with M1 M2 M3 N1 N2 N3 ≍ x and Mi ≤ x1/3
+we have
+   X                 X                                                        1(n,q)=1 
+          λq                        µ(m1 )µ(m2 )µ(m3 )(log n1 ) 1n≡a (mod q) −
+    3/5−ǫ    m1 ,m2 ,m3 ,n1 ,n2 ,n3                                              φ(q)
+q≤x
+                    ni ∼Ni ∀i
+                   mi ∼Mi ∀i
+                     x≤n≤t
+            P − (ni ),P − (mi )≥z0 ∀i
+                                                                                     x
+                                                                           ≪A              ,
+                                                                                (log x)A+6
+where we have written n = n1 n2 n3 m1 m2 m3 in the expression above for convenience.
+By grouping all but one variable together, Proposition 5.1 gives this if any of
+the Ni or Mi lie in the interval [xǫ , x2/5 ], and so we may assume all are either
+smaller than xǫ or larger than x2/5 . Since Mi ≤ x1/3 ≤ x2/5 , we may assume that
+M1 , M2 , M3 ≤ xǫ . There can be at most two of the Ni ’s which are larger than x2/5
+since M1 M2 M3 N1 N2 N3 ≍ x.
+If only one of the Ni ’s are greater than x2/5 then they must be of size ≫ x1−5ǫ > xǫ q,
+and so the result is trivial by summing over this variable first and using Lemma
+5.4.
+If two of the Ni ’s are larger than x2/5 and all the other variables are less than xǫ ,
+then the result follows immediately from Proposition 5.2. This gives the result. 
+
+To complete the proof of Theorem 1.1, we are left to establish Propositions 5.1 and
+5.2, which we will ultimately do in Sections 8 and 7 respectively.
+
+
+                                  6. Preparatory lemmas
+
+Lemma 6.1 (Divisor function bounds). Let |b| < x − y and y ≥ qxǫ . Then we
+have            X                          y
+                        τ (n)C τ (n − b)C ≪ (τ (q) log x)OC (1) .
+                                           q
+                    x−y≤n≤x
+                   n≡a (mod q)
+
+
+Proof. This follows from Shiu’s Theorem [16], and is given in [15, Lemma 7.7]. 
+Lemma 6.2 (Separation of variables from inequalities). Let Q1 Q2 ≤ x1−ǫ . Let
+N1 , . . . , Nr ≥ z0 satisfy N1 · · · Nr ≍ x. Let αn1 ,...,nr be a complex sequence with
+|αn1 ,...,nr | ≤ (τ (n1 ) · · · τ (nr ))B0 . Then, for any choice of A > 0 there is a constant
+               PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                        9
+
+
+C = C(A, B0 , r) and intervals I1 , . . . , Ir with Ij ⊆ [Pj , 2Pj ] of length ≤ Pj (log x)−C
+such that
+  X       X        X∗
+                         αn1 ,...,nr Sn1 ···nr
+ q1 ∼Q1     q2 ∼Q2 n1 ,...,nr
+          (q1 q2 ,a)=1 ni ∼Ni ∀i
+                                x                X        X           X
+                                              rC
+                      ≪r             + (log x)                                   αn1 ,...,nr Sn1 ···nr .
+                            (log x)A                                n1 ,...,nr
+                                              q1 ∼Q1     q2 ∼Q2
+                                                       (q1 q2 ,a)=1 ni ∈Ii ∀i
+      P∗
+Here        means that the summation is restricted to O(1) inequalities of the form
+nα        αr
+ 1 · · · nr ≤ B for some constants α1 , . . . αr and some quantity B. The implied
+  1
+
+
+constant may depend on all such exponents αi , but none of the quantities B.
+
+Proof. This is [15, Lemma 7.10].                                                                       
+Lemma 6.3 (Poisson Summation). Let C > 0 and f : R → R be a smooth function
+which is supported on [−10, 10] and satisfies kf (j) k∞ ≪j (log x)jC for all j ≥ 0,
+and let M, q ≤ x. Then we have
+         X        m M              M X b hM   ah 
+                f      =     fb(0) +            f        e       + OC (x−100 ),
+                   M      q          q                q     q
+     m≡a (mod q)                             1≤|h|≤H
+                                   ǫ
+for any choice of H > qx /M .
+
+Proof. This follows from [15, Lemma 12.4].                                                             
+Lemma 6.4 (Summation with coprimality constraint). Let C > 0 and f : R → R
+be a smooth function which is supported on [−10, 10] and satisfies kf (j) k∞ ≪j
+(log x)jC for all j ≥ 0. Then we have
+                      X       m  φ(q)
+                           f      =     M + O(τ (q)(log x)2C ).
+                               M      q
+                         (m,q)=1
+
+
+Proof. This is [15, Lemma 12.6].                                                                       
+Lemma 6.5. Let C, B > 0 be constants and let αn be a sequence satisfing the
+                                                                                        3
+Siegel-Walfisz condition (4.1), supported on n ≤ 2x with P − (n) ≥ z0 = x1/(log log x)
+and satisfying |αn | ≤ τ (n)B . Then 1τ (n)≤(log x)C αn also satisfies the Siegel-Walfisz
+condition.
+
+Proof. This is [15, Lemma 12.7].                                                                       
+Lemma 6.6 (Most moduli have small square-full part). Let γb , cq be complex se-
+                                                                         3
+                                              recall z0 := x1/(log log x) . Let sq(n) denote
+quences satisfying |γb |, |cb | ≤ τ (b)B0 and Q
+the square-full part of n. (i.e. sq(n) = p:p2 |n pνp (n) ). Then for every A > 0 we
+have that
+              X         X                        1(b,q)=1                x
+                    cq         γb 1b≡a (mod q) −             ≪A,B0              .
+                                                     φ(q)              (log x)A
+                 q∼Q         b≤B
+               sq(q)≥z0
+
+
+Proof. This is [15, Lemma 12.9].                                                                       
+10                                          JAMES MAYNARD
+
+
+Lemma 6.7 (Most moduli have small z0 -smooth part). Let Q < x1−ǫ . Let γb , cq
+                                                                                3
+be complex sequences with |γb |, |cb | ≤ τ (n)B0 and recall z0 := x1/(log log x) and
+y0 := x1/ log log x . Let sm(n; z) denote the z-smooth part of n. (i.e. sm(n; z) =
+Q       νp (n)
+  p≤z p        ). Then for every A > 0 we have that
+                  X        X                   1(b,q)=1            x
+                        cq    γb 1b≡a (mod q) −            ≪A,B0          .
+                                                 φ(q)            (log x)A
+                 q∼Q            b≤x
+              sm(q;z0 )≥y0
+
+
+Proof. This is [15, Lemma 12.10].                                                                            
+
+Proposition 6.8 (Reduction to exponential sums). Let αn , βm , γq,d , λq,d,r be com-
+plex sequences with |αn |, |βn | ≤ τ (n)B0 and |γq,d | ≤ τ (qd)B0 and |λq,d,r | ≤ τ (qdr)B0 .
+Let αn and λq,d,r be supported on integers with P − (n) ≥ z0 and P − (r) ≥ z0 , and
+let αn satisfy the Siegel-Walfisz condition (4.1). Let
+        X X X                            X       X                             1(mn,qrd)=1 
+S :=                         λq,d,r γq,d     βm        αn 1mn≡a (mod qrd) −                   .
+                                                                                  φ(qrd)
+         d∼D      q∼Q     r∼R                    m∼M        n∼N
+        (d,a)=1 (q,a)=1 (r,a)=1
+
+Let A > 0 and C = C(A, B0 ) be sufficiently large in terms of A, B0 , and let N, M
+satisfy
+                    N > QD(log x)C ,         M > (log x)C .
+Then we have
+                                x                                                         
+                                           1/2 1/2        OB0 (1)         1/2          1/2
+          |S | ≪A,B0                 + M D    Q    (log x)         |E 1 |     + |E 2 |       ,
+                            (log x)A
+where
+              X         X           X             q λ                      X
+                                                       q,d,r1 λq,d,r2
+     E1 :=                                  ψ0                                          αn1 αn2
+                 q                                Q φ(qdr2 )qdr1
+                      d∼D     r1 ,r2 ∼R                                  n1 ,n2 ∼N
+             (q,a)=1 (d,a)=1 (r1 r2 ,a)=1                               (n1 ,qdr1 )=1
+                                                                        (n2 ,qdr2 )=1
+                       X           hM   ahn 
+                                              1
+              ×               ψb0       e       ,
+                                   qdr1    qdr1
+                  1≤|h|≤H1
+              X             q X                X        λq,d,r1 λq,d,r2           X
+     E2 :=             ψ0                                                                          αn1 αn2
+                 q          Q                                qdr1 r2
+                                  d∼D     r1 ,r2 ∼R                               n1 ,n2 ∼N
+             (q,a)=1             (d,a)=1 (r1 ,ar2 )=1                         n1 ≡n2 (mod qd)
+                                        (r2 ,aqdr1 )=1                         (n1 ,n2 qdr1 )=1
+                                                                               (n2 ,n1 qdr2 )=1
+                                                                            |n1 −n2 |≥N/(log x)C
+                       X             hM   ahn r     ahn2 qdr1 
+                                                 1 2
+              ×               ψb0            e       +             ,
+                                     qdr1 r2   qdr1       r2
+                  1≤|h|≤H2
+           QDR
+     H1 :=     log5 x,
+            M
+           QDR2
+     H2 :=      log5 x.
+            M
+
+Proof. This is [15, Proposition 13.4] with E = 1.                                                            
+               PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                                 11
+
+
+Lemma 6.9 (Simplification of exponential sum). Let N, M, Q, R ≤ x with N M ≍ x
+and
+(6.1)                                            QR < x2/3 ,
+(6.2)                                           QR2 < M x1−2ǫ .
+Let λq,r and αn be complex sequences supported on P − (n), P − (r) ≥ z0 with |λq,r | ≤
+                                           2
+τ (qr)B0 and |αn | ≤ τ (n)B0 . Let H := QR      5
+                                         M log x and let
+                X        q      X     λq,r1 λq,r2     X
+         E :=         ψ0                                            αn1 αn2
+                          Q               qr1 r2
+                  (q,a)=1                r1 ,r2 ∼R                        n1 ,n2 ∼N
+                                        (r1 ,ar2 )=1                  n1 ≡n2 (mod q)
+                                       (r2 ,aqr2 )=1                    (n1 ,n2 qr1 )=1
+                                                                        (n2 ,n1 qr2 )=1
+                                                                    |n1 −n2 |≥N/(log x)C
+                                 X               hM   ahn r     ahn2 qr1 
+                                                             1 2
+                          ×               ψb0           e        +            .
+                                                 qr1 r2    qr1       r2
+                                1≤|h|≤H
+
+Then we have (uniformly in C)
+                                                                                   N2
+                        E ≪B0 exp((log log x)5 )              sup       |E ′ | +       ,
+                                                            H ′ ≤H                 Qxǫ
+                                                            Q′ ≤2Q
+                                                           R1 ,R2 ≤2R
+
+where
+          X          X          λq,r1 λq,r2             X                            X              ahn qr (n − n ) 
+                                                                                                        2   1   1        2
+E′ =                                                                   αn1 αn2                 e                             ,
+                                  qr1 r2                                                                    n1 r2
+        Q≤q≤Q′ R≤r1 ≤R1                               n1 ,n2 ∼N                    1≤|h|≤H ′
+        (q,a)=1 R≤r2 ≤R2                          n1 ≡n2 (mod q)
+                 (r1 ar2 )=1                        (n1 ,qr1 n2 )=1
+                (r2 ,aqr1 )=1                       (n2 ,qr2 n1 )=1
+                                                    (n1 r2 ,n2 )∈N
+                                                |n1 −n2 |≥N/(log x)C
+
+and N is a set with the property that if (a, b) ∈ N and (a′ , b′ ) ∈ N then we have
+gcd(a, b′ ) = gcd(a′ , b) = 1.
+
+Proof. This is [15, Lemma 13.5].                                                                                    
+
+Lemma 6.10 (Second exponential sum estimate). Let
+(6.3)                                       DRN 3/2 < x1−2ǫ ,
+(6.4)                                             QDR < x1−2ǫ .
+Let αn , λd,r be complex sequences with |λd,r |, |αn | ≤ xo(1) . Let H1 := N QDR(log x)5 /x
+and let
+        X X            X         q λ λ                  X                 X        hM   ahn 
+ e :=                                    d,r1 d,r2                                                1
+B                             ψ0                                  αn1 αn2       ψb0         e
+          q                       Q   φ(qdr  2 )qdr 1                                qdr1     qdr1
+                 d∼D     r1 ,r2 ∼R                                 n1 ,n2 ∼N                   1≤|h|≤H1
+        (q,a)=1 (d,a)=1 (r1 r2 ,a)=1                              (n1 ,qdr1 )=1
+                                                                  (n2 ,qdr2 )=1
+
+Then we have
+                                                 e≪      N2
+                                                 B           .
+                                                        QDxǫ
+12                                       JAMES MAYNARD
+
+
+Proof. This follows from the same argument used to prove [15, Lemma 17.3].                 
+Lemma 6.11 (Reduction to smoothed sums). Let N ≥ xǫ and z ≤ z0 and let αm ,
+cq be 1-bounded complex sequences.
+Imagine that for every choice of N ′ , D, A, C > 0 with N ′ D ≍ N and D ≤ y0 , and
+every smooth function f supported on [1/2, 5/2] satisfying f (j) ≪j (log x)Cj , and
+for every 1-bounded complex sequence βd we have the estimate
+X       X       X X  n′                             1(mn′ d,q)=1           x
+    cq      αm     βd     f    ′
+                                  1mn′ d≡a (mod q) −                  ≪A,C          .
+                             N                             φ(q)            (log x)A
+q∼Q     m∼M     d∼D     ′n
+
+Then for any B > 0 and every interval I ⊆ [N, 2N ] we have
+       X      X        X                      1(mn,q)=1         x
+           cq     αm          1mn≡a (mod q) −              ≪B          .
+                                                  φ(q)        (log x)B
+        q∼Q    m∼M          n∈I
+                         P − (n)>z
+
+
+Proof. This is [15, Lemma 18.2].                                                           
+Lemma 6.12 (Deshouillers-Iwaniec estimate). Let bn,r,s be a 1-bounded sequence
+and R, S, N, D, C ≪ xO(1) . Let g(c, d) = g0 (c/C, d/D) where g0 is a smooth func-
+tion supported on [1/2, 5/2] × [1/2, 5/2]. Then we have
+X X X                 X X                   ndr         X X X                1/2
+               bn,r,s             g(c, d)e         ≪g0 xǫ            |bn,r,s |2      J.
+                                              cs
+r∼R s∼S n∼N           d∼D      c∼C                               r∼R s∼S n∼N
+   (r,s)=1                   (rd,sc)=1
+
+where
+                                                           p
+         J 2 = CS(RS + N )(C + DR) + C 2 DS                 (RS + N )R + D2 N R.
+
+Proof. This is [5, Theorem 12] (correcting a minor typo in the last term of J 2 ).         
+
+
+                      7. Double divisor function estimates
+
+In this section we establish Proposition 5.2, which is a quick consequence of the Weil
+bound and the fundamental lemma of sieves. Although well-known, we give a full
+argument for completeness (it might also help the reader motivate [15, Section 19]
+on the triple divisor function). These estimates are not a bottleneck for our results,
+and in fact several much stronger results could be used here (see, for example [10]).
+Lemma 7.1 (Smoothed divisor function estimate). Let N1 , N2 , M, Q ≥ 1 satisfy
+x2ǫ ≤ N1 ≤ N2 , N1 N2 M ≍ x and
+                                               x2/3−2ǫ
+                                          Q≤           .
+                                                M 2/3
+                                                                               (j)   (j)
+Let ψ1 and ψ2 be smooth functions supported on [1/2, 5/2] satisfying ψ1 , ψ2 ≪j
+(log x)jC and let αm be a 1-bounded complex sequence. Let
+                X       X       n   n                        1(mn1 n2 ,q)=1 
+                                  1      2
+ K := sup          αm       ψ1      ψ2       1mn1 n2 ≡a (mod q) −                  .
+        (a,q)=1        n ,n
+                                 N1    N2                             φ(q)
+               m∼M       1     2
+         q∼Q
+             PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                                     13
+
+
+Then we have
+                                                             x1−ǫ
+                                              K ≪C                .
+                                                              Q
+
+(It is unimportant for this paper that Proposition 5.2 holds pointwise for q and
+uniformly over all (a, q) = 1, but the proof is no harder.)
+
+Proof. Let the supremum occur at a and q. We have that K = K2 − K1 , where
+                    1  X            X        n  n 
+                                               1        2
+           K1 :=            αm            ψ1       ψ2      ,
+                  φ(q)             n1 ,n2     N 1      N 2
+                                m∼M
+                               (m,q)=1        (mn1 n2 ,q)=1
+                         X                X              n                X                       n 
+                                                             2                                          1
+             K2 :=                αm                ψ2                                         ψ1           .
+                                                          N2              n1                         N1
+                         m∼M           (n2 ,q)=1
+                        (m,q)=1                                    n1 ≡amn2 (mod q)
+
+By Lemma 6.4, since N1 ≤ N2 we have
+        X           n   n  φ(q)2
+                      1      2
+                ψ1       ψ2     =     2
+                                        N1 N2 ψb1 (0)ψb2 (0) + O(N2 xo(1) ).
+       n1 ,n2        N 1    N 2     q
+        (mn1 n2 ,q)=1
+
+This implies that
+                                                                  x1+o(1) 
+                                      K1 = KMT + O                               ,
+                                                                    QN1
+where
+                                                    φ(q)                    X
+                         KMT := N1 N2 ψb1 (0)ψb2 (0) 2                                   αm .
+                                                     q
+                                                                         m∼M
+                                                                        (m,q)=1
+
+By Lemma 6.3 we have that for H1 := xǫ Q/N1
+     X          n  N            N1     X                                   h N   ah mn 
+                  1        1 b                                                 1 1      1  2
+             ψ1       =     ψ(0)+                                       ψb1        e          +O(x−10 ).
+     n1          N1      q         q                                            q        q
+                                                          1≤|h1 |≤H1
+n1 ≡amn2 (mod q)
+
+The final term makes a negligible contribution to K2 . By Lemma 6.4, the first term
+contributes to K2 a total
+            N1 ψb1 (0) X         X        n                x1+o(1) 
+                                             2
+                           αm          ψ2        = KMT + O             .
+                q                          N2                  QN2
+                             m∼M          (n2 ,q)=1
+                            (m,q)=1
+
+Finally, by another application of Lemma 6.3 we have
+   X          n   ah mn  N              X  ah1 mb 
+                2      1    2       2 b
+          ψ2      e            =     ψ2 (0)    e
+               N2       q          q                 q
+ (n2 ,q)=1                                                   (b,q)=1
+
+                            N2        X             h N  X                     ah mb + h b 
+                                                      2 2                            1              2
+                        +                     ψb2                           e                               + O(x−10 ).
+                            q                            q                                 q
+                                 1≤|h2 |≤H2                       (b,q)=1
+
+The inner sum in the first term is a Ramanujan sum and so of size O((h1 , q)). The
+inner sum in the second term is a Kloosterman sum, and so of size O(q 1/2+o(1) (h1 , h2 , q)).
+14                                         JAMES MAYNARD
+
+
+The final term contributes a negligible amount. Thus we see that these terms con-
+tribute a total
+           N1 N2 X       X                 xo(1) N1 N2 X   X
+       ≪                       (h 1 , q) +                       (h1 , h2 , q)
+            Q2                                Q3/2
+                m∼M           1≤|h1 |≤H1              m∼M             1≤|h1 |≤H1
+                                                                      1≤|h2 |≤H2
+
+              xo(1) N1 N2 M H1   xo(1) N1 N2 M H1 H2
+          ≪            2
+                               +
+                     Q                   Q3/2
+              x1+o(1)
+          ≪           + xo(1) M Q1/2 .
+               QN1
+Putting this together, we obtain
+                                           x1+o(1)
+                                   K ≪             + xo(1) M Q1/2 .
+                                            QN1
+This gives the result provided
+(7.1)                                      x2ǫ ≤ N1 ,
+                                                   x2/3−2ǫ
+(7.2)                                        Q≤            .
+                                                    M 2/3
+This gives the result.                                                                             
+
+Proof of Proposition 5.2. First we note that by Lemma 6.1 and the trivial bound,
+those m with |αm | ≥ (log x)C contribute a total ≪ x(log x)OB0 (1)−C . This is
+negligible if C = C(A, B0 ) is large enough so, by dividing through by (log x)C and
+considering A + C in place of A, it suffices to show the result when |αm | ≤ 1.
+We apply Lemma 6.2 to remove the condition mn1 n2 ∈ I. Thus it suffices to show
+for every B > 0 and every choice of interval IM ⊆ [M, 2M ], I1 ⊆ [N1 , 2N1 ] and
+I2 ⊆ [N2 , 2N2 ] that we have
+ X      X         X      X                           1(mn1 n2 ,q)=1         x
+                              αm 1mn1 n2 ≡a (mod q) −                  ≪B          .
+                                                         φ(q)             (log x)B
+q∼Q       n1 ∈I1     n2 ∈I2 m∈IM
+        P − (n)≥z0 P − (n)≥z0
+
+We now remove the absolute values by inserting 1-bounded coefficients cq . By two
+applications of Lemma 6.11 with z = z0 , then see that it is sufficient to show that
+for every A, C > 0, every choice of smooth functions f1 , f2 supported on [1/2, 5/2]
+        (j)
+with fi ≪j (log x)Cj and for every 1-bounded sequence βd1 ,d2 and for every choice
+of D1 , D2 , N1′ , N2′ with D1 , D2 ≤ y0 and N1′ D1 ≍ N1 , N2′ D2 ≍ N2 we have that
+     X        X              X  n′   n′ 
+          cq         βd1 ,d2     f1 1′ f2 2′
+                                    N1      N2
+     q∼Q       d1 ∼D1        ′n1 ,n2
+                               ′
+               d2 ∼D2
+                X                                      1(mn′1 n′2 d1 d2 ,q)=1           x
+           ×            αm 1mn′1 n′2 d1 d2 ≡a (mod q) −                          ≪A,C          .
+                                                               φ(q)                   (log x)A
+               m∈IM
+
+Grouping together m, d1 , d2 , we see that Lemma 7.1 now gives the result, recalling
+that D1 , D2 ≤ y0 = xo(1) so N1′ = N1 x−o(1) ≥ x2ǫ and N2′ = N2 x−o(1) ≥ x2ǫ and
+Q ≤ x2/3−3ǫ /M 2/3 ≤ x2/3−2ǫ /(D1 D2 M )2/3 .
+            PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                          15
+
+
+An identical argument works if the summand is multiplied by log n1 , since this just
+slightly adjusts the smooth functions appearing.                                  
+
+
+                            8. Well-factorable estimates
+
+In this section we establish Proposition 5.1, which is the key result behind Theorem
+1.1. This can be viewed as a refinement of [2, Theorem 1]. Indeed, Proposition 5.1
+essentially includes [2, Theorem 1] as the special case R = 1. The key advantage
+in our setup is to make use of the additional flexibility afforded by having a third
+factor available when manipulating the exponential sums. The argument does not
+have a specific regime when it is weakest; the critical case for Theorem 1.1 is the
+whole range x1/10 ≤ N ≤ x1/3 . (The terms with N ≤ x1/10 or N > x1/3 can be
+handled by a combination of the result for N ∈ [x1/10 , x1/3 ] and Proposition 5.2.)
+Lemma 8.1 (Well-factorable exponential sum estimate). Let Q′ ≤ 2Q, H ′ ≤
+xo(1) QR2 S 2 /M , N M ≍ x and
+(8.1)                                      N 2 R2 S < x1−7ǫ ,
+(8.2)                                 N 2 R3 S 4 Q < x2−14ǫ ,
+(8.3)                                     N R2 S 5 Q < x2−14ǫ .
+Let γr , λs , αn be 1-bounded complex coefficients, and let
+             X         X              X               γr1 λs1 γr2 λs2           X
+    W :=                                                                                        αn1 αn2
+                                                       r1 r2 s1 s2 q
+           Q≤q≤Q′ r1 ,r2 ∼R      s1 ,s2 ∼S                                     n1 ,n2 ∼N
+           (q,a)=1           (r1 s1 ,ar2 s2 )=1                           n1 ≡n2 (mod qd)
+                            (r2 s2 ,aqdr1 s1 )=1                          (n1 ,n2 qdr1 s1 )=1
+                                 r1 s1 ≤B1                                (n2 ,n1 qdr2 s2 )=1
+                                 r2 s2 ≤B2                                 (n1 r2 s2 ,n2 )∈N
+                                                                        |n1 −n2 |≥N/(log x)C
+                  X              ah(n − n )n r s dq 
+                                      1         2    2 1 1
+            ×               e
+                                          n1 r2 s2
+                1≤|h|≤H ′
+
+for some (d, a) = 1 where N is a set with the property that if (a, b) ∈ N and
+(a′ , b′ ) ∈ N then gcd(a, b′ ) = gcd(a′ , b) = 1.
+Then we have
+                                                        N2
+                                               W ≪          .
+                                                        Qxǫ
+
+Proof. We first make a change of variables. Since we have n1 ≡ n2 (mod qd), we
+let f dq = n1 − n2 for some integer |f | ≤ 2N/dQ ≤ 2N/Q, and we wish to replace
+q with (n1 − n2 )/df . We see that
+                                 (n1 − n2 )dq = f (mod n1 r2 s2 ).
+Thus the exponential simplifies to
+                                                ahf r s n 
+                                                       1 1 2
+                                           e                    .
+                                                    n1 r2 s2
+16                                                JAMES MAYNARD
+
+
+The conditions (n1 , n2 ) = 1 and n1 ≡ n2 (mod dq) automatically imply (n1 n2 , dq) =
+1, and so we find
+                        X            X                X                X′                γr1 γr2 λs2 df
+         W =
+                                                                                      r1 r2 s2 (n1 − n2 )
+                1≤|f |≤2N/Q r1 ,r2 ∼R        s2 ∼S           n1 ,n2 ∼N
+                           (r1 r2 ,a)=1 (r2 s2 ,adr1 )=1 n1 ≡n2 (mod df )
+                                           r2 s2 ≤B2
+                              X              λs1      X                     ahf r s n 
+                                                                                  1 1 2
+                  ×                                            αn1 αn2 e                      .
+                                             s1                               n1 r2 s2
+                              s1 ∼S                1≤|h|≤H ′
+                        (s1 ,an1 r2 s2 )=1
+                            r1 s1 ≤B1
+                           P′
+Here we have used               to denote that fact that we have suppressed the conditions
+(n1 , n2 r1 s1 ) = 1,                  (n2 , n1 r2 s2 ) = 1,                       (n1 r2 s2 , n2 ) ∈ N ,
+|n1 − n2 | ≥ N/(log x)C ,              ((n1 − n2 )/df, ar2 s2 ) = 1,               Qdf ≤ n1 − n2 ≤ Q′ df.
+We first remove the dependency between r1 and s1 from the constraint r1 s1 ≤ B1
+by noting
+                               Z 1 X          
+                  1r1 s1 ≤B1 =          e(−jθ) e(s1 θ)dθ
+                                              0     j≤B1 /r1
+                                             Z 1          B          
+                                                             1
+                                        =       cr1 ,θ min     , |θ|−1 e(s1 θ)dθ
+                                              0            R
+for some 1-bounded coefficients cr1 ,θ . Thus
+                  Z 1     B            
+                              1
+             W =      min       , |θ|−1 W2 (θ)dθ ≪ (log x) sup |W2 (θ)|,
+                   0        R                               θ
+
+where W2 = W2 (θ) is given by
+                        X             X               X                X′              γr1 cr1 ,θ γr2 λs2 df
+        W2 :=
+                                                                                       r1 r2 s2 (n1 − n2 )
+                1≤|f |≤2N/Q r1 ,r2 ∼R        s2 ∼S           n1 ,n2 ∼N
+                           (r1 r2 ,a)=1 (r2 s2 ,adr1 )=1 n1 ≡n2 (mod df )
+                                           r2 s2 ≤B2
+                              X              e(s1 θ)λs1        X                   ahf r s n 
+                                                                                            1 1 2
+                  ×                                                   αn1 αn2 e                       .
+                                                 s1                                     n1 r2 s2
+                              s1 ∼S                       1≤|h|≤H ′
+                        (s1 ,an1 r2 s2 )=1
+
+In order to show W ≪ N 2 /(Qxǫ ) we see it is sufficient to show W2 ≪ N 2 /(Qx2ǫ ).
+We now apply Cauchy-Schwarz in the f , n1 , n2 , r1 , r2 and s2 variables. This gives
+                                                   N RS 1/2 (log x)2 1/2
+                                      W2 ≪                          W3 ,
+                                                      QR2 S 2
+where
+                         X                   X             X
+          W3 :=
+                  1≤|f |≤2N/Q           n1 ,n2 ∼N    r1 ,r2 ∼R
+                                    n1 ≡n2 (mod df )
+                                X                     X             X                  ahf r s n  2
+                                                                                              1 1 2
+                    ×                                                        λ′s1 e                       ,
+                                                                                          n1 r2 s2
+                                s2 ∼S               s1 ∼S        1<|h|≤H ′
+                         (n2 r1 ,n1 r2 s2 )=1 (s1 ,an1 r2 s2 )=1
+            PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                      17
+
+
+and where
+                                           S
+                                          λ′s :=
+                                             λs e(sθ)
+                                           s
+are 1-bounded coefficients. Note that we have dropped many of the constraints on
+the summation for an upper bound. In order to show that W2 ≪ N 2 /(Qx2ǫ ) we
+see it is sufficient to show that W3 ≪ N 2 R2 S 3 /x5ǫ . We first drop the congruence
+condition on n1 , n2 (mod df ) for an upper bound, and then we combine n2 r1 into
+a single variable b and n1 r2 s2 into a single variable c. Using the divisor bound to
+control the number of representations of c and b, and inserting a smooth majorant,
+this gives
+                                      W3 ≤ xo(1)           sup     W4 ,
+                                                       B≪N R
+                                                       C≪N RS
+                                                       F ≪N/Q
+
+where
+                     X X                       X           X         X                  ahf bs  2
+                                                                                               1
+             W4 :=                   g(b, c)                                  λ′s1 e
+                               c                                                           c
+                       b                       f ∼F     s1 ∼S 1<|h|≤H ′
+                           (b,c)=1                    (s1 ,ac)=1
+                           b        c
+          g(b, c) := ψ0          ψ0.
+                     B        C
+In order to show W3 ≪ N 2 R2 S 3 /x5ǫ , it is sufficient to show that
+                                         N 2 R2 S 3
+(8.4)                                    W4 ≪       .
+                                            x6ǫ
+We expand the square and swap the order of summation, giving
+            X         X                  XX           X              bs1 s2 
+    W4 =                       λ′s1 λ′s2                g(b, c)e af ℓ         ,
+                                                      c                 c
+             s1 ,s2 ∼S 1<|h1 |,|h2 |≤H
+                             ′                         b   f ∼F
+            (s1 s2 ,a)=1                                          (c,bs1 s2 )=1
+
+where
+                                         ℓ = h1 s1 − h2 s2 .
+We now split the sum according to whether ℓ = 0 or not.
+                                       W4 = Wℓ=0 + Wℓ6=0 .
+To show (8.4) it is sufficient to show
+                            N 2 R2 S 3                            N 2 R2 S 3
+(8.5)              Wℓ=0 ≪                 and         W ℓ6 = 0 ≪             .
+                                x6ǫ                                  x6ǫ
+We first consider Wℓ=0 , and so terms with h1 s1 = h2 s2 . Given h1 , s1 there are at
+most xo(1) choices of h2 , s2 , and so at most xo(1) HS choices of h1 , h2 , s1 , s2 . Thus
+we see that
+                                               R2 S 2 Q                N
+            Wℓ=0 ≪ xo(1) HSBF C ≪ xo(1)                     · S · NR ·     · N RS
+                                                  M                    Q
+                                          N 4 R4 S 4
+                                       ≪             .
+                                            x1−ǫ
+This gives an acceptably small contribution for (8.5) provided
+                                      N 4 R4 S 4   N 2 R2 S 3
+                                          1−ǫ
+                                                 ≪            ,
+                                       x              x6ǫ
+18                                         JAMES MAYNARD
+
+
+which rearranges to
+(8.6)                                   N 2 R2 S ≪ x1−7ǫ .
+We now consider Wℓ6=0 . We let y = af (h1 s1 − h2 s2 ) ≪ xo(1) N R2 S 3 /M and z =
+s1 s2 ≪ S 2 . Putting these variables in dyadic intervals and using the symmetry
+between y and −y, we see that
+                             XX           X X                  yzb 
+               Wℓ6=0 ≪ log x         bz,y            g(b, c)e         ,
+                                                c                c
+                                   z∼Z y∼Y              b
+                                                            (c,zb)=1
+
+               2         o(1)      2   3
+where Z ≍ S , Y ≪ x           N R S /M and
+                                    X                    X             X
+                             bz,y =                                          1.
+                                       s1 ,s2 ∼S 1≤|h1 |,|h2 |≤H ′ f ∼F
+                                                    s1 s2 =z
+                                              af (h1 s1 −h2 s2 )=y
+
+By Lemma 6.12 we have that
+                                               X X                  1/2
+(8.7)                           Wℓ6=0 ≪ xǫ                   b2z,y          J,
+                                                 z∼Z y∼Y
+
+where
+                                                                p
+(8.8)          J 2 ≪ C(Z + Y )(C + BZ) + C 2 B                   (Z + Y )Z + B 2 Y Z.
+We first consider the bz,y terms. We note that given a choice of z, y there are xo(1)
+choices of s1 , s2 , k, f with z = s1 s2 and y = akf by the divisor bound. Thus by
+Cauchy-Schwarz, we see that
+             XX                  X X X X X                 X          2
+                         b2z,y =                                     1
+              z∼Z y∼Y            z∼Z y∼Y       s1 ,s2 ∼S f ∼F   k   1≤|h1 |,|h2 |≪H
+                                               s1 s2 =z       akf =y h1 s1 −h2 s2 =k
+                                             X       X X                X                 2
+                             ≪ xo(1)                                                   1
+                                           s1 ,s2 ∼S f ∼F   k    1≤|h1 |,|h2 |≪H
+                                                                  h1 s1 −h2 s2 =k
+                                               X                     X
+                             ≪ xo(1) F                                                 1
+                                             s1 ,s2 ∼S 1≤|h1 |,|h′1 |,|h2 |,|h′2 |≪H
+                                                        (h1 −h′1 )s1 =(h2 −h′2 )s2
+
+We consider the inner sum. If (h1 − h′1 )s1 = 0 = (h2 − h′2 )s2 we must have
+h1 = h′1 , h2 = h′2 , so there are O(H 2 S 2 ) choices h1 , h′1 , h2 , h′2 , s1 , s2 . If instead
+(h1 − h′1 )s1 = (h2 − h′2 )s2 6= 0 there are O(HS) choices of t = (h1 − h′1 )s1 6= 0.
+Given a choice of t, there are xo(1) choices of s1 , s2 , h1 − h′1 , h2 − h′2 . Thus there
+are O(H 3 S) choices h1 , h′1 , h2 , h′2 , s1 , s2 with (h1 − h′1 )s1 = (h2 − h′2 )s2 6= 0. Thus
+                     XX                           N
+                                b2z,y ≪ xo(1) (H 2 S 2 + H 3 S)
+                                                   Q
+                      z∼Z y∼Y
+                                                 N R4 S 6 Q
+                                                   N R 6 S 7 Q2 
+                                       ≪ xǫ                      +
+                                                                 .
+                                                      M3
+                                                      M2
+In particular, since we are assuming that N 2 R2 S < x1−ǫ ≤ M N and N > Q, we
+have
+                               M > R2 SN > R2 SQ.
+             PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                         19
+
+
+Thus this simplifies to give
+                               XX                      N R4 S 6 Q
+(8.9)                                     b2z,y ≪ xǫ              .
+                                                         M2
+                               z∼Z y∼Y
+
+We now consider J . Since the bound (8.8) is increasing and polynomial in
+C, B, Z, Y , the maximal value is at most xo(1) times the value when C = N RS,
+Z = S 2 , Y = N R2 S 3 /M and B = N R, and so it suffices to consider this case. We
+note that our bound M > R2 SN from (8.6) then implies that that Z > Y , and so,
+noting that BZ > C and C 2 BZ > B 2 Y Z, this simplifies our bound for J to
+                         J 2 ≪ xo(1) (CBZ 2 + C 2 BZ + B 2 Y Z)
+                             ≪ xǫ (CBZ 2 + C 2 BZ)
+(8.10)                       = xǫ N 2 R2 S 5 + xǫ N 3 R3 S 4 .
+Putting together (8.7), (8.9) and (8.10), we obtain
+                        N R4 S 6 Q 1/2                            1/2
+            Wℓ6=0 ≪ xǫ xǫ                  xǫ 2 2 5
+                                             N  R   S  +  x  ǫ 3 3 4
+                                                              N R S
+                               M2
+                         N 3 R6 S 11 Q N 4 R7 S 10 Q 1/2
+                  ≪ x2ǫ                +                   .
+                              M2             M2
+Thus we obtain (8.5) if
+                    N 3 R6 S 11 Q + N 4 R7 S 10 Q < x−14ǫ N 4 R4 S 6 M 2 .
+recalling N M ≍ x, we see that this occurs if we have
+(8.11)                              N R2 S 5 Q < x2−14ǫ ,
+(8.12)                             N 2 R3 S 4 Q < x2−14ǫ .
+This gives the result.                                                                    
+
+Proposition 8.2 (Well-factorable estimate for convolutions). Let N M ≍ x and
+Q1 , Q2 , Q3 satisfy
+                                                     N
+                                              Q1 <      ,
+                                                     xǫ
+                                        N 2 Q2 Q23 < x1−8ǫ ,
+                                  N 2 Q1 Q42 Q33 < x2−15ǫ ,
+                                   N Q1 Q52 Q23 < x2−15ǫ .
+Let αn , βm be 1-bounded complex sequences such that αn satisfies the Siegel-Walfisz
+condition (4.1) and αn is supported on n with all prime factors bigger than z0 =
+              3
+x1/(log log x) . Let γq1 , λq2 , νq3 be 1-bounded complex coefficients supported on (qi , a) =
+1 for i ∈ {1, 2, 3}. Let
+                            X          X                        1(nm,q)=1 
+                 ∆(q) :=          αn        βm 1nm≡a (mod q) −              .
+                                                                    φ(q)
+                         n∼N     m∼M
+
+Then for every A > 0 we have
+                X X X                                                     x
+                                        γq1 λq2 νq3 ∆(q1 q2 q3 ) ≪A            .
+                                                                      (log x)A
+                 q1 ∼Q1 q2 ∼Q2 q3 ∼Q3
+20                                               JAMES MAYNARD
+
+
+Proof. First we factor q2 = q2′ q2′′ and q3 = q3′ q3′′ where P − (q2′ ), P − (q3′ ) > z0 ≥
+P + (q2′′ ), P + (q3′′ ) into parts with large and small prime factors. By putting these in
+dyadic intervals, we see that it suffices to show for every A > 0 and every choice of
+Q′2 Q′′2 ≍ Q2 , Q′3 Q′′3 ≍ Q3 that
+ X            X             X        X          X                                                            x
+                                                     γq1 λq2′ q2′′ νq3′ q3′′ ∆(q1 q2′ q2′′ q3′ q3′′ ) ≪A          .
+                                                                                                         (log x)A
+q1 ∼Q1       ′
+           q2 ∼Q2 ′        ′′
+                         q2 ∼Q2′′    ′   ′
+                                        q3 ∼Q3 ′′ ′′
+                                                      q3 ∼Q3
+         P − (q2′ )>z0 P + (q2′′ )≤z0 P − (q3′ )≥z0 P + (q3′′ )≤z0
+
+
+By Lemma 6.7 we have the result unless Q′′2 , Q′′3 ≤ y0 = x1/ log log x . We let d = q2′′ q3′′
+and define
+                                       X             X
+              λq,d,r := 1P − (r)>z0                      λq2′ q2′′ νq3′ q3′′ .
+                                                        q2′′ q3′′ =d     q2′ q3′ =r
+                                                         q1 ∼Q1          q2′ ∼Q′2
+                                                         q2′′ ∼Q′′  2    q3′ ∼Q′3
+                                                         q3′′ ∼Q′′  3
+                                                     P + (q2′′ q3′′ )≤z0
+
+We note that λq,d,r doesn’t depend on q. With this definition we see it suffices to
+show that for every A > 0 and every choice of D, R with DR ≍ Q2 Q3 and D ≤ y02
+we have that
+                    X XX                                 x
+                                 γq λq,d,r ∆(qdr) ≪A          .
+                                                     (log x)A
+                             q∼Q1 d∼D r∼R
+
+We now apply Proposition 6.8 (we may apply this since N > Q1 xǫ > Q1 D(log x)C
+and N < x1−ǫ by assumption of the lemma). This shows that it suffices to show
+that
+                                             N2
+                            |E1 | + |E2 | ≪        ,
+                                            DQ1 y0
+where
+               X         X           X              q λ                              X
+                                                              q,d,r1 λq,d,r2
+     E1 :=                                    ψ0                                                 αn1 αn2
+                 q                                  Q1 φ(qdr2 )qdr1
+                      d∼D     r1 ,r2 ∼R                                           n1 ,n2 ∼N
+             (q,a)=1 (d,a)=1 (r1 r2 ,a)=1                                        (n1 ,qdr1 )=1
+                                                                                 (n2 ,qdr2 )=1
+                      X             hM   ahn 
+                                               1
+               ×               ψb0       e       ,
+                                    qdr1    qdr1
+                   1≤|h|≤H1
+               X             q  X                 X          λq,d,r1 λq,d,r2                X
+     E2 :=             ψ0                                                                                    αn1 αn2
+                 q           Q1                                   qdr1 r2
+                                      d∼D     r1 ,r2 ∼R                                     n1 ,n2 ∼N
+             (q,a)=1                 (d,a)=1 (r1 ,ar2 )=1                               n1 ≡n2 (mod qd)
+                                            (r2 ,aqdr1 )=1                               (n1 ,n2 qdr1 )=1
+                                                                                         (n2 ,n1 qdr2 )=1
+                                                                                      |n1 −n2 |≥N/(log x)C
+                      X               hM   ahn r     ahn2 qdr1 
+                                                  1 2
+               ×               ψb0            e       +             ,
+                                      qdr1 r2   qdr1       r2
+                   1≤|h|≤H2
+           QDR
+     H1 :=     log5 x,
+            M
+           QDR2
+     H2 :=      log5 x.
+            M
+              PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                   21
+
+
+Since λq,d,r is independent of q, we may apply Lemma 6.10 to conclude that
+                                                       N2
+                                               E1 ≪          ,
+                                                      Q1 Dxǫ
+provided we have
+(8.13)                                       DRN 3/2 < x1−2ǫ ,
+(8.14)                                         Q1 DR < x1−2ǫ .
+These are both implied by the conditions of the lemma, recalling that DR ≍ Q2 Q3 .
+Thus it suffices to bound E2 . Since D ≤ y02 = xo(1) , it suffices to show
+                                                        N2
+                                               E3 ≪            ,
+                                                      Q1 xǫ/10
+for each d ≤ y02 , where E3 = E3 (d) is given by
+              X         q       X       λq,d,r1 λq,d,r2                   X
+      E3 :=         ψ0                                                                     αn1 αn2
+                         Q1                   qr1 r2
+              (q,a)=1                  r1 ,r2 ∼R                          n1 ,n2 ∼N
+                                      (r1 ,ar2 )=1                    n1 ≡n2 (mod qd)
+                                     (r2 ,aqdr1 )=1                    (n1 ,n2 qdr1 )=1
+                                                                       (n2 ,n1 qdr2 )=1
+                                                                    |n1 −n2 |≥N/(log x)C
+                              X               hM   ahn r     ahn2 qdr1 
+                                                          1 2
+                        ×              ψb0            e       +             .
+                                              qdr1 r2   qdr1       r2
+                            1≤|h|≤H2
+
+Since λq,d,r is independent of q and we treat each d separately, we may suppress the
+q, d dependence by writing λr in place of λq,d,r . We now apply Lemma 6.9. This
+shows it suffices to show that
+                                            N2
+                                    E′ ≪          ,
+                                          Q1 xǫ/2
+where
+         X          X      λr1 λr2      X                  X          ahn qdr (n − n ) 
+                                                                          2   1 1    2
+E ′ :=                                            αn1 αn2          e                      ,
+                           qdr  r
+                               1 2                                           n  r
+                                                                               1 2
+               ′
+         Q1 ≤q≤Q1     R≤r1 ≤R1                    n1 ,n2 ∼N      ′      1≤|h|≤H
+          (q,a)=1     R≤r2 ≤R2                n1 ≡n2 (mod qd)
+                     (r1 ,ar2 )=1              (n1 ,qdr1 n2 )=1
+                    (r2 ,aqdr1 )=1             (n2 ,qdr2 n1 )=1
+                                                (n1 r2 ,n2 )∈N
+
+and where Q′1 ≤ 2Q1 and R1 , R2 ≤ 2R and H ′ ≤ H2 .
+We recall the definition of λq,d,r and expand it as a sum. Since d is fixed, there are
+xo(1) possible choices of q2′′ , q3′′ . Fixing one such choice, we then see E ′ is precisely
+of the form considered in Lemma 8.1. This then gives the result, provided
+                                                              N
+                                                      Q1 <       ,
+                                                              xǫ
+                                              N 2 Q′2 Q′3 2 < x1−7ǫ ,
+                                       N 2 Q1 Q′2 4 Q′3 3 < x2−14ǫ ,
+                                        N Q1 Q′2 5 Q′3 2 < x2−14ǫ .
+Since Q′2 ≤ Q2 and Q′3 ≤ Q3 , these bounds follow from the assumptions of the
+lemma.                                                                     
+22                                    JAMES MAYNARD
+
+
+Proof of Proposition 5.1. First we note that by Lemma 6.1 the set of n, m with
+max(|αn |, |βm |) ≥ (log x)C and nm ≡ a (mod q) has size ≪ x(log x)OB0 (1)−C /q, so
+these terms contribute negligibly if C = C(A, B0 ) is large enough. Thus, by dividing
+through by (log x)2C and considering A + 2C in place of A, it suffices to show the
+result when all the sequences are 1-bounded. (αn still satisfies (4.1) by Lemma
+6.5.) The result follows from the Bombieri-Vinogradov Theorem if Q ≤ x1/2−ǫ , so
+we may assume that Q ∈ [x1/2−ǫ , x3/5−10ǫ ].
+We use Lemma 6.2 to remove the condition nm ∈ I, and see suffices to show for
+B = B(A) sufficiently large in terms of A
+         X          X        X                      1(nm,q)=1         x
+(8.15)          λq       αn       βm 1nm≡a (mod q) −             ≪B
+                                                       φ(q)         (log x)B
+          3/5−ǫ
+         q≤x          n∈IN      m∈IM
+
+uniformly over all intervals IN ⊆ [N, 2N ] and IM ⊆ [M, 2M ].
+Let us define for xǫ ≤ N ≤ x2/5
+                         N                 Q                        x2/5
+                    Q1 :=   ,     Q 2 :=          ,        Q   3 :=      .
+                         xǫ              x2/5−ǫ                      N
+We note that Q1 Q2 Q3 = Q and Q1 , Q2 , Q3 ≥ 1. Since λq is triply well factorable
+of level Q, we can write
+                                      X
+(8.16)                        λq =         γq(1)
+                                              1
+                                                 γq(2)
+                                                    2
+                                                       γq(3)
+                                                          3
+                                                             ,
+                                        q1 q2 q3 =q
+
+                                                            (i)
+for some 1-bounded sequences γ (1) , γ (2) , γ (3) with γq        supported on q ≤ Qi for
+i ∈ {1, 2, 3}.
+We now substitute (8.16) into (8.15) and put each of q1 , q2 , q3 into one of O(log 3 x)
+dyadic intervals (Q′1 , 2Q′1 ], (Q′2 , 2Q′2 ] and (Q′3 , 2Q′3 ] respectively. Since Q′1 ≤ Q1 ,
+Q′2 ≤ Q2 and Q′3 ≤ Q3 and Q1 Q2 Q3 = Q ≤ x3/5−10ǫ we have
+                                                N
+                                         Q′1 ≤     ,
+                                                xǫ
+                                N 2 Q′2 Q′3 2 ≤ Qx2/5+ǫ < x1−7ǫ ,
+                                                      Q4
+                           N 2 Q′1 Q′2 4 Q′3 3 ≤  < x2−14ǫ ,
+                                          x2/5−3ǫ
+                                            Q5
+                       N Q′1 Q′2 5 Q′3 2 ≤ 6/5−4ǫ < x2−14ǫ .
+                                          x
+Thus, we see that Proposition 8.2 now gives the result.                                    
+
+We have now established both Proposition 5.2 and Proposition 5.1, and so com-
+pleted the proof of Theorem 1.1.
+
+
+                              9. Proof of Theorem 1.2
+
+First we recall some details of the construction of sieve weights associated to the
+linear sieve. We refer the reader to [14] or [11, Chapter 12.7] for more details. The
+                PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                              23
+
+
+standard upper bound sieve weights λ+d for the linear sieve of level D are given by
+                                (
+                                  µ(d), d ∈ D+ (D),
+                         λ+d :=
+                                  0,      otherwise,
+where
+          n                                                                            o
+ D+ (D) := p1 · · · pr : p1 ≥ p2 ≥ · · · ≥ pr , p1 · · · p2j p32j+1 ≤ D for 0 ≤ j < r/2 .
+
+Moreover, we recall the variant λ̃+    d of these sieve weights where one does not distin-
+guish between the sizes of primes pj ∈ [Dj , Dj1+η ] with Dj > xǫ for some small con-
+stant η > 0. (i.e. if d = p1 · · · pr with pj ∈ [Dj , Dj1+η ] and D1 ≥ · · · ≥ Dr ≥ xǫ , then
+λ̃+        r                                          3
+  d = (−1) if D1 ≥ · · · ≥ Dr and D1 · · · D2j D2j+1 ≤ D
+                                                                 1/(1+η)
+                                                                         for all 0 ≤ j < r/2,
+                 +
+and otherwise λ̃d = 0.) This variant is a well-factorable function in the sense that
+                                                       P                               (j)
+for any choice of D1 D2 = D we can write λ̃+ = 1≤j≤ǫ−1 α(j) ⋆ β (j) where αn is a
+                                              (j)
+sequence supported on n ≤ D1 and βm is supported on m ≤ D2 . The construction
+of the sequence λ̃+                                    +
+                  d follows from the fact that if d ∈ D (D) and D = D1 D2 then
+d = d1 d2 with d1 ≤ D1 and d2 ≤ D2 . This produces essentially the same results
+as the original weights when combined with a fundamental lemma type sieve to
+remove prime factors less than xǫ .
+In view of Proposition 8.2 and Proposition 5.2, in order to prove Theorem 1.2 it
+suffices to construct a similar variant λ   b+ such that for every N ∈ [xǫ , x1/3+ǫ ] we
+                                              d
+           b+ =  P           (j)                       (j)                            (j)
+can write λ d      1≤j≤ǫ−1 α     ⋆ β (j) ⋆ γ (j) with αn supported on n ≤ D1 and βn
+                                 (j)
+supported on n ≤ D2 and γn supported on n ≤ D3 for some choice of D1 , D2 , D3
+satisfying
+         N
+  D1 <      ,     N 2 D2 D32 < x1−8ǫ ,      N 2 D1 D24 D33 < x2−15ǫ ,   N D1 D25 D32 < x2−15ǫ .
+         xǫ
+An identical argument to the construction of λ̃+ d shows that we can construct such
+           b +                 +
+a sequence λd if every d ∈ D (D) can be written as d = d1 d2 d3 with d1 ≤ D1 ,
+d2 ≤ D2 and d3 ≤ D3 satisfying the above constraints. Thus, in order to prove
+Theorem 1.2 it suffices to establish the following result.
+Proposition 9.1 (Factorization of elements of D+ (D)). Let 0 < δ < 1/1000 and let
+D = x7/12−50δ , x2δ ≤ N ≤ x1/3+δ/2 and d ∈ D+ (D). Then there is a factorization
+d = d1 d2 d3 such that
+                                                        N
+                                                    d1 ≤   ,
+                                                        xδ
+                                           N 2 d2 d23 ≤ x1−δ ,
+                                         N 2 d1 d42 d33 ≤ x2−δ ,
+                                          N d1 d52 d23 ≤ x2−δ .
+
+Proof. Let d = p1 · · · pr ∈ D+ . We split the argument into several cases depending
+on the size of the factors.
+Case 1: p1 ≥ D2 /x1−3δ .
+24                                   JAMES MAYNARD
+
+
+Let D1 := N x−δ , d2 := D2 := p1 and D3 := Dxδ /(N p1 ). We note that D1 , D2 , D3 ≥
+1 from our bounds on N and p31 ≤ D. Since p2 ≤ p1 ≤ D1/3 and D1 D3 = D/p1
+we see that p22 ≤ D1 D3 , so either p2 ≤ D1 or p2 ≤ D3 . Moreover, we see that
+since p1 · · · pj−1 p2j ≤ D for all j ≤ r, we have that p2j ≤ D1 D3 /(p2 · · · pj−1 ) for all
+j ≥ 3. Thus, by considering p2 , p3 , . . . in turn, we can greedily form products d1
+and d3 with d1 ≤ D1 and d3 ≤ D3 and d1 d3 = p2 · · · pr . We now see that since
+D2 /x1−δ ≤ p1 ≤ D1/3 , we have
+                                              N
+                                 d1 ≤ D1 ≤ δ ,
+                                              x
+                          N 2 d2 d23 ≤ N 2 D2 D32 ≤ x2δ D2 /p1 < x1−δ ,
+                     N 2 d1 d42 d33 ≤ N 2 D1 D24 D33 ≤ x2δ D3 p1 < x2−δ ,
+                      N d1 d52 d23 ≤ N D1 D25 D32 ≤ xδ D2 p31 < x2−δ ,
+so this factorization satisfies the conditions.
+Case 2: p2 p3 ≥ D2 /x1−3δ .
+This is similar to the case above. Without loss of generality we may assume we are
+not in Case 1, so p1 , p2 , p3 , p4 < D2 /x1−3δ . We now set D1 := N x−2δ , d2 := D2 :=
+p2 p3 and D3 := x2δ D/(N p2 p3 ). Note that
+                             1/3                D2/3 1/3           D
+                   p2 p3 ≤ p2 (p1 p2 p33 )1/3 ≤        D      = 1/3−δ .
+                                               x1/3−δ            x
+In particular, D1 , D2 , D3 ≥ 1 and we have that D1 D3 = D/p2 p3 ≥ x1/3−δ . Thus
+p21 < D4 /x2−6δ < x1/3−δ ≤ D1 D3 , and p24 ≤ D1 D3 /p1 since p1 p2 p3 p24 ≤ D. More-
+over, for j ≥ 5 we have p1 · · · pj−1 p2j ≤ D, so p2j ≤ D1 D3 /(p1 p4 . . . pj−1 ). We can
+greedily form products d1 ≤ D1 and d3 ≤ D3 out of p1 p4 · · · pr , by considering each
+prime in turn. We now see that since D2 /x1−3δ ≤ p2 p3 < x1/4 , we have
+                                         N
+                            d1 ≤ D1 ≤ δ ,
+                                         x
+                     N 2 d2 d23 ≤ N 2 D2 D32 ≤ x2δ D2 /(p2 p3 ) ≤ x1−δ ,
+                   N 2 d1 d42 d33 ≤ N 2 D1 D24 D33 ≤ x2δ D3 p2 p3 ≤ x2−δ ,
+                     N d1 d52 d23 N D1 D25 D32 ≤ xδ D2 (p2 p3 )3 ≤ x2−δ ,
+so this gives a suitable factorization.
+Case 3: p1 p4 ≥ D2 /x1−3δ .
+We may assume we are not in Case 1 or 2. In particular max(p1 , p2 p3 ) < D2 /x1−3δ ,
+so p1 p4 ≤ p1 (p2 p3 )1/2 < D3 /x3/2−9δ/2 < D/x1/3−δ/2 , and the argument is com-
+pletely analogous to the case above, choosing D1 := N x−2δ , d2 := D2 := p1 p4 and
+D3 := x2δ D/(N p1 p4 ), using the fact that D2 /x1−3δ ≤ p1 p4 < x1/4 .
+Case 4: p1 p4 < D2 /x1−3δ and p2 p3 < D2 /x1−3δ .
+We set D1 := N x−δ , D2 := D2 /x1−3δ and D3 := x1−2δ /(DN ), noting that these
+are all at least 1. We see that one of D1 or D3 is also at least D2 /x1−3δ , since
+their product is x1−3δ /D > x9/24 > D4 /x2−6δ . We now wish to greedily form
+products d1 ≤ D1 , d2 ≤ D2 and d3 ≤ D3 by considering primes in turn. We start
+with d2 = p1 p4 < D2 and either d1 = 1 and d3 = p2 p3 or d1 = p2 p3 and d3 = 1
+             PRIMES IN ARITHMETIC PROGRESSIONS TO LARGE MODULI II                                 25
+
+
+depending on whether p2 p3 > D1 or not. We now greedily form a sequence, where
+at the j th step we replace one of the di with di pj provided di pj < Di (the choice
+of i ∈ {1, 2, 3} does not matter if there are multiple possibilities with di pj < Di ),
+and we start with j = 5. We stop if either we have included our final prime pr in
+one of the di , or there is a stage j when pj d1 > D1 , pj d2 > D2 and pj d3 > D3 . If
+we stop because we have exhausted all our primes, then we see that we have found
+d1 ≤ D1 , d2 ≤ D2 and d3 ≤ D3 such that d1 d2 d3 = p1 · · · pr . It is then easy to
+verify that
+                                               N
+                                  d1 ≤ D1 ≤       ,
+                                               xδ
+                           N 2 d2 d23 ≤ N 2 D2 D32 ≤ x1−δ ,
+                                                             D5
+                        N 2 d1 d42 d33 ≤ N 2 D1 D24 D33 ≤           < x2−δ ,
+                                                            x1−5δ
+                                                            D8
+                         N d1 d52 d23 ≤ N D1 D25 D32 ≤     < x2−δ .
+                                                    x3−10δ
+Thus we just need to consider the situation when at some stage j we have pj d1 >
+D1 , pj d2 > D2 and pj d3 > D3 . We see that this must first occur when j is
+even, since for odd j we have p3j ≤ D/(p1 · · · pj−1 ) = D1 D2 D3 /(d1 d2 d3 ) and so
+pj ≤ max(D1 /d1 , D2 /d2 , D3 /d3 ). We must also have j ≥ 6 since j > 4 and is even.
+This implies (pj )7 ≤ p1 · · · p4 p35 ≤ D, so pj ≤ D1/7 ≤ x1/12−6δ .
+We now set d′2 := d2 pj and D2′ := D2 x1/12−6δ , so that D2 ≤ d′2 ≤ D2′ . We set
+D3′ := D2 D3 /d′2 . For all ℓ > j we have p2ℓ < D1 D3′ /(d1 d3 pj+1 · · · pℓ−1 ), so we can
+greedily make products d′1 ≤ D1 and d′3 ≤ D3′ with d′1 d′3 = d1 d3 pj+1 · · · pr . In
+particular, we then have d = d′1 d′2 d′3 . We then verify
+                                N
+                 d′1 ≤ D1 ≤        ,
+                                xδ
+                                             N 2 D22 D32
+       N 2 d′2 (d′3 )2 ≤ N 2 d′2 (D3′ )2 =               ≤ N 2 D2 D32 = x1−δ ,
+                                                 d′2
+                                                                                  D5
+ N 2 d′1 (d′2 )4 (d′3 )3 ≤ N 2 D1 (d′2 )4 (D3′ )3 ≤ N 2 D1 D24 D33 x1/12−6δ ≤              < x2−δ ,
+                                                                                x11/12+δ
+                                                                                  D8
+   N d′1 (d′2 )5 (d′3 )2 ≤ N 2 D1 (d′2 )5 (D3′ )2 ≤ N 2 D1 D25 D32 x1/4−18δ ≤
+                                                                       ≤ x2−δ .
+                                                              x11/4+8δ
+We have now covered all cases, and so completed the proof of Proposition 9.1. 
+
+Remark. By considering the situation when N = x1/3 , p1 ≈ p2 ≈ D2/7 , p3 ≈ p4 ≈
+D1/7 , and pj for j ≥ 5 are small but satisfy p1 · · · pr ≈ D, we see that Proposition
+9.1 cannot be extended to D = x7/12+δ unless we impose further restrictions on N
+or the pi .
+
+
+                                             References
+ [1] E. Bombieri. On the large sieve. Mathematika, 12:201–225, 1965.
+ [2] E. Bombieri, J. Friedlander, and H. Iwaniec. Primes in arithmetic progressions to large mod-
+     uli. Acta Math., 156(3-4):203–251, 1986.
+ [3] E. Bombieri, J. Friedlander, and H. Iwaniec. Primes in arithmetic progressions to large mod-
+     uli. II. Math. Ann., 277(3):361–393, 1987.
+26                                    JAMES MAYNARD
+
+
+ [4] J.-R. Chen. On the representation of a larger even integer as the sum of a prime and the
+     product of at most two primes. Sci. Sinica, 16:157–176, 1973.
+ [5] J.-M. Deshouillers and H. Iwaniec. Kloosterman sums and Fourier coefficients of cusp forms.
+     Invent. Math., 70(2):219–288, 1982/83.
+ [6] S. Drappeau. Théorèmes de type Fouvry-Iwaniec pour les entiers friables. Compos. Math.,
+     151(5):828–862, 2015.
+ [7] P. D. T. A. Elliott and H. Halberstam. A conjecture in prime number theory. In Symposia
+     Mathematica, Vol. IV (INDAM, Rome, 1968/69), pages 59–72. Academic Press, London,
+     1970.
+ [8] É. Fouvry and F. Grupp. On the switching principle in sieve theory. J. Reine Angew. Math.,
+     370:101–126, 1986.
+ [9] É. Fouvry and F. Grupp. Weighted sieves and twin prime type equations. Duke Math. J.,
+     58(3):731–748, 1989.
+[10] Étienne Fouvry and Henryk Iwaniec. The divisor function over arithmetic progressions. Acta
+     Arith., 61(3):271–287, 1992. With an appendix by Nicholas Katz.
+[11] J. Friedlander and H. Iwaniec. Opera de cribro, volume 57 of American Mathematical Society
+     Colloquium Publications. American Mathematical Society, Providence, RI, 2010.
+[12] G. Harman. Prime-detecting sieves, volume 33 of London Mathematical Society Monographs
+     Series. Princeton University Press, Princeton, NJ, 2007.
+[13] D. R. Heath-Brown. Prime numbers in short intervals and a generalized Vaughan identity.
+     Canadian J. Math., 34(6):1365–1377, 1982.
+[14] H. Iwaniec. A new form of the error term in the linear sieve. Acta Arith., 37:307–320, 1980.
+[15] J. Maynard. Primes in arithmetic progressions to large moduli I: Fixed residue classes.
+     preprint, https://arxiv.org/abs/2006.06572.
+[16] P. Shiu. A Brun-Titchmarsh theorem for multiplicative functions. J. Reine Angew. Math.,
+     313:161–170, 1980.
+[17] A. I. Vinogradov. The density hypothesis for Dirichet L-series. Izv. Akad. Nauk SSSR Ser.
+     Mat., 29:903–934, 1965.
+[18] J. Wu. Chen’s double sieve, Goldbach’s conjecture and the twin prime problem. Acta Arith.,
+     114(3):215–273, 2004.
+
+
+Mathematical Institute, Radcliffe Observatory quarter, Woodstock Road, Oxford
+OX2 6GG, England
+
+E-mail address: james.alexander.maynard@gmail.com
+

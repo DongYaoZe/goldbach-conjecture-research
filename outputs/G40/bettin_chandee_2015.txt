@@ -1,0 +1,1724 @@
+                                              Trilinear forms with Kloosterman fractions
+arXiv:1502.00769v1 [math.NT] 3 Feb 2015
+
+
+
+
+                                                           Sandro Bettin and Vorrapan Chandee
+                                                                         February 4, 2015
+
+
+                                                                                Abstract
+                                                    We give new bounds for a,m,n αm βn νa e am
+                                                                              P                   
+                                                                                               n    where αm , βn and
+                                                νa are arbitrary coefficients, improving upon a result of Duke, Fried-
+                                                lander and Iwaniec [DFI97]. We also apply these bounds to problems
+                                                on representations by determinant equations and on the equidistribu-
+                                                tion of solutions to linear equations.
+
+
+                                          1     Introduction
+                                          For a, b, c positive integers, one deﬁnes the classical Kloosterman sum as
+                                                                                X*  ax + bx 
+                                                                  S(a, b; c) :=       e
+                                                                                             c
+                                                                                x (mod c)
+
+
+                                          where, as usual,     P* x denotes the multiplicative inverse of x modulo the de-
+                                          nominator c,              denotes a sum over the reduced residues modulo c, and
+                                                       2πix
+                                          e(x) := e .
+                                              Several important results in number theory have been obtained by us-
+                                          ing bounds for single Kloosterman sums such as Weil’s bound, S(a, b, c) ≪
+                                                    1 1
+                                          (a, b, c) 2 c 2 +ε , or, more recently, for averages of Kloosterman sums, in partic-
+                                          ular the bounds of Deshouillers and Iwaniec [DI].
+                                              The results of [DI] are particularly eﬃcient when considering averages of
+                                          S(a, b, c) with weights f (a, b, c) that are smooth or have at least some special
+                                          structure. For many applications, however, one would like to have non-trivial
+                                              2010 Mathematics subject classification. 11M06, 11M26
+
+                                                                                    1
+bounds in the case of arbitrary weights and such bounds would be useful also
+when the coeﬃcients have arithmetic/geometric nature, but have conductor
+which is too large to be able to employ the extra information.
+    In the beautiful paper [DFI97], Duke, Friedlander and Iwaniec addressed
+this problem, obtaining a non-trivial bound for the following “bilinear form
+with Kloosterman fractions”:
+                                                        
+                                   XX                 am
+                    Ba (M, N) :=            αm βn e       ,
+                                  m∈M,n∈N ,
+                                                       n
+                                  (m,n)=1
+
+where αm , βn are arbitrary coeﬃcients supported on M := [M/2, M] and
+N := [N/2, N] respectively, and a 6= 0. The main result of [DFI97] is the
+bound
+                                              3         11
+              Ba (M, N) ≪ kαkkβk(a + MN) 8 (M + N) 48 +ε ,             (1.1)
+
+where k · k denotes the L2 -norm. Notice that, in the important case M ≈ N,
+                                                             1
+a ≪ MN, the bound in (1.1) saves roughly a power of N 48 over the trivial
+                                    1
+bound Ba (M, N) ≪ kαkkβk(MN) 2 . In this paper, we reﬁne the arguments
+of Duke, Friedlander and Iwaniec and improve upon their bound, obtaining
+               1
+a saving of N 20 when M ≈ N, a ≪ MN. More generally, we consider the
+case when an extra average over a is introduced, as this often appears in
+applications. We then provide a new bound for sums of the form
+                                                            
+                                XXX                       am
+               B(M, N, A) :=                 αm βn νa e ϑ      ,
+                               a∈A,m∈M,n∈N ,
+                                                           n
+                                 (m,n)=1
+
+where νa are arbitrary coeﬃcients supported on A := [A/2, A] and ϑ 6= 0.
+Theorem 1. Let ϑ 6= 0. Then
+                             |ϑ|A  12
+ B(M, N, A) ≪ kαkkβkkνk 1 +
+                             MN                       (1.2)
+                     7             1      3         1
+                        +ε                  +ε
+            × (AMN)  20    (M + N) + (AMN) (AN + AM) .
+                                   4      8         8
+
+
+
+
+   Notice that when |ϑ|A ≪ MN and M ≈ N, the above bound im-
+                                                     1
+proves the trivial bound B(M, N, A) ≪ kαkkβkkνk(AMN) 2 by roughly
+       3    1     1
+min(A 20 N 20 , N 8 ).
+
+                                     2
+Remark 1. One can perturb slightly the argument of the exponential function
+and still get the same bound. Indeed, if fa,ϑ (x, y) ∈ C 1 (R2 ) is such that
+
+  ∂                X          ∂                X
+     fa,ϑ (x, y) ≪ 2 ,           fa,ϑ (x, y) ≪ 2 ,    ∀x ∈ N , ∀y ∈ M (1.3)
+  ∂x              xy          ∂y              xy
+for some X > 1 and any a, ϑ, then when θ 6= 0 we have that
+                                                                    
+                       XXX                          am
+     Bf (M, N, A) :=                   αm βn νa e ϑ    + fa,ϑ (m, n)
+                                                     n
+                     m∈M,n∈N a∈A, (m,n)=1
+
+
+satisfies the same bound (1.2) of B(M, N, A) provided that the factor (1 +
+              1                                     1
+|ϑ|A/(MN )) 2 is replaced by (1 + (|ϑ|A + X)/(MN )) 2 .
+
+   Our main motivation for this paper concerns the second moment of the
+Riemann zeta-function times an arbitrary Dirichlet polynomial,
+                      Z
+                                               2
+                 I :=    ζ( 12 + it)A( 12 + it) Φ(t/T ) dt,
+                          R
+
+where Φ(x) is a test function (supported on [1, 2], say) and A(s) := n≤T θ anns
+                                                                     P
+with an arbitrary coeﬃcients with an ≪ nε . Balasubramanian, Conrey and
+Heath-Brown [BCH] computed the asymptotic for I when θ < 12 . In this
+case only the “diagonal terms” contribute. In order to break the 21 barrier
+one has to deal with the “oﬀ-diagonal terms”, which quickly leads to the
+problem of obtaining non-trivial bounds for B(M, N, A). Equation (1.1) and
+the stronger Theorem 1 provide such non-trivial bounds, and so, in a joint
+work with Radziwill [BCR], we were able to compute the asymptotic for I
+         17
+for θ < 33  . As a comparison, the use of (1.1) would have given the same
+                                  48
+result on the smaller range θ < 95   . In the same work, we also formulate a
+conjectural bound for B which, if true, would allow to extend the range to
+θ < 1 and thus imply the Lindelöf hypothesis.
+    The ﬂexibility of Theorem 1 makes it feasible to be applied to a wide class
+of problems in number theory. Moreover, the strength of the new bound is
+now competitive even in some cases when one knows and could potentially
+employ some information on the coeﬃcients.
+    We also give two easy applications of Theorem 1. One could use the new
+bound also to improve some results proved using (1.1) (e.g. [DFI12] and [BS])
+or, possibly, to sharpen sub-convexity bounds for automorphic L-functions
+
+                                        3
+(see [DFI02]) or to handle sums such as those considered by Fouvry [Fou]
+and Bombieri, Friedlander and Iwaniec [BFI].
+    The ﬁrst corollary deals with representations by determinant equations
+and improves the main result of [DFI95], whereas the second concerns with
+the equidistribution of solutions to linear equations and improves upon a
+theorem of Shparlinski [Shp].
+
+Corollary 1. Let ∆ 6= 0 and let
+                              XXXX
+   T (M1 , M2 , N1 , N2 ) :=                                        f (m1 )g(m2 )αn1 βn2 ,
+                                 m1 ∈M1 ,m2 ∈M2 ,n1 ∈N1 ,n2 ∈N2 ,
+                                       m1 n2 −m2 n1 =∆
+
+
+where f (m1 ), g(m2 ), αn1 and βn2 are supported on M1 := [M1 /2, M1 ], M2 :=
+[M2 /2, M2 ], N1 := [N1 /2, N1 ] and N2 := [N2 /2, N2 ] respectively. Moreover,
+assume f (j) ≪ η j M1−j , g (j) ≪ η j M2−j , for all j ≥ 0 and some η > 1. Then
+                                                          Z          
+                               X       (n1 , n2 )              x+∆       x
+ T (M1 , M2 , N1 , N2 ) =                         αn1 βn2    f       g      dx
+                          n ∈N ,n ∈N ,
+                                         n 1 n2            R    n2      n 1
+                         1      1   2      2
+                             (n1 ,n2 )|∆
+                                                                  
+                               3              7         1
+                                                          +ε     ε
+                       + O (ηR) kαkkβk(N1N2 ) (N1 + N2 ) (M1 M2 ) ,
+                               2             20         4
+
+
+
+                                                                                             (1.4)
+
+where R := M 1 N2
+           M 2 N1
+                   M 2 N1
+                  +M 1 N2
+                          .
+
+   For comparison, Duke, Friedlander and Iwaniec [DFI95] obtained the
+same result with the error term
+                   19             3            11
+                                                               
+            O (ηR) 8 kαkkβk(N1N2 ) 8 (N1 + N2 ) 48 +ε (M1 M2 )ε .
+
+We remark that one can use Theorem 1 to obtain stronger results when
+averaging over ∆ (cf. [BCR]).
+
+Corollary 2. For any positive coprime integers m, n, let ρm,n := am0 where
+(a0 , b0 ) is the smallest positive solution to am−bn = 1. For any set of integers
+XN ⊆ [0, N], let RXN := {ρm,n | m, n ∈ XN }. Then, if XN has cardinality
+                  1
+|XN | ≫ N 1− 20 for some ε > 0, then the set RXN is equidistributed on the
+interval [0, 1] as N → ∞.
+
+
+                                               4
+                                                 1               1
+   Shparlinski obtained the same result with 20     replaced by 48 . We skip the
+proof of this corollary as it can be obtained in a straightforward manner by
+proceeding as in [Shp], using (1.2) instead of (1.1).
+   As observed in [DFI97], a variation of the arguments used to bound
+B(M, N, A) can be used to treat the twisted sum
+                               XXX                    m   am 
+            A (M, N, A) :=                  αm βn νa      e ϑ       ,
+                              a∈A,m∈M,n∈N ,
+                                                       n       n
+                             (m,n)=(2,mn)=1
+
+        ·
+          
+where · is the Jacobi symbol. We thus conclude the introduction with the
+analogue of Theorem 1 for A (M, N, A).
+Theorem 2. Let ϑ 6= 0. Then
+                               |ϑ|A  12
+    A (M, N, A) ≪ kαkkβkkνk 1 +
+                                NM                                         (1.5)
+                          3               7 1         7
+                 × (MN) (AM + AN) 20 +ε + A 2 (N + M) 8 +ε .
+                                                          
+                         10
+
+
+   Acknowledgements. We would like to thank S. Drappeau, A. Harper,
+D. Koukoulopoulos, X. Li and M. Radziwill for useful discussions and M.B.
+Milinovich and N. Ng for bringing the paper [DFI97] to our attention.
+
+
+2    Outline of the proof of Theorem 1
+Our proof has roughly the same structure of Duke, Friedlander and Iwaniec’s
+proof of (1.1) and follows their clever application of the ampliﬁcation method.
+However we introduce several reﬁnements in their arguments, among which
+is particularly important the fact that we keep a longer diagonal when using
+the Cauchy-Schwartz inequality (a possibility mentioned in [DFI97]). This
+change, together with the extra average over a, introduces new subtle com-
+plications and requires a rather careful analysis.
+    We now give an outline of the proof of Theorem 1. The proof of Theorem 2
+is very similar and the required changes are described in Section 8.
+    First, we notice that we can assume that βn is supported on integers
+coprime to ϑ, as can be seen by pulling out the common factor between n
+and ϑ and applying the Cauchy-Schwarz inequality. Then, following [DFI97],
+we apply the Cauchy-Schwarz inequality to the sum over m and obtain that
+                                                         1
+                    B(M, N, A) ≪ kαkC1 (M, N, A; β, ν) 2 ,                 (2.1)
+
+                                       5
+where for any positive integer b,
+                                                                                   2
+                                           X          X X                        am
+           Cb (M, N, A; β, ν) :=                                       βn νa e ϑ       .
+                                          m∈M,                   n∈N ,
+                                                                                 bn
+                                                      a∈A
+                                         (m,b)=1             (m,n)=1
+
+
+At this point, we assume that βn is supported on square-free integers coprime
+to b and that (ϑ, b) = 1. We will ﬁrst give a bound for Cb in this case and
+in Section 6 we will use the freedom given by the parameter b to obtain a
+bound for C1 valid in the general case.
+    We introduce an ampliﬁer and consider the sum Db (M, N, A, L; β, ν) de-
+ﬁned by
+                                                                      2
+           X      1     X       X         2
+                                            XX                      am
+    Db :=                            χ(ℓ)             χ(n)βn νa e ϑ       ,
+          m∈M,
+                ϕ(m)            ℓ∈L,        n∈N ,a∈A,
+                                                                    bn
+                         χ (mod m)
+         (m,b)=1                         (ℓ,ϑb)=1                (m,n)=1
+
+
+where L := {ℓ is prime | L < ℓ < 2L} and L is a parameter to be chosen at
+the end of the argument. If L > 2 log(bϑM), then
+                                     X                              L
+                                                 χ0 (ℓ) ≫               ,
+                                                                  log L
+                               ℓ∈L, (ℓ,ϑb)=1
+
+
+where χ0 is the principal character modulo m. Thus,
+                                                             2                           2
+      M log2 L X
+                                                                                   
+                     1                    X                       X X                 am
+ Cb ≪     2
+                                                    χ0 (ℓ)                  βn νa e ϑ
+        L          ϕ(m)                                                               bn
+              m∈M,                   (ℓ,ϑb)=1,                    n∈N , a∈A                   (2.2)
+                   (m,b)=1              ℓ∈L                      (m,n)=1
+
+    ≪ ML−2+ε Db (M, N, A, L; β, ν),
+
+provided that L > 2 log(bϑM). Thus, we have reduced the problem of bound-
+ing Cb to that of bounding the more ﬂexible Db . Squaring out and exploiting
+the orthogonality relation of character sums, we obtain
+                                                                                   
+                     XXXXXXX                                           a1 m    a2 m
+Db (M, N, A; β, ν) =                               βn1 νa1 βn2 νa2 e ϑ      −ϑ
+                     m∈M,n ,n ∈N ,a ,a ∈A,ℓ ,ℓ ∈L,
+                                                                       bn1     bn2
+                                 1   2       1   2       1   2
+                             (mbϑ,ℓ1 ℓ2 n1 n2 )=(m,b)=1,
+                               ℓ1 n1 ≡ℓ2 n2 (mod m)
+
+                     = Db (M, N, A, L; β, ν) + Ob(M, N, A, L; β, ν),                          (2.3)
+
+                                                     6
+where Db is the contribution to Db from the “diagonal terms” ℓ1 n1 = ℓ2 n2 ,
+and Ob is the sum restricted to the “oﬀ-diagonal” terms ℓ1 n1 6= ℓ2 n2 .
+   We bound Db in Section 3 by using Weil’s bound (and thus the name
+“diagonal terms” is perhaps misleading in this case), treating it diﬀerently
+from [DFI97] where Db is bounded trivially.
+   The treatment of Ob is performed in Section 4 and the argument proceeds
+roughly this way:
+
+   • In Section 4.1.1, we switch to the complementary divisor d of the con-
+     gruence relation ℓ1 n1 ≡ ℓ2 n2 (mod m), eliminating the variable m. This
+     also requires that we ﬁrst split the sum over m into certain congruence
+     classes.
+
+   • In Section 4.1.2, we apply the Cauchy-Schwarz inequality to the sums
+     over n1 , n2 , a2 but not to the sums over d, a1 , ℓ1 , ℓ2 . As a comparison,
+     in [DFI97] the Cauchy-Schwarz inequality is applied to all the sums
+     except those over ℓ1 and ℓ2 .
+
+   • In Section 4.1.3.2, we apply the elementary reciprocity law (4.17), which
+     roughly allows one to change αβ into − αβ modulo 1, and so we arrive to
+     an expression involving a sum of the form n2 e(∆ ℓ1 nℓ′2n1 ). We then use
+                                                P
+                                                            1
+     Weil’s bound when ∆ 6= 0 and a trivial estimation when ∆ = 0.
+
+    When following the above steps, several complications arise when some
+of the variables are not pairwise coprime. Typically, we ﬁrst deal with the
+case when the variables are coprime and then we remove these assumptions
+by using the bounds proved in the coprime case.
+    In Section 5 we combine the bounds obtained for the diagonal and oﬀ-
+diagonal terms, and we optimize the parameter L. Finally, in Section 6 we
+remove the square-free condition on βn , and in Section 7 we deduce Theo-
+rem 1.
+    As mentioned above, we conclude the paper by explaining, in Section 8,
+the modiﬁcations needed in the above arguments to prove Theorem 2 and,
+in Section 9, we give a proof to Corollary 1.
+
+Remark. Throughout the paper, we use the common convention in analytic
+number theory that ε denotes an arbitrarily small positive quantity that may
+vary from line to line.
+
+
+                                        7
+3       The diagonal terms
+In this section we bound the diagonal terms Db := Db (M, N, A, L; β, ν). As
+mentioned in Section 2, we assume that (ϑ, b) = 1 and that βn is supported
+on square-free integers which are coprime to b. For convenience of notation,
+we will also assume that A, b, ϑ, N ≪ M C for some constant C > 0. We will
+remove these assumptions at the end of the argument.
+    By symmetry and the inequality 2|ab| ≤ a2 + b2 , we see that the diagonal
+terms are bounded by
+                                                                     
+         XXXXXXX                                         a1 m    a2 m
+ Db :=                              νa1 νa2 βn1 β n2 e ϑ      −ϑ
+                                                         bn1     bn2
+             m∈M,ℓ1 ,ℓ2 ∈L,n1 ,n2 ∈N ,a1 ,a2 ∈A
+           (mbϑ,ℓ1 ℓ2 n1 n2 )=(m,b)=1, ℓ1 n1 =ℓ2 n2
+          XXXXXX
+      ≤                                         (|βn1 νa1 |2 + |βn2 νa2 |2 )×
+            ℓ1 ,ℓ2 ∈L,n1 ,n2 ∈N ,a1 ,a2 ∈A
+           (bϑ,ℓ1 ℓ2 n1 n2 )=1, ℓ1 n1 =ℓ2 n2                                                               
+                                                                      X                  a1 ℓ1 m    a2 ℓ2 m
+                                                      ×                              e ϑ         −ϑ
+                                                                   m∈M,
+                                                                                         bℓ1 n1     bℓ2 n2
+                                                              (m,bℓ1 ℓ2 n1 n2 )=1
+
+                                                                                            (a1 ℓ1 − a2 ℓ2 )m
+           XXXXXX                                                       X                                    
+                                                              2
+      ≪                                          |βn1 νa1 |                             e ϑ                     .
+                                                                                                  bℓ1 n1
+             ℓ1 ,ℓ2 ∈L,n1 ,n2 ∈N ,a1 ,a2 ∈A                            m∈M,
+            (bϑ,ℓ1 ℓ2 n1 n2 )=1, ℓ1 n1 =ℓ2 n2                     (m,bℓ1 ℓ2 n1 n2 )=1
+
+For the terms satisfying a1 ℓ1 6= a2 ℓ2 we use the version of Weil’s bound given
+in Lemma 1, in the appendix. We obtain
+                                                                                M 1+ε
+                                   
+     X            (a1 ℓ1 − a2 ℓ2 )m             1
+             e ϑ                       ≪ (bLN) 2 +ε + (a1 ℓ1 − a2 ℓ2 , bn1 ℓ1 )       ,
+    m∈M,
+                        bℓ 1 n1                                                 bLN
+(m,bℓ1 ℓ2 n1 n2 )=1
+
+since (ϑ, bℓ1 n2 ) = 1. It follows that the contribution to Db coming from these
+terms is bounded by
+                                                      1
+           XXXXX
+   ≪                                |βn1 νa1 |2 (bLN) 2 +ε +
+          ℓ1 ,ℓ2 ∈L,n1 ∈N ,a1 ,a2 ∈A, ℓ2 |ℓ1 n1
+            XXX                              M 1+ε         XX
+       +                       |βn1 νa1 |2                                        (a1 ℓ1 − a2 ℓ2 , bn1 )(a2 ℓ2 , ℓ1 )
+            n1 ∈N ,a1 ,a2 ∈A
+                                             bLN
+                                                               ℓ1 ,ℓ2
+                                                      a1 ℓ1 6=a2 ℓ2 , ℓ2 |ℓ1 n1
+                          1   M
+    ≪ kβk2kνk2 ALM ε (bLN) 2 +    ,
+                               bN
+                                                              8
+since
+     XXX                                               X              XXX
+                            (a1 ℓ1 − a2 ℓ2 , bn) ≪          (c, bn)                      (a2 ℓ2 , ℓ1 )
+             ℓ1 ,ℓ2 ,a2 ,                            |c|≤4AL,             ℓ1 ,ℓ2 ,a2 ,
+     a1 ℓ1 6=a2 ℓ2 , ℓ2 |ℓ1 n1                          c6=0          a1 ℓ1 −a2 ℓ2 =c,                   (3.1)
+                                                                           ℓ2 |ℓ1 n1
+
+                                                 ≪ AL2 M ε .
+The contribution to Db coming from the terms with a1 ℓ1 = a2 ℓ2 is trivially
+O(kβk2kνk2 L1+ε M), and thus
+                                             1   AM       
+   Db (M, N, A, L; β, ν) ≪ kβk2 kνk2 L A(bLN) 2 +      + M M ε.        (3.2)
+                                                  bN
+
+4        The off-diagonal terms
+In this section we bound the oﬀ-diagonal terms Ob (M, N, A, L; β, ν). Again,
+we have the same assumptions for βn , ϑ, b, A, N as in Section 3.
+    We start by dividing Ob according to whether (ℓ1 , ℓ2 ) = 1 or not:
+                                                        ∗
+    Ob (M, N, A, L; β, ν) = Eb,1 (M, N, A, L; β, ν) + Eb,1 (M, N, A, L; β, ν), (4.1)
+
+where, for any η satisfying (η, b) = 1 and (η, ℓ) = 1 for all ℓ ∈ L, we deﬁne
+                                                                              
+          XXXXXXX                                                 a1 m    a2 m
+ Eb,η :=                                      βn1 νa1 βn2 νa2 e ϑ      −ϑ        ,
+           ℓ1 ,ℓ2 ∈L,m∈M,n1 ,n2 ∈N ,a1 ,a2 ∈A
+                                                                  bn1     bn2      (4.2)
+              (mbϑ,ℓ1 ℓ2 n1 n2 )=(m,b)=(ℓ1 ,ℓ2 )=1, η|m,
+                ℓ1 n1 ≡ℓ2 n2 (mod m), ℓ1 n1 6=ℓ2 n2
+
+          ∗
+and Eb,η    (M, N, A, L; β, ν) is the same sum with (ℓ1 , ℓ2 ) = 1 replaced by
+(ℓ1 , ℓ2 ) > 1. We notice that
+                X
+          ∗
+       Eb,1  =     (Eb,1 (M, N, A, {1}; β, ν) − Eb,ℓ (M, N, A, {1}; β, ν)), (4.3)
+                   1<ℓ∈L
+
+where we extended the deﬁnition of Eb,η to the case where L = {1}. Thus it
+suﬃces to bound Eb,η .
+   We introduce some notation:
+                     n1           n1
+          n′1 :=               =       , p2 = (ℓ2 , n1 ), p1 = (ℓ1 , n1 ),
+                 (n1 , ℓ1 ℓ2 )   p1 p2
+                     n1           n2                                       (4.4)
+          n′2 :=               =       , q1 = (ℓ1 , n2 ), q2 = (ℓ2 , n2 ),
+                 (n2 , ℓ1 ℓ2 )   q1 q2
+
+                                                       9
+and notice that, for square-free integers n1 , n2 , this automatically gives (ℓ1 ℓ2 , n′1 n′2 ) =
+1. We also divide Eb,η (M, N, A, L; β, ν) further into
+                                                        ∗
+                                        Eb,η = Sb,η + Sb,η ,                                      (4.5)
+                       ∗
+where Sb,η and Sb,η       are obtained by restricting the sums to (n′1 , n′2 ) = 1 and
+(n′1 , n′2 ) > 1 respectively.
+
+4.1     The terms with (n′1, n′2) = 1
+In this section we consider the sum
+                                                                                              
+                XXXXXXX                                                           a1 m    a2 m
+  Sb,η :=                                                     βn1 νa1 βn2 νa2 e ϑ      −ϑ       .
+                ℓ1 ,ℓ2 ∈L,n1 ,n2 ∈N ,m∈M,a1 ,a2 ∈A
+                                                                                  bn1     bn2
+            (mbϑ,ℓ1 ℓ2 n1 n2 )=(m,b)=(ℓ1 ,ℓ2 )=(n′1 ,n′2 )=1
+              ℓ1 n1 ≡ℓ2 n2 (mod m), (ℓ1 ℓ2 ,n′1 n′2 )=1,
+                           ℓ1 n1 6=ℓ2 n2 , η|m
+
+
+4.1.1    Introducing the complementary divisor
+We wish to switch to the complementary divisor of the congruence condition
+ℓ1 n1 ≡ ℓ2 n2 (mod m) (with ℓ1 n1 6= ℓ2 n2 ), so we write this as
+
+                       md0 = ℓ1 p1 p2 n′1 − ℓ2 q1 q2 n′2 ,                  d0 ∈ Z6=0
+
+with pi , qi as in (4.4). We simplify the common factors and rewrite this
+equality as
+
+                                      md = ℓ̃1 p1 n′1 − ℓ̃2 q2 n′2                                (4.6)
+
+for d := d0 /q1 p2 and
+
+                                                ℓ1                   ℓ2
+                                       ℓ̃1 :=      ,        ℓ̃2 :=      .                         (4.7)
+                                                q1                   p2
+
+We notice that the condition (m, bℓ1 ℓ2 n1 n2 ) = 1 can be factored into (m, bq1 p2 )
+= 1 and (m, ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 ) = 1. Moreover, for (ℓ1 n′1 , ℓ2 n′2 ) = 1, the conditions
+(m, ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 ) = 1, η|m and (4.6) can be expressed in the equivalent form
+
+          (d, ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 ) = 1,                  ℓ̃1 p1 n′1 ≡ ℓ̃2 q2 n′2 (mod |d|η),
+
+
+                                                       10
+                                        NL
+          q1 p2 |d| ≤ D := 3               ,                     n′2 ∈ I,
+                                        M
+for a certain interval I := I(ℓ1 , ℓ2 , p1 , p2 , q1 , q2 , d, n′2 ). Thus, to eliminate
+the variable m, it remains to express the condition (m, bq1 p2 ) = 1 and the
+argument of the exponential in terms of the remaining variables.
+    We do this by dividing the sum over m according to the residue classes
+m ≡ c (mod bq1 p2 ) for c ∈ (Z/bq1 p2 Z)∗ . Thus, using also (4.6), we obtain
+that m satisﬁes the following congruence conditions
+
+m ≡ dℓ̃1 p1 n′1 (mod q2 n′2 ), m ≡ −dℓ̃2 q2 n′2 (mod p1 n′1 ), m ≡ c (mod bq1 p2 )
+
+and the argument of the exponential function
+                                                         
+                  a1 m a2 m             a1 m       a2 m
+              ϑ        −        =ϑ              −
+                  bn1     bn2         bp1 p2 n′1 bq1 q2 n′2
+is congruent modulo 1 to
+
+      a1 bp2 ℓ̃2 q2 n′2    a2 ℓ̃1 p1 n′1 bq1 a1 cp1 n′1 a2 cq2 n′2
+                                                                      
+ ϑ −d                   −d                  +              −
+          p1 n′1                 q2 n′2           bp2            bq1
+               a1 p1 n′1 a2 q2 n′2             a1 bp2 ℓ̃2 q2 n′2 a2 ℓ̃1 p1 n′1 bq1
+                                                                               
+    ≡ϑ c                 −                −d                    +                    , (4.8)
+                  bp2        bq1                   p1 n′1              q2 n′2
+
+since for (β, γ) = (α, βγ) = 1, we have βγ  α
+                                                 ≡ αβ
+                                                    γ
+                                                       + αγβ
+                                                              (mod 1). Finally,
+                                               ′           ′
+the conditions m ≡ c (mod bq1 p2 ) and ℓ̃1 p1 n1 ≡ ℓ̃2 q2 n2 (mod |d|η) can be
+combined into the equivalent
+
+                           ℓ̃1 p1 n′1 ≡ ℓ̃2 q2 n′2 − cηd (mod bq1 p2 |d|η).
+
+Thus,
+             XXXXXXX                                                      X*
+ Sb,η =                                                                                         βn1 νa1 βn2 νa2 e(· · · ),
+            ℓ1 ,ℓ2 ∈L,n1 ,n2 ∈N ,a1 ,a2 ∈A,d≤D/q1 p2                   c (mod bq1 p2 ),
+              (bϑ,ℓ1 ℓ2 n1 n2 )=(ℓ1 ,ℓ2 )=(n′1 ,n′2 )=1,          ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη
+          (d,ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 )=(n′1 n′2 ,ℓ1 ℓ2 )=1, n′2 ∈I,         (mod bq1 p2 |d|η)
+                             ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2
+
+
+where the argument of the exponential is given by (4.8) and n′i , pi , qi , ℓ̃i are
+deﬁned in (4.4) and (4.7). Now, we treat p1 , p2 , q1 , q2 , n′1 , n′2 as variables and,
+
+                                                            11
+after switching the order of summation, we have
+           XXXX               XX            XX                                                                      X
+   Sb,η =
+                p1 ,p2 ,q1 ,q2 ∈L∪{1}, p1 p2 n′1 ,q1 q2 n′2 ∈N ,            ℓ1 ,ℓ2 ∈L,            06=|d|≤D/q1 p2 ,
+                 (bϑp1 q1 ,p2 q2 )=1,     (bϑ,n′1 n′2 )=1,            p1 ,q1 |ℓ1 , p2 ,q2 |ℓ2 , (d,ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 )=1
+                                                                    ′   ′
+                                                                 (bn1 n2 ϑ,ℓ1 ℓ2 )=(ℓ1 ,ℓ2 )=1,
+                     (bϑ,p1 q1 )=1          (n′1 ,n′2 )=1                                                   n′2 ∈I
+                                                                       ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2
+                                X*                            XX
+                                                                            βp1 p2 n′1 νa1 βq1 q2 n′2 νa2 e(· · · ),
+                            c (mod bq1 p2 ),             a1 ,a2 ∈A
+           ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη (mod bq1 p2 |d|η)
+
+with the argument of the exponential still given by (4.8).
+
+4.1.2      Applying the Cauchy-Schwarz inequality
+Next, we apply the Cauchy-Schwarz inequality with respect to the sums over
+p1 , p2 , q1 , q2 , n′1 , n′2 , c, a2 . After squaring out, we get
+                                                   XXXX
+                             2
+                         Sb,η    ≪ M ε kβk4 kνk2                          bq1 p2 Tb,η ,
+                                                   p1 ,p2 ,q1 ,q2 ∈L∪{1},               (4.9)
+                                                                 p1 6=q1 ⇒1∈{p1 ,q1 },
+                                                                 p2 6=q2 ⇒1∈{p2 ,q2 }
+
+where Tb,η is deﬁned as
+              XX                                        XXXX                                            XX
+ Tb,η :=
+                p1 p2 n′1 ,q1 q2 n′2 ∈N                    ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,                   06=|d|,|d′ |≤D/q1 p2 ,
+             (b,n′1 n′2 )=(n′1 ,ϑn′2 )=1,         p1 ,q1 |(ℓ1 ,ℓ′1 ), p2 ,q2 |(ℓ2 ,ℓ′2 )         (d,ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 )=1
+                     µ2 (n′1 )=1          (bϑn′1 n′2 ,ℓ1 ℓ2 ℓ′1 ℓ′2 )=(ℓ1 ,ℓ2 )=(ℓ′1 ,ℓ′2 )=1, (d′ ,ℓ̃′ ℓ̃′ p1 q2 n′ n′ )=1
+                                                                                                      1 2           1 2
+                                             ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2 , ℓ̃′1 p1 n′1 6=ℓ̃′2 q2 n′2          n′2 ∈I∩I ′
+                                                                                                                                (4.10)
+                                 X*                              XXX
+                                                                                      νa1 νa′1 e(· · · ),
+                              c (mod bq1 p2 ),                     a1 ,a′1 ,a2 ∈A
+            ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη (mod bq1 p2 |d|η),
+           ℓ̃′1 p1 n′1 ≡ℓ̃′2 q2 n′2 −cd′ η (mod bq1 p2 |d′ |η)
+
+
+with I ′ := I(ℓ′1 , ℓ′2 , p1 , p2 , q1 , q2 , d′, n′2 ), ℓ̃′1 := ℓ′1 /q1 , ℓ̃′2 := ℓ′2 /p2 and where
+we introduced the condition µ2 (n′1 ) = 1, which was implicit in the previous
+formulae, and we dropped the condition (n′2 , ϑ) = 1. The argument of the
+exponential is now
+                   ′
+                           (da1 ℓ̃′2 − d′ a′1 ℓ̃2 )ℓ̃2 ℓ̃′2 bp2 q2 n′2 a2 (dℓ˜′1 − d′ ℓ˜1 )ℓ̃1 ℓ̃′1 p1 n′1 bq1
+                                                                                                              
+           ′ p1 n1
+ϑ c(a1 − a1 )         −                                               −                                         .
+              bp2                            p1 n′1                                    q2 n′2
+                                                                                                      (4.11)
+
+                                                                 12
+We divide the right hand side of (4.10) into two parts:
+                                                              ∗
+                                              Tb,η = Ub,η + Ub,η ,                                                     (4.12)
+
+where Ub,η is the contribution of the terms with (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) = 1. We will
+bound Ub,η in Section 4.1.3, and in Section 4.1.4 we will explain the modiﬁ-
+                            ∗
+cations needed to bound Ub,η  .
+
+4.1.3      Bounding Ub,η : the case (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) = 1
+We start by dividing Ub,η (M, N, A, L, ν) into
+                                                               ∗
+                                               Ub,η = Vb,η + Vb,η ,                                                    (4.13)
+         ∗
+where Vb,η  is the contribution of the terms such that d = d′ , ℓ1 = ℓ′1 , ℓ2 = ℓ′2
+           ′
+and a1 6= a1 .
+
+                         ∗
+4.1.3.1       Bounding Vb,η : the case d = d′ , ℓ1 = ℓ′1 , ℓ2 = ℓ′2 , a1 6= a′1
+                               ∗
+In this section we deal with Vb,η , which is given by
+                   XX                             XX                               X                          X*
+   ∗
+ Vb,η :=
+              p1 p2 n′1 ,q1 q2 n′2 ∈N              ℓ1 ,ℓ2 ∈L,             06=|d|≤D/q1 p2 ,                c (mod bq1 p2 ),
+           (b,n′1 n′2 )=(n′1 ,ϑn′2 )=1,     p1 ,q1 |ℓ1 , p2 ,q2 |ℓ2    (d,ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 )=1, ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη
+                                            ′    ′
+                                        (bϑn1 n2 ,ℓ1 ℓ2 )=(ℓ1 ,ℓ2 )=1,
+                   µ2 (n′1 )=1                                                     n′2 ∈I                   (mod bq1 p2 |d|η)
+                                              ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2
+                                                            ′           ′                  ′
+                                                                                              !
+           XXX                                          p 1 n    d(a1 − a  ) ℓ̃ 2 bp 2 q 2 n
+                              νa1 νa′1 e ϑ c(a1 − a′1 )      1
+                                                               −         1                  2
+                                                                                                 .
+                                                         bp2            p1 n′1
+            a1 ,a′1 ,a2 ∈A,
+                a1 6=a′1
+
+
+We reintroduce the complementary divisor in the congruence condition ℓ̃1 p1 n′1
+≡ ℓ̃2 q2 n′2 − cdη (mod bq1 p2 |d|η) and reverse the previous computations. We
+then arrive at
+                                                                        (a1 − a′1 )m
+          XX             XX               XXXX                                      
+  ∗
+Vb,η =                                                     νa1 νa′1 e ϑ               .
+            ′    ′       ℓ ,ℓ ∈L,                 ′
+                                                                          bp1 p2 n′1
+     p1 p2 n1 ,q1 q2 n2 ∈N           1 2                  m∈M, a1 ,a1 ,a2 ∈A, η|m
+         (b,n′1 n′2 )=1,     p1 ,q1 |ℓ1 , p2 ,q2 |ℓ2     (m,bℓ1 ℓ2 n′1 n′2 )=1, a1 6=a′1
+                             ′ ′
+         (n′1 ,ϑn′2 )=1, (bϑn1 n2 ,ℓ1 ℓ2 )=(ℓ1 ,ℓ2 )=1, ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 (mod m),
+            2    ′
+          µ (n1 )=1           ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2
+
+
+
+
+                                                             13
+Now, we introduce once again the complementary divisor, but this time we
+get rid of the variable n′2 :
+             X          XX           X      XXX
+      ∗
+   Vb,η =                                               νa1 νa′1 F (· · · ),
+            p1 p2 n′1 ∈N ,          ℓ1 ,ℓ2 ∈L,         06=|d|≤D/q1 p2 , a1 ,a′1 ,a2 ∈A,
+            (bϑ,n′1 )=1,      p1 ,q1 |ℓ1 , p2 ,q2 |ℓ2 (d, ℓ̃1 ℓ̃2 p1 q2 n′1 )=1 a1 6=a′1
+                  ′  2     (bϑn ′ ,ℓ ℓ )=(ℓ ,ℓ )=1
+             µ(n1 ) =1          1   1  2       1   2
+
+
+where
+                                                                               (a1 − a′1 )m
+                                                 X                                         
+           F (· · · ) :=                                                   e ϑ               ,
+                                                                                 bp1 p2 n′1
+                                 m∈M∩J , (m,bℓ1 ℓ2 n′1 )=1,
+                           m≡dℓ̃1 p1 n′1 (mod ℓ̃2 q2 ), m≡0 (mod η),
+                                 (md−ℓ̃1 p1 n′1 ,bq1 ℓ2 q2 )=ℓ̃2 q2
+
+for some interval J = J (ℓ1 , ℓ2 , p1 , p2 , q1 , q2, d, n′2 ). Notice that, in order not
+to lose the condition (n′2 , bq1 p2 ) = 1, we have to introduce the condition
+(md − ℓ̃1 p1 n′1 , bq1 ℓ2 q2 ) = ℓ̃2 q2 . We apply (A.2) with β = 0, χ the trivial
+character and
+                                                             γ       bp1 p2 n′1
+    k := η ℓ˜2 q2 ,    γ := bp1 p2 n′1 ,          γ1 :=         =                     ,     c = bq1 ℓ2 q2
+                                                             h1   (q2 , p2 )(η, n′1 )
+    h := (k, γ) = (η, n′1 )(ℓ̃2 q2 , p2 ) = (η, n′1 )(q2 , p2 ),                 h1 := (k ∞ , γ) = h,
+where we used that (η, bℓ1 ℓ2 ) = (n′1 , ℓ2 ) = 1 and that γ/b is square-free. It
+follows that
+                            1                               1          M
+          F (· · · ) ≪ (bN) 2 +ε + (a1 − a′1 , bn′1 p1 p2 ) 2                     1 ,
+                                                              ℓ˜2 (bp1 p2 q2 n′ ) 2          1
+
+since (ϑ, bn′1 ℓ1 ℓ2 ) = 1. Dealing with the GCD as in (3.1), we obtain
+                                                                                                          !
+    ∗         A2 DM ε              X              XX                       1               M
+  Vb,η ≪ kνk2                                                           (bN) +
+                                                                           2
+
+                                                                                 ℓ˜2 (bp1 p2 q2 n′1 ) 2
+                                                                                                      1
+               q 1 p2                              ℓ1 ,ℓ2 ∈L,
+                               p1 p2 n′1 ∈N
+                                              p1 ,q1 |ℓ1 , p2 ,q2 |ℓ2
+                                                                                      !
+               A2 DM ε             X          L2                   1          M
+        ≪ kνk2                                               (bN) 2 +
+                                                                        ℓ˜2 (bq2 N) 2
+                                                                                    1
+                q 1 p2         ′
+                                     (p1 + q1 )(p2 + q2 )
+                        p1 p2 n1 ∈N
+                                      1
+                                                          
+             2 2    2        ε (bN ) 2          M
+          kνk A DL NM                    +                            1       3
+                                                               kνk2 b 2 L2 N 2 M ε DA2
+                                  p1 p2                 1
+                                           p1 L(bq2 N ) 2
+        ≪                                                   ≪                             ,
+                 q1 p2 (p1 + q1 )(p2 + q2 )                   q1 p2 (p1 + q1 )(p2 + q2 )
+                                                                                      (4.14)
+
+                                                         14
+where we could assume without loss of generality that 1 ≤ D = 3 LN
+                                                                M
+                                                                   , since
+                                               ∗
+otherwise the sum over d in the deﬁnition of Vb,η is empty.
+
+4.1.3.2    Bounding Vb,η : the case (d, ℓ1 , ℓ2 ) 6= (d′ , ℓ′1 , ℓ′2 ) if a1 6= a′1
+Here we deal with Vb,η , which consists of the terms of Ub,η such that (d, ℓ1 , ℓ2 ) 6=
+(d′ , ℓ′1 , ℓ′2 ) if a1 6= a′1 (we remark that here (·, ·, ·) indicates a triple and not a
+GCD). Speciﬁcally,
+                          XX               XXXX                        XX
+       Vb,η :=
+                 p1 p2 n′1 ,q1 q2 n′2 ∈N                  ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,                   06=|d|,|d′ |≤D/q1 p2 ,
+              (b,n′1 n′2 )=(n′1 ,ϑn′2 )=1,       p1 ,q1 |(ℓ1 ,ℓ′1 ), p2 ,q2 |(ℓ2 ,ℓ′2 )         (d,ℓ̃1 ℓ̃2 p1 q2 n′1 n′2 )=1
+                      µ2 (n′1 )=1          (bn′1 n′2 ϑ,ℓ1 ℓ2 ℓ′1 ℓ′2 )=(ℓ1 ℓ′1 ,ℓ2 ℓ′2 )=1, (d′ ,ℓ̃′ ℓ̃′ p1 q2 n′ n′ )=1
+                                                                                                     1 2           1 2
+                                            ℓ̃1 p1 n′1 6=ℓ̃2 q2 n′2 , ℓ̃′1 p1 n′1 6=ℓ̃′2 q2 n′2          n′2 ∈I∩I ′
+                                X*                                        XXX
+                                                                                                         νa1 ν a′1 e(· · · ),
+                             c (mod bq1 p2 ),                       a1 ,a′1 ,a2 ∈A,
+           ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη (mod bq1 p2 |d|η), a1 6=a′1 ⇒(d,ℓ1 ,ℓ2 )6=(d′ ,ℓ′1 ,ℓ′2 )
+          ℓ̃′1 p1 n′1 ≡ℓ̃′2 q2 n′2 −cd′ η (mod bq1 p2 |d′ |η)
+
+
+with the argument of the exponential given by (4.11).
+   We start the analysis of Vb,η by noticing that the conditions
+
+                       ℓ̃1 p1 n′1 − ℓ̃2 q2 n′2 + cdη ≡ 0 (mod bq1 p2 |d|η)
+                      ℓ̃′1 p1 n′1 − ℓ̃′2 q2 n′2 + cd′ η ≡ 0 (mod bq1 p2 |d′ |η)
+
+imply the congruence conditions
+
+              (ℓ̃′2 ℓ̃1 − ℓ̃2 ℓ̃′1 )p1 n′1 + (ℓ̃′2 d − ℓ̃2 d′ )cη ≡ 0 (mod bq1 p2 η),                                          (4.15)
+                                   ′
+                               (d ℓ̃1 − dℓ̃′1 )p1 n′1 ≡ (d′ℓ̃2 − dℓ̃′2 )q2 n′2 (mod b)
+
+and thus also
+
+                      (d′ ℓ̃1 − dℓ̃′1 )q2 n′2 ≡ (d′ ℓ̃2 − dℓ̃′2 )p1 n′1 (mod b),                                               (4.16)
+
+since (b, p1 n′1 q2 n′2 ) = 1.
+    Now, we use the congruence relation
+
+                                 αγ βγ αβ     1
+                                   +   +   ≡     (mod 1),                                                                      (4.17)
+                                 β   α   γ   αβγ
+
+                                                              15
+                                                                                        a (dℓ˜′1 −d′ ℓ˜1 )ℓ̃1 ℓ̃′1 p1 n′1 bq1
+which holds for α, β, γ pairwise coprime, to rewrite − 2                                             q2 n′2
+(modulo 1) as
+
+   a2 (dℓ˜′1 − d′ ℓ˜1 )q2 n′2 b a2 (dℓ˜′1 − d′ ℓ˜1 )ℓ̃1 ℓ̃′1 p1 q1 n′1 q2 n′2     a2 (dℓ˜′1 − d′ ℓ˜1 )
+                                  +                                            −
+        ℓ̃1 ℓ̃′1 p1 q1 n′1                          b                            bℓ̃1 ℓ̃′1 p1 n′1 q1 q2 n′2
+       a2 (dℓ˜′1 − d′ ℓ˜1 )q2 n′2 b a2 (d′ ℓ̃2 − dℓ̃′2 )ℓ̃1 ℓ̃′1 p21 q1 n′1 n′2
+                                                                              1      a2 (dℓ˜′1 − d′ ℓ˜1 )
+   ≡                                +                                           −                             ,
+               ℓ̃1 ℓ̃′1 p1 q1 n′1                        b                         bℓ̃1 ℓ̃′1 p1 n′1 q1 q2 n′2
+                                                                                                         (4.18)
+
+by (4.16), and thus the argument (4.11) of the exponential becomes
+
+    ℓ̃2 ℓ̃′2 bp2 q2 n′2    a2 (dℓ˜′1 − d′ ℓ˜1 )                       ′
+                                                                          a2 (d′ ℓ̃2 − dℓ̃′2 )ℓ̃1 ℓ̃′1 p21 q1 n′2
+                                                                                                                 
+                                                              ′ cp1 n1                                         1
+ϑ ∆                     −                            + (a1 − a1 )       −                                           ,
+     ℓ̃1 ℓ̃′1 q1 p1 n′1   bℓ̃1 ℓ̃′1 p1 n′1 q1 q2 n′2              bp2                     b
+                                                                                               (4.19)
+
+where
+
+                  ∆ := a2 (dℓ˜′1 − d′ ℓ˜1 )ℓ̃2 ℓ̃′2 p2 − (da1 ℓ̃′2 − d′a′1 ℓ̃2 )ℓ̃1 ℓ̃′1 q1 .
+
+   We divide Vb,η into two parts, depending on whether ∆ is equal to 0 or
+not:
+                                                 ∆=0     ∆6=0
+                                        Vb,η = Vb,η  + Vb,η   .                                                  (4.20)
+
+We shall give a trivial bound for the terms with ∆ = 0, whereas we will use
+Weil’s bound on the sum over n′2 to handle the terms with ∆ 6= 0.
+  The terms with ∆ = 0. The condition ∆ = 0 gives that
+
+                      a2 (dℓ˜′1 − d′ ℓ˜1 )ℓ̃2 ℓ̃′2 p2 = (da1 ℓ̃′2 − d′ a′1 ℓ̃2 )ℓ̃1 ℓ̃′1 q1 ,                    (4.21)
+
+and it allows us to express either a1 or a′1 in terms of all the other variables:
+
+                       a1 = f (a′1 , a2 , d, d′, ℓ1 , ℓ2 , ℓ′1 , ℓ′2 , p1 , q1 , p2 , q2 ),
+                       a′1 = g(a1 , a2 , d, d′ , ℓ1 , ℓ2 , ℓ′1 , ℓ′2 , p1 , q1 , p2 , q2 ),
+
+for some functions f and g. Moreover, since (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) = (d, ℓ̃1 ℓ̃2 ) = (d′ , ℓ̃′1 ℓ̃′2 )
+= 1, then (4.21) implies that ℓ̃1 |a2 ℓ̃′1 , ℓ̃′1 |a2 ℓ̃1 and ℓ̃2 |a1 ℓ̃′2 , ℓ̃′2 |a′1 ℓ̃2 , which, by
+
+                                                       16
+deﬁnition of ℓ̃i , ℓ̃′i , is equivalent to ℓ1 |a2 ℓ′1 , ℓ′1 |a2 ℓ1 , ℓ2 |a1 ℓ′2 , ℓ′2 |a′1 ℓ2 . It follows
+       ∆=0
+that Vb,η  is bounded by
+                     XX                            XXXX                                             XX
+   ∆=0
+ Vb,η  ≪
+               p1 p2 n′1 ,q1 q2 n′2 ∈N                  ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,               06=|d|,|d′ |≤ q Dp ,
+                                                                                                               1 2
+                                               p1 ,q1 |(ℓ1 ,ℓ′1 ), p2 ,q2 |(ℓ2 ,ℓ′2 ),
+                                                   ′            ′     ′    ′     ′     ′
+                                                                                         d′ |(ℓ̃′1 p1 n′1 −ℓ̃′2 q2 n′2 )
+                                          ℓ̃1 p1 n1 6=ℓ̃2 q2 n2 , ℓ̃1 p1 n1 6=ℓ̃2 q2 n2
+                      X                                XXX
+                                                                                           (|νa1 |2 + |νa′1 |2 )
+                c (mod bq1 p2 ),                       a1 ,a′1 ,a2 ∈A,
+           ℓ̃1 p1 n′1 ≡ℓ̃2 q2 n′2 −cdη, ℓ1 |a2 ℓ′1 ,ℓ′1 |a2 ℓ1 ,ℓ2 |a1 ℓ′2 ,ℓ′2 |a′1 ℓ2 ,
+                    (mod bq1 p2 |d|η)          a1 =f (··· ), a′1 =g(··· )
+                                X                 XXXX                                  XX
+          ≪ Mε                                                                                                 |νa1 |2
+                       p1 p2 n′1 ,q1 q2 n′2 ∈N        ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,              a1 ,a2 ∈A,
+                                                       p1 ,q1 |(ℓ1 ,ℓ′1 ),         ℓ1 |a2 ℓ′1 , ℓ′1 |a2 ℓ1 ,
+                                                       p2 ,q2 |(ℓ2 ,ℓ′2 )                ℓ2 |a1 ℓ′2
+
+                         AN 2 M ε               XX                                        kνk2 AL2 N 2 M ε
+          ≪ kνk2                                                       1≪                                           , (4.22)
+                         p1 p2 q 1 q 2                                             p1 p2 q1 q2 (p1 + q1 )(p2 + q2 )
+                                                ℓ′1 ,ℓ′2 ∈L,
+                                           p1 ,q1 |ℓ′1 , p2 ,q2 |ℓ′2
+
+
+where we dropped the condition (c, bq1 p2 ) = 1 by positivity, and the sum over
+c has the only eﬀect of turning the congruence condition ℓ̃1 p1 n′1 ≡ ℓ̃2 q2 n′2 −
+cdη (mod bq1 p2 |d|η) into ℓ̃1 p1 n′1 ≡ ℓ̃2 q2 n′2 (mod |d|η), which then implies
+d|(ℓ̃1p1 n′1 − ℓ̃2 q2 n2 ).
+                                                       ∆6=0
+    The terms with ∆ 6= 0. Here we bound Vb,η               . Exchanging the order
+of summation and indicating with G(. . . ) the sum over n′2 , we see that
+          ∆6=0
+                       X     XXXX                      XX
+       Vb,η    ≪
+                        p1 p2 n′1 ∈N ,          ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,             06=|d|,|d′ |≤D/q1 p2 ,
+                        (bϑ,n′1 )=1, p1 ,q1 |(ℓ1 ,ℓ′1 ), p2 ,q2 |(ℓ2 ,ℓ′2 )       (d,ℓ̃1 ℓ̃2 p1 q2 n′1 )=1
+                         µ2 (n′1 )=1 (bn′1 ϑ,ℓ1 ℓ2 ℓ′1 ℓ′2 )=(ℓ1 ℓ′1 ,ℓ2 ℓ′2 )=1 (d′ ,ℓ̃′ ℓ̃′ p1 q2 n′ )=1
+                                                                                                1 2             1
+                                   X*                             XXX                                                      (4.23)
+                                                                                               |νa1 νa′1 ||G(· · · )|,
+                              c (mod bq1 p2 ),                         a1 ,a′1 ,a2 ∈A,
+                 (ℓ̃′2 ℓ̃1 −ℓ̃2 ℓ̃′1 )p1 n′1 ≡(ℓ̃2 d′ −ℓ̃′2 d)cη     ∆6=0,
+                                                                           ′ ′ ′
+                                             (mod bq1 p2 η) (d,ℓ1 ,ℓ2 )6=(d ,ℓ1 ,ℓ2 )
+
+
+where
+                                                                        X
+                                                G(· · · ) :=                       e(· · · ),                              (4.24)
+                                                                       n′2 , (∗)
+
+
+
+
+                                                                       17
+and the argument of the exponential is
+
+                            ℓ̃2 ℓ̃′2 bp2 q2 n′2    ϑa2 (dℓ˜′1 − d′ ℓ˜1 )
+                       ϑ∆                       −                                 (mod 1).          (4.25)
+                             ℓ̃1 ℓ̃′1 q1 p1 n′1   bℓ̃1 ℓ̃′1 p1 n′1 bq1 q2 n′2
+The condition (∗) indicates that n′2 satisﬁes the following conditions:
+
+    n′2 ∈ I ∩ I ′ ,        q1 q2 n′2 ∈ N ,         ℓ̃1 p1 n′1 ≡ ℓ̃2 q2 n′2 − cdη (mod bq1 p2 |d|η),
+    (n′2 , bdd′ n′1 ℓ1 ℓ2 ℓ′1 ℓ′2 ) = 1,           ℓ̃′1 p1 n′1 ≡ ℓ̃′2 q2 n′2 − cd′ η (mod bq1 p2 |d′|η),
+    ℓ̃1 p1 n′1 6= ℓ̃2 q2 n′2 ,                     ℓ̃′1 p1 n′1 6= ℓ̃′2 q2 n′2 .
+
+We remark that we could keep the condition (4.15) and drop the last two
+summands of (4.19) as they do not depend on n′2 . Also, notice that the con-
+dition (d, ℓ1 , ℓ2 ) 6= (d′ , ℓ′1 , ℓ′2 ) if a1 6= a′1 becomes simply (d, ℓ1, ℓ2 ) 6= (d′ , ℓ′1 , ℓ′2 )
+since if these triples are equal then ∆ 6= 0 implies a1 6= a′1 .
+    We apply Lemma 1 to the sum over n′2 , removing the second summand
+of (4.25) by using partial summation with the bound
+
+                       a2 (dℓ˜′1 − d′ ℓ˜1 )               |ϑ|ADL                |ϑ|AD
+                  ϑ                           ≪                               ≪        .
+                             ′     ′        ′
+                      bℓ̃1 ℓ̃1 p1 n1 q1 q2 n2          ′ 2         ′        ′
+                                                bℓ̃1 ℓ̃1 q1 p1 p2 n1 q1 q2 n2    bLN 2
+
+Note that n′2 runs over a ﬁnite union of intervals of length at most O(N/q1 q2 ),
+with a congruence condition modulo bq1 p2 [d, d′ ]η (provided that the sum is
+non-empty), where [a, b] is the LCM of a and b.
+    In the notation of Lemma 1 (and under the various conditions of the sums
+in (4.23)), we have γ = ℓ̃1 ℓ̃′1 q1 p1 n′1 , k = bq1 p2 [d, d′]η and
+
+            h = (γ, k) = q1 ([d, d′], ℓ̃1 ℓ̃′1 )(η, n′1) = q1 (d, ℓ̃′1)(d′ , ℓ̃1 )(η, n′1 ),
+            h1 = (k ∞ , γ) = (q∞      ′ ∞        ′       ′
+                               1 [d, d ] , ℓ̃1 ℓ̃1 )(η, n1 )q1 (p1 , q1 ) = (p1 , q1 )h,
+
+
+since q1 > 1 implies ℓ̃1 = ℓ̃′1 = 1, whence
+
+                                     γ      p1         n′1       ℓ̃1         ℓ̃′1
+                            γ1 :=       =                                             .
+                                     h1   (p1 , q1 ) (η, n′1 ) (d′ , ℓ̃1 ) (d, ℓ̃′1 )
+
+Thus, Lemma 1 gives
+                                         21
+                             N ℓ̃1 ℓ̃′1                                            |ϑ|AD 
+                                                                           
+                   ε                           (ϑ∆, γ1 )        N
+G(· · · ) ≪ M (p1 , q1 )                     +                                 1 +
+                           (p1 , q1 )p2          γ1      bηq21 q2 p2 [d, d′]        bLN 2
+
+                                                          18
+                   (∆, n′1 )p1        |ϑ|AD 
+                                
+               1
+               ε
+        ≪ M LN 2 + 2               1 +         .
+                  bq1 q2 [d, d′]        bLN 2
+    Now, if we deﬁne
+
+                   u := (ℓ̃′2 d − ℓ̃2 d′ , bq1 p2 ),                   v := (ℓ̃′2 d − ℓ̃2 d′ )/u
+(so that (v, bq1 p2 /u) = 1), then by the congruence condition (4.15) we have
+                                        ℓ̃′2 d ≡ ℓ̃2 d′ (mod u),                                                         (4.26)
+                                        p1 ℓ̃1 ≡ p1 ℓ̃′2 ℓ̃2 ℓ̃′1 (mod u)                                                (4.27)
+
+since (ℓ̃′2 , bq1 p2 ) = 1. Also, if v 6= 0, then
+                              (ℓ̃′ ℓ̃1 − ℓ̃2 ℓ̃′1 )p1 n′1
+                                                                                      
+                                                                                bq1 p2
+                       c ≡ −vη 2                                            mod         .                                (4.28)
+                                         u                                        u
+We remark that we can assume u ≤ 10DL        q1 p2
+                                                   . Indeed, if u > 10DL
+                                                                     q1 p2
+                                                                           > ℓ̃′2 d + ℓ̃2 d′
+then (4.26) implies ℓ̃′2 d = ℓ̃2 d′ . Thus u = bq1 p2 and d = d′ , ℓ2 = ℓ′2 since
+(d, ℓ̃2) = (d′ , ℓ̃′2 ) = 1. Moreover, (4.27) would give p1 ℓ̃1 = p1 ℓ̃′1 (since we can
+assume D/q1 p2 ≥ 1) and thus ℓ1 = ℓ′1 . So (d, ℓ1 , ℓ2 ) = (d′ , ℓ′1 , ℓ′2 ), and these
+terms have been previously excluded.
+     Thus, if we bound trivially the sum over c using (4.28) and drop some
+conditions by positivity, we ﬁnd
+  ∆6=0
+                       X      XXXX                       X               XX
+Vb,η     ≪ Mε
+                p1 p2 n′1 ∈N            ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,               u|bq1 p2 , u≤ 10DL         ,  |d|,|d′ |≤D/q1 p2 ,
+                                                                                                q1 p2
+                               p1 ,q1 |(ℓ1 ,ℓ′1 ), p2 ,q2 |(ℓ2 ,ℓ′2 ),                                  d≡ℓ̃′2 ℓ̃2 d′ (mod u)
+                                         (ℓ′2 ,bq1 p2 )=1              p1 ℓ̃1 ≡p1 ℓ̃′2 ℓ̃2 ℓ̃′1 (mod u)
+
+                                                    (∆, n′1 )p1        |ϑ|AD 
+                                                                 
+                                                1
+           XXX
+                               u |νa1 νa′1 | LN 2 + 2               1 +
+                                                   bq1 q2 [d, d′]        bLN 2
+            a1 ,a′1 ,a2 ∈A,
+                 ∆6=0
+              3
+           2     ε XXXX
+        2 A LN M
+              2                                                  X                    XX                      |ϑ|AD 
+≪ kνk                                                                                                     u 1+
+              p1 p2                                                                                             bLN 2
+                                 ℓ1 ,ℓ2 ,ℓ′1 ,ℓ′2 ∈L,   u|bq1 p2 , u≤ 10DL
+                                                                                         ′
+                                                                                   , |d|,|d |≤D/q1 p2 ,
+                                                                           q1 p2
+                                  p1 ,q1 |(ℓ1 ,ℓ′1 ),                                d≡ℓ̃′2 ℓ̃2 d′ (mod u)
+                                  p2 ,q2 |(ℓ2 ,ℓ′2 ),     p1 ℓ̃1 ≡p1 ℓ̃′2 ℓ̃2 ℓ̃′1
+                                  (ℓ′2 ,bq1 p2 )=1                 (mod u)
+                  3
+         2    2        ε
+                                                                                              
+      2 A DL N M
+                  2                   XX                X          L                     D           |ϑ|AD 
+≪ kνk                                                            u   +1                        +1 1+
+       (p1 + q1 )p1 q1 p22                                         u                    uq1 p2        bLN 2
+                                      ℓ2 ,ℓ′2 ∈L, u|bq1 p2 ,
+                                    p2 ,q2 |(ℓ2 ,ℓ′2 ) u≤ 10DL
+                                                          q p
+                                                           1 2
+
+
+
+                                                            19
+                  3
+         2    2        ε
+      2 A DL N M
+                  2                   X X DL       |ϑ|AD 
+≪ kνk                                            1+
+       (p1 + q1 )p1 q1 p22                q 1 p2     bLN 2
+                                    ℓ2 ,ℓ2 ∈L,
+                                       ′
+
+                                  p2 ,q2 |(ℓ2 ,ℓ′2 )
+                              3
+      kνk2 A2 D 2 L5 N 2 M ε           |ϑ|AD 
+≪                                    1+        .                                   (4.29)
+  (p1 + q1 )(p2 + q2 )p1 q21 p32 q2      bLN 2
+
+4.1.3.3     Total bound for the terms with (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) = 1
+By (4.20), (4.22) and (4.29), we obtain
+                                                    3
+                               |ϑ|AD  A2 D 2 L5 N 2 + AL2 N 2
+                                  2     ε
+               Vb,η ≪ kνk M 1 +
+                                 bLN 2 q1 p2 (p1 + q1 )(p2 + q2 )
+
+and thus, by (4.13) and (4.14), we have
+                                            1      1
+                  2   2   2   + L3 D 2 + N 2 /A) 
+                                  3
+                                         ε (Db
+                                                   2  |ϑ|AD 
+    Ub,η ≪ kνk A L N M            2                1+         .                    (4.30)
+                       q1 p2 (p1 + q1 )(p2 + q2 )      bLN 2
+
+                     ∗
+4.1.4     Bounding Ub,η : the case (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) > 1
+First, we observe that if (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) > 1, then (ℓ2 , ℓ′2 ) = (ℓ1 , ℓ′1 ) = 1 since
+we have (ℓ1 , ℓ2 ) = (ℓ′1 , ℓ′2 ) = 1, and so p1 = q1 = p2 = q2 = 1. Thus, we
+can repeat the same arguments of Section 4.1.3 in a slightly diﬀerent but
+                                                                                    ∗
+simpliﬁed form, and we obtain that the bound (4.30) holds also for Ub,η               .
+                                                                ′   ′
+      The only diﬀerence between this case and the (ℓ1 ℓ1 , ℓ2 ℓ2 ) = 1 case is that
+we cannot make the same choice of α, β, γ in (4.17) as α, β, γ would not be
+pairwise coprime (and neither we could invert ℓ̃2 ℓ̃′2 (mod ℓ̃1 ℓ̃′1 ) in (4.19)). To
+overcome this problem, it is enough to divide the sum over n′2 into congruence
+classes modulo (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) and apply (4.17) with γ = b(ℓ1 ℓ′1 , ℓ2 ℓ′2 ) rather
+than γ = b as in (4.18). The extra sum over the congruence classes modulo
+(ℓ1 ℓ′1 , ℓ2 ℓ′2 ) has the eﬀect of making us lose a factor of (ℓ1 ℓ′1 , ℓ2 ℓ′2 ) in the
+∆ 6= 0 terms, but this loss is recovered by the extra condition between the
+ℓ1 , ℓ′1 , ℓ2 , ℓ′2 . In fact, one can obtain a bound stronger than (4.30) in this case,
+since the resulting Kloosterman has smaller modulus.
+
+
+
+
+                                                       20
+4.1.5     The final bound for Sb,η
+Putting together (4.9), (4.12) with the bound (4.30) and its analogue for
+  ∗
+Ub,η , we obtain
+                                                               1 
+                     |ϑ|AD  12
+                                            
+                
+                 2      2            3
+                                          ε      1 1     3    N4
+ Sb,η ≪ kβk kνk b +             ALN 4 M D 2 b 4 + L 2 D + 1
+                      LN 2                                    A2
+                           12                1   1  1     5      1  (4.31)
+                     |ϑ|A
+                                         
+                                  3        b 4 N 2 L2   L 2N  N  4
+      ≪ kβk2kνk2 b +           ALN 4 M ε           1   +      + 1 ,
+                     NM                         M2         M   A2
+since D = 3 NML .
+
+4.2       The terms with (n′1, n′2) > 1
+                                 ∗
+In this section we bound Sb,η      (M, N, A, L; β, ν), which consists of the sum
+                      ′    ′
+(4.2) restricted to (n1 , n2 ) > 1. We recall the deﬁnition (4.4) of n′1 , n′2 :
+                                          n1                          n2
+                             n′1 :=                 ,    n′2 :=
+                                      (n1 , ℓ1 ℓ2 )               (n2 , ℓ1 ℓ2 )
+
+We write µ = (n′1 , n′2 ). This implies (µ, ℓ1 ℓ2 ) = 1 and n1 = µh1 , n2 =
+µh2 . Thus, denoting h′1 := (h1 ,ℓh11 ,ℓ2 ) , h′2 := (h2 ,ℓh21 ,ℓ2 ) , we automatically have
+(h′1 , h′2 ) = (h′1 h′2 , ℓ1 ℓ2 ) = 1 since n1 , n2 are square-free. It follows that
+                                                                                            
+   ∗
+             X            XXXXXXX                                               a1 m    a2 m
+Sb,η =                                                     βµh1 νa1 βµh2 νa2 e        −
+             µ>1,
+                                                                                bµh 1   bµh2
+                      ℓ1 ,ℓ2 ∈L,m∈M,h1 ,h2 ∈Nµ ,a1 ,a2 ∈A
+        (µ,ϑb)=1 (mbµϑ,ℓ1 ℓ2 h1 h2 )=(m,µb)=(ℓ1 ,ℓ2 )=(h′1 ,h′2 )=1,
+                     ℓ1 h1 ≡ℓ2 h2 (mod m), (h′1 h′2 ,ℓ1 ℓ2 )=1
+                                 ℓ1 h1 6=ℓ2 h2 , η|m
+           X
+      =              Sb,η (M, N/µ, A, L, βµ , ν),
+          1<µ≤N,
+          (µ,ϑb)=1
+
+
+where βµ (n) := βµn and Nµ = [N/(2µ), N/µ]. Thus, by (4.31)
+                   |ϑ|A  12       3
+                                        X kβµ k2  b 14 N 12 L 12    5
+                                                                    L2N     N4
+                                                                              1 
+   ∗
+ Sb,η ≪ kνk2   b+             ALN 4 M ε
+                                              1         1    1    +      + 1 1
+                    NM                  µ≤N µ
+                                              4     µ4 M 2          µM     µ4 A2
+                                             1 1 1             5      1 
+             2   2
+                        |ϑ|A  12      3
+                                           ε b N L
+                                              4  2    2      L2 N     N4
+        ≪ kβk kνk b +              ALN M4
+                                                  1      +          + 1 . (4.32)
+                         NM                     M2            M       A2
+
+                                                    21
+4.3     The final bound for the off-diagonal term
+By (4.5) and the bounds (4.31) and (4.32), we have
+                                              1 1 1       5     1 
+                 2       |ϑ|A  21
+                             2
+                                      3
+                                           ε  b4 N 2 L2   L2 N  N4
+      Eb,η ≪ kβk kνk b +           ALN 4 M          1   +      + 1 .
+                         NM                      M2        M    A2
+Thus, by (4.3)
+                                                              1 1         1 
+          ∗
+                                           |ϑ|A  21    3
+                                                            ε b N
+                                                               4   2   N  N4
+        Eb,1 ≪ kβk2 kνk2                 b+           ALN M
+                                                         4
+                                                                 1   +   + 1
+                                            NM                 M2      M  A2
+and so, by (4.1),
+                                       1 1 1      5    1 
+            2
+                    |ϑ|A  12
+                     2            3
+                                     ε b N L
+                                        4  2  2   L2N  N4
+    Ob ≪ kβk kνk b +           ALN M
+                                  4
+                                            1   +     + 1 . (4.33)
+                     NM                   M2       M   A2
+
+5      Optimizing the parameter L
+Combining (2.3) with the bounds for the diagonal (3.2) and oﬀ-diagonal
+terms (4.33) we obtain
+
+                         |ϑ|A  21
+                                         
+               2    2
+                      
+                                       ε            1    AM
+     Db ≪ kβk kνk 1 +              LM A(bLN) 2 +             +M
+                        bNM                              bN
+                                   3      5 1     1    5   7           
+                                 b 4 AN 4 L 2   b 2 AL 2 N 4    1  1
+                             +           1    +              + b2 A2 N
+                                      M2              M
+
+and thus, by (2.2),
+                                      1
+                     |ϑ|A  21 AM(bN) 2   AM 2 M 2
+                             
+            2    2       ε
+ Cb ≪ kβk kνk M 1 +               1     +     +
+                    bNM          L2       bLN   L
+                                               3          1    5                1   1     (5.1)
+                                              b 4 AM 2 N 4           1       3b 2 A 2 MN
+                                                                                     7
+                                          +           1            + b AL N +
+                                                                     2       2       4    .
+                                                    L2                              L
+
+We wish to choose L so that
+                                                                         1       1
+                          1          3    7        AM 2 M 2 b 2 A 2 MN
+                         b 2 AL 2 N 4 ≈                +   +           ,
+                                                   bLN   L        L
+
+                                                          22
+and L ≥ 2 log(bϑM). So we take
+                                             4                    4                       2
+                                         M5                   M5                      M5
+                       L=                3     11   +    1    2           7     +     1       3   + M ε.
+                                        b 5 N 10        b 5 A 5 N 10                A 5 N 10
+With this choice (5.1) implies
+
+                               |ϑ|A  21
+                                        
+                                                  1      3   1     5
+                 2     2            ε
+    Cb ≪ kβk kνk M 1 +                     AM(bN) 2 + b 4 AM 2 N 4
+                              bNM
+                           4              4         2          23 
+              1    7     M5            M5        M5          ε
+          + b 2 AN 4 3 11 + 1 2 7 + 1 3 + M
+                       b 5 N 10    b 5 A5 N 10 A 5 N 10
+                                       1
+                              |ϑ|A 2            1      3   1     5
+       ≪ kβk2 kνk2 M ε 1 +                 AM(bN) 2 + b 4 AM 2 N 4
+                              bNM
+                       6            1                                                                         
+                 AM 5 N 10                     1    2     6        7             7    1       3    13      1   7
+             +          2                +b A M N
+                                               5    5     5       10      +A b M N
+                                                                                10    2       5    10   + b AN .
+                                                                                                           2   4    (5.2)
+                      b5
+
+6     Removing the square-free condition
+We write n = bn′ , where n′ is square-free, b is square-full, and (b, n′ ) = 1.
+We have
+                        2                                              2
+ X X                   m          X X             X                   m
+            βn νa e ϑa      =                            βbn′ νa e ϑa ′
+ a∈A, n∈N ,
+                       n          b≤N,   a∈A,
+                                                                      bn
+                                                   ′                                     bn ∈N ,
+      (m,n)=1                                             (b,ϑ)=1,                    (bϑm,n′ )=1,
+                                                        b square-full                 n′ square-free
+                                                                                                                     2
+                 X
+                                − 21
+                                                    X                 1
+                                                                              X           X
+                                                                                                        ′ 2          m
+     ≪                      b                                     b   2                            µ(n ) βbn′ νa e ϑa ′
+                 b≤N,                                                      a∈A,
+                                                                                                                     bn
+                                               b≤N, (b,ϑ)=1                           bn′ ∈N ,
+             b square-full                      b square-full                       (bϑm,n′ )=1
+                                                                                  2
+              X                 1
+                                        X           X
+                                                                          ′ 2   m
+     ≪                      b   2                             µ(n ) βbn′ νa e ϑa ′    M ε.
+                                        a∈A,
+                                                                                bn
+         b≤N, (b,ϑ)=1                            bn′ ∈N ,
+          b square-full                        (bϑm,n′ )=1
+
+
+
+
+                                                                  23
+Thus,
+                                                                2
+                              X X X                            m
+C1 (M, N, A; β, ν) =                                 βn νa e a
+                                          a∈A, n∈N ,
+                                                               n
+                          m∈M
+                                                 (m,n)=1
+                                                                                                              2
+                                X                 1
+                                                       X           X           X
+                                                                                               ′ 2          m
+                      ≪                       b   2                                       µ(n ) βbn′ νa e ϑa ′    Mε
+                                                       m∈M,
+                                                                                                            bn
+                          b≤N, (b,ϑ)=1,                            a∈A        n′ ∈Nb ,
+                           b square-full              (m,b)=1               (bϑm,n′ )=1
+                                                         1
+                                          X
+                      = Mε                              b 2 Cb (M, N/b, A; βb , ν)
+                                    b≤N, (b,ϑ)=1
+                                     b square-full
+
+
+where βb (n) := µ(n)2 βbn and Nb := [N/(2b), N/b]. Now, if b ≤ B, we
+apply (5.2) and obtain that the contribution of those terms to C1 is bounded
+by
+                                                             1  5
+                  |ϑ|A  12 X
+                                               
+         2   ε
+                                     1
+                                             2      1    AM 2 N 4
+  ≪ kνk M 1 +                       b 2 kβb k AMN 2 +        1
+                  NM                                       b2
+                             b≤B,
+                                          b square-full
+                                      6      1            2        6       7          7    3    13                 7   
+                              AM N 10 5                A 5 M 5 N 10              A 10 M 5 N 10            AN 4
+                      + 1     +       1       +       4       + 5
+                       b2            b2              b5           b4      (6.1)
+                            1
+                      |ϑ|A 2
+                            
+                                      1   1        1   5        6    1
+  ≪ kβk2 kνk2 M ε 1 +          AMN 2 B 2 + AM 2 N 4 + AM 5 N 10 +
+                      NM
+                                                                        
+                                   2    6   7     7     3  13         7
+                               + A 5 M 5 N 10 + A 10 M 5 N 10 + AN 4 .
+
+For b > B we apply the trivial bound Cb (M, N/b, A, βb , ν) ≪ kνk2 A MbN kβb k
+and get that these terms contribute
+                                                                                                         1+ε
+                                                               2 1                        2 ANM
+                                          X
+              2               1+ε                                                 2
+        ≪ kνk ANM                                      kβb k               ≪ kβk kνk                           .
+                                                                b2
+                                                                       1
+                                                                                                B2
+                                                                                                     1
+                                                                                                                           (6.2)
+                                        b>B,
+                                    b square-full
+
+                      1
+We choose B = N 2 , so that combining (6.2) and (6.1) we obtain
+
+          2       2 |ϑ|A  21
+                      ε
+                          
+C1 ≪ kβk kνk M 1 +
+                   NM
+           3    1   5         6 1     2   6    7     7    3   13      7
+   × AMN 4 + AM 2 N 4 + AM 5 N 10 + A 5 M 5 N 10 + A 10 M 5 N 10 + AN 4 .
+
+                                                              24
+Notice that the third summand on the second line can be absorbed. Indeed,
+                       6  1          3
+if M ≪ N 2 , then AM 5 N 10 ≪ AMN 4 , whereas if M ≫ N 2 then one can
+obtain a stronger bound from Theorem 5 of [DFI97], which gives
+                             C1 ≪ kβk2 kνk2 AM 1+ε                          (6.3)
+                                              1   5           3       7
+in such range. Moreover, we also have AM N ≪ AMN + AN and thus
+                                              2   4           4       4
+
+                                     |ϑ|A  12
+           C1 ≪ kβk2 kνk2 (MN)ε 1 +
+                                      NM                        (6.4)
+                         3       7     2  6     7  7   3   13 
+                × AMN 4 + AN 4 + A 5 M 5 N 10 + A 10 M 5 N 10 ,
+and this bound holds also without the assumption ϑ, A, N ≪ M C , for some
+C > 0, since it is trivial otherwise.
+
+
+7     Completion of the proof of Theorem 1
+Combining the bound (6.4) for C1 and (2.1), we deduce
+                                           |ϑ|A  41
+  B(M, N, A) ≪ kαkkβkkνk(AMN)ε 1 +
+                                            NM                              (7.1)
+                  1   1   3     1   7     1   3    7      7    3   13 
+                A 2 M 2 N 8 + A 2 N 8 + A 5 M 5 N 20 + A 20 M 10 N 20 .
+If M ≥ N this implies
+                                      |ϑ|A  41 1 1 3          7    3    7 
+ B(M, N, A) ≪ kαkkβkkνk(MN)ε 1 +                A 2 M 2 N 8 + A 20 M 5 N 20 ,
+                                       MN
+which is Theorem 1 in the range M ≥ N. We then use the following remark
+to obtain (1.2) also in the range M < N.
+Remark 2. All the computations of Section 3 and 4 work, applying par-
+tial summation at appropriate places, also when an extra addend fa,ϑ (m, bn)
+(with fa,ϑ (x, y) satisfying (1.3)) is inserted in the exponential function in the
+definition (2.2) of Cb . Thus, one arrives at the bound
+                                                         |ϑ|A + X  21
+             B(f ; M, N, A) ≪ kαkkβkkνk(MN)ε 1 +
+                                                             MN              (7.2)
+                                     1    1  3      7   3   7 
+                               × A 2 M 2 N 8 + A 20 M 5 N 20
+in the case M ≥ N. Notice that the exponent of (1+ |ϑ|A+X
+                                                     MN
+                                                          ) is now 21 because
+in this case we need to apply partial summation also when dealing with the
+diagonal term and for the analogue of (6.3).
+
+                                       25
+  We now observe that the elementary reciprocity law allows us to write
+B(M, N, A) as
+                                                          
+                        XXX                        an   ϑa
+          B(M, N, A) =               αm βn νa e −ϑ    +      .
+                       m∈M,n∈N ,a∈A,
+                                                   m    mn
+                                              (m,n)=1
+
+Thus, if M < N we can apply (7.2) with the role of M and N switched
+and with fa,ϑ (x, y) := ϑa
+                        xy
+                           . Since fa,ϑ (x, y) satisﬁes the condition (1.3) with
+X = |ϑ|A, we obtain (1.2) for M < N, and so the proof of Theorem 1 is
+complete.
+
+
+8      Proof of Theorem 2
+We proceed in the same way as in the proof of Theorem 1, with very minor
+modiﬁcations. First, we assume bN ≥ M and in the oﬀ-diagonal term we
+split the sum modulo m into classes m ≡ c (mod 4bq1 p2 ) with (m, bq1 p2 ) =
+1 rather than modulo bq1 p2 . Notice that this implies ℓ̃2 q2 n′2 ≡ ℓ̃1 p1 n′1 −
+cd (mod 4d). Then, we can repeat the same arguments keeping the Jacobi
+symbol ( n1mn2 ) inside the summations, so that in the analogue of Section 4.1.1
+this factor will become
+                                                                                            
+       m              c             m                       c             d                  dm
+              =                                   =
+      n1 n2        q 1 p2      p1 q2 n′1 n′2             q 1 p2      p1 q2 n′1 n′2       p1 q2 n′1 n′2
+                                                                           −ℓ̃2 q2 n′2        ℓ̃1 p1 n′1
+                                                                                              
+                      c            d                 d             d
+              =
+                   q 1 p2      p1 q2 n′1        ℓ̃2 q2 n′2      ℓ̃2 q2         p1 n′1           q2 n′2
+                                                                                             
+                                                                                               ℓ̃1
+              = f (c, p1 , p2 , q1 , q2 , n′1 , n′2 )g(c, p1 , p2 , q1, q2 , n′1 , ℓ1 , ℓ2 ) ′ ,
+                                                                                               n2
+where
+                                           −q2 n′2        p1 n′1
+                                                            
+                                   c
+            f (. . . ) :=                                         ,
+                                q 1 p2     p1 n′1         q2n′2
+                                                           
+                         d              d          d       ℓ̃2     ℓ̃1
+        g(. . . ) :=         ′                                 ′
+                                                                       ,
+                      p1 q2 n1  ℓ̃1 p1 n′1 − cd ℓ̃2 q2    p1 n1    q2
+
+and where we used that ab is periodic modulo b in a if b ≥ 1 and is periodic
+                              
+
+modulo 4|a| in b if a 6= 0.
+
+                                                        26
+    Thus, we arrive at the analogue of (4.24) which will include an extra
+factor of ( nℓ̃1′ ). The rest of the argument is identical, with the diﬀerence
+                2
+that we apply (A.2) rather than (A.1). The fact that the former bound is
+weaker than the latter does not eﬀect the arguments when bN ≥ M. Thus,
+we obtain (7.1) and whence (1.5) when N ≥ M. This also implies (1.5) for
+M > N, as can be seen by using the reciprocity formulae for the Jacobi
+symbol and for m     n
+                       and applying the bound for the case N ≥ M.
+
+
+9     Proof of Corollary 1
+Proceeding as in [DFI95], we see that the error term in (1.4) is equal to
+X Z 4D X X X α̃dn (x)β̃dn (x + ∆)  h∆ n1   hx 
+                          1      2
+                                           e          e           dx + O(η),
+     0 dn ∈N ,dn ∈N ,h∈Z     dn  n
+                                1 2            d n2      dn1 n2
+d|∆        1       1   2   2
+      1≤|h|≤HD ε , (n1 ,n2 )=1
+
+with H = ηd ( M
+              N1
+                1
+                  +MN2
+                      2
+                        ), D = M1 N2 + M2 N1 and αr (x) := αr g(x/r), β̃r :=
+βr f (x/r). Applying Theorem 1 (in the version given by Remark 1) we see
+that we can bound the above sum by
+         X X            dD kαkkβk      dHD  21          7             1
+      ≪                        1    1 +          (N1 N2 ) 20 (N1 + N2 ) 4 +ε ,
+                    ε
+                      N1 N2 d 2         N1 N2
+        d|∆ 1≤|h|≤HD
+                                 23
+           3       M1 N2 M2 N1                           7            1
+      ≪η   2            +               kαkkβk(N1N2 ) 20 (N1 + N2 ) 4 +ε (M1 M2 )ε ,
+                   M2 N1 M1 N2
+since we can assume |∆| ≤ 4D (otherwise both T and the main term on the
+right hand side of (1.4) are identically zero) and since
+                                                             
+       dHD          N1     N2     M1 M2               M1 N2 M2 N1
+              =η        +             +        ≤ 2η        +        .
+       N1 N2       M1 M2          N1     N2           M2 N1 M1 N2
+
+
+A      Appendix: Weil’s bound for incomplete
+       Kloosterman sums
+In this appendix we give the following bounds for incomplete Kloosterman
+sums where the sums are subject to some coprimality and congruence con-
+ditions.
+
+                                               27
+Lemma 1. Let δ, k, γ ≥ 1, α, a, b, v ∈ Z and let I = {x ∈ [X ′ , X ′ + X], x ≡
+v (mod k)}. Let h := (k, γ), h1 := (k ∞ , γ), γ1 := hγ1 , where (m∞ , n) :=
+limr→∞ (mr , n). Then,
+                                                                             21
+                                                                                                   Xδ ε
+                                                           
+                  X         αx                        ε h1         γ1
+                          e              ≪ (γδ)                                    + (α, γ1 )           .          (A.1)
+                 x∈I,
+                            γ                           h        (α, γ1)                           γ1 k
+               (x,γδ)=1
+
+Moreover, if χ is a Dirichlet character modulo γ and c, d ≥ 1, a, b, β ∈ Z,
+then
+                                                  12                           ε
+    X             αx + βx           ε h1     γ1                     1   1
+                                                                          +ε X(cδ)
+         χ(x) e             ≪ (cγδ)                      + (α, γ1 ) 2 γ12            .
+    x∈I,
+                     γ                h    (α, γ 1)                           γ 1k
+  (x,γδ)=1,
+ (ax+b,c)=d
+                                                                                                                   (A.2)
+
+Proof. We start by proving (A.1). First of all, we notice that we can assume
+that (δ, γk) = (v, h) = 1 and k ≤ X. Also, the case δ > 1 can be easily
+obtained from the case δ = 1 by Möbius inversion. Indeed
+            X  αx  X                 X          
+                                                   αx
+                 e      =     µ(r1 )            e
+            x∈I,
+                     γ                              γ
+                                         r1 |δ          x∈I, (x,γ)=1,
+          (x,γδ)=1                                      x≡0 (mod r1 )
+                                                                            21 +ε                           !
+                                                      ε h1         γ1                             X
+                                          X
+                                    ≪             γ                                   + (α, γ1 )
+                                                        h        (α, γ1 )                        γ1 k
+                                          d|δ
+                                                                         21
+                                                                                   (α, γ1)Xδ ε
+                                                        
+                                                 ε h1         γ1
+                                    ≪ (γδ)                                     +               ,
+                                                  h         (α, γ1 )                   γ1 k
+by (A.1) in the case δ = 1. Similarly, the case (k, γ) > 1 can be recovered
+from the case h = (k, γ) = 1:
+  X  αx         X*       X  αx         X*  αcγ1  X  αh1 x 
+       e      =                 e       =         e                e
+  x∈I,
+          γ               x∈I ,
+                                  γ                    h1    x∈I ,
+                                                                      γ1
+                     c (mod h1 ),       c                          c (mod h1 ),                           c
+(x,γ)=1              c≡v (mod h) (x,γ1 )=1                         c≡v (mod h)                     (x,γ1 )=1
+                                     1                                                    1
+                                        +ε                                                  +ε
+                 X*                γ12         (α, γ1 )X                       ε h1     γ12                              X
+          ≪                                1 +                          ≪δ                             + δ ε (α, γ1 )        ,
+                                                γ1 k hh1
+                                                                                                   1
+                                  (α, γ1 ) 2                                       h (α, γ1)       2                    γ1 k
+               c (mod h1 ),
+              c≡v (mod h)
+
+
+                                                         28
+where Ic := I ∩ {x ≡ c (mod h1 )}. Thus, we can assume h = 1 and simi-
+larly also that (α, γ) = 1. Now, applying the Erdös-Turán inequality as in
+Lemma 8 of [DFI97], we ﬁnd
+            X  αx         X +k                X 1
+                 e       ≤       |S(α, 0; γ)| +        |S(α, rk; γ)|.
+            x∈I,
+                     γ       γk                    γ
+                                                     r
+                                                                     1≤r≤ 2
+               (x,γ)=1
+
+
+Thus, using Weil’s bound for |S(α, rk; γ)| and observing that |S(α, 0; γ)| is
+a Ramanujan sum and thus is bounded by (α, γ), we obtain (A.1).
+    To prove (A.2) we can proceed in a similar way. As before, we assume
+(δ, γk) = (v, h) = 1, k ≤ X and δ = 1. Also, we can assume d|c, (a, c) = 1.
+    Moreover, we can deduce the case c > 1 from the case c = 1 as the
+following. For the case δ > 1, we start by using Möbius inversion and we
+obtain
+                           X                                       
+     X             αx + βx                   X                αx + βx
+           χ(x) e            =      µ(r)              χ(x) e           .
+     x∈I,
+                       γ                                         γ       (A.3)
+                               r|c,      x∈I, (x,γ)=1,
+   (x,γ)=1,                                    d|r           x≡−ab (mod r)
+ (ax+b,c)=d
+
+
+Next, we let r = g1 g2 , where g1 is the largest divisor of r such that (γ/(γ, g1), g1 ) =
+1. Also, we write γ = f1 f2 where f1 = (γ, g1 ) and notice that (g1 , g2 ) =
+(f1 , f2 ) = 1 and f1 |g1 , g2 |f2 (and thus also (f1 , g2 ) = (g1 , f2 ) = 1). Also, we
+can write χ as χ1 χ2 , where for i = 1, 2, χi is a Dirichlet character modulo fi .
+Using the orthogonality of additive character we obtain that the left hand
+side of (A.3) is equal to
+      X µ(r) X                                                             
+                               uab        X                  αx + βx ux
+                           e                      χ(x) e                 +
+            g2                  g2                              γ          g2
+     r|c,               u (mod g2 )            x∈I, (x,γ)=1,
+     d|r                                      x≡−ab (mod g1 )
+         X 1                                                                            
+                           X               X                   αf1 x + (βf1 + uf2 /g2 )x
+     ≤                                               χ2 (x) e                              ,
+                   g2                                                     f2
+            r|c,        u (mod g2 )    x∈I, (x,γ)=1,
+            d|r                       x≡−ab (mod g1 )
+
+
+since x ≡ −ab (mod f1 ) and thus the Chinese remainder theorem gives
+                                                                      
+         αx + βx                  αabf2 + βabf2              αf1 x + βf1 x
+ χ(x) e            = χ1 (−ab) e −                 χ2 (x) e                   .
+            γ                           f1                         f2
+
+                                                        29
+Thus, applying (A.2) in the case c = 1 we obtain
+                                                                        1
+                    
+                   αx + βx
+                                       X  h′  γ ′  2                                      
+                                                                          ′ 12 ′ 2 +ε X
+    X                                                                            1
+                                                ε 1     1
+            χ(x) e                    ≪        γ ′               + (α, γ1 ) γ1
+     x∈I,
+                      γ                           h (α, γ1′ )                         γ1′ k ′
+                                         r|c
+   (x,γ)=1,                                               21
+                                             ε h1   γ1                              X
+ (ax+b,c)=d                                                              1    1
+                                      ≪ (γc)                   + (α, γ1) 2 γ1 2 +ε      ,
+                                               h (α, γ1)                           γ1 k
+where we used the notation
+                                                                   ∞
+k ′ := [g1 , k],   h′ = (k ′ , f2 ) := (k, f2 ),        h′1 := (k ′ , f2 ) = (k ∞ , f2 ),   γ1′ := f2 /h′1
+                                                    1                   1            1      1
+since (c, k) = 1. Moreover γ1′ |γ1 and γ1′ 2 k ′ = [g1 , k]f22 (k ∞ , f2 )− 2 ≥ γ12 k since
+                                                                  1            1
+f1 |g1 and thus [g1 , k] ≥ [f1 , k] = f1 k/(k, f1 ) ≥ f12 k(k, f1 )− 2 .
+     The rest of the argument is essentially identical as in the case of (A.1),
+with the only diﬀerence being in the last step, where we need to use Weil’s
+bound for both summands.
+
+
+References
+[BCH] R. Balasubramanian, J. B. Conrey, and D. R. Heath-Brown, Asymp-
+   totic mean square of the product of the Riemann zeta-function and a
+   Dirichlet polynomial. J. Reine Angew. Math. 357 (1985), 161-181.
+
+[BS] Banks, W.D.; Shparlinski, I.E. Fractional parts of Dedekind sums,
+   arXiv: 1411.1820.
+
+[BCR] Bettin, S.; Chandee V.; and Radziwill, M. The mean square of the
+   product of the Riemann zeta function with Dirichlet polynomials, arXiv:
+   1411.7764.1, to appear in J. Reine Angew. Math.
+
+[BFI] Bombieri, E.; Friedlander, J.B.; Iwaniec, H. Primes in arithmetic pro-
+   gressions to large moduli. Acta Math. 156 (1986), no. 3-4, 203–251.
+
+[DI] Deshouillers, J.-M.; Iwaniec, H. Kloosterman sums and Fourier coeffi-
+    cients of cusp forms. Invent. Math. 70 (1982/83), no. 2, 219–288.
+
+[DFI95] Duke, W.; Friedlander, J.; Iwaniec, H. Representations by the deter-
+   minant and mean values of L-functions. Sieve methods, exponential sums,
+
+                                                   30
+   and their applications in number theory (Cardiﬀ, 1995), 109–115, London
+   Math. Soc. Lecture Note Ser., 237, Cambridge Univ. Press, Cambridge,
+   1997.
+
+[DFI97] Duke, W.; Friedlander, J.B.; Iwaniec, H. Bilinear forms with Kloost-
+   erman fractions. Invent. Math. 128 (1997), no. 1, 23–43.
+
+[DFI02] Duke, W.; Friedlander, J. B.; Iwaniec, H. The subconvexity problem
+   for Artin L-functions. Invent. Math. 149 (2002), no. 3, 489–577.
+
+[DFI12] Duke, W.; Friedlander, J.B.; Iwaniec, H. Weyl sums for quadratic
+   roots. Int. Math. Res. Not. IMRN 2012, no. 11, 2493–2549.
+
+[Fou] Fouvry, Étienne Autour du théorème de Bombieri-Vinogradov. Acta
+   Math. 152 (1984), no. 3-4, 219–244.
+
+[Shp] Shparlinski, I.E. On the distribution of solutions to linear equations.
+   Glas. Mat. Ser. III 44(64) (2009), no. 1, 7–10.
+
+
+   S. Bettin, Centre de Recherches Mathématiques, Université de Montréal
+C.P. 6128; succursale Centre-ville, Montréal (Québec); H3C 3J7 Canada
+   E-mail address: bettin@crm.umontreal.ca
+   V. Chandee, Department of Mathematics, Burapha University; Chonburi;
+20131 Thailand
+   E-mail address: vorrapan@buu.ac.th
+
+
+
+
+                                     31
+

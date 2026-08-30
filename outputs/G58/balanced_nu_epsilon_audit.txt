@@ -1,0 +1,54 @@
+Exact balanced p,r exponent 1/4 MainProp epsilon audit
+Source: A u1 < nu-e; B 2nu+u2+2u3 < 1-8e; C theta+nu+u1+5u2+2u3 < 2-15e; D 2theta(nu+u3-u2)+nu+u1+5u2+2u3 <2-15e; theta=7/32.
+
+Q1,Q2: u=1/4,1/4,0
+  lower A: nu > 1/4 + (1)e
+  upper B: nu < 3/8 + (-4)e
+  upper C: nu < 9/32 + (-15)e
+  upper D: nu < 39/92 + (-240/23)e
+
+Q1,Q3: u=1/4,0,1/4
+  lower A: nu > 1/4 + (1)e
+  upper B: nu < 1/4 + (-4)e
+  upper C: nu < 33/32 + (-15)e
+  upper D: nu < 73/92 + (-240/23)e
+
+Q2,Q3: u=0,1/4,1/4
+  lower A: nu > 0 + (1)e
+  upper B: nu < 1/8 + (-4)e
+  upper C: nu < 1/32 + (-15)e
+  upper D: nu < 4/23 + (-240/23)e
+
+Q1 bundled: u=1/2,0,0
+  lower A: nu > 1/2 + (1)e
+  upper B: nu < 1/2 + (-4)e
+  upper C: nu < 41/32 + (-15)e
+  upper D: nu < 24/23 + (-240/23)e
+
+Q2 bundled: u=0,1/2,0
+  lower A: nu > 0 + (1)e
+  upper B: nu < 1/4 + (-4)e
+  upper C: nu < -23/32 + (-15)e
+  upper D: nu < -9/46 + (-240/23)e
+
+Q3 bundled: u=0,0,1/2
+  lower A: nu > 0 + (1)e
+  upper B: nu < 0 + (-4)e
+  upper C: nu < 25/32 + (-15)e
+  upper D: nu < 25/46 + (-240/23)e
+
+At e=1/10000:
+  Q1,Q2: (2501/10000, 1119/4000) limiting=C feasible=True
+  Q1,Q3: (2501/10000, 156/625) limiting=B feasible=False
+  Q2,Q3: (1/10000, 119/4000) limiting=C feasible=True
+  Q1 bundled: (5001/10000, 1249/2500) limiting=B feasible=False
+  Q2 bundled: (1/10000, -2881/4000) limiting=C feasible=False
+  Q3 bundled: (1/10000, -1/2500) limiting=B feasible=False
+
+At e=1/1000:
+  Q1,Q2: (251/1000, 213/800) limiting=C feasible=True
+  Q1,Q3: (251/1000, 123/500) limiting=B feasible=False
+  Q2,Q3: (1/1000, 13/800) limiting=C feasible=True
+  Q1 bundled: (501/1000, 62/125) limiting=B feasible=False
+  Q2 bundled: (1/1000, -587/800) limiting=C feasible=False
+  Q3 bundled: (1/1000, -1/250) limiting=B feasible=False

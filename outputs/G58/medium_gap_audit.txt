@@ -1,0 +1,23 @@
+Medium-gap r-factor audit
+
+Let a fixed dyadic HB cell have V_i=x^{v_i+o(1)}, v_i>0, sum v_i=1, and fixed r. Let y=exp((log x)^(1/10)).
+
+Literal Route037 choice z=x^(1/100):
+- G55's one-dimensional implementation takes a sieve level comparable to V_i^(1/2).
+- To keep a fixed positive upper-sieve parameter and to make the repeated-cell O(z^2) term power-saving after multiplying by x/V_i, one needs v_i>2/100 (with comfortable slack in the concrete proof).
+- Therefore the sentence "every positive-length factor" is too broad with one universal z=x^(1/100): a fixed-power factor x^0.005 is positive-length but the quoted proof cannot be copied verbatim.
+
+Repair for every fixed-power cell:
+Choose z_i=x^{zeta_i} with 0<zeta_i<min(1/100,v_i/4). Then D_i=V_i^(1/2) has log D_i/log z_i>2, the repeated-cell error x*z_i^2/V_i is power-saving, and Mertens gives
+  log y/log z_i = (1/zeta_i)*(log x)^(-9/10).
+Thus for each coordinate
+  #E_i << V_i (log x)^(-9/10)+V_i*x^{-c_i},
+and, after dropping the joint product/coprimality constraints (which only enlarges the absolute-value set),
+  #E_all << x (log x)^(-9r/10)+x^(1-c+o(1)).
+The product bound is deterministic Cartesian counting; it does not assume probabilistic independence.
+
+Restoring one HB logarithm and one Route006 log d gives
+  x (log x)^(2-9r/10)+x^(1-c+o(1)).
+At the Route037 per-dyadic target o(x/log^2 x), this is sufficient iff 9r/10-2>2, hence for integer r iff r>=5. For r=5 the margin is exactly (log x)^(-1/2) beyond x/log^2 x; for r=4 it is x/log^(8/5) and misses by log^(2/5).
+
+This is a fixed-cell statement. Summing an unrestricted number O((log x)^{r-1}) of dyadic HB scale cells is not justified by the r=5 half-log margin. The perfectly balanced j=3 and j=4 witnesses are individual fixed cells, so this issue does not affect their removal. A global all-cells theorem needs either aggregation before dyadic triangle inequalities or more logarithmic saving.

@@ -1,0 +1,12 @@
+﻿all assertions passed
+canonical m=255, alpha=10: W_low=2.708050201102, log(p1p2)=2.708050201102, W_high=-2.708050201102
+equality alpha=p3=17: W_low=2.833213344056, W_high=-2.833213344056
+equality alpha=p1p2=15: W_low=-0.000000000000, W_high=-0.000000000000
+prime m=17: W_total=2.833213344056=Lambda(m)
+proper prime power m=49: raw W_total=1.945910149055=Lambda(m), mu^2(m)=0
+gcd example N=24, m=15, n=9: Lambda(n)*(W_low+W_high)=0.000e+00
+centering example N=266, B={255}, alpha=10, K=26.500
+  S1^B=6.493620775724, S2^B=-6.493620775724, sum=-8.882e-16
+  restricted physical P_B=-6.493620775724, restricted mean M_B=4.436499217672, discrepancy E_B=-10.930119993396
+  M_B is nonzero: physical sector excision is not a pointwise cancellation of centered means.
+general-sign example m=30, alpha=10: W_low=-0.693147180560=-log2, W_high=0.693147180560=+log2

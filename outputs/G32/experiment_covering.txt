@@ -1,0 +1,53 @@
+prime horizon X=50000, odd primes=5132
+
+Z=7, q_count=3
+chosen=3:2(hit 2575), 5:3(hit 650), 7:5(hit 328)
+uncovered=1579 (0.307677 of odd primes <=X)
+M digits=3, least CRT representative digits=2
+avoiding reduced classes A=15; A/phi(M)=3.125000e-01
+M^5 digits=12
+first_uncovered=[7, 31, 37, 67, 79, 97, 109, 127, 139, 151, 157, 181, 199, 211, 241, 277, 307, 331, 337, 349]
+
+Z=13, q_count=5
+chosen=3:2(hit 2575), 5:3(hit 650), 7:5(hit 328), 11:8(hit 166), 13:7(hit 125)
+uncovered=1288 (0.250974 of odd primes <=X)
+M digits=5, least CRT representative digits=4
+avoiding reduced classes A=1485; A/phi(M)=2.578125e-01
+M^5 digits=23
+first_uncovered=[31, 37, 67, 79, 97, 109, 127, 139, 157, 181, 199, 211, 277, 307, 331, 337, 367, 379, 409, 421]
+
+Z=29, q_count=9
+chosen=3:2(hit 2575), 5:3(hit 650), 7:5(hit 328), 11:8(hit 166), 13:7(hit 125), 17:12(hit 88), 19:18(hit 75), 23:10(hit 60), 29:11(hit 45)
+uncovered=1020 (0.198753 of odd primes <=X)
+M digits=10, least CRT representative digits=10
+avoiding reduced classes A=214708725; A/phi(M)=2.101135e-01
+M^5 digits=50
+first_uncovered=[31, 67, 109, 139, 157, 181, 211, 277, 307, 331, 337, 367, 409, 421, 457, 487, 499, 541, 571, 577]
+
+Z=53, q_count=15
+chosen=3:2(hit 2575), 5:3(hit 650), 7:5(hit 328), 11:8(hit 166), 13:7(hit 125), 17:12(hit 88), 19:18(hit 75), 23:10(hit 60), 29:11(hit 45), 31:13(hit 41), 37:1(hit 34), 41:38(hit 31), 43:29(hit 30), 47:5(hit 27), 53:35(hit 24)
+uncovered=833 (0.162315 of odd primes <=X)
+M digits=20, least CRT representative digits=19
+avoiding reduced classes A=799736446901266875; A/phi(M)=1.803254e-01
+M^5 digits=98
+first_uncovered=[31, 67, 109, 139, 157, 181, 211, 277, 307, 331, 337, 367, 409, 421, 457, 487, 499, 541, 577, 601]
+
+Z=97, q_count=24
+chosen=3:2(hit 2575), 5:3(hit 650), 7:5(hit 328), 11:8(hit 166), 13:7(hit 125), 17:12(hit 88), 19:18(hit 75), 23:10(hit 60), 29:11(hit 45), 31:13(hit 41), 37:1(hit 34), 41:38(hit 31), 43:29(hit 30), 47:5(hit 27), 53:35(hit 24), 59:40(hit 20), 61:56(hit 21), 67:5(hit 17), 71:32(hit 19), 73:58(hit 18), 79:68(hit 15), 83:17(hit 15), 89:15(hit 13), 97:25(hit 14)
+uncovered=681 (0.132697 of odd primes <=X)
+M digits=37, least CRT representative digits=36
+avoiding reduced classes A=44148215542940151628274967912609375; A/phi(M)=1.591502e-01
+M^5 digits=182
+first_uncovered=[31, 67, 109, 157, 181, 211, 307, 331, 337, 367, 409, 421, 457, 487, 499, 577, 601, 619, 661, 739]
+
+Exact local-density checks
+Z=7 N=100 M=210 brute=20 formula=20 match=True
+Z=7 N=102 M=210 brute=30 formula=30 match=True
+Z=7 N=110 M=210 brute=20 formula=20 match=True
+Z=7 N=126 M=210 brute=36 formula=36 match=True
+Z=7 N=130 M=210 brute=20 formula=20 match=True
+Z=13 N=100 M=30030 brute=1980 formula=1980 match=True
+Z=13 N=102 M=30030 brute=2970 formula=2970 match=True
+Z=13 N=110 M=30030 brute=2200 formula=2200 match=True
+Z=13 N=126 M=30030 brute=3564 formula=3564 match=True
+Z=13 N=130 M=30030 brute=2160 formula=2160 match=True

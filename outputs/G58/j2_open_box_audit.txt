@@ -1,0 +1,18 @@
+j=2 four-effective-factor open-box audit
+Box B: 0.17<a,b<0.19; 0.31<c,d<0.33; a+b+c+d=1. Here a,b are m1,m2 exponents and c,d are n1,n2 exponents.
+All original factors are fixed positive powers and a,b<1/5.
+
+Oriented nontrivial subproduct exponents <=1/2 lie only in:
+  m single: (0.170,0.190))
+  n single: (0.310,0.330))
+  m1m2 / complement n1n2: (0.340,0.380))
+  mixed pair, oriented to <=1/2: (0.480,0.500)]
+Therefore even granting every subproduct as a legal MainProp N-sequence, none meets the balanced-semiprime closure windows (0,1/32) or (1/4,9/32); strict epsilon only shrinks them.
+
+Type-I/Fundamental: max(c,d)<0.33<1/2, so no individual unweighted n-variable is long enough for q~x^(1/2).
+DoubleDivisor: residual exponent s=a+b is in (0.34,0.38). At epsilon=0 the root-scale condition is s<=1/4, hence it fails with fixed margin >=0.09.
+  exact source ceiling at epsilon=1/10000: s <= 4991/19991 = 0.249662.
+  exact source ceiling at epsilon=1/1000: s <= 491/1991 = 0.246610.
+Maynard Triple: requires three explicit smooth/unweighted n-variables plus one arbitrary residual coefficient; j=2 has only two unweighted n_i. A mu-weighted m_i cannot be inserted as the third smooth distinguished variable by the stated theorem.
+Route033: any tuple with a medium prime divisor in any one of the four variables is reducible to the short-prime weighted BC cell after the mu/log separation. The surviving sector is therefore the all-gap-sifted four-factor sector.
+With y=exp((log x)^(1/10)), each gap factor costs (log x)^(-9/10). Four factors give (log x)^(-18/5); restoring HB log and Route006 log d gives x*(log x)^(-8/5), short of the dyadic target o(x/log^2 x) by (log x)^(2/5).

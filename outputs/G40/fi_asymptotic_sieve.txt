@@ -1,0 +1,1367 @@
+                                                                   Annals of Mathematics, 148 (1998), 1041–1065
+
+
+
+
+                                                           Asymptotic sieve for primes
+arXiv:math/9811186v1 [math.NT] 1 Nov 1998
+
+
+
+
+                                                               By John Friedlander and Henryk Iwaniec
+
+
+
+
+                                                               1. Heuristics and statement of results
+
+                                                  For a long time it was believed that sieve methods might be incapable
+                                            of achieving the goal for which they had been created, the detection of prime
+                                            numbers. Indeed, it was shown [S], [B] to be inevitable that, in the sieve’s
+                                            original framework, no such result was possible although one could come tan-
+                                            talizingly close. This general limitation is recognized as the “parity problem”
+                                            of sieve theory.
+                                                  More recently, beginning with the work [IJ], this goal has in certain cases
+                                            become possible by adapting the sieve machinery to enable it to take advantage
+                                            of the input of additional analytic data. There have been a number of recent
+                                            developments in this regard, for example [H], [DFI], [FI], and several recent
+                                            works of R.C. Baker and G. Harman. The story however is far from finished.
+                                                  In this paper we consider a sequence of real nonnegative numbers
+
+                                            (1.1)                                  A = (an )
+
+                                            with the purpose of showing an asymptotic formula for
+                                                                               X
+                                            (1.2)                       S(x) =    an Λ(n)
+                                                                                       n ⩽x
+
+                                            where Λ(n) denotes the von Mangoldt function. The sequence A can be quite
+                                            thin although not arbitrarily so. Setting
+                                                                                     X
+                                            (1.3)                            A(x) =    an
+                                                                                          n ⩽x
+                                                                                           √
+                                            we require that A(x) be slightly larger than A( x); precisely
+                                                                                  √
+                                            (1.4)                      A(x) ≫ A( x)(log x)2 .
+
+                                                  *JF was supported in part by NSERC grant A5123 and HI was supported in part by NSF
+                                            grant DMS-9500797.
+1042                JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+       It is easy to predict the main term for S(x) by using the formula
+                                        X
+                               Λ(n) = −    µ(d) log d .
+                                         d|n
+
+Inserting this in (1.2) we arrange S(x) as
+                                     X
+                              S(x) =     λd Ad (x)
+                                        d⩽x
+
+where λd = −µ(d) log d and Ad (x) are the congruence sums
+                                       X
+(1.5)                     Ad (x) =            an .
+                                           n ⩽x
+                                        n≡0 (mod d)
+
+    Hence the problem reduces to that of the asymptotic evaluation of the
+sums Ad (x). In practice there is no problem to obtain a bound of the correct
+order of magnitude with considerable uniformity. We assume that
+(1.6)                         Ad (x) ≪ d−1 τ (d)8 A(x)
+uniformly in d ⩽ x1/3 . Of course this bound is crude and we need more precise
+formulas if we are insisting on asymptotic results. We assume that we can
+approximate Ad (x) by writing
+(1.7)                       Ad (x) = g(d)A(x) + rd (x) ,
+so g may be regarded as a density function and rd (x) may be regarded as a
+rather small remainder term. In the leading term we assume that g is multi-
+plicative and satisfies
+(1.8)                       0 ⩽ g(p) < 1,      g(p) ≪ p−1 ,
+for all primes. Moreover, some regularity in the distribution of g(p) is required.
+We express this by assuming that for y ⩾ 2
+                    X
+                       g(p) = log log y + c + O (log y)−10
+                                                            
+(1.9)
+                     p ⩽y
+
+with some constant c.
+    Now we can write by (1.7)
+                             S(x) = H(x)A(x) + R(x)
+where
+                                       X
+(1.10)                      H(x) = −         µ(d)g(d) log d
+                                       d⩽x
+
+and R(x) is the remainder term
+                                        X
+(1.11)                         R(x) =          λd rd (x) .
+                                        d⩽x
+                         ASYMPTOTIC SIEVE FOR PRIMES                           1043
+
+The hypothesis (1.9) allows us (see (2.4)) to extend (1.10) to the complete
+series getting by partial summation,
+                           H(x) = H + O (log x)−1
+                                                  
+(1.12)
+where H is the positive constant
+                                        X
+(1.13)                       H=−            µ(d)g(d) log d .
+                                        d
+
+That this is positive follows since the series is also given by the infinite product
+                               Y                     −1
+(1.14)                    H=      (1 − g(p)) 1 − 1p        .
+                                p
+
+Hence we conclude that
+                   S(x) = HA(x) 1 + O (log x)−1 + R(x) .
+                                              
+(1.15)
+This would finish the job if only one could ignore the remainder term R(x),
+but in general this is nothing but a wishful dream. A primary reason is that it
+is impossible in practice to control the individual error terms rd (x) uniformly
+for d ⩽ x.
+     We assume that the error terms satisfy
+                                                          22
+                        X
+(R)                         µ2 (d)|rd (t)| ⩽ A(x)(log x)−2
+                       d⩽D
+
+for all t ⩽ x with some D = D(x) such that
+                                    2
+(R1)                             x 3 < D(x) < x .
+The assumption (R) is quite realistic since D(x) is not necessarily required to
+be near x. But such a choice of D(x) necessitates some additional hypothesis
+by means of which one would be able to avoid an encounter with the extremely
+large moduli.
+     We assume an estimate for bilinear forms of the following type:
+                                                              22
+              X      X
+(B)                        γ(n)µ(mn)amn ⩽ A(x)(log x)−2
+                m    N <n⩽2N
+                      mn⩽x
+
+for every N with
+                                √           √
+(B1)                         ∆−1 D < N < δ−1 x
+for some δ = δ(x) ⩾ 2 and ∆ = ∆(x) ⩾ 2, and where the coefficients are given
+by
+                                         X
+(B2)                   γ(n) = γ(n, C) =      µ(d) .
+                                                d|n,d⩽C
+1044               JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+This is required for every C with
+(B3)                            1 ⩽ C ⩽ xD−1 .
+     Remarks. Since C is relatively small the coefficients γ(n, C) behave more
+or less as constant; indeed we have γ(n, 1) = 1. A thorough examination of
+γ(n, C) can be found in [DIT].
+    Finally, for simplicity we assume that the sequence A is supported on
+squarefree numbers, that is
+(1.16)                      an = 0     if µ(n) = 0 .
+In Section 9 we remove this assumption at the expense of strengthening slightly
+the hypothesis (R) and introducing a few extra minor conditions.
+     Our main result is
+     Theorem 1. Assuming the above hypotheses, we have
+                                                    
+              X                              log δ(x)
+(1.17)             ap log p = HA(x) 1 + O                ,
+              p ⩽x
+                                            log ∆(x)
+
+where the implied constant depends only on the function g.
+     In practice (B) can be established in the range (B1) for δ = (log x)α and
+∆ = xη with some positive constants α, η. For these choices the error term
+in (1.17) becomes O(log log x/ log x) and this cannot be improved by refining
+our arguments. If log δ(x) ≫ log ∆(x) then the error term exceeds the main
+term and (1.17) follows from the upper bound sieve. Therefore for the proof
+we may assume that x ⩾ ∆(x)A , ∆(x) ⩾ δ(x)A , and δ(x) ⩾ A for any fixed
+positive constant A. Note also that it suffices to prove the Theorem with ∆(x)
+in the inequality (B1) replaced by ∆(x)A (and similarly for δ(x)).
+     Most of the assumptions made above are standard ones from sieve theory.
+We have tried to choose them so that they are not difficult to verify in practice
+and have made no attempt to choose a minimal set. For example, some of
+the information about the multiplicative function g is stronger than necessary.
+The assumption (1.9) is as strong as the prime number theorem; it could be
+weakened considerably but it is not worth the effort. What needs to be said is
+that (1.9) is not crucial for breaking the parity problem.
+     In the classical sieve machinery all of the above assumptions but (B) are
+present in one form or another and, of these, (R) is the fundamental one.
+As already mentioned, with (R) alone one cannot capture the primes, even
+for D(x) = x1−ε , which is the case treated by Bombieri [B]. It is clear that
+D(x) = x cannot happen in practice. Actually, for thin sequences A one cannot
+expect (R) to hold with D(x) > A(x) and for such sequences the classical sieve
+does correspondingly worse.
+                        ASYMPTOTIC SIEVE FOR PRIMES                         1045
+
+     By introducing into the sieve axioms the additional hypothesis (B) we
+shall be able to resolve the “parity problem” and detect primes. Our theorem
+gives conditions under which one can guarantee the expected number of primes
+in the sequence A. Note that in case D(x) = x1−ε very little is required in the
+range (B1) of the bilinear forms, namely
+                                1   ′          1
+                              x 2 −ε < N < x 2 −ε
+for some ε′ > ε > 0 with ε′ → 0 and ε/ε′ → 0, to produce the expected
+asymptotic formula. For thin sequences, D(x) must be less than A(x) and
+then the required range (B1) is somewhat larger but nevertheless we still retain
+the asymptotics for primes under reasonable assumptions. We could arrange
+our combinatorial arguments somewhat differently to come up with (B1) for
+smaller N but it would be applicable only for sequences sufficiently dense.
+                                        √
+     Note that the restriction N < δ−1 x in (B1) makes (B) realistic whereas
+                        √
+requiring (B) for N = x would not be, for reasons similar to the prohibition
+of D(x) = x in (R). Were we to make this seemingly slight extension in the
+range of (B), we would be able to give a simpler proof, but of a result with
+virtually no application. We overcome the additional difficulty occurring in
+                     √           √
+the short range δ−1 x ⩽ N ⩽ x with the aid of a device used by Bombieri    √
+in [B]. Also, our stipulation of the lower bound restriction√N > ∆−1 D in
+(B1) is essential; indeed by narrowing this slightly to N > D we would not
+be able to break the parity problem.
+     It is worth mentioning that the source of cancellation in the bilinear form
+in (B) comes from the sign changes of the Möbius function µ(mn) in the
+inner sum so there is no need to express this sum in terms of the remainder
+rmn (x), as in some other works, cf. [I]. There is also the Möbius function
+µ(d) in the coefficient γ(n, C). Here d must be quite a bit smaller than N to
+ensure that µ(d) does not completely neutralize µ(n). By (B1-B3) we know
+that d < C < x∆N D −3/2 , so our hypothesis (B) can be realistic only if D is
+somewhat larger than x2/3+ε .
+     To get an idea of the role of (B) in enabling us to detect primes let us
+recall a well-known example of Selberg which draws attention to the failure
+of the classical set-up. Let A = (an ) with an = 12 (1 + λ(n)) where λ is the
+Liouville function so an is the characteristic function of the integers having an
+even number of prime factors, in particular ap = 0 for every p. This sequence
+satisfies (R) with D = x1−ε but fails to satisfy (B). Even if we were to refine
+(B) replacing amn by rmn (x) it would not be satisfied by A. Indeed we have
+                                        X
+                         2rd (x) = λ(d)     λ(ℓ) + O(1).
+                                        ℓ⩽ x
+                                           d
+
+Thus µ(d)rd (x) has constant sign in long intervals, namely for all d satisfying
+ x        x                        √
+L+1 < d ⩽ L with any integer L <      x.
+1046                JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+     Of course such a sequence is rather artificial and we certainly expect that
+the sieve given here is quite capable of settling, for instance, the twin prime
+problem. The stumbling block is that in this case we have no idea how to prove
+that the relevant sequence satifies the condition (B). Even proving (R) to such
+a high level is currently beyond reach. Fortunately there are other interesting
+sequences for which these hypotheses can be verified.
+     There are certainly other options for the introduction of bilinear form
+estimates to obtain primes with the sieve, see for example [DFI], but it is not
+yet clear what is the optimal general strategy if indeed there is one. Our choice
+was motivated by the desire to treat thin sequences, in particular an being the
+number of representations n = a2 + b4 . In this case (R) was established in
+[FI] with D(x) = x3/4−ε . The bilinear form bound (B) valid in the range
+x1/4+ε < N < x1/2 (log x)−A is given in [FI2] and this more than suffices to
+prove the asymptotic formula
+                           X                           3
+                                Λ(a2 + b4 ) ∼ 4π −1 κx 4 ,
+                           a2 +b4 ⩽x
+                                                      2 √
+where a and b run over positive integers and κ = Γ 41 /6 2π. In Section 10,
+with such applications in mind, we give a modified theorem which incorporates
+a technical condition to make the axiom (B) easier to verify.
+
+
+     Acknowledgment. We are happy to thank the Institute for Advanced
+Study for pleasant working conditions and Enrico Bombieri for helpful con-
+versations. We thank Andrew Granville, Mark Watkins, and the referee for
+pointing out inaccuracies in the previous draft and making suggestions which
+led us to improvements. J.F. also wishes to express thanks to Macquarie Uni-
+versity for their hospitality during part of this work.
+
+
+                             2. Technical reductions
+
+      What we actually need for the proof of Theorem 1 are the following hy-
+potheses:
+                    X
+(R′ )                   µ2 (d)τ5 (d)|rd (t)| ≪ A(x)(log x)−3
+                      d⩽D
+             X                X
+(B′ )             τ5 (m)               γ(n)µ(mn)amn ≪ A(x)(log x)−3
+              m             N <n⩽2N
+                             mn⩽x
+
+in the same notation and ranges as in (R) and (B). Here the implied constant
+depends only on g.
+                             ASYMPTOTIC SIEVE FOR PRIMES                                 1047
+
+     In this section we derive (R′ ) and (B′ ) from (R) and (B), respectively, using
+the crude bound (1.6). As soon as (R′ ), (B′ ) are established the hypotheses
+(R), (B) and (1.6) are no longer required.
+     We begin with a lemma which is reminiscent of a result due to Wolke [W].
+
+    Lemma 1. Fix k ⩾ 2. Any squarefree integer n ⩾ 1 has a divisor d ⩽ n1/k
+such that
+                          τ (n) ⩽ (2τ (d))k .
+
+    Proof. Write n = p1 . . . pr with p1 < · · · < pr and put d = p1 . . . p[r/k] ;
+thus d ⩽ n1/k and
+                    2τ (d) = 21+[r/k] ⩾ 2r/k = τ (n)1/k
+
+completing the proof.
+
+    We use Lemma 1 for k = 3. First we estimate the following sums:
+          X         4          X                 X
+             τ5 (d) 3 Ad (x) ⩽   τ10 (d)Ad (x) =   τ11 (n)an
+            d⩽x                        d⩽x                      n ⩽x
+
+                                                                     (2τ (d))12 Ad (x)
+                                       X                     X
+                                   ⩽          τ (n)4 an ⩽
+                                       n ⩽x                 d⩽x1/3
+
+by the lemma. Then by (1.6) this is bounded by O (A(x)V (x)) where
+                                   X♭                                   20
+                         V (x) =             d−1 τ (d)20 ≪ (log x)2 .
+                                   d⩽x
+                        P♭
+Here, and hereafter,         indicates that the summation is restricted to squarefree
+integers. Therefore
+                         X             4                               20
+(2.1)                          τ5 (d) 3 Ad (x) ≪ A(x)(log x)2               .
+                         d⩽x
+
+Similarly, but using (1.9),
+                  X♭           4           Y
+(2.2)                   τ5 (d) 3 g(d) ⩽           (1 + 11g(p)) ≪ (log x)11 .
+                  d⩽x                      p ⩽x
+
+Combining (2.1) and (2.2) we infer that
+                         X♭            4                               20
+(2.3)                          τ5 (d) 3 |rd (t)| ≪ A(x)(log x)2              .
+                         d⩽x
+
+Finally (R′ ) follows from (R) and (2.3) by Hölder’s inequality.
+    The derivation of (B′ ) from (B) is similar.
+1048              JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+     We shall also need, and conclude this section by proving, the following
+consequence of (1.9):
+                         X
+(2.4)                        µ(d)g(d) ≪ σν (log y)−6
+                               d⩽ y
+                             (d,ν)=1
+
+
+uniformly in ν ⩾ 1, y ⩾ 2, where
+                                             Y       
+(2.5)                               σν =       1 + √1p .
+                                             p|ν
+                  √
+     Let 2 ⩽ z ⩽ y and P (z) be the product of the primes p < z. We split
+the sum (2.4), say Gν (y), as follows:
+                           XX
+             Gν (y) =                  µ(m)µ(n)g(m)g(n)
+                            mn⩽y,(mn,ν)=1
+                           m|P (z),(n,P (z))=1
+                                  X                              X
+                       =                     µ(m)g(m)                        µ(n)g(n)
+                                    √
+                                m⩽ y                            n⩽y/m
+                           m|P (z),(m,ν)=1                    (n,νP (z))=1
+                              X                               X
+                       +                   µ(n)g(n)                     µ(m)g(m).
+                                 √                     √
+                              n⩽ y                       y<m⩽y/n
+                           (n,νP (z))=1               m|P (z),(m,ν)=1
+
+
+Estimating the outer sums by
+                     X♭        Y
+                        g(n) ⩽   (1 + g(p)) ≪ log y
+                         √                    √
+                       n⩽ y                 p⩽ y
+
+we get
+                       Gν (y) ≪ (|Gν (w, z)| + H(y, z)) log y
+                  √
+for some w with       y ⩽ w ⩽ y, where
+                                                   X
+                            Gν (w, z) =                      µ(n)g(n)
+                                                  n⩽w
+                                              (n,νP (z))=1
+
+
+and                                                 X
+                                   H(y, z) =                 g(m).
+                                                      √
+                                                   m> y
+                                                   m|P (z)
+
+
+We estimate H(y, z) by using Rankin’s trick as follows:
+                          X                    Y
+           H(y, z) ⩽ y −ε     g(m)m2ε = y −ε        1 + g(p)p2ε
+                                                                
+
+                                 m|P (z)                         p<z
+                                                                             
+                            −ε
+                                 Y                       log y
+                      ⩽y             (1 + 8g(p)) ≪ exp −                          (log z)8
+                                 p<z
+                                                         log z
+                           ASYMPTOTIC SIEVE FOR PRIMES                                1049
+
+by choosing ε = (log z)−1 . To estimate Gν (w, z) we consider
+                                      X
+                         F (w, z) =         µ(n)f (n)
+                                               n⩽w
+                                            (n,P (z))=1
+
+
+where f is another multiplicative function which satisfies the hypothesis (1.9).
+By (1.9) we deduce that
+                             X                   X
+                                      f (p) −           g(p) ⩽ h(z)
+                            u<p⩽v               u<p⩽v
+                                                 p∤ν
+
+
+for any v ⩾ u ⩾ z with
+                             X
+                  h(z) ≪              p−1 + (log z)−10 ≪ σν (log z)−10 .
+                            p⩾z,p|ν
+
+We also have the inequality
+                                                           X
+                    |F (w, z) − Gν (w, z)| ⩽ h(z)                f (m)g(n)
+                                                          mn⩽w
+
+which can be seen from the identity
+                                   X
+    f (p1 ...pr ) − g(p1 ...pr ) =   f (p1 ...pj−1 ) (f (pj ) − g(pj )) g(pj+1 ...pr ).
+                                  1⩽j ⩽r
+
+Therefore
+                      Gν (w, z) = F (w, z) + O h(z)(log w)2 .
+                                                           
+
+It remains to estimate F (w, z). To this end we take the simple function f (n) =
+n−1 for which we know that
+                                                  
+                                 −c          log w
+                   F (w, z) ≪ z + exp −              (log z)6 .
+                                             log z
+This can be proven by a standard contour integration using the bound for the
+corresponding zeta function
+   X                               Y
+         µ(n)f (n)n−s = ζ(s + 1)−1    (1 − p−1−s )−1 ≪ (log(|s| + 1))(log z)3
+(n,P (z))=1                                     p<z
+
+valid for                                                          
+                                                     c        1
+                         Res ⩾ −min                        ,            ,
+                                               log(|s| + 2) log z
+where c is a positive constant. Collecting the above results we arrive at
+                                                          
+                              −10       3           log y
+           Gν (y) ≪ σν (log z) (log y) + exp −               (log y)9 .
+                                                   2 log z
+We choose log z = (log y)(log log y)−2 obtaining (2.4).
+1050                 JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+                          3. Combinatorial identities
+
+       For f : N → C, an arithmetic function, we split
+                                       f (n) if n ⩽ z
+                                     
+                          f (n ⩽ z) =
+                                       0       if n > z
+
+                                        0     if n ⩽ z
+                                      
+                           f (n > z) =
+                                        f (n) if n > z.
+We have
+                                              X
+                           f (n > z) =               µ(b)f (c > z).
+                                              bc|n
+
+Split the Möbius function µ(b) = µ(b ⩽ y) + µ(b > y) getting
+                       X                       X
+           f (n > z) =     µ(b ⩽ y)f (c > z) +   µ(b > y)f (c > z).
+                         bc|n                              bc|n
+
+In the first sum insert f (c > z) = f (c)−f (c ⩽ z) getting the identity (a variant
+of that of Vaughan),
+               X                 X                         X
+ f (n > z) =      µ(b ⩽ y)F nb −        µ(b ⩽ y)f (c ⩽ z) +    µ(b > y)f (c > z),
+               b|n                     bc|n                                   bc|n
+
+where F = f ∗ 1. Split the last sum, say f (n; y, z), into three subsums
+                                 X
+                  f1 (n; y, z) =   µ(b > sy)f (c > sz),
+                                      bc|n
+                                      X
+                     f2 (n; y, z) =          µ(sy ⩾ b > y)f (c > z),
+                                      bc|n
+                                      X
+                     f3 (n; y, z) =          µ(b > sy)f (sz ⩾ c > z).
+                                      bc|n
+
+Here s can be any number > 1. We choose s to be the power of 2 in the interval
+                             √             √
+                           ∆ x          ∆ x
+                             √ <s⩽ √ .
+                          8δ D          4δ D
+Denote
+                                         X
+                                                                  n
+                                                                      
+                           F (n; y) =              µ(b ⩽ y)F      b       ,
+                                             b|n
+                                         X
+                        F (n; y, z) =              µ(b ⩽ y)f (c ⩽ z).
+                                         bc|n
+                        ASYMPTOTIC SIEVE FOR PRIMES                          1051
+
+We have
+                                                       3
+                                                       X
+(3.1)          f (n > z) = F (n; y) − F (n; y, z) +          fj (n; y, z).
+                                                       j=1
+
+We apply the integral operator
+                                  Z eY Z eZ
+                    Ih (Y, Z) =               h(y, z)(yz)−1 dy dz
+                                   Y   Z
+
+to obtain an identity with smoothed parts. Note that if h is independent of
+one or both variables the integration over the relevant variable(s) does nothing.
+When we apply this operator to (3.1) we denote the results by changing y, z
+to Y, Z as appropriate. For example for the truncated function f (n > z) this
+operator gives
+                               
+                                f (n)
+                                              if n > eZ
+                                           n
+                  f (n > Z) = f (n) log Z if Z < n ⩽ eZ
+                               
+                                  0            if n ⩽ Z.
+                               
+
+We introduce this integral operator over the variables y, z in order to facilitate
+their separation in various forthcoming multiple sums.
+     We shall apply the above considerations for f = Λ in which case F = L
+with L(n) = log n. Thus we have from (3.1),
+                                                       3
+                                                       X
+(3.2)         Λ(n > Z) = L(n; Y ) − L(n; Y, Z) +             Λj (n; Y, Z).
+                                                       j=1
+
+We shall take n ⩽ x and make the choices
+                                         √
+(3.3)                         Y = Z = ∆−1 D .
+
+Note that when y changes over the segment Y < y ⩽ eY then sy satisfies the
+                   √              √
+inequalities 81 δ−1 x < sy < δ−1 x. The same holds for the variable z.
+      The obvious fact that, for n squarefree, the left-hand side of (3.2) is sup-
+ported on primes is lost when we look instead on the right-hand side (and this
+is the intention of the formula). In order to keep partial track of this infor-
+mation we introduce an upper-bound sieve {λν , ν ⩽ ∆} of level ∆ and having
+|λν | ⩽ 1. Such a sieve can be obtained, for example, by restricting µ(ν) to
+certain numbers ν ⩽ ∆, including ν = 1, having the property
+                                     X
+                                ρn =     λν ⩾ 0 .
+                                       ν|n
+1052                JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+     Clearly Λ(n > Z) = ρn Λ(n > Z), for squarefree n since Z > ∆. Therefore,
+                         X                  X
+(3.4)          S(x, Z) =    an Λ(n > Z) =      an ρn Λ(n > Z)
+                            n ⩽x                           n ⩽x
+                                                                   3
+                                                                   X
+                          = T (x; Y ) − T (x; Y, Z) +                    Sj (x; Y, Z)
+                                                                   j=1
+
+where
+                                   X
+                    T (x; Y ) =           an ρn L(n; Y )
+                                   n ⩽x
+                                   X
+                 T (x; Y, Z) =            an ρn L(n; Y, Z)
+                                   n ⩽x
+                                   X
+                 Sj (x; Y, Z) =           an ρn Λj (n; Y, Z),           j = 1, 2, 3 .
+                                   n ⩽x
+
+       The sum in (1.2)                        X
+                                   S(x) =               ap log p
+                                                 p ⩽x
+
+is closely approximated by S(x; Z); precisely we have
+                                    X
+(3.5)         0 ⩽ S(x) − S(x; Z) ⩽      ap log p ≪ A(x)(log x)−1
+                                             p⩽eZ
+
+by (1.4). It remains to treat the various sums on the right side of (3.4).
+
+
+                            4. Evaluation of T (x; Y )
+
+   We are able to treat the sum T (x; y) for individual x, y. We split this by
+means of log nb = log n − log b, getting
+                           T (x; y) = T1 (x; y) + T2 (x; y).
+We have
+                                   X                      X
+(4.1)               T1 (x; y) =           an ρn log n            µ(b)
+                                   n ⩽x                    b|n
+                                                           b⩽y
+                                   X                    X
+                              =           µ(b)                     an ρn log n.
+                                   b⩽y              n ⩽x
+                                                 n≡0 (mod b)
+
+Here the inner sum is, by partial summation,
+                                         Z x
+                                                    dt
+(4.2)                     Vb (x) log x −     Vb (t)
+                                          1          t
+                             ASYMPTOTIC SIEVE FOR PRIMES                                                  1053
+
+where
+                            X                    X
+(4.3)     Vb (x) =                       an            λν
+                         n ⩽x                    ν|n
+                      n≡0 (mod b)
+                      X                                X       
+                 =          λν A[ν,b] (x) =                  λν g([ν, b])A(x) + r[ν,b] (x) .
+                        ν                               ν
+                                            
+                                       b
+We have g([ν, b]) = g(ν)g          and
+                                     (ν,b)
+                                   X
+                  X           b             X
+                    µ(b)g            = µ(d)    µ(b)g(b).
+                            (ν, b)           y
+                  b⩽y                                       d|ν            b⩽ d
+                                                                         (b,ν)=1
+
+This last inner sum is, by (2.4), bounded by O σν (log x)−6 . By this and (4.2)
+                                                             
+
+we deduce that the contribution to (4.1) coming from the main term in (4.3)
+is                             X
+             ≪ A(x)(log x)−5       |λν |g(ν)τ (ν)σν ≪ A(x)(log x)−3 .
+                                             ν
+
+The remainder terms in (4.3) make a contribution to (4.1) which is
+                          XX
+                ≪ (log x)        |λν µ(b)r[ν,b] (x)|
+                                         ν        b
+                                     X♭
+                      ≪ (log x)                  τ3 (d)|rd (x)| ≪ A(x)(log x)−2
+                                     d<∆y
+
+by (R′ ) since ∆y < D. Thus we obtain the bound T1 (x; y) ≪ A(x)(log x)−2 .
+    We now consider
+                                 X            X
+                   T2 (x; y) = −   µ(b) log b   λν A[ν,b] (x).
+                                                 b⩽y                    ν
+
+We insert the approximation (1.7) for A[ν,b] (x). The remainder terms give a
+contribution which may be estimated in the same way as those for T1 (x; y) giv-
+ing the same bound ≪ A(x)(log x)−2 . Here, however, the main term provides
+also the main term for the total sum S(x). This is
+                         X           X             
+                                                  b
+(4.4)             −A(x)      λν g(ν)   µ(b)g (ν,b)    log b .
+                                     ν                  b⩽y
+
+We extend the summation to all b making an error ≪ A(x)(log x)−3 , by (2.4).
+Then, we evaluate the complete inner sum as
+         X             X                                          X             X
+               µ(η)             µ(b)g(b) log ηb =                       µ(η)             µ(b)g(b) log b
+         η|ν          (b,ν)=1                                     η|ν          (b,ν)=1
+1054                       JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+and this is equal to −H if ν = 1 and equal to zero otherwise. Thus the sum
+(4.4), and also T2 (x, y) are given by HA(x) + O A(x)(log x)−2 .
+     Combining this with the bound for T1 (x, y) we obtain
+                     T (x, y) = HA(x) + O A(x)(log x)−2 .
+                                                        
+(4.5)
+
+
+                               5. Estimation of T (x; Y, Z)
+
+     It again suffices to estimate the contribution for given y, z and here this
+is given by the sum
+                                X      X       X
+                  T (x; y, z) =   µ(b)    Λ(c)     λν A[ν,bc] (x).
+                                    b⩽y        c ⩽z      ν
+
+We insert the approximation (1.7) for A[ν,bc] (x). For the contribution coming
+from the main terms, arguing as with T1 (x; y), we are now led to estimate the
+sum
+      X        X♭                X                 X♭              
+                            bc                     b                 c
+          µ(b)     Λ(c) g (ν,bc)  =    µ(b) g (ν,b)        Λ(c) g (ν,c)
+         b⩽y       c ⩽z                       b⩽y               c ⩽z
+                    c ∤b                                         c ∤b
+
+and by (2.4), (1.8) this is ≪ τ (ν)σν (log y)−6 (log νz). Summing over ν, as with
+T1 (x; y) we get a contribution ≪ A(x)(log x)−3 .
+      The contribution coming from the remainder terms is bounded by
+X          X♭ X♭                                X X♭
+     |λν |         Λ(c)|r[ν,bc] (x)| ⩽ (log yz)          r[ν,d] (x) ≪ A(x)(log x)−2
+ ν        b⩽y   c ⩽z                                  ν d⩽yz
+                 c ∤b
+
+by (R′ ) since yz ⩽ e2 ∆−2 D < ∆−1 D. From the two estimates we conclude
+that
+(5.1)                           T (x; y, z) ≪ A(x)(log x)−2 .
+
+
+                               6. Estimation of S1 (x; Y, Z)
+
+       As before this may be estimated for individual y and z. We have
+                                    XXX
+                     S1 (x; y, z) =         µ(b)Λ(c)ρbcd abcd .
+                                            bcd⩽x
+                                          b>sy,c>sz
+
+Note that the conditions of summation imply that c is located in a short interval
+(in the logarithmic scale), namely
+                                 √         √
+(6.1)                         δ−1 x < c < δ x ,
+                         ASYMPTOTIC SIEVE FOR PRIMES                           1055
+
+and d is relatively small, namely
+(6.2)                                       d < δ2 .
+Therefore there is enough room for b out of which to create a nice variable. By
+dropping µ(b) we deduce that
+                                   X      X X
+                  |S1 (x; y, z)| ⩽   Λ(c)          ρn an
+                                        c           d n⩽x,cd|n
+                                       X            XX
+                               =            Λ(c)            λν A[cd,ν] (x) .
+                                        c           d   ν
+
+Of course, we have lost the possibility of detecting cancellation due to the
+sign changes of µ(b), but we have gained the congruence sums which can be
+                                                                      √
+evaluated asymptotically due to (R′ ). Note that [cd, ν] ⩽ cdν < δ3 ∆ x < D.
+We insert (1.7) and estimate the resulting remainder by (R′ ) getting
+              |S1 (x; y, z)| ⩽ A(x)L(x)M (x) + O A(x)(log x)−2
+                                                               
+(6.3)
+where L(x), M (x) come from the main terms, namely
+                               X♭
+                        L(x) =     Λ(c)g(c),
+                                            c
+                                        X♭ X
+                           M (x) =                  λν g([d, ν]) .
+                                            d   ν
+
+Here c, d run over the segments (6.1) and (6.2) respectively. By (1.8) we infer
+that
+(6.4)                                  L(x) ≪ log δ .
+       For the estimation of M (x) we write g([d, ν]) = g(d)g(ν/(ν, d)) and note
+that                          X
+                                       λν g(ν/(ν, d)) ⩾ 0 .
+                               ν
+The latter is a property of any upper-bound sieve, and it holds for any multi-
+plicative function f (ν) with 0 ⩽ f ⩽ 1 in place of g(ν/(ν, d)). This positivity
+property allows us to introduce the factor (δ2 /d)ε into M (x) and extend the
+summation to all d (Rankin’s trick) getting
+                              X           X♭
+                  M (x) ⩽ δ2ε     λν g(ν)    g(d/(ν, d))d−ε
+                                   ν                d
+                               Y               X
+                         = δ2ε  (1 + g(p)p−ε )   λν g(ν)h(ν)
+                                   p                        ν
+
+where h(ν) is the multiplicative function with
+                h(p) = (1 + p−ε )(1 + g(p)p−ε )−1 < 2(1 + g(p))−1 .
+1056                    JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+Note that g(p)h(p) < 1, so the sieve theory applies giving
+   X                  Y                     Y
+       λν g(ν)h(ν) ≪      (1 − g(p)h(p)) =    (1 − g(p))(1 + g(p)p−ε )−1 .
+        ν                    p<∆                                  p<∆
+
+Hence                                  Y                                Y
+                      M (x) ≪ δ2ε           (1 + g(p)p−ε )                   (1 − g(p)) .
+                                       p ⩾∆                            p<∆
+
+We choose ε = (log ∆)−1 getting by (1.9),
+                             Y
+(6.5)              M (x) ≪      (1 − g(p)) ≪ (log ∆)−1 .
+                                       p<∆
+
+Combining (6.3), (6.4) and (6.5) we conclude that
+                                                                       log δ
+(6.6)                              S1 (x; y, z) ≪ A(x)                       .
+                                                                      log ∆
+     We remark that it is for this bound alone that we introduced the λν .
+Without doing so we would lose a logarithm, and this very tight bound cannot
+afford such a loss. The optimal choice of λν belongs to the theory of the
+2-dimensional sieve.
+
+                              7. Estimation of S2 (x; Y, Z)
+
+    In this section and the next we finally encounter the sums where (due to
+contamination of the variables coming from the support of ρ) it is necessary
+to perform the integrated estimate. Whenever an occurs we assume n ⩽ x
+without writing this condition every time. We have
+                        X X X
+         S2 (x; y, z) =             µ(b)Λ(c)ρebc aebc ,
+                              e y<b⩽sy c>z
+                                       X              X
+            |S2 (x; y, z)| ⩽ (log x)                        µ(b)ρbk abk
+                                        k      y<b⩽sy
+                                       XX                         X          X
+                         ⩽ (log x)                    |λν1 ν2 |                       µ(b)aν1 ν2 bk   .
+                                                                          y
+                                       ν1     ν2                  k      ν2
+                                                                            <b⩽ νsy
+                                                                                  2
+
+In order to remove ν2 from the range of the inner summation we take advantage
+of the integration over y (still not integrating over z).
+                                XX              X Z eY    X               dy
+(7.1)    S2 (x; Y, z) ⩽ (log x)       |λν1 ν2 |             µ(b)aν1 ν2 bk
+                                ν  ν
+                                                   Y                      y
+                                        1     2                   k      ∆       y<b⩽sy
+                                       Z eY X                         X                   dy
+                         ⩽ (log x)                     τ3 (ℓ)                µ(b)abℓ         .
+                                        Y                                                  y
+                                        ∆         ℓ               y<b⩽sy
+                              ASYMPTOTIC SIEVE FOR PRIMES                                                 1057
+
+By (B′ ) we conclude that
+(7.2)                          S2 (x; Y, z) ≪ A(x)(log x)−1 .
+
+
+                              8. Estimation of S3 (x; Y, Z)
+
+       Recall that
+                                        XX                    X
+                     S3 (x; y, z) =                  µ(b)             Λ(c)ρeb aebc .
+                                          e b>sy             z<c⩽sz
+
+Here we have, for the first time, taken advantage of the fact that ρebc = ρeb since
+c is prime. In essence this sum is of the same type as that in the previous section
+but with b and c interchanged. Thus by analogy to the previous argument,
+we put c into the inner summation because its range is appropriate for (B′ ).
+However, the fact that c is weighted by Λ rather than µ necessitates splitting
+it further in order to obtain a factor with sign changes from which we may
+hope to detect cancellation. We write
+                               X
+                   µ(c)Λ(c) =      µ(m) log m      +         −
+                                             C = λ (c) − λ (c)
+                                        m|c
+
+(recall c is squarefree) with C = xD−1 where
+                                     X
+                            λ+ (c) =   µ(m) log+ m
+                                                 C
+                                               m|c
+                                               X
+                                λ− (c) =             µ(m) log+ m
+                                                               C
+                                                                 .
+                                               m|c
+
+       Note that the definition of λ− (c) is close to γ(c, C) in (B2); precisely we
+have                                            Z C
+                                    −
+                                   λ (c) =             γ(c, t)t−1 dt .
+                                                 1
+This gives a contribution to S3 (x; y, z) which, by virtue of (B′ ) applied log2 s
+times, satisfies
+                           X         X
+(8.1)    |S − (x; y, z)| ⩽   τ4 (ℓ)        µ(c)λ− (c)acℓ ≪ A(x)(log x)−1 .
+                               ℓ               z<c⩽sz
+
+       The contribution to S3 (x; y, z) from λ+ (c) is arranged as follows
+                        XX              XX
+        S + (x; y, z) =                        µ(ℓ) log+ m
+                                                            
+                              µ(b)ρeb                      C aebℓm
+                          e b>sy                z<ℓm⩽sz
+                         Z x X                                                                
+                                               X              X               X                    dt
+                     =                  µ(b)           ρeb            µ(ℓ)             aebℓm          .
+                          C                                                    m>t
+                                                                                                    t
+                               b>sy            ebz<x          ℓt<sz
+                                                             ebℓt<x          z<ℓm⩽sz
+1058                 JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+Put d = ebℓ, so d < D and d is squarefree because of (1.16). Here the inner
+sum is equal to Ad (min{x, ebsz})−Ad (max{dt, ebz}). Applying (1.7) this inner
+sum becomes
+                   X
+(8.2)     g(d)           an + rd (min{x, ebsz}) − rd (max{dt, ebz}) .
+                   dt<n⩽x
+                 ebz<n⩽ebsz
+
+     We first treat the contribution to S + (x; y, z) coming from the main term
+in (8.2). Recall that d = ebℓ. We get a significant cancellation from summation
+of µ(b). Note that b ranges over the interval bmin < b < bmax , where bmin =
+max{sy, n/esz} and bmax = min{n/ez, n/eℓt}. This yields
+    X                              X              X             X
+            µ(b)ρeb g(ebℓ) = g(eℓ)   µ(ν1 )g(ν1 )      λν1 ν2           µ(b)g(b)
+  (b,eℓ)=1                             ν1             ν2 |e       (b,eℓν1 )=1
+bmin <b<bmax                                                    bmin <bν1 <bmax
+
+and here, by (2.4), the inner sum is O σeℓν1 (log x)−6 . Summing over all the
+                                                      
+
+other variables trivially we find that the main term in (8.2) contributes to
+S + (x; y, z) an amount S ∗ (x; y, z) which satisfies
+(8.3)                         S ∗ (x; y, z) ≪ A(x)(log x)−1 .
+       The remainder terms in (8.2) contribute an amount S ′ (x; y, z) satisfying
+                  Z xX X
+                      ♭                                                       dt
+|S ′ (x; y, z)| ⩽             τ4 (k) rd (min{x, ksz}) − rd (max{dt, kz})          .
+                   C                                                           t
+                   dt<x k|d,kz<x
+
+Change the variable of integration t into t/d, integrate in z over Z < z < eZ
+and change z into z/k getting
+                  Z xZ xX
+    ′                      ♭                                          dt dz
+  |S (x; y, Z)| ⩽            τ5 (d) rd (min{x, sz}) − rd (max{t, z})        .
+                   Z  C                                               t z
+                          d<D
+
+Now we can apply (R′ ) obtaining
+(8.4)                         S ′ (x; y, Z) ≪ A(x)(log x)−1 .
+       Collecting (8.1), (8.3) and (8.4) we conclude that
+(8.5)                      S3 (x; y, Z) ≪ A(x)(log x)−1 .
+    Combining (3.4), (3.5), (4.5), (5.1), (6.6), (7.2) and (8.5) we complete the
+proof of Theorem 1.
+
+                                 9. A generalization
+
+    Our condition that an are supported on squarefree numbers may not be
+convenient in some applications. Therefore, in this section we establish a result
+                         ASYMPTOTIC SIEVE FOR PRIMES                      1059
+
+which does not require this condition. Throughout we assume that A = (an )
+satisfies all the previous hypotheses except possibly for (1.16). We replace
+(1.16) by the following condition:
+     For all primes p we have
+(9.1)                    0 ⩽ g(p2 ) ⩽ g(p),      g(p2 ) ≪ p−2 .
+
+We may remark that, although this condition was not needed before it would
+have been natural to include it in the form g(p2 ) = 0 because Ap2 (x) = 0 due
+to (1.16).
+     Now we need to have some control on the size of the coefficients an . We
+assume that
+                            X             2
+(9.2)                            a2n ⩽ x− 3 A(x)2 .
+                                 n ⩽x
+
+     Remarks. The condition (9.2) holds for sequences A = (an ) satisfying
+                      2
+an ⩽ nε and A(x) ⩾ x 3 +2ε . Actually our argument requires a slightly weaker
+condition, for example the bound
+                          X                        1
+(9.3)                         a2n ⩽ x−1 A(x)2 D(x) 2
+                              n ⩽x
+
+would be sufficient.
+
+      We furthermore need a slightly stronger version of (R), namely for any
+t ⩽ x we assume
+                           X3
+(R3 )                           |rd (t)| ⩽ A(x)L−2
+                              d<DL2
+                   24         P3
+where L = (log x)2      and          restricts to cubefree moduli.
+
+     Theorem 2. Assume the following hypotheses: (1.4), (1.6), (1.8), (1.9),
+(B), (B1), (B2), (B3), (9.1), (9.2), (R3 ) and (R1). Then (1.17) holds true for
+A = (an ).
+
+       By analogy with the squarefree case, before proving Theorem 2 we show
+that (R3 ) implies
+                     X3                                   17
+(R′3 )                    τ (d)|rd (t)| ≪ A(x)L−1 (log x)2 .
+                     d<DL2
+
+To this end we establish the following extension of Lemma 1.
+
+    Lemma 2. Fix k ⩾ 2. Any n ⩾ 1 has a divisor d ⩽ n1/k such that
+                                                  k log k
+                                τ (n) ⩽ (2τ (d)) log 2 .
+1060                        JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+    Proof. Write n = ℓm where ℓ collects those primes occuring with exponent
+⩾ k and m is made up of those having exponent < k. Thus (ℓ, m) = 1. Put
+                                    Y
+                              dℓ =      p[α/k]
+                                                         pα kℓ
+
+so that dℓ ⩽ ℓ1/k and
+                                      Y            k Y
+                         τ (dℓ )k =      α
+                                               k   +1 ⩾   (α + 1) = τ (ℓ) .
+                                      pα kℓ                       pα kℓ
+
+Write m = pα1 1 . . . pαr r with p1 < · · · < pr . Setting dm = p1 . . . p[r/k] we have
+dm < m1/k and
+                                                    log 2         log 2
+                 (2τ (dm ))k ⩾ 2r ⩾
+                                      Y
+                                           (αj + 1) log k = τ (m) log k .
+                                                    j
+
+Take d = dℓ dm completing the proof.
+
+     We proceed to the proof of (R′3 ). By Lemma 2 with k = 3, the left-hand
+side is bounded by
+            X3                     X                   1 X          1
+                     5                 3      10
+                                                         2   3          2
+         27     τ (d) |rd (t)| ⩽ 27      τ (d) |rd (t)|        |rd (t)|
+                     1                                   1                             1
+           d⩽x 3                                   d⩽x 3                           d⩽x 3
+
+by Cauchy’s inequality. In the first sum we replace |rd (t)| by Ad (x) + g(d)A(x)
+and estimate as follows. By (1.6)
+         X3                           X                              18
+              τ (d)10 Ad (x) ≪ A(x)      d−1 τ (d)18 ≪ A(x)(log x)2 ,
+                 1                                            1
+          d⩽x 3                                      d⩽x 3
+
+while, by (9.1) and (1.9),
+          X3                            Y                         
+                                                                              10
+                           10
+                     τ (d) g(d) ⩽                        10               10   2
+                                               1 + 2 g(p) + 3 g(p ) ≪ (log x)2 .
+             1                          p ⩽x
+         d⩽x 3
+
+For the second sum we apply (R3 ). These give (R′3 ).
+     Now we are ready to prove Theorem 2. We shall apply Theorem 1 for the
+sequence Ã = (ãn ) with
+
+(9.4)                                          ãn = µ2 (n)an .
+
+Let g̃(d) be the multiplicative function given by
+                                                        g(p) − g(p2 )
+(9.5)                                     g̃(p) =                     .
+                                                         1 − g(p2 )
+                         ASYMPTOTIC SIEVE FOR PRIMES                            1061
+
+Notice that g̃(p) satisfies (1.8) and (1.9) due to (9.1). For any d squarefree we
+write
+                                 X
+(9.6)              Ãd (x) =             ãn = g̃(d)Ã(x) + r̃d (x)
+                                  n ⩽x
+                               n≡0 (mod d)
+
+where Ã(x) = Ã1 (x).
+       Although (B) for A and Ã coincide, it takes some effort to verify (R) for
+r̃d , that is
+                              X♭                            22
+(9.7)               R(t, D) =     |r̃d (t)| ⩽ Ã(x)(log x)−2 .
+                                   d⩽D
+
+We shall derive this from (R3 ). Detecting squarefree numbers by the Möbius
+formula µ2 (n) = ν 2 |n µ(ν) we get, for d squarefree
+                  P
+
+                   X                                   X
+         Ãd (x) =    µ(ν)A[ν 2 ,d] (x) = g̃(d)GA(x) +   µ(ν)r[ν 2 ,d] (x)
+                    ν                                                       ν
+
+where
+                                         Y
+                                                  1 − g(p2 ) ,
+                                                            
+(9.8)                              G=
+                                             p
+
+so that
+                                             X
+                                                  µ(ν)g [ν 2 , d] .
+                                                                 
+(9.9)                      g̃(d)G =
+                                             ν
+
+In particular,
+                                                       X
+(9.10)                  Ã(x) = GA(x) +                    µ(ν)rν 2 (x) .
+                                                       ν
+
+Hence                          X                                     
+                   r̃d (x) =       µ(ν) r[ν 2 ,d] (x) − g̃(d)rν 2 (x) .
+                               ν
+
+Therefore we have R(t, D) ≪ E log x, where
+                                     X♭ X♭
+                               E=                      |r[ν 2 ,d] (t)| .
+                                         ν       d⩽D
+
+Note that every k has at most τ (k) representations as k = [ν 2 , d] and k is
+cubefree if it has any. By (R′3 ) it follows that the error terms r[ν 2 ,d] (t) with
+ν ⩽ L and d ⩽ D contribute
+                                                                   17
+(9.11)                         E1 ≪ A(x)L−1 (log x)2                    .
+1062                  JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+From the remaining terms we get
+                    X♭ X♭
+                             A[ν 2 ,d] (x) + g [ν 2 , d] A(x)
+                                                            
+              E2 ⩽
+                            ν>L d⩽x
+
+                          = E21 + E22 + O A(x)(log x)L−1 (log L)B
+                                                                                  
+                                                                     √
+where E21 +√E22 is the splitting of the first term according to ν > L D or
+L < ν ⩽ L D and the second term is estimated by using (1.8), (1.9), and
+(9.1). Here B depends only on g. We estimate as follows:
+                                    X  1 X               X 2
+                                                                   1
+              X           X                    2
+                                           2              3
+        E21 ⩽    an τ (n)       1⩽        an         τ (n)       1
+               n ⩽x               ν 2 |n            n ⩽x           n ⩽x        ν 2 |n
+                                      √                                            √
+                                 ν>L D                                        ν>L D
+                      1            1      1   1                           1
+            ≪ x− 3 A(x)D− 4 L− 2 x 2 (log x)17 ⩽ A(x)L− 2 (log x)17
+by (9.2) and (R1). For the second sum we apply Cauchy’s inequality getting
+                     X                X           
+               2           ♭                       3
+              E22 ⩽            Aν 2 (x)    an τ (n) = S1 S2 ,
+                                  √
+                            L<ν ⩽L D                        n ⩽x
+
+say. Here
+                      X♭
+                                  g(ν 2 )A(x) + rν 2 (x) ≪ A(x)L−1 (log L)B
+                                                        
+            S1 =
+                      √
+                L<ν ⩽L D
+
+by (1.8), (9.1), and (R3 ). To estimate S2 we apply Lemma 2 with k = 3 getting
+by (1.6)
+                     X               X                   9 log 3
+               S2 =      an τ (n)3 ⩽      Ad (x) (2τ (d)) log 2
+                          n ⩽x                d⩽x1/3
+                                                  9 log 3                     9
+                                       d−1 τ (d) log 2 +8 ≪ A(x)(log x)3 +8 .
+                                 X
+                   ≪ A(x)
+                                 d⩽x
+
+     Gathering the above estimates we conclude the proof of (9.7), but with
+A(x) in place of Ã(x) (actually we saved at least a factor log x which is needed
+for clearing the implied constants below). Note, however, that along the above
+lines we have, by (9.10), also proved
+                      Ã(x) = GA(x) 1 + O (log x)−1
+                                                       
+(9.12)                                                     .
+This formula gives (9.7) for the sequence Ãd because x is large and it gives
+(1.6) because
+              Ãd (x) ⩽ Ad (x) ≪ d−1 τ (d)8 A(x) ≪ d−1 τ (d)8 Ã(x).
+This completes the proof that Ã satisfies all the hypotheses of Theorem 1.
+                        ASYMPTOTIC SIEVE FOR PRIMES                          1063
+
+     The constant (1.14) corresponding to g̃ may be expressed as
+                        Y                   −1
+(9.13)            H̃ =                     1
+                           (1 − g̃(p)) 1 − p     = HG−1 ,
+                          p
+
+with G as in (9.8), so that (9.12) yields
+                    H̃ Ã(x) = HA(x) 1 + O (log x)−1
+                                                    
+(9.14)                                                            .
+Therefore the formula (1.17) for the sequence Ã = (ãn ) coincides with that for
+A = (an ), as it has to. This completes the proof of Theorem 2.
+
+
+                   10. A reduction of the bilinear form
+
+     Our new axiom (B) in sieve theory can be made technically easier to
+verify in practice if the involved integer variables have no small prime divisors.
+Having this in mind, in this section we introduce an extra restriction into the
+inner sum in (B), namely
+(10.1)                             (n, Π) = 1
+where Π is the product of all primes p < P and P is given subject to
+                                          35 log log x
+(10.2)                        2 ⩽ P ⩽ ∆1/2               .
+                                                             35
+Notice that this restriction is possible if ∆ > (log x)2 . We assume in place of
+(B) that
+              X       X*                                       26
+(B∗ )                        γ(n)µ(mn)amn ≪ A(x)(log x)−2 ,
+               m    N <n⩽2N
+                     mn⩽x
+
+where ∗ restricts the inner summation to numbers n free of prime factors p < P .
+
+     Theorem 3. Replace (B) by (B∗ ) in the assumptions of Theorem 2. Then
+(1.17) still holds.
+
+     For the proof it is enough to show that (B∗ ) implies (B) with δ, ∆ replaced
+by 2δ, 2∆2 respectively. Furthermore we only need to establish (B) in the
+following integrated form
+        Z 2N Z C X         X                         dt dw                  22
+                                                            ≪ A(x)(log x)−2
+ R
+( B)                             γ(n, t)µ(mn)amn
+          N    1    m     w<n⩽2w
+                                                      t w
+                    √             √
+for every N with ∆−1 D < N < δ−1 x in two cases γ(n, t) = 1 and
+                                   X
+(10.3)                  γ(n, t) =     µ(d) .
+                                       d|n,d⩽t
+1064                     JOHN FRIEDLANDER AND HENRYK IWANIEC
+
+
+To see this recall that (B) was used solely to estimate the sums S2 and S3
+in Sections 7 and 8. In the case of S2 we note that (7.1) contains such an
+integration with y in place of w and γ(n, t) = 1. In the case of S3 we note that
+(8.1) may be integrated over z in place of w and there λ− (c) is the integral of
+γ(c, t) as required.
+ R We write n = n0 n1 where (n0 , Π) = 1 and n1 | Π. The contribution to
+( B) from terms with n1 > ∆ is estimated trivially as
+                            XXX
+               W1 ⩽ (log C)           τ (n0 n1 )µ2 (mn0 n1 )amn0 n1 .
+                                         mn0 n1 ⩽x
+                                          n1 >∆
+
+Every such n1 has a divisor d with ∆ < d ⩽ ∆P , so
+                                   X      X♭
+                    W1 ⩽ (log C)             an τ4 (n) .
+                                                  d|Π       n ⩽x
+                                                ∆<d⩽∆P      d|n
+
+By Lemma 1 for k = 4 we obtain τ4 (n) ⩽ τ (n)3 ⩽ (2τ (ν))24 for some ν|n,
+      1
+ν ⩽ x 4 and hence by (1.6)
+                           X♭
+                              (2τ (ν))24 Aνd (x) ≪ A(x)G1 G2 log x
+                      X
+        W1 ⩽ (log C)
+                             d|Π  ν ⩽x1/4
+                           ∆<d⩽∆P (ν,d)=1
+
+where G1 , G2 are the following sums:
+                            X♭                          32
+                      G1 =       ν −1 τ (ν)32 ≪ (log x)2 ,
+                                        ν ⩽x
+                X                              X                            Y
+                       d−1 τ (d)8 ⩽ ∆−ε              dε−1 τ (d)8 = ∆−ε            1 + 28 pε−1 ,
+                                                                                             
+         G2 =
+                 d|Π                           d|Π                          p<P
+                d>∆
+
+by Rankin’s trick. We choose ε = (log P )−1 so that pε < 8p−ε for every p ⩽ P
+and obtain
+                                                      11
+                    Y
+         G2 ⩽ ∆−ε       1 + 211 p−1−ε ⩽ ∆−ε ζ(1 + ε)2
+                                     
+                            p
+                                                 
+                         −ε −211            log ∆            11          34
+                 ≪∆        ε        = exp −         (log P )2 ≪ (log x)−2 .
+                                            log P
+Combining the above estimates we conclude that
+                                                                   33
+(10.4)                                  W1 ≪ A(x)(log x)−2              .
+   Next we estimate the contribution of terms with n1 ⩽ ∆. These give
+       Z 2N Z C X X          X*                                   dt dw
+  W0 ⩽                              γ(n0 n1 , t)µ(mn0 n1 )amn0 n1       .
+        N    1  m         w<n n ⩽2w
+                                                                   t  w
+                               n1 |Π           0 1
+                               n 1 ⩽∆
+                              ASYMPTOTIC SIEVE FOR PRIMES                                 1065
+
+In the case (10.3) we have
+                                             X
+                           γ(n0 n1 , t) =            µ(d1 )γ(n0 , t/d1 ).
+                                            d1 |n1
+
+Insert this and change variables t → td1 , w → wn1 getting
+               Z 2N Z C X            X*                                     dt dw
+         W0 ⩽               τ3 (m)          γ(n, t)µ(mn)amn                       .
+                    N/∆   1     m
+                                                                             t w
+                                             w<n⩽2w
+
+The same bound holds in the case γ(n, t) = 1, in fact in stronger form since
+then the integration in t is not needed and τ3 (m) can be replaced by τ (m). By
+the argument that gave (B) ⇒ (B′ ) it follows that (B∗ ) implies
+           X              X*                                      23
+               τ3 (m)            γ(n)µ(mn)amn ≪ A(x)(log x)−2
+                m             N <n⩽2N
+
+(the restriction (n, Π) = 1 only helps matters). Hence we conclude that
+                                                              22
+(10.5)                         W0 ≪ A(x)(log x)−2 .
+                                           R
+        Adding (10.4) to (10.5) we obtain ( B) completing the proof of Theorem 3.
+        University of Toronto, Toronto, Canada
+        E-mail address: frdlndr@math.toronto.edu
+        Rutgers University, New Brunswick, NJ
+        E-mail address: iwaniec@math.rutgers.edu
+
+
+                                            References
+
+[B]       E. Bombieri, The asymptotic sieve, Mem. Acad. Naz. dei XL, 1/2 (1976), 243–269.
+[DFI]     W. Duke, J.B. Friedlander, and H. Iwaniec, Equidistribution of roots of a quadratic
+          congruence to prime moduli, Ann. of Math. 141 (1995), 423–441.
+[DIT]     F. Dress, H. Iwaniec, and G. Tenenbaum, Sur une somme liée à la fonction de Möbius,
+          J. Reine Angew. Math. 340 (1983), 51–58.
+[FI]      E. Fouvry and H. Iwaniec, Gaussian primes, Acta Arith. 79 (1997), 249–287.
+[FI1]     J. Friedlander and H. Iwaniec, Bombieri’s sieve, in Analytic Number Theory, Proc.
+          Halberstam Conf., Allerton Park Illnois, June 1995, ed. B. C. Berndt et al., pp.
+          411–430, Birkhäuser (Boston), 1996.
+[FI2]             , The polynomial X 2 + Y 4 captures its primes, Ann. of Math. 148 (1998),
+          945–1040.
+[H]       G. Harman, On the distribution of αp modulo one, J. London Math. Soc. 27 (1983),
+          9–18.
+[I]       H. Iwaniec, A new form of the error term in the linear sieve, Acta Arith. 37 (1980),
+          307–320.
+[IJ]      H. Iwaniec and M. Jutila, Primes in short intervals, Ark. Mat. 17 (1979), 167–176.
+[S]       A. Selberg, On elementary methods in primenumber-theory and their limitations,
+          in Proc. 11th Scand. Math. Cong. Trondheim (1949), Collected Works Vol. I, pp.
+          388–397, Springer (Berlin), 1989.
+[W]       D. Wolke, A new proof of a theorem of van der Corput, J. London Math. Soc. 5
+          (1972), 609–612.
+
+                                    (Received January 14, 1997)
+

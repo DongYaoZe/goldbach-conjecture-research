@@ -1,0 +1,39 @@
+Exact rational output of kloosterman_exponent_audit.py
+
+nu=1/5 = 0.200000000000
+  C 9/20 = 0.450000000000 MK 1/4 = 0.250000000000 Y 3/20 = 0.150000000000
+  Pascadi T7.1 G exponents: -1/5, -3/20, -1/4; factor -1/40
+  BP T5.2 best squarefree factor: -13/640
+  BP T5.5 general best factor: -1/150
+  BP T5.7 best factor: -3/80
+  NOTE: all of these are irrelevant to the Lichtman (Q1,Q2) route because Q1<N fails already: 1/4>1/5.
+
+nu=3/10 = 0.300000000000
+  C 11/20 = 0.550000000000 MK 1/4 = 0.250000000000 Y 7/20 = 0.350000000000
+  Pascadi T7.1 G exponents: -1/10, -3/20, -1/4; factor -1/60
+  BP T5.2 best squarefree factor: -3/320
+  BP T5.5 general-modulus H has a positive term +1/150, hence gives no power saving
+  BP T5.7 best factor: -1/80
+  Strongest optimistic direct fixed-c candidate among these: Pascadi -1/60.
+
+nu=3/10 restored outer audit
+  ||B||_2 exponent 13/40
+  sum_z ||B_z|| exponent 23/40
+  per-c sqrt(B*C) exponent 17/40
+  no-saving restored Woff exponent 31/20
+  W4 target exponent 27/20
+  required fixed-c relative saving delta > 1/5 (before epsilon margins)
+
+  Pascadi actual delta 1/60:
+    restored Woff exponent = 23/15
+    gap above W4 target = 11/60
+
+  Even granting advertised same-size savings outside their actual length hypotheses:
+    hypothetical c^(-1/12): delta = 11/240; remaining gap = 37/240
+    hypothetical c^(-1/32): delta = 11/640; remaining gap = 117/640
+
+Pascadi Corollary 7.9 with fixed q=s0~x^(1/4), C=x^(11/20), lengths 7/20 and 1/4:
+  first branch factor = -1/60
+  second branch factor = +1/30
+  chosen branch = -1/60
+After restoring the x^(1/4) choices of the fixed divisor q=s0, this reproduces the same x^(23/15+o(1)) scale; it is not a free average over the moving original semiprime modulus.

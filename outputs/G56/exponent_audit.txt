@@ -1,0 +1,22 @@
+nu 1/100 k 0 inner 993/1000 153/160 full gaps -7/1000 -7/160
+nu 1/100 k 7/1650 inner 832/825 25679/26400 full gaps 0 -63/1760
+nu 1/100 k 1/250 inner 2519/2500 3887/4000 full gaps -1/2500 -29/800
+nu 0 k 0 inner 39/40 15/16 full gaps -1/40 -1/16
+symbolic expected:
+g1=-1/40+(33/20)k+(9/5)nu
+g2=-1/16+(15/8)k+(15/8)nu
+term1 iff 66*k+72*nu < 1
+term2 iff k+nu < 1/30
+fixed-k nu envelope = min((1-66k)/72, 1/30-k), plus application nu<=1/100
+easy nu 1/100 k 0 target 101/100
+ diagonal gap -1/100 => D/x ratio exponent -1/200
+ shared gaps -1/4 -37/50 => D/x ratios -1/8 -37/100
+ coprime floor gaps -49/100 -99/100
+easy nu 1/100 k 7/1650 target 101/100
+ diagonal gap -1/100 => D/x ratio exponent -1/200
+ shared gaps -208/825 -487/660 => D/x ratios -104/825 -487/1320
+ coprime floor gaps -1603/3300 -99/100
+easy nu 1/100 k 1/100 target 101/100
+ diagonal gap -1/100 => D/x ratio exponent -1/200
+ shared gaps -51/200 -147/200 => D/x ratios -51/400 -147/400
+ coprime floor gaps -12/25 -99/100

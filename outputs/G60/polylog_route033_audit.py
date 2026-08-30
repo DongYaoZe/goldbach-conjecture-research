@@ -1,0 +1,27 @@
+# Symbolic bookkeeping for lowering the Route033 short-prime cutoff to y=(log x)^C.
+# No asymptotic floating-point computation is needed: all relevant conditions are
+# inequalities between fixed logarithmic exponents.
+
+B = 20  # G55 fine multiplicative cell width Delta=(log x)^(-B)
+print(f"Fine-cell parameter B={B}")
+print("Let y=(log x)^C and S>=y.")
+print(f"Fine-cell additive width at the lower endpoint is Delta*S=(log x)^(C-{B});")
+print(f"choosing C>{B} makes this tend to infinity (C>{B+2} gives comfortable short-interval room).")
+print()
+print("G56 easy/nonzero-frequency sectors when nu=log_x S=o(1), kappa=0:")
+print("  exact ms=a: Q*x^o(1), fixed power saving")
+print("  shared modulus prime: fixed power saving")
+print("  coprime zero-frequency floor terms: fixed power saving")
+print("  BC off-diagonal: c_BC -> 1/80 after outer Cauchy, fixed power saving")
+print("  short-copy diagonal: x*(log x)^P*S^(-1/2)")
+print()
+print("If P_total is the total fixed logarithmic loss after fine-cell/Mellin/dyadic summation,")
+print("then the diagonal is o(x/(log x)^A) whenever C/2 > P_total + A.")
+print("Thus for any fixed target A, some sufficiently large fixed C works.")
+print()
+print("Repeated-fine-cell main error with Delta=(log x)^(-B):")
+print("  x*(log x)^2*Delta/log y = x*(log x)^(2-B)/(C loglog x),")
+print("which is already far below x/(log x)^2 for B=20.")
+print()
+print("Conclusion: no structural Route033 obstruction appears at a polylog lower cutoff;")
+print("the only non-power-saving term is the diagonal, and it is absorbed by choosing C large enough.")

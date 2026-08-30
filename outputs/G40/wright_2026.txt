@@ -1,0 +1,681 @@
+                                                TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY
+                                                 FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+                                                                                THOMAS WRIGHT
+
+
+                                                  Abstract. In this paper, we improve on Fouvry and Radziwill’s results on
+                                                  unbalanced convolutions. In particular, we find that if (αm ) and (βn ) are
+                                                  sequences supported on m ∼ M and n ∼ M where βn is equidistributed for
+                                                  small moduli, then
+
+                                                                                           1                      X
+arXiv:2604.25177v2 [math.NT] 7 Aug 2026
+
+
+
+
+                                                         X        XX                            XX
+                                                                             αm βn −                   αm βn ≪        ,
+                                                        q∼Q    n∼N,m∼M
+                                                                                          ϕ(q) n∼N,m∼M         logA X
+                                                              mn≡a (mod q)                     (mn,q)=1
+
+                                                  as long as exp((log x)ε ) ≤ N   ≤ Q−11/12 X 17/36−ε with Q ≤ X 1/2+1/66−δ ,
+                                                                                                 45
+                                                  along with wider bounds for N if Q ≤ X 89 −ϵ . The former improves the
+                                                  allowable range of N , while the latter improves the range of Q. To prove these
+                                                  new bounds, we improve Bettin and Chandee’s famous result on trilinear forms
+                                                  with Kloosterman fractions in the case where the denominator has a fixed
+                                                  factor.
+
+
+
+
+                                                                                1. Introduction
+                                            A common question in number theory is this: given an arithmetic function f
+                                                                                                           1
+                                          and an integer a ̸= 0, what is the largest δ > 0 for which Q ≤ X 2 +δ implies that
+
+                                                          X          X                     1   X            X
+                                                                                f (n) −          f (n) ≪
+                                                         q∼Q         n∼X
+                                                                                          ϕ(q)
+                                                                                                n∼X
+                                                                                                         logA X
+                                                               n≡a    (mod q)                  (n,q)=1
+
+                                          for some (or possibly for every) A > 0?
+                                             Often - such as in the case of the primes - such questions can be expressed in
+                                          terms of convolutions. For m ∼ M and n ∼ N with M N = X, define αm and
+                                          βn to be sequences of complex numbers. We then wish to find a δ such that for
+                                          Q ≤ X 1/2+δ ,
+
+                                                     X          XX                         1   XX            X
+                                          (1)                                α m βn −             αm βn ≪        .
+                                                    q∼Q     n∼N,m∼M
+                                                                                          ϕ(q)
+                                                                                               n∼N,m∼M
+                                                                                                          logA X
+                                                   (a,q)=1 mn≡a (mod q)                         (mn,q)=1
+
+                                            The cases where δ < 0 follow from the generalized version of the Bombieri-
+                                          Vinogradov Theorem. Cases where δ > 0, however, are often much more difficult.
+                                          For instance, in the case of the primes, this is the Elliot-Halberstam conjecture,
+                                          and thus at present there is no fixed δ > 0 for which (1) can be shown to hold if
+                                          αm = µ(m) and βn = log n.
+                                                                                           1
+2                                     T. WRIGHT
+
+
+   In order for it to be possible for (1) to hold, it is generally required that at
+least one of the two functions is equidistributed for small moduli. We call such
+equidistribution the Siegel-Walfisz condition, defined as follows:
+Definition 1. An arithmetic function βn is defined to be Siegel-Walfisz if there
+exists an integer k > 0 such that for any fixed A > 0, uniformly in x ≥ 2, q > |a| ≥
+1, r ≥ 1, and (a, q) = 1, we have
+                  X              1     X
+                                             βn + O x(log x)−A τk (r) .
+                                                                     
+                          βn =
+                                ϕ(q)
+                x≤n≤2x               x≤n≤2x
+              n≡a (mod q)            (n,qr)=1
+                (n,r)=1
+
+   Here, τk denotes the k-fold divisor function.
+   In 2018, Fouvry and Radziwill showed that (1) holds for small positive values of
+δ > 0 as long as N is fairly small relative to M . In particular, Corollary 1.1 of [FR]
+was the following:
+Corollary 1.1. Let k > 0 and ε > 0 be given. Let αm and βn be two sequences of
+complex numbers such that
+                         |αm | ≤ τk (m)     and    |βn | ≤ τk (n)
+for every m, n > 1. Suppose that βn satisfies the Siegel-Walfisz condition. Then
+for every A > 0, uniformly for M, N ≥ 2 with
+                                 MN
+                                    ≤ X ≤ 4M N,
+                                  2
+we have
+
+          X          X                     1        X
+                              αm βn −                        αm βn ≪ X(log X)−A ,
+                                          φ(q)
+      Q≤q≤2Q   X<mn≤2X                           X<mn≤2X
+      (q,a)=1 mn≡a (mod q)                        (mn,q)=1
+
+provided that one of the following three conditions holds:
+     (i) exp((log X)ε ) ≤ N ≤ Q−11/12 X 17/36−ε and 1 ≤ |a| ≤ X/12;
+    (ii) exp((log X)ε ) ≤ N ≤ X 7/90−ε , Q ≤ X 53/105−ε , and 1 ≤ |a| ≤ X/12;
+   (iii) exp((log X)ε ) ≤ N ≤ X 101/630−ε , Q ≤ X 53/105−ε , and 1 ≤ |a| ≤ (X/4)ε/1000 .
+   A key step in this result involves a bound for trilinear forms with Kloosterman
+fractions discovered by Bettin and Chandee [BC]. Define
+                                                                
+                                   XXX                        am
+                  B(M, N, A) =                 α m βn ν a e ϑ      ,
+                                                               n
+                                 a∼A,m∼M,n∼N
+                                    (m,n)=1
+
+where ϑ is a nonzero integer.
+  In [BC], the authors then prove the following:
+Theorem 1.2.
+                                         1
+                                      |ϑ|A 2
+     B(M, N, A) ≪||α||||β||||ν|| 1 +
+                                      MN
+                                7           1      3               1
+                                                                      
+                                   +ε
+                  × (AM N ) 20 (M + N ) 4 + (AM N ) 8 +ε (AN + AM ) 8 .
+                                                                                    3
+TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+                                     2. New Ideas
+   In this paper, we alter the Bettin-Chandee result to make it slightly more helpful
+for the Fouvry-Radziwill result.
+   We recall that the [FR] work considers functions g(m) and h(n) with m ∼ M
+and n ∼ N where M N is roughly of size X but exp((log X)θ ) ≤ N ≤ X 1/72−ϵ (i.e.
+N is much smaller than M ). When the authors of [FR] then apply the result of
+[BC], they have a sum of the form
+
+                                                              
+                        XXX                                 ab
+(2)                                   f1 (b)f2 (q)f3 (a)e ϑ
+                                                            Rq
+                       a∼A,b∼Q,q∼Q
+                         (b,Rq)=1
+
+for a parameter R ≤ 2N . Translating their work into the language of Bettin and
+Chandee, they then define their function αn to be such that n lies on intervals of
+the form [RQ, 2RQ] with the caveat that αn = 0 if R ∤ n. This allows them to
+apply Theorem 1.2, but at the slight cost of having to replace Q with N Q in the
+bound.
+   However, the original proof of Bettin and Chandee (and the preceding work of
+Duke, Friedlander, and Iwaniec) already has a useful mechanism that one could
+exploit to find a better bound for something like (2). In [BC], the authors define
+                                                                             2
+                                                                        
+                                     X    XX                        am
+(3)               C1 (M, N, A) =                   βn νa e ϑ
+                                                                     n
+                                   m∼M a∼A,n∼N
+                                        (m,n)=1
+
+and then introduce the so-called ”complementary divisor” b, considering
+                                                                                 2
+                                                                            
+                                      X      XX                         am
+              Cb (M, N, A; β, ν) =                     βn νa e θ                     .
+                                                                        nb
+                                      m∈M a∈A,n∈N
+                                     (m,b)=1 (m,n)=1
+
+The authors then relate C1 and Cb back to B, bounding the latter via estimates on
+C1 and Cb as well as Cauchy-Schwarz.
+   If one were to consider instead
+                                                                2
+                                                           
+                           X     XX                    am
+                                           βn νa e ϑ
+                                                       Rn
+                          m∼M a∼A,n∼N
+                               (m,n)=1
+
+and
+                                                                2
+                                                 
+                          X     XX            am
+                                   βn ν a e ϑ       ,
+                                              bRn
+                         m∼M a∼A,n∼N
+                              (m,n)=1
+
+the sum now already has a built-in complementary divisor in R, and hence one
+could use the same process the authors used to bound Cb to find bounds for these
+4                                         T. WRIGHT
+
+
+expressions as well. Applying this process and Cauchy-Schwarz, we can then give
+a bound for
+                                                              
+                                   XXX                      am
+                B(M, N, A; R) :=               αm βn νa e θ
+                                                            nR
+                                         a∈A,m∈M,n∈N
+                                           (m,nR)=1
+
+in the same way as before. This is the mechanism in the Bettin-Chandee proof that
+we use to find improvements on the Fouvry-Radziwill bound.
+   In particular, we will prove the following version of Bettin and Chandee’s result:
+Theorem 2.1. Let M ≪ N 2 and R ≪ M A for some large A. Then
+                                                           1
+                                              1   1     |ϑ|A 4
+    B(M, N, A; R) ≪M ϵ ||α||||ν||||β||(AM N ) 2 R 4 1 +
+                                                        MN
+                                          1       1               1                  3            3
+                                                                                                      !
+                             1           R8 N 8                 M 10            N 20             N8
+                       ×         1   +        1       +     3     1    3   +     3       1   +    1
+                            N8            M4              R 20 A 20 N 20       A 20 M 5          M2
+   When R = 1, this is (7.2) of [BC]. However, it is clear that when R is much larger
+than 1, this theorem will yield a smaller bound than would simply substituting N R
+for N in Theorem 1.2.
+   Armed with this theorem, we record the following improvement of Corollary 1.1:
+Corollary 2.2. Let k > 0 and ε > 0 be given. Let αm and βn be k-fold divisor-
+bounded sequences of complex numbers as in Corollary 1.1 with βn satisfying the
+Siegel-Walfisz condition. Then for every A > 0, uniformly for M, N ≥ 2 with
+                                     MN
+                                        ≤ X ≤ 4M N,
+                                      2
+we have
+
+          X       XX                           1   XX
+(4)                          αm βn −                  αm βn ≪A x(log X)−A ,
+                                              φ(q)
+      Q≤q≤2Q   X<mn≤2X                                X<mn≤2X
+      (q,a)=1 mn≡a (mod q)                             (mn,q)=1
+
+provided that one of the following three conditions holds:
+     (i) exp((log X)ε ) ≤ N ≤ Q−33/28 X 17/28−ε and 1 ≤ |a| ≤ X/12;
+    (ii) exp((log X)ε ) ≤ N ≤ X 7/90−ε , Q ≤ X 45/89−ε , and 1 ≤ |a| ≤ X/12;
+   (iii) exp((log X)ε ) ≤ N ≤ X 101/630−ε , Q ≤ X 45/89−ε , and 1 ≤ |a| ≤ (X/4)ε/1000 .
+   Note that in the extremal case where N is very small, the bound in (i) gives
+Q ≤ X 1/2+1/66−ϵ , which is the same as in [FR]. This is of course because the
+savings are entirely dependent on the size of N , and thus if N is very small we have
+                                                        1
+no appreciable savings. On the other hand, if Q = X 2 +ϵ then (i) of our corollary
+                    ′
+gives N ≤ X 1/56−ϵ for some ϵ′ depending on ϵ, which is an improvement on the
+             ′
+N ≤ X 1/72−ϵ from Corollary 1.1.
+   In their paper, Fouvry and Radziwill state Corollary 1.1 as the consequence of
+an estimate involving Linnik’s dispersion. Define
+                                   XX                   1 XX
+           E(α, β, M, N, q, a) :=            αm βn −                 αm βn ,
+                                                       φ(q)
+                                       m∼M                                  m∼M
+                                        n∼N                                  n∼N
+                                     mn≡a (mod q)                          (mn,q)=1
+                                                                                    5
+TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+and define
+                                               X
+                 ∆(α, β, M, N, Q, a) :=                |E(α, β, M, N, q, a)| .
+                                               q∼Q
+                                             (q,a)=1
+
+For the contribution of the small moduli to ∆(α, β, M, N, Q, a), we have
+                                                                    2
+                                X X       X
+               E ∗ (β, N, Q) :=                |E(β, N, δ, δ ′ ; v)| .
+                                    δ   v∼Q/δ δ ′ (mod δ)
+                                               (δ ′ ,δ)=1
+
+Note that if β is Siegel-Walfisz and satisfies |βn | ≤ τk (n) for some k > 0, and if
+N > Qε , then
+                          E ∗ (β, N, Q) ≪A N 2 Q(log N )−A .
+In this paper, we will prove the following:
+
+Theorem 2.3. Let k, ε, αm , and βn be as in the previous corollary. Let k ≥ 1 be
+an integer and let ε > 0 be given.
+                         M > Q(M N )ε ,            M > N > D10 .
+Then, for all integers 1 ≤ |a| ≤ X/3, we have
+|∆(α, β, M, N, Q, a)|
+                                                               1
+                                                                             15 11      3    33   51
+                                                                                                       21
+ ≪ ||α|| M Q−1 E ∗ (β, N, Q) + (log X)κ N 2 Q + (log X)κ N 2 D− 2 M + DC X ϵ Q 8 N 4 + M 20 Q 20 N 20       .
+
+  In [FR], the last term is
+                                15 23      3    33   59
+                                                         
+                         DC X ϵ Q 8 N 8 + M 20 Q 20 N 20 .
+                                1                                 2
+Hence we have a savings of N 8 in the first term and N 5 in the second.
+  We note that Theorem 2.3 also gives an improvement of [FR, Corollary 1.5].
+
+Corollary 2.4. Let ε > 0 and k > 0 be given. Let λd be a sequence of complex
+numbers with |λd | ≤ τk (d). Then
+
+             X        X       X              1         X     X                 X
+                                    λd −                          λ d ≪A            ,
+                                            φ(q)                           (log X)A
+           q∼Q     X<n≤2X    d|n                   X<n≤2X d|n
+         (q,a)=1 n≡a (mod q) d≤z                    (n,q)=1 d≤z
+
+provided that one of the following three conditions holds:
+     (i) X ≥ 12, z ≤ X 45/89−ε , X 1−ε > Q > X 529/630+ε , and 1 ≤ |a| ≤ X ε/10000 ;
+    (ii) X ≥ 12, z ≤ X 45/89−ε , X 1−ε > Q > X 83/90+ε , and 1 ≤ |a| ≤ X 1−3ε ;
+   (iii) X ≥ 12, z ≤ X 1/2+δ−ε , X 1−ε > Q > X (55+66δ)/56+ε , and 1 ≤ |a| ≤ X 1−3ε
+                               1
+         for any fixed 0 < δ < 66 . In this case the implicit constant in ≪A depends
+         additionally on δ.
+
+   The proof of this corollary is essentially identical to that of Corollary 1.5 in [FR]
+with the changes made in our proof of Corollary 2.2 above. Hence, we omit this
+proof.
+6                                                    T. WRIGHT
+
+
+        3. Proof of Theorem 2.1: trilinear forms with Kloosterman
+               fractions and a fixed factor in the denominator
+  First, we give the proof for our improved version of Bettin and Chandee’s result.
+  Let Nx denote the interval [N/x, 2N/x]. Recalling the definitions of C1 and Cb ,
+we define Cb;R as
+                                                                                                              2
+                                                                                                         
+                                             X            X                 XX                      am
+        Cb;R (M, N, A; β, ν) =                                                       βnr νa e θ
+                                                                                                   nbrR
+                                          m∈M         r|R       a∈A,n∈Nr
+                                         (m,R)=1 r square−f ree (mR,n)=1
+
+
+
+Note that
+                                                                                          1
+(5)                     B(M, N, A; R) ≪ ||α||C1;R (M, N, A; R; β, ν) 2 .
+
+In (5.2), the authors of [BC] find that for any b,
+                                                 1                                 6   1
+                                           |ϑ|A 2                 1    3   1   5   AM 5 N 10
+Cb (M, N, A; β, ν) ≪||β||2 ||ν||2 M ϵ 1 +              AM (bN ) 2 + b 4 AM 2 N 4 +     2
+                                          bM N                                       b5
+                                                                       
+                         1    2    6  7     1   7    3   13     1    7
+                     + b 5 A 5 M 5 N 10 + b 2 A 10 M 5 N 10 + b 2 AN 4 .
+
+By our notation, we then have
+
+C1;R (M, N, A; β, ν)
+                                                                                 2
+                                                                            
+          X           X                 XX                             am
+    =                                               βnr νa e θ
+                                                                       nrR
+         m∈M         r|R       a∈A,n∈Nr
+        (m,R)=1 r square−f ree (mR,n)=1
+                                                                                                    2
+
+                                                                                              
+          X           X                       X               XX                           am
+    =                                                                         βnbr νa e θ
+                                                                                          nbrR
+         m∈M b square−f ull      r|R                     a∈A,n∈Nbr
+        (m,R)=1 (m,b)=1     r square−f ree                (mbR,n)=1
+                                                        n square−f ree
+                                                                                                                                         2
+
+                                                                                                                                    
+                  X
+                                    ′ − 12
+                                                  X               1
+                                                                          X           X            XX                          am
+    ≪τ (R)                     (b )                           b   2                                               βnbr νa e θ
+                                                                                                                              nbrR
+             b′ square−f ull                 b square−f ull                r|R        m∈M       a∈A,n∈Nbr
+                (m,b′ )=1                       (m,b)=1               r square−f ree (m,R)=1     (mbR,n)=1
+                                                                                               n square−f ree
+                                1
+                  X                          X
+    ≪τ (R)                    b2                       CbrR (M, N/br, A; βbr , ν),
+             b square−f ull               r|R
+                (m,b)=1              r square−f ree
+
+where βbr (n) = µ(n)2 βbrn . For the interval where b > B, we use the trivial bound
+that
+                                                      AM N
+                  CbrR (M, N/br, A; βbr , ν) ≪ ||ν||2      ||βbr ||2 ,
+                                                       br
+                                                                                    7
+TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+and hence these terms contribute
+                                                                            AN M 1+ϵ
+                                                ≪ ||β||2 ||ν||2                      1           .
+                                                                                 B2
+                     1
+Taking B = N 2 , we then have that the above is
+                                                                                 3
+                                                ≪ ||β||2 ||ν||2 AN 4 M 1+ϵ .
+For the terms with b ≤ B, we apply our bound for Cb above, finding
+                  1
+          X             X
+τ (R)            b2            CbrR (M, N/br, A; βbr , ν)
+       b square−f ull                  r|R
+          (m,b)=1                 r square−f ree
+            b≤B
+                                                                                   1     1   1     3     1  5       6    1
+            ϵ   2
+                          X                      X
+                                                                             2  |ϑ|A 2 AM R 2 N 2   R 4 AM 2 N 4   AM 5 N 10
+  ≪M ||ν||                                                         ||βbr || 1 +            1      +      1  1    +   2 1   1
+                                                                                MN        r2            b2 r2       R5 b2 r2
+                    b square−f ull      r|R
+                       (m,b)=1     r square−f ree
+                         b≤B
+                      1   2         6       7          1   7            3    13                  1           7   
+                    R 5 A 5 M 5 N 10                 R 2 A 10 M 5 N 10                   R 2 AN 4
+                +             1    1            +              4    4                +               5   5
+                    b2 r2               b5 r5           b4 r4
+                               12                                     6   1
+                          |ϑ|A              1  1   1     3      1 5   AM 5 N 10
+  ≪M ϵ ||ν||2 ||β||2 1 +              AM R 2 N 2 B 2 + R 4 AM 2 N 4 +      2
+                          MN                                            R5
+                                                              
+                 1  2   6   7       1  7    3  13     1     7
+          + R 5 A 5 M 5 N 10 + R 2 A 10 M 5 N 10 + R 2 AN 4 .
+                      1
+Letting B = N 2 as above, we use the fact that M ≪ N 2 , which allows us to write
+          6   1
+       AM 5 N 10                        1   3
+that        2        ≤ AM R 2 N 4 . So
+         R5
+
+C1;R (M, N, A; β, ν)
+                              1                                                                             
+                         |ϑ|A 2         1   3       3      1   5      1    2   6 7       1  7    3   13 1    7
+ ≪ M ϵ ||ν||2 ||β||2 1 +           AM R 2 N 4 + R 4 AM 2 N 4 + R 5 A 5 M 5 N 10 + R 2 A 10 M 5 N 10 + R 2 AN 4
+                         MN
+                                     1              1     1            1            3        3
+                                                                                                 !
+      ϵ    2      2        1      |ϑ|A 2      1      R4 N 4          M5            N 10      N4
+ = M ||ν|| ||β|| AM N R 2 1 +                   1 +      1    + 3 3 3 + 3               2 +        .
+                                  MN       N4         M2         R 10 A 5 N 10   A 10 M 5     M
+Thus by (5),
+B(M, N, A; R)
+                          1
+                      |ϑ|A 4
+≪ ||α||||ν||||β|| 1 +
+                      MN
+                                                                                            
+        1    1   1  3    3  1  1   5     1     2   3   7      1   7    3    13     1   1   7
+ × A 2 M 2 R 4 N 8 + R 8 A 2 M 4 N 8 + R 10 A 10 M 5 N 20 + R 4 A 20 M 10 N 20 + R 4 A 2 N 8
+                                    1                                                                      1       1               1                  3            3
+                                                                                                                                                                         !
+        ϵ                        |ϑ|A 4     1    1                                       1               R8 N 8                    M 10            N 20             N8
+≪ M ||α||||ν||||β||(AM N ) R  1+            2    4
+                                                                                             1   +               1       +     3     3    3   +     3       1   +    1       .
+                                 MN                                                  N8                      M4              R 20 A 10 N 20       A 20 M 5          M2
+
+        4. Proof of Theorem 2.3: an improved bound for dispersion
+Proof. Now we apply Theorem 2.1 to the work of Fouvry and Radziwill to prove
+Theorem 2.3.
+8                                               T. WRIGHT
+
+
+     Recall that
+
+
+                                     X           XX                      1 XX
+        ∆(α, β, M, N, Q, a) =                                 αm βn −         αm βn .
+                                                                        φ(q)
+                                   q∼Q           m∼M                            m∼M
+                                  (a,q)=1         n∼N                            n∼N
+                                               mn≡a (mod q)                    (mn,q)=1
+
+
+Define cq = ±1 or 0 to be such that if (a, q) = 1 then cq = ±1 with the sign
+matching the sign of the term inside of the absolute value above, while if (a, q) > 1
+then cq = 0. In [FR], the authors bound this quantity by taking a well-chosen
+smooth, compactly supported function ψ with bounded derivatives and using the
+fact that
+                  m                                           
+          X                      M     M X            ah        h
+                                                                     + O M −1 ,
+                                                                                  
+(6)             ψ        = ψ̂(0)    +             e       ψ̂
+                    M            q     q               q      q/M
+      m≡a   (mod q)                                  0<|h|≤H
+
+and
+                      X          m       φ(q)
+                                                ψ̂(0)M + O τ (q)(log 2M )2 .
+                                                                          
+(7)                          ψ         =
+                                 M          q
+                   (m,q)=1
+
+Applying Cauchy-Schwarz, the authors bound ∆ as
+                                                                                        1
+              |∆(α, β, M, N, Q, a)| ≪ ||α|| (W (Q) − 2ℜV (Q) + U (Q)) 2 ,
+
+where
+                                                                           2
+
+                                     X          m  XX           cq
+                          U (Q) =          ψ                          βn ,
+                                       m
+                                                M                φ(q)
+                                                      q∼Q,n∼N
+                                                      (mn,q)=1
+                                                                                           2
+                      X        m            XX                  XX               cq    
+            V (Q) =       ψ                             cq βn −                       βn  ,
+                      m
+                                M                                                 φ(q) 
+                                           q∼Q,n∼N                 q∼Q,n∼N
+                                         mn≡a (mod q)              (mn,q)=1
+                                                                               2
+
+                                     X         m      XX
+                       W (Q) =             ψ                            cq βn .
+                                     m
+                                                M
+                                                       q∼Q,n∼N
+                                                     mn≡a (mod q)
+
+
+We use the same estimates for U (Q) and V (Q) as were found in the original paper.
+  For W (Q), Fouvry and Radziwill apply (6) in [FR, (26) and (27)] to find that
+
+            f M T (Q) + W            f Err2 (Q) + O M N 2 Q−1 X η− 2ε + X 1+η+ 2ε ,
+                        f Err1 (Q) + W
+                                                                                 
+    W (Q) = W
+
+with each of the three terms corresponding to the three terms in (6) and where η > 0
+is arbitrarily small. We will use the same estimates for W f M T (Q) and W f Err2 (Q)
+                                                                     Err1
+as in the original paper and will focus our efforts on improving Wf       (Q).
+                                                                                    9
+TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+   Take D < N 10 as described in the statement of Theorem 2.3. In (48) of [FR],
+the authors arrive at the following estimate:
+                                        X X       X X X
+f Err1 ≪ DC 4 L100 M Q−2
+W                              sup                                η0 (h)η1 (k1′ )η2 (k2′ )
+                              (α1 ,...,α5 ) ν ′ ≤2N ν ≤2N   1≤h≤H k1′ ≤2Q k2′ ≤2Q
+                                                     2
+                             (d,d1 ,δ,δ1 ,δ2 ) 1
+                                                                                                      !
+                                                                     ahγdd1 (d1 ν1′ − ν2 )(ν2 k1′ )
+                                                            ×e                                            ,
+                                                                               ν1′ k2′
+where the ηi are 1-bounded functions, the d’s and δ’s and γ are small parameters,
+and the αi are congruence requirements for the ν’s and k’s mod γdd1 , and
+                                    H = 4L4 Q2 M −1 .
+   We now translate to the notation of [BC] to the current task (the former is on
+the left of the arrow, the latter on the right) and apply Theorem 2.1 with
+   ϑ → a(d1 ν1′ − ν2 ),      a → h,       m → γdd1 ν2 k1′ ,           n → k2 ,        ν1′ → R,
+where the underlined terms are the ones that are considered to be non-fixed. This
+makes our translation
+|ϑ| ≪ |a|DN +|a|N,        A → H,          M → γdd1 ν2 Q ≪ N Q1+ϵ ,                 N → Q,         R → N.
+(The authors of [FR] actually break the sums into dyadic intervals and then bound
+the intervals appropriately, but this step only multiplies a factor of M ϵ to the final
+bound, so we will skip it.)
+   Then
+                                                  1
+                                   1          |a| 4
+ W Err1 ≪L200 DC5 M Q−2 N 2 QH 2 1 +
+                                             MN
+                                                                                      
+              1  3      1        1               1                 1             1
+           H2N 4Q        1   +       1  +         1    3  +    3     1   1 +    1    1
+                       Q8      (QN ) 8     (N Q) 20 H 10     H 20 N 5 Q 20   N 8 Q8
+                                           1                                          
+                          11           |a| 4       1           1                 1
+         ≪L200 DC5 M N 4 H 1 +                      1 +         1      3 +   3     1   1
+                                     MN          Q8      (N Q) 20 H 10     H 20 N 5 Q 20
+                    15 11          3    27   27       3   33   51
+                                                                   
+         ≪DC5 X ϵ Q 8 N 4 + M 20 Q 20 N 10 + M 20 Q 20 N 20 ,
+                                                                 1
+where the penultimate line eliminates the dominated                   1   -terms and the last line
+                                                              (QN ) 8
+substitutes the definition of H.
+   Since N < Q, the second term is dominated by the third one, and hence
+                                    15 11       3   33  51
+                                                            
+(8)                W Err1 ≪DC5 X ϵ Q 8 N 4 + M 20 Q 20 N 20 .
+
+In [FR], the authors find
+                                            15 23      33   3    59
+                                                                     
+([FR, (49)])                W Err1 ≪DC5 X ϵ Q 8 N 8 + Q 20 M 10 N 20
+
+Hence, we can replace [FR, (49)] with our new bound (8) in their Theorem 1.1 to
+find
+|∆(α, β, M, N, Q, a)|
+                                                               1
+                                                                             15 11      3    33   51
+                                                                                                       21
+ ≪ ||α|| M Q−1 E ∗ (β, N, Q) + (log X)κ N 2 Q + (log X)κ N 2 D− 2 M + DC X ϵ Q 8 N 4 + M 20 Q 20 N 20       .
+10                                       T. WRIGHT
+
+
+Since β is Siegel-Walfisz and α and β are k-fold divisor-bounded, we have E ∗ (β, N, Q) ≪
+N 2 Q log−A X for every A > 0 and thus
+                                                                1          ′       1  15  11 33 23 51
+|∆(α, β, M, N, Q, a)| ≪ X log−A X + (logη X)N ( M Q + D− 2 M ) + DC X ϵ M 2 Q 16 N 8 + Q 40 M 40 N 40 .
+                                                    p
+
+                                                                                      □
+
+            5. Proof of Corollary 2.2: unbalanced convolutions
+     Beginning with the proof of (i), take
+                                 D = ((log 2X)ϵ /10).
+Hence
+                                                        1
+              X log−A X + (logη X)N (          M Q + D− 2 M ) ≪ X log−A X.
+                                              p
+
+By Shiu’s theorem [Sh], since |αm | ≤ τk (m),
+                                                  1              2
+                               ||α|| ≪ M 2 (log X)(k −1) .
+So we require
+                                    1        15        11
+(9)                              M 2 Q 16 N 8 < X 1−ϵ ,
+and
+                                   23        33        51
+(10)                            M 40 Q 40 N 40 < X 1−ϵ .
+Recalling that M N ≤ X, (9) will be true when
+                                        15         7        1
+(11)                               Q 16 N 8 < X 2 −ϵ ,
+while (10) is true when
+                                    33            28        17
+(12)                              Q 40 N 40 < X 40 −ϵ .
+Solving both for N gives
+                                                       15   4
+                                   N ≤ Q− 14 X 7 −ϵ ,
+                                                       33   17
+                                  N ≤ Q− 28 X 28 −ϵ .
+                                                             √
+The latter is clearly the more restrictive as long as Q ≥ X. This completes part
+(i) of the theorem.
+   For (ii), we recall a result of Fouvry [Fo2, Corollaire 1] that states that (1) holds
+when 1 < |a| < X/3 and
+                                  √         4   6
+                        Q ≤ min( N X, X 7 N − 7 ) and N > X ϵ .
+Taking Q ≤ X 45/89−ϵ , our theorem allows us to take N ≤ X 1/89−ϵ , while Fouvry’s
+result allows X 1/89−ϵ ≤ N ≤ X 7/90−ϵ . Similarly, for (iii), another result of Fouvry
+[Fo1, Théorème 1] allows 1 to hold when 1 < |a| < ϵ/1000 and
+                                √        5    3
+                       Q ≤ min( N X, X 8 N − 4 ) and N > X ϵ .
+Our result again then gives N ≤ X 1/89−ϵ , while Fouvry’s result allows X 1/89−ϵ ≤
+N ≤ X 101/630−ϵ .
+                                                                                   11
+TRILINEAR KLOOSTERMAN FRACTIONS I: PARTIALLY FIXED MODULI AND UNBALANCED CONVOLUTIONS
+
+
+                                 References
+[BC] S. Bettin and V. Chandee. Trilinear forms with Kloosterman fractions. Adv.
+      Math., 328 (2018) 1234– 1262.
+[DFI] W. Duke, J. Friedlander, and H. Iwaniec. Bilinear forms with Kloosterman
+      fractions. Invent. Math., 128(1):23–43, 1997.
+[Fo1] É. Fouvry, Autour du théorème de Bombieri-Vinogradov. Acta Math., 152(3-
+      4) (1984) 219–244.
+[Fo2] É. Fouvry, Théorème de Brun-Titchmarsh: application au th´eor‘eme de
+      Fermat, Invent. Math., 79(2) (1985) 383–407.
+[FR] É. Fouvry and M. Radziwill, Level of distribution of unbalanced sequences,
+      Ann. Sci. Ec. Norm. Super. (4), 55(2) (2022), 537-568.
+[Sh] P. Shiu, A Brun-Titchmarsh theorem for multiplicative functions, J. Reine
+      Angew. Math. 313 (1980), 161-170.
+

@@ -1,0 +1,35 @@
+\begin{thebibliography}{1}
+
+\bibitem{CK}
+C.~A. Corr\'adi and I.~K\'atai.
+\newblock Some problems concerning the convolutions of number-theoretical
+  functions.
+\newblock {\em Arch. Math. (Basel)}, 20:24--29, 1969.
+
+\bibitem{Davenport}
+Harold Davenport.
+\newblock On some infinite series involving arithmetical functions (ii).
+\newblock {\em The Quarterly Journal of Mathematics}, (1):313--320, 1937.
+
+\bibitem{CKProof}
+Jean-Marie De~Koninck, L\'aszl\'o{} Germ\'an, and Imre K\'atai.
+\newblock On the convolution of the {L}iouville function under the existence of
+  {S}iegel zeros.
+\newblock {\em Lith. Math. J.}, 55(3):331--342, 2015.
+
+\bibitem{KKPAMS}
+Krishnarjun Krishnamoorthy.
+\newblock On variants of {C}howla's conjecture.
+\newblock {\em Proc. Amer. Math. Soc.}, 154(5):1897--1910, 2026.
+
+\bibitem{MangerelIMRN}
+Alexander~P. Mangerel.
+\newblock On a {G}oldbach-type problem for the {L}iouville function.
+\newblock {\em Int. Math. Res. Not. IMRN}, (16):11865--11877, 2024.
+
+\bibitem{mangerel2024shustermansgoldbachtypeproblemsign}
+Alexander~P. Mangerel.
+\newblock On shusterman's goldbach-type problem for sign patterns of the
+  liouville function, 2024.
+
+\end{thebibliography}

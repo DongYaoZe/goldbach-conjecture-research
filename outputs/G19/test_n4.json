@@ -1,0 +1,32 @@
+{
+  "acceptance": "exact Eratosthenes only; no probabilistic primality tests",
+  "base_prime_count": 1,
+  "base_prime_limit": 2,
+  "block_count": 1,
+  "block_size": 2,
+  "blocks": [
+    {
+      "L": 4,
+      "U": 4,
+      "covered": 1,
+      "max_witness": 2,
+      "q_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "q_hi": 1,
+      "q_lo": 2,
+      "total": 1,
+      "uncovered": [],
+      "witness_digest": "9eda69073c7d3efd5c3b8ccdf5d3cbad0a7261c88731a44db7d157551f6ab227"
+    }
+  ],
+  "covered_even_count": 1,
+  "cross_check": true,
+  "cross_check_digest": "9eda69073c7d3efd5c3b8ccdf5d3cbad0a7261c88731a44db7d157551f6ab227",
+  "cutoff": 3,
+  "elapsed_seconds": 0.0,
+  "limit": 4,
+  "manifest_payload_sha256": "46165dd36898677b4ad2bc7a52e3dc4a3fca8b770298407d30626f97ca920fed",
+  "max_witness_within_cutoff": 2,
+  "schema": "g19-exact-goldbach-test-v1",
+  "uncovered_count": 0,
+  "uncovered_first": []
+}

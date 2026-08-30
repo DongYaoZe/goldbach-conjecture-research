@@ -1,0 +1,26 @@
+step=0 M=210 N=68 witness=(7, 61)
+  kill witness using q=11: N≡7 mod 11; newN=1118; quotient=101; exact_division=True
+step=1 M=2310 N=1118 witness=(31, 1087)
+  kill witness using q=13: N≡5 mod 13; newN=5738; quotient=439; exact_division=True
+step=2 M=30030 N=5738 witness=(37, 5701)
+  kill witness using q=17: N≡3 mod 17; newN=366098; quotient=21533; exact_division=True
+step=3 M=510510 N=366098 witness=(67, 366031)
+  kill witness using q=19: N≡10 mod 19; newN=8023748; quotient=422299; exact_division=True
+step=4 M=9699690 N=8023748 witness=(79, 8023669)
+  kill witness using q=23: N≡10 mod 23; newN=124420028; quotient=5409563; exact_division=True
+step=5 M=223092870 N=124420028 witness=(151, 124419877)
+  kill witness using q=29: N≡6 mod 29; newN=6371020388; quotient=219690353; exact_division=True
+step=6 M=6469693230 N=6371020388 witness=(97, 6371020291)
+  kill witness using q=31: N≡4 mod 31; newN=116355805298; quotient=3753413071; exact_division=True
+step=7 M=200560490130 N=116355805298 witness=(619, 116355804679)
+  kill witness using q=37: N≡27 mod 37; newN=918597765818; quotient=24826966627; exact_division=True
+step=8 M=7420738134810 N=918597765818 witness=(157, 918597765661)
+  kill witness using q=41: N≡34 mod 41; newN=15760074035438; quotient=384392049641; exact_division=True
+step=9 M=304250263527210 N=15760074035438 witness=(331, 15760074035107)
+  kill witness using q=43: N≡30 mod 43; newN=9751768506906158; quotient=226785314114089; exact_division=True
+step=10 M=13082761331670030 N=9751768506906158 witness=(379, 9751768506905779)
+  kill witness using q=47: N≡3 mod 47; newN=585393267100387478; quotient=12455175895752917; exact_division=True
+step=11 M=614889782588491410 N=585393267100387478 witness=(709, 585393267100386769)
+  kill witness using q=53: N≡20 mod 53; newN=3659842180042844528; quotient=69053626038544223; exact_division=True
+step=12 M=32589158477190044730 N=3659842180042844528 witness=(199, 3659842180042844329)
+  kill witness using q=59: N≡22 mod 59; newN=1600528607562355036298; quotient=27127603518006017561; exact_division=True

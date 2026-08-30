@@ -1,0 +1,7 @@
+first run: FAILED in check_high_k_geometry because the test generator included nonsquarefree d, outside the mu(d) != 0 support required by the b=gc, k=gc^2*l factorization. The test domain was corrected; no production/source claim was changed.
+
+corrected run:
+triangle/wedge exact cases: 168
+high-k factorization/endpoint cases: 20374
+U/V endpoint-decomposition cases: 971
+all independent G98 finite identity checks passed

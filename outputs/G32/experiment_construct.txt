@@ -1,0 +1,9 @@
+Z=7 M=210 N0=68 chosen=[(3, 2), (5, 3), (7, 5)]
+Goldbach witness=(7, 61) deterministic64=True
+witness smaller prime p=7 avoids all selected residue classes=True; escaped_moduli=[3, 5, 7]
+Z=13 M=30030 N0=5948 chosen=[(3, 2), (5, 3), (7, 5), (11, 8), (13, 7)]
+Goldbach witness=(67, 5881) deterministic64=True
+witness smaller prime p=67 avoids all selected residue classes=True; escaped_moduli=[3, 5, 7, 11, 13]
+Z=29 M=6469693230 N0=4813784918 chosen=[(3, 2), (5, 3), (7, 5), (11, 8), (13, 7), (17, 12), (19, 18), (23, 10), (29, 11)]
+Goldbach witness=(181, 4813784737) deterministic64=True
+witness smaller prime p=181 avoids all selected residue classes=True; escaped_moduli=[3, 5, 7, 11, 13, 17, 19, 23, 29]

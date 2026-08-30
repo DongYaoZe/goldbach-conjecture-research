@@ -1,0 +1,20 @@
+﻿Q [2, 3, 5, 7] M 210 formula_verified_all_even_b= True
+escape_count_min 15 at [2, 4, 8, 16, 22, 26, 32, 34, 38, 44, 46, 52, 58, 62, 64, 68, 74, 76, 82, 86]
+escape_count_max 48 at [0]
+b 0 count 48 first [1, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+b 2 count 15 first [1, 13, 19, 31, 43, 61, 73, 103, 109, 139, 151, 169]
+b 10 count 20 first [11, 23, 29, 41, 47, 53, 71, 83, 89, 107, 113, 131]
+b 100 count 20 first [11, 17, 29, 41, 47, 53, 59, 71, 83, 89, 101, 113]
+b 208 count 15 first [11, 17, 29, 41, 59, 71, 101, 107, 137, 149, 167, 179]
+fixedQ [2, 3] no_escape_N_count 2 last_no_escape 6 largest_smallest_escape 5 at_N 12 sample_no [4, 6]
+fixedQ [2, 3, 5] no_escape_N_count 3 last_no_escape 8 largest_smallest_escape 7 at_N 30 sample_no [4, 6, 8]
+fixedQ [2, 3, 5, 7] no_escape_N_count 5 last_no_escape 12 largest_smallest_escape 19 at_N 98 sample_no [4, 6, 8, 10, 12]
+fixedQ [2, 3, 5, 7, 11] no_escape_N_count 6 last_no_escape 14 largest_smallest_escape 31 at_N 1118 sample_no [4, 6, 8, 10, 12, 14]
+fixedQ [2, 3, 5, 7, 11, 13] no_escape_N_count 8 last_no_escape 18 largest_smallest_escape 31 at_N 488 sample_no [4, 6, 8, 10, 12, 14, 16, 18]
+Q [2, 3, 5, 7] weak_but_not_strict_up_to_500 [4, 6, 8, 10, 12] count 5
+strict_cover_up_to_500 []
+N=10 candidates and witnesses for weak Q=2,3,5,7
+2 N-p 8 hits [2] strict_hits [2]
+3 N-p 7 hits [7] strict_hits []
+5 N-p 5 hits [5] strict_hits []
+7 N-p 3 hits [3] strict_hits []

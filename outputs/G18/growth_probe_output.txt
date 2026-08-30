@@ -1,0 +1,5 @@
+﻿z=  10 pi(z)=   4 log10(M)=    2.322 min_local_escape_fraction=0.31250000 N=z^2=100
+z=  30 pi(z)=  10 log10(M)=    9.811 min_local_escape_fraction=0.21011353 N=z^2=900
+z= 100 pi(z)=  25 log10(M)=   36.363 min_local_escape_fraction=0.15915020 N=z^2=10000
+z= 300 pi(z)=  62 log10(M)=  120.310 min_local_escape_fraction=0.12874023 N=z^2=90000
+z=1000 pi(z)= 168 log10(M)=  415.292 min_local_escape_fraction=0.10691394 N=z^2=1000000
