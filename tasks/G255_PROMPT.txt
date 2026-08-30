@@ -1,0 +1,12 @@
+Long-running Goldbach conjecture research child G255.
+
+Durable LWS child task id: goldbach-g255-260830
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G255.md
+Only write under outputs/G255.
+
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g255-260830 --session-id <session_id>
+
+Read protocol/task and cited project/primary sources independently. Preserve TRACE.md + RESULT.md. No Lean/lake. No push. Hash RESULT and mark complete.
