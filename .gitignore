@@ -1,0 +1,28 @@
+﻿# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python runtime noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local downloaded / rendered primary-source caches.
+# These remain on disk and can be regenerated/re-downloaded; research-facing
+# provenance should live in RESULT/TRACE/SOURCES/manifests, not Git blobs.
+outputs/**/sources/
+outputs/**/*.pdf
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+outputs/**/*.tar
+outputs/**/*.gz
+outputs/**/*.ungz
+outputs/**/*.eprint
+
+# Local scratch / transient shell artifacts
+*.log
