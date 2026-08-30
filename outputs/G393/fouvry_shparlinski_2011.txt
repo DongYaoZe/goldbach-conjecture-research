@@ -1,0 +1,1541 @@
+ACTA ARITHMETICA
+    150.3 (2011)
+
+
+
+
+               On a ternary quadratic form over primes
+                                            by
+
+      Étienne Fouvry (Orsay) and Igor E. Shparlinski (Sydney)
+
+    1. Introduction
+
+   1.1. Motivation and general notations. Let Q = Q(X, Y, Z) be
+a ternary quadratic form with integral coefficients. Also, throughout this
+paper, the letter p, with or without indices, is reserved for prime numbers.
+Here we address the following question:
+    What are the multiplicative properties of the multiset {Q(p1 , p2 , p3 )}?
+    The most natural example of such a Q is Q(X, Y, Z) = X 2 + Y 2 + Z 2 . It
+is conjectured that every sufficiently large integer N ≡ 3 mod 24 with 5 - N
+can be written in the form N = p21 + p22 + p23 . This conjecture, if true, would
+lie very deep. The most advanced results in the direction of its proof can
+be listed according to two points of view. The first one has been initiated
+by Blomer and Brüdern (see [2, Theorem 1.1] and also [1, Proposition 3.1])
+who proved that every N , as above, is of the form N = n21 + n22 + n23 , where
+all the prime divisors of ni are greater than N 1/567 . This result is based on
+sieve techniques and on bounds of Fourier coefficients of cusp forms, which
+naturally appear in the theory of quadratic forms (see [1] for a survey).
+    The second direction starts with Hua [16] in 1938. By the circle method,
+he proved that almost every N as above can be expressed as the sum of three
+squares of primes, with, roughly speaking, the expected order of magnitude
+for the number of representations. Hua’s result is an example of Waring–
+Goldbach problems (see [17] for an introduction to this problem and [12] for
+more precise results). In Hua’s proof, the circle method is essential since,
+more or less, we are led to count the number of solutions of the equation
+                    p21 + p22 + p23 − p24 − p25 − p26 = 0     (pi ≤ x).
+
+2010 Mathematics Subject Classification: Primary 11N25; Secondary 11L20, 11N36.
+Key words and phrases: polynomials over prime numbers, distribution in arithmetic pro-
+gressions.
+
+DOI: 10.4064/aa150-3-5                     [285]            c Instytut Matematyczny PAN, 2011
+ 286                      É. Fouvry and I. E. Shparlinski
+
+Let R(x) be this number of solutions. Then we have the equality
+                                   1    X           6
+(1.1)                     R(x) =              e(αp2 ) dα.
+                                   0    p≤x
+
+As usual, we define e(t) := exp(2πit). It is obvious that (1.1) is quite com-
+fortable to be treated by the circle method, and the fact that the exponential
+sum appears with an exponent at least 5 is crucial when we bound the con-
+tribution of the minor arcs.
+    In the present paper, we choose a different quadratic form by considering
+                       A(X, Y, Z) := XY + XZ + Y Z.
+Along the same lines as the above discussion, we propose
+    Conjecture 1.1. Every sufficienty large integer N , satisfying N ≡ 0
+or 2 mod 3 and N ≡ 3 mod 4, can be written in the form N = A(p1 , p2 , p3 ).
+    We must explain the origin of the congruence restrictions concerning N
+in Conjecture 1.1. By the Chinese Remainder Theorem, we have to consider
+the local conditions
+(1.2)             A(X, Y, Z) ≡ N mod p`           with p - XY Z,
+for every p ≥ 2 and ` ≥ 1.
+    When p` = 4, the congruence (1.2) is solvable if and only if N ≡ 3 mod 4.
+Suppose that p = 2 and ` ≥ 3. If X, Y and Z are odd, then at least one of the
+sums X + Y , X + Z and Y + Z is not divisible by 4. Suppose that 4 - X + Y ;
+then one has the equality A(X, Y, Z + 2`−2 ) ≡ 2`−1 + A(X, Y, Z) mod 2` . By
+induction over `, one deduces that (1.2) is solvable for p = 2 and ` ≥ 2 if
+and only if N ≡ 3 mod 4.
+    If p ≥ 3 and p - XY Z, at least one of the numbers X + Y , X + Z and
+Y + Z is not divisible by p. Suppose that p - X + Y . Then for every integer k
+one has the equality A(X, Y, Z + kp` ) ≡ A(X, Y, Z) + k(X + Y )p` mod p`+1 .
+Hence, we can lift any solution of (1.2) modulo p` to a solution modulo p`+1 .
+It remains to study (1.2) when p ≥ 5 and ` = 1. It is sufficient to remark
+the equalities A(X, 1, 1) = 2X + 1 and A(X, 2, 1) = 3X + 2 and the fact that
+any congruence class modulo p is of the form 2X + 1 or 3X + 2 with p - X.
+    The result of Blomer and Brüdern [2] has an analogue in the context of
+the quadratic form A, in other words, every integer satisfying the hypotheses
+of Conjecture 1.1 can be written as N = A(n1 , n2 , n3 ) where n1 n2 n3 has very
+few prime factors (see [22, p. 394] for instance). The fact that A is isotropic
+over Q simplifies the situation a lot. For the general case of an indefinite
+ternary anisotropic quadratic form, see [22, Corollary 2.3]. Hua’s approach,
+based on the circle method, seems difficult to transpose to the case of the
+quadratic form A. Of course, Gauss reduction theory of quadratic forms,
+                         A ternary quadratic form over primes                    287
+
+giving here the trivial equality
+                            1                   1
+              A(X, Y, Z) = (X + Y + 2Z)2 − (X − Y )2 − Z 2 ,
+                            4                   4
+is useful after linear changes of variables when the variables X, Y and Z are
+given integral values, but it remains inefficient when X, Y and Z are now
+given prime values.
+    We show less pretension by studying some multiplicative properties of
+the values of the finite sequence (or multiset)
+(1.3)                  A3 (x) := (p1 p2 + p1 p3 + p2 p3 )pi ∼x
+where x is a large number and, here and throughout the paper, the notation
+n ∼ N means that n must satisfy the inequality N < n ≤ 2N . To shorten
+some formulas, we also use
+                     L := log(2x),     e(x) := π(2x) − π(x),
+                                       π
+where π(x) is the usual counting function of primes p ≤ x. We also consider
+the set of triples of primes T (x) = {(p1 , p2 , p3 ) ; p1 , p2 , p3 ∼ x}. Hence, we
+directly have
+                                 e(x)3
+              ]T (x) = ]A3 (x) = π         (∼ x3 L−3 , when x → ∞).
+    Let n ≥ 1 be an integer. When n ≥ 2, P + (n) is the greatest prime
+factor of n and we put P + (1) = 1. As usual, we denote by ϕ(n), µ(n) and
+τ (n) the Euler function, the Möbius function and the number of positive
+divisors of n, respectively. Furthermore, Ω(n) and ω(n) indicate as usual
+the number of prime divisors of n, counted with and without multiplicities.
+We use well-known properties of these functions, which can be found, for
+example, in [11]. The Euler constant is denoted by γ.
+    As usual, X   Y is equivalent to X = O(Y ) where the implied constant
+may occasionally, where obvious, depend on the small positive parameter ε.
+The dependency on some other parameters ρ1 , ρ2 , . . . is indicated as  ρ1 ,ρ2 ,...
+or Oρ1 ,ρ2 ,... .
+    1.2. Main results. Our central result gives an asymptotic formula for
+the number of elements—counted with multiplicity—of A3 (x), divisible by q,
+with a large uniformity over q.
+   Theorem 1.2. For every positive ε and A, the equality
+]{(p1 , p2 , p3 ) ∈ T (x) ; A(p1 , p2 , p3 ) ≡ 0 mod q}
+        Y              1
+                              
+                               e(x)3
+                               π
+                                                          X   τ (t)  1/2   π
+                                                                           e(x)3
+                                                                                  
+                                                   −A   5
+    =         1−                        + OA      L +L                            ,
+                    (p − 1)2     q                              t            q
+        p|q                                               t|q
+                                                         t≥LA
+
+holds uniformly for x ≥ 2 and integer q satisfying 1 ≤ q ≤ x17/16−ε .
+ 288                         É. Fouvry and I. E. Shparlinski
+
+    The above result is trivial when q is even, since all the elements of A3 (x)
+are odd for x ≥ 2. We could be more specific in the estimate of Theorem 1.2
+by inserting the mutual sizes of q and x (for more precise upper bounds, see
+the different cases in §4.1). Let Ξ(q, L) be the arithmetic factor
+                                      X  τ (t)  1/2
+                           Ξ(q, L) :=                .
+                                             t
+                                            t|q
+                                           t≥L
+
+The factor Ξ(q, LA ) can be very large for special q. More precisely, by fixing
+q † = 2 · 3 · 5 · 7 · · · , it is standard to prove that there exists an absolute
+positive constant c1 such that we have the lower bound
+                                               log1/2 q †
+                                                            
+                            †    A
+                      Ξ(q , L ) ≥ c1 exp c1                  − LA ,
+                                               log log q †
+which implies that, for any A, B and C > 0, the inequality
+                                max        Ξ(q, LA ) ≥ LB
+                             q odd, q∼xC
+is true for sufficiently large x. However, a direct computation shows that
+Ξ(q, LA ) is small most of the time, since we have
+                      X                              √
+(1.4)                     Ξ(q, L)   L−1/2 Q(log(2L)) 2−1
+                      q∼Q
+
+uniformly for L and Q ≥ 1. Then it is easy to deduce from (1.4) that for
+every ε > 0 and every B, we have
+           X
+(1.5)             ]{(p1 , p2 , p3 ) ∈ T (x) ; A(p1 , p2 , p3 ) ≡ 0 mod q}
+         q≤x17/16−ε
+                                   Y                             e(x)3
+                                                              
+                                                     1           π
+                                 −   1−                                   e(x)3 L−B
+                                                                        B π
+                                                  (p − 1)2         q
+                                    p|q
+
+uniformly for x ≥ 2. In other words, we have the expected behaviour
+                                                           Y               e(x)3
+                                                                          
+                                                                   1       π
+ ]{(p1 , p2 , p3 ) ∈ T (x) ; A(p1 , p2 , p3 ) ≡ 0 mod q} ∼   1−
+                                                                (p − 1)2     q
+                                                                 p|q
+
+for most of the odd q ∼ Q, with Q ≤ x17/16−ε .
+    Recall that the multiset A3 (x) contains πe(x)3 elements of size at most
+    2
+12x . Hence, by the terminology of sieve, we say that the exponent of distri-
+bution of A3 (x) is at least (17/16)/2 = 17/32. This value is quite interesting
+since it is larger than 1/2 and allows us to use classical sieve results in a
+quite efficient manner. The first example comes from the weighted sieve (for
+an introduction see [10, Chap. 9] or [9, Chap. 5]) and allows us to assert the
+existence of many elements of A3 (x) with very few prime factors.
+                           A ternary quadratic form over primes                        289
+
+    Corollary 1.3. There exists an absolute positive constant c2 such that,
+for sufficiently large x,
+
+   ]{(p1 , p2 , p3 ) ∈ T (x) ; ω(A(p1 , p2 , p3 )) ≤ 2
+                                                                        e(x)3 L−1 .
+                              and p | A(p1 , p2 , p3 ) ⇒ p ≥ xc2 } ≥ c2 π
+   Proof. It is a direct application of the deep result of Greaves [8] so we
+only give brief indications on the way to apply it. Following the notation of
+that work, we have in our present situation
+                   
+                   
+                     A := A3 (x),
+                   
+                            e(x)3 ,
+                   
+                   
+                   
+                     X := π
+                   
+                      γ(p) := 1 − (p − 1)−2 for p ≥ 2,
+                   
+                      y := x17/16−ε ,
+                   
+                   
+                   
+                   
+                   
+                      g := (log(12x2 ))/log y ≤ 32/17 + 2ε.
+                   
+                   
+
+Finally, by [8, equation (1.5)], we have the inequality
+                                    δ2 < 0.068 . . . ,
+where δ2 is the standard constant in the theory of weighted sieve. Since
+g < 2 − δ2 , we deduce Corollary 1.3 by [8, p. 298] (see also [9, Chap. 5,
+Proposition 1]). For better upper bounds for δ2 , see [8, p. 331] or [9, pp. 174–
+175].
+   We can even replace the function ω by Ω in the statement of Corollary 1.3
+by proceeding as follows: let ρ(n) be the number of solutions of the equation
+n = A(p1 , p2 , p3 ) with pi ∼ x. Writing this equality in the form
+                            n + p23 = (p1 + p3 )(p2 + p3 ),
+we deduce that ρ satisfies
+                        X                  X                   X
+               ρ(n) ≤      τ (n + t2 ) ≤ 2                               1.
+                            t∼x                  d≤4x         t∼x
+                                                         n+t2 ≡0 mod d
+
+We now insert the general inequality
+              ]{t mod d ; t2 + n ≡ 0 mod d} = O(τ (d)(d, n)1/2 ),
+to deduce
+                   X                       
+                                              x
+                                                              X τ (d)(d, n)1/2
+                                    1/2
+         ρ(n)             τ (d)(d, n)           +1        x                      .
+                                              d                           d
+                   d≤4x                                       d≤4x
+
+It remains to sum over δ | n to finally prove
+(1.6)                             ρ(n)   τ (n)xL2 .
+ 290                           É. Fouvry and I. E. Shparlinski
+
+The inequality (1.6) allows us to consider the sum
+           X            X X                      X x2
+                  1≤                ρ(n)   x1+ε         2
+                                                            x3−c2 /2 .
+                          c2                       c  p
+            n∈A3 (x)        p>x   2
+                                  n≤12x             2    p>x
+           Ω(n)>ω(n)               p2 |n
+           p|n⇒p>xc2
+This shows that the contribution of non-squarefree integers is negligible in
+the cardinality studied in Corollary 1.3.
+   We note that the constant c2 in Corollary 1.3 if effectively computable
+and can be made explicit.
+   Now we mention two consequences of a variant of (1.5) coming from the
+landscape of the half-dimensional sieve. This leads to the following lower
+bounds with a correct order of magnitude. We have:
+   Corollary 1.4. There exists an absolute c3 > 0 such that, for suffi-
+ciently large x,
+      ]{(p1 , p2 , p3 ) ∈ T (x) ; p | A(p1 , p2 , p3 ) ⇒ p = 3 or p ≡ 1 mod 4}
+                                                                      e(x)3 L−1/2
+                                                                 ≥ c3 π
+and
+   ]{(p1 , p2 , p3 ) ∈ T (x) ; p | p1 p2 + p1 p3 − p2 p3 ⇒ p ≡ 1 mod 4}
+                                                                            e(x)3 L−1/2 .
+                                                                       ≥ c3 π
+    Proof. For x > 2, any element of n ∈ A3 (x) is congruent to 3 mod-
+ulo 4 so n has an odd number of prime divisors p ≡ 3 mod 4, counted with
+multiplicity. Consider the following subset of A3 (x):
+                     Ae3 (x) := (A(p1 , p2 , p3 )) pi ∼x .
+                                                      pi ≡1 mod 9
+
+For all n ∈ Ae3 (x), we have 3 k n, hence each n has an even number of prime
+divisors (with multiplicity) larger than 3. We also have
+                                 e(x)3
+                                 π
+                             ]Ae3 (x) ∼  (x → ∞),
+                                  216
+as the consequence of the Prime Number Theorem for arithmetic progres-
+sions. The proofs leading to Theorem 1.2 and to (1.5) can easily be trans-
+posed to give
+(1.7)
+         X
+                   ]{(p1 , p2 , p3 ) ∈ T (x) ; pi ≡ 1 mod 9, A(p1 , p2 , p3 ) ≡ 0 mod q}
+      q≤x17/16−ε
+                                         Y                           e(x)3
+                                                                  
+         3-q                                           1             π
+                                       −   1−                                 e(x)3 L−B ,
+                                                                            B π
+                                                    (p − 1)2         216 q
+                                           p|q
+which is true for every ε > 0, and every B, uniformly for x ≥ 2.
+                         A ternary quadratic form over primes                        291
+
+   We sieve the multiset Ae3 (x) by the set of primes
+                      P := {p > 5 ; p ≡ 3 mod 4, p ≤ z},
+with z = (12x2 )1/2 . By (1.7) and by the definition of P, the dimension κ of
+this sieve problem is κ = 1/2. With the notation of sieves (see [19, p. 172]),
+we have
+                                  log x17/16−ε
+                             s :=              > 1.
+                                      log z
+Hence, by for instance [18, Theorem 1] or [20, §9], we know that the sieving
+limit β1/2 in dimension 1/2 is β1/2 = 1. From the inequality s > β1/2 we
+deduce that, in Ae3 (x), there are at least c3 πe(x)3 L−1/2 elements with no
+prime divisor in P. Then, for such elements, we easily deduce that the only
+prime divisor p ≡ 3 mod 4 is p = 3, since every element of Ae3 (x) has at most
+one prime divisor greater than z. This yields the first part of Corollary 1.4.
+    For the second part of Corollary 1.4, we introduce the multiset
+                       B3 (x) := (p1 p2 + p1 p3 − p2 p3 )pi ∼x ,
+and now
+                      P := {p ≥ 3 ; p ≡ 3 mod 4, p ≤ z},
+with the same value for z. For x ≥ 2, all the elements of B3 (x) are congruent
+to 1 modulo 4, so they have an even number of prime divisors that are
+congruent to 3 modulo 4. It is now an exercise to see that Theorem 1.2
+and (1.5) remain true when A3 (x) is replaced by B3 (x). By the same sifting
+                                                                   e(x)3 L−1/2
+process as for Ae3 (x), we deduce that B3 (x) contains at least c3 π
+elements with no prime divisor in P. So these elements have an even number
+of prime divisors that are congruent to 3 modulo 4 and > z. The only
+possibility is to have no such prime divisor; this leads to the second part of
+Corollary 1.4.
+    An important ingredient in the proof of Theorem 1.2 is Lemma 2.2 below,
+concerning the number of solutions of Cayley’s congruence modulo q, defined
+in (2.2) below. When averaging over q, we have a better control of this
+number (see Lemma 2.3). This leads to an improvement of (1.5). More
+precisely:
+   Theorem 1.5. For every ε > 0 and every B,
+       X
+                ]{(p1 , p2 , p3 ) ∈ T (x) ; A(p1 , p2 , p3 ) ≡ 0 mod q}
+   q≤x14/13−ε
+                                      Y                       e(x)3
+                                                             
+                                                    1         π
+                                    −      1−                        B πe(x)3 L−B
+                                               (p − 1)2         q
+                                    p|q
+
+uniformly for x ≥ 2.
+ 292                           É. Fouvry and I. E. Shparlinski
+
+    We now give an application of Theorem 1.5 concerning the existence in
+A3 (x) of elements with a very large prime factor. Let ϑ0 = 1.10028 . . . be
+the unique root of the equation
+                                                  
+                                        13ϑ − 12
+                    13ϑ − 16 + 12 log              = 0.
+                                           2
+We have
+   Corollary 1.6. For every ϑ < ϑ0 there exist c4 (ϑ) > 0 and x0 (ϑ) such
+that, for x > x0 (ϑ),
+                                                                            π (x)3 .
+          ]{(p1 , p2 , p3 ) ∈ T (x) ; P + (A(p1 , p2 , p3 )) > xϑ } ≥ c4 (ϑ)e
+      In particular, we can take
+                                        11
+                                          ϑ=.
+                                        10
+Of course, Corollary 1.6 is a direct consequence of Theorem 1.5 if the con-
+stant ϑ0 is replaced by 14/13. We also conjecture that it holds with ϑ0 = 2.
+Such a conjecture is true if the quadratic form A is replaced by X 2 +Y 2 +Z 2 .
+This is a direct consequence of Hua’s result [16], since the set of integers N
+such that P + (N ) > N 1−ε has a positive natural density, for every ε > 0.
+The proof of Corollary 1.6 is given in §4.3. Similarly, we could be interested
+in searching smooth elements in A3 (x).
+    In order to prove Theorem 1.2 we estimate exponential sums over re-
+ciprocals of primes, see §3. We denote by n mod q, or n when the context
+is obvious, for instance in the fraction n/q, the multiplicative inverse of n
+modulo q when (n, q) = 1.
+
+      2. Preparatory results
+
+    2.1. Kloosterman sums. First recall the classical upper bound for
+short Kloosterman–Ramanujan sums (for a weaker result see [15, Lemma 4,
+p. 36]).
+      Lemma 2.1. One has the inequality
+           X   n                         2           
+                                  q          Z −Y       ϕ(q)
+                e a      µ                        +1 ·     q  
+                    q           (a, q)         q       ϕ (a,q)
+            Y <n≤Z
+            (n,q)=1
+
+                                  + τ (q)τ ((a, q))(log(2q))q 1/2 ,
+for all integers a and q with q ≥ 1 and Y < Z.
+   Proof. First split the interval of summation into consecutive intervals of
+length equal to q. Their number is O((Z − Y )/q). On each of these subin-
+                           A ternary quadratic form over primes                     293
+
+tervals, the value of the exponential sum is the well-known Ramanujan sum
+                       q                         
+                      X        n           q          ϕ(q)
+                           e a    =µ              ·      q  ,
+                               q         (a, q)     ϕ  (a,q)
+                      n=1
+                       (n,q)=1
+
+by [11, Theorem 272]. By a classical method we develop in Fourier series the
+characteristic function of the remaining interval I, leading to the equality
+             X   n  1 X        q−1 X X  q−1                   
+                                                  m−n          n
+(2.1)             e a      =                  e `          e a
+                      q      q                       q         q
+               n∈I                   `=0 m∈I     n=0
+             (n,q)=1                           (n,q)=1
+                                     q−1           
+                                   1X X       `m
+                                 =         e        Kl(−`, a; q),
+                                   q           q
+                                     `=0   m∈I
+
+where Kl(a, b; q) is the Kloosterman sum
+                                            q−1                  
+                                            X           an + bn
+                         Kl(a, b; q) :=              e           .
+                                                           q
+                                             n=0
+                                           (n,q)=1
+
+In (2.1), we separate the case ` = 0 from the other `, use symmetry ` 7→ q −`
+and appeal to the well-known bound
+                           Kl(a, b; q)   (a, b, q)1/2 τ (q)q 1/2
+to finally write the inequality
+                                    2                          bq/2c
+     X   n               
+                             q           ϕ(q)                   X (a, `, q)1/2
+                                                           1/2
+           e a       µ                ·     q     + τ (q)q                     .
+               q           (a, q)       ϕ (a,q)                         `
+     n∈I                                                             `=1
+   (n,q)=1
+
+Summing over the divisors of (a, q), we obtain
+   X   n                         2
+                          q             ϕ(q)                      1/2
+       e a       µ                  ·      q   + τ ((a, q))τ (q)q     log(2q),
+           q            (a, q)        ϕ  (a,q)
+   n∈I
+   (n,q)=1
+
+which concludes the proof.
+   2.2. Cayley’s congruence. An important tool of our proofs will be
+considerations of Cayley’s congruence
+(2.2)                            n1 + n2 ≡ n3 + n4 mod q,
+where the unknowns are the integers ni and (ni , q) = 1. For K ≥ 1, we
+denote by JK (q) the number of solutions of (2.2) with the extra condition
+1 ≤ ni ≤ K.
+ 294                        É. Fouvry and I. E. Shparlinski
+
+      Lemma 2.2. For every ε > 0, we have
+                         JK (q)   (K 7/2 q −1/2 + K 2 )q ε
+for all q ≥ 1 and K satisfying 1 ≤ K ≤ q.
+    Proof. This is an extension of [7, Lemma 2.3]. Turning to the original
+proof of Heath-Brown ([13, pp. 367–368]), we define m(s) as the number of
+solutions of the congruence n1 + n2 ≡ s mod q, with the constraint 1 ≤ ni
+≤ K and (ni , q) = 1. We trivially have
+                                      q−1
+                                      X
+                            JK (q) =      m(s)2 .
+                                          s=0
+Discussing the respective sizes of (s, q) and q/K, we can prove the inequality
+                       q−1
+                       X
+                             m(s)2   (K 7/2 q −1/2 + K 2 )q ε
+                       s=0
+(see [13, p. 368]). This concludes the proof.
+      Lemma 2.3. For every ε > 0, we have
+                       X
+                           JK (q)   (K 2 Q + K 4 )K ε
+                         q∼Q
+for all K and Q ≥ 1.
+    Proof. Let n = (n1 , n2 , n3 , n4 ) and P (n) = n1 n3 n4 + n2 n3 n4 − n1 n2 n3 −
+n1 n2 n4 . Multiplying by n1 n2 n3 n4 and inverting the summations, we trivially
+have
+           X                                               X
+              JK (q)   Q ]{n ; ni ≤ K, P (n) = 0} +              τ (P (n))
+          q∼Q                                                 n, ni ≤K
+                                                              P (n)6=0
+                             2       4   ε
+                      (K Q + K )K ,
+by appealing, for instance, to the result of Heath-Brown [14, Theorem, p. 2]
+on the number of non-trivial integer points of height at most K on Cayley’s
+cubic surface defined by P (X) = 0, where X = (X1 , X2 , X3 , X4 ).
+    2.3. Double exponential sums. The following estimate is an exten-
+sion of a result of Garaev [7, Lemma 2.4]. For its statement, we consider the
+general double sum
+                                        L     M                 
+                                        X     X̀           `m
+             S(a, q, β, L, M, (M` )) :=             βm e a       ,
+                                                            q
+                                           `=1    m=1
+                                         (`,q)=1 (m,q)=1
+where
+       (i) a and q are coprime integers with q ≥ 1,
+      (ii) L and M are positive integers,
+                         A ternary quadratic form over primes                         295
+
+   (iii) (M` )1≤`≤L is a sequence of numbers satisfying 1 ≤ M` ≤ M ,
+   (iv) β = (βm )m≤M is a finite sequence of complex numbers of `∞ -
+         norm kβk∞ .
+We now state an estimate of S in terms of JK (q) which is essentially con-
+tained in the proof of [7, Lemma 2.4]; see also [21, Lemma 4] (the fact that
+the modulus is prime in [7, 21] plays no role in the argument).
+    Lemma 2.4. For every positive ε, for every choice of the parameters as
+in (i)–(iv) above, with the extra condition
+                                    L, M ≤ q,
+the following holds:
+(2.3)
+    S(a, q, β, L, M, (M` ))   kβk∞ q ε min{q 1/8 L1/2 M 1/2 JL (q)1/8 JM (q)1/8 ,
+                                          q 1/4 L3/4 JM (q)1/4 , q 1/4 M 3/4 JL (q)1/4 }.
+    The general upper bound of Lemma 2.4 is adapted to the application of
+Lemma 2.3 when we sum over q. Individually, for every q, using Lemma 2.2
+instead of [7, Lemma 2.3] we obtain a full analogue of [7, Lemma 2.4]:
+    Corollary 2.5. For every positive ε, and every choice of the parameters
+as in (i)–(iv) above with the extra condition
+                                    L, M ≤ q,
+the following hold:
+   (a) if q 1/3 ≤ L, M ≤ q, we have
+                    S(a, q, β, L, M, (M` ))   kβk∞ q ε L15/16 M 15/16 ,
+   (b) if L ≤ q 1/3 and M ≤ q, we have
+                   S(a, q, β, L, M, (M` ))   kβk∞ q 1/4+ε L1/2 M 3/4 ,
+   (c) if M ≤ q 1/3 and L ≤ q, we have
+                   S(a, q, β, L, M, (M` ))   kβk∞ q 1/4+ε L3/4 M 1/2 .
+    Similarly, using Lemma 2.3 instead of Lemma 2.2 (and using only the
+last estimate of Lemma 2.4), together with the bound
+                     X                    X         1/4
+                        JK (q)1/4 ≤ Q3/4     JK (q)
+                       q∼Q                    q∼Q
+implied by the Hölder inequality, we obtain:
+    Corollary 2.6. For every positive ε, and every choice of the parameters
+as in (i)–(iv) above with the extra condition
+                                    L, M ≤ Q,
+ 296                       É. Fouvry and I. E. Shparlinski
+
+we have
+ X
+      max S(a, q, β, L, M, (M` ))   kβk∞ Qε (Q5/4 L1/2 M 3/4 + QLM 3/4 ).
+       (a,q)=1
+ q∼Q
+
+    We note that we formulated Corollary 2.6 in a convenient way for our
+applications; using the full power of Lemma 2.4 one gets a series of other
+estimates.
+    Finally, the bounds of Corollaries 2.5 and 2.6 are complemented by the
+following estimate which is derived directly from Lemma 2.1. In the case
+of prime q this bound is given in the final part of the proof of [7, p. 372]
+and the proof easily extends to arbitrary integers q ≥ 2; in fact an almost
+identical sum is also estimated in [6, §2] (for arbitrary composite q); see also
+our estimate of the sums W4 (M, N ) in §3.3.
+    Lemma 2.7. For every positive ε, and every choice of the parameters as
+in (i)–(iv) above with the extra condition
+                                    L, M ≤ q,
+we have
+           S(a, q, β, L, M, (M` ))   kβk∞ q ε (LM 1/2 + q 1/4 L1/2 M ).
+
+      3. The central exponential sum
+    3.1. Notation and background. This section is devoted to the study
+of the exponential sum
+                                    X   p 
+                       Sq (a; x) :=   e a ,
+                                         q
+                                       x<p≤2x
+                                       (p,q)=1
+
+where x ≥ 2 is a real number, q ≥ 2 is an integer, not necessarily prime.
+We have in mind to treat Sq (a; x) when q and x have comparable orders
+of magnitude, with some emphasis on the case x ≤ q. Note that we may
+change the conditions of summations into 2 ≤ p ≤ x, (p, q) = 1, without
+any effort, the upper bounds are the same, up to a constant factor.
+    As far as we know, this problem has a rather short history. Using bounds
+for multidimensional exponential sums coming from algebraic geometry,
+Fouvry and Michel [5, Théorème 1.1] have proved the general upper bound
+                       X   f (p)  
+                             e         f q 3/16+ε x25/32
+                                 q
+                      x<p≤2x
+                      (p,q)=1
+
+for every ε > 0, q prime, 2 ≤ x ≤ q, and f (X) a rational function with
+integer coefficients, different from a polynomial of Z[X] with degree 0 or 1.
+Their general method could be even specialized to the case where f (X) is
+                        A ternary quadratic form over primes                  297
+
+a quasi-monomial (which means f (X) = X k + ux, with k ∈ Z \ {0, 1} and
+u ∈ Z). In particular, they proved that, for every δ > 0, there exists a
+positive η such that
+(3.1)                           Sq (a; x)  δ x1−η
+uniformly for q prime, (a, q) = 1 and q 3/4+δ ≤ x ≤ q (see [5, Corollaire 1.6]).
+    By sum-product techniques, Bourgain [3, Theorem A.9] proved that (3.1)
+is in fact true when q 1/2+δ ≤ x ≤ q.
+    Then Garaev [7, Theorem 1.1] proved that
+(3.2)                  Sq (a; x)   (x15/16 + q 1/4 x2/3 )q ε ,
+for every ε > 0, uniformly for q prime, (a, q) = 1 and 2 ≤ x ≤ q. The upper
+bound (3.2) is valuable in the interval q 3/4+ε ≤ x ≤ q and it can be inter-
+preted as an effective version of (3.1), but the methods are quite different:
+Garaev incorporates results, due to Heath-Brown, concerning Cayley’s con-
+gruence n1 + n2 − n3 − n4 ≡ 0 mod p in small boxes (see Lemma 2.2 above),
+and only uses Weil’s bound for Kloosterman sums via Karatsuba’s method.
+  3.2. Large denominators. We extend Garaev’s work [7] to composite
+moduli and x larger than q by the following
+   Theorem 3.1. For every ε > 0,
+                       Sq (a; x)   (x15/16 + q 1/4 x2/3 )q ε
+uniformly for q ≥ 2, (a, q) = 1, and x ≥ 2 satisfying x3/4 ≤ q ≤ x4/3 .
+    Proof. It is a paraphrase of Garaev’s proof [7], so we only indicate the
+modifications of his original proof to obtain this generalization. It is based on
+the results contained in §2 and on Vaughan’s identity (see [4, Chap. 24]) to
+enter in the combinatorial structure of the characteristic function of primes,
+or equivalently, of the von Mangoldt function Λ, which we recall to be defined
+for positive integers n by
+                         
+                           log p if n > 1 is a power of a prime p,
+              Λ(n) =
+                           0        otherwise.
+    As usual, it is sufficient to prove the same inequality—up to a log factor—
+for the sum Seq (a; x), where
+                                                     
+                                         X           n
+                            Sq (a; x) :=
+                            e                Λ(n)e a   .
+                                                     q
+                                       n≤x
+
+When x satisfies the inequality q 3/4 ≤ x ≤ q, the proof is the same as in
+[7, §3], if we replace [7, Lemma 2.4] by its extension to the case of q com-
+posite, as in Corollary 2.5, and if we use Lemma 2.7 instead of the similar
+estimate in [7] obtained only for prime q.
+ 298                        É. Fouvry and I. E. Shparlinski
+
+      Hence there remains the case
+(3.3)                               q ≤ x ≤ q 4/3 .
+One more time, we exploit [7, §3] to shorten the proof. Fix
+                                  U = V = q 1/3 .
+By the Vaughan identity (see [4, Chap. 24]), we have
+(3.4)                  |Seq (a; x)| ≤ W1 + W2 + W3 + W4 ,
+where
+                                                   X   m n 
+          X       n                  X
+W1 :=     Λ(n)e a     ,        W2 :=      (log n)       e a       ,
+                  q                                          q
+      n≤U                           n≤U V         m≤x/n
+                                                                     
+      X X               mn            X             X            mn
+W3 :=        (log m)e a      , W4 :=         Λ(n)         βm e a      .
+                         q                                        q
+        n≤V m≤x/n                             U <n≤x/V         V <m≤x/n
+
+In all these expressions the variables of summation m and n are coprime
+with q, and βm is some arithmetic coefficient which satisfies
+                            |βm | ≤ τ (m)      (m ≥ 1).
+Hence the proof is complete as soon as we have proved
+(3.5)             Wi   (x15/16 + q 1/4 x2/3 )xε       (i = 1, 2, 3, 4),
+under the condition (3.3).
+   We trivially have W1   q 1/3 , hence (3.5) is satisfied.
+   To treat W2 , we first cover the range of summation [1, U V ] with O(L)
+dyadic intervals L < n ≤ 2L. We call W2 (L) the corresponding subsum and
+consider two cases.
+      • If L ≤ q 1/3 , the variable m has a long range of variation. Hence it is
+        worth to apply Lemma 2.1 to deduce that the corresponding subsum
+        satisfies
+                               X           
+                                            x
+                                                                         
+                  W2 (L)   L        µ(q)2      + 1 + τ (q) log(2q)q 1/2
+                                            nq
+                             n∼L
+                            ε 1/2
+                          x (q      L + q −1 x)   q 5/6 xε   x15/16+ε .
+      • When q 1/3 < L ≤ q 2/3 , the inequalities n ∼ L and (3.3) imply x/n <
+        xq −1/3 ≤ q. Then Corollary 2.5(a) is applicable to W2 (L), giving the
+        same upper bound
+
+(3.6)               W2 (L)   q ε L15/16 (x/L)15/16   x15/16+ε .
+                        A ternary quadratic form over primes                     299
+
+It remains to sum over all the dyadic intervals and to combine the two
+subcases (L < q 1/3 and q 1/3 < L ≤ q 2/3 ) to deduce that W2 satisfies (3.5).
+    For W3 , we use the same technique as for W2 , subcase L < q 1/3 , combined
+with a partial summation to take care of the log m factors. We directly
+deduce that (3.5) is also satisfied for W3 .
+    For W4 , we split the interval of summation [U, x/V ] into O(L) dyadic
+subintervals L < n ≤ 2L. Let W4 (L) be the corresponding subsum. By (3.3),
+we always have q 1/3 ≤ L ≤ q and q 1/3 ≤ x/n ≤ q in the conditions of sum-
+mation defining W4 (L). Corollary 2.5(a) implies that W4 (L) satisfies (3.6).
+Summing over L, we deduce that (3.5) is also satisfied by W4 .
+    This completes the proof of Theorem 3.1.
+
+   3.3. Medium denominators. In this section, we want to give an upper
+bound of Sq (a; x) but when q satisfies the inequality
+                                 L7 ≤ q ≤ x4/5−ε .
+The proof is easier than the proof of Theorem 3.1, since it only requires
+Lemma 2.1. We have
+   Theorem 3.2. The bound
+               Sq (a; x)   τ (q)1/2 q −1/2 xL2 + τ (q)q 1/4 x4/5 L3/2
+holds uniformly for q ≥ 1, (a, q) = 1, and x ≥ 1.
+
+    Proof. As in the proof of Theorem 3.1 in §3.2 we rather study Seq (a; x)
+and start from the decomposition (3.4). The parameters U and V are now
+defined by
+                              U = V = x2/5 .
+   We trivially have
+(3.7)                               W1   x2/5 .
+     For W4 , we first split this sum into O(L2 ) subsums, where the variables
+of summation satisfy m ∼ M and n ∼ N , with M, N > U = V , M N < x.
+Let W4 (M, N ) be such a subsum. By the Cauchy–Schwarz inequality, we
+have
+                 X                               2
+   2
+                               X           mn
+W4 (M, N )             Λ(n)         βm e a
+                                            q
+                 n∼N        m∼M
+                            mn≤x
+                                                                                  
+                       X                               X             (m1 − m2 )n
+             NL                τ (m1 )τ (m2 )                    e a
+                                                                          q
+                   m1 ,m2 ∼M                          n∼N
+                                                n≤min{x/m1 ,x/m2 }
+ 300                             É. Fouvry and I. E. Shparlinski
+                        X                     X
+           NL N               τ (m)2 +                τ (m1 )τ (m2 )
+                        m∼M              m1 ,m2 ∼M
+                                          m1 6=m2
+                                                                            
+                     N          ϕ(q)                                  1/2
+            ×          +1          q         + τ (q)τ ((m1 − m2 , q))q L ,
+                     q      ϕ (m1 −m 2 ,q)
+
+by Lemma 2.1. Using the inequalities ϕ(q)/ϕ(t) ≤ q/t for all t | q and
+τ (m1 )τ (m2 )   τ (m1 )2 + τ (m2 )2 we simplify the above inequality to
+                      X
+   2
+W4 (M, N )   N L N             τ (m)2
+                              m∼M
+                                                                                      
+                          X
+                                          2        N                          2 1/2
+                    +               τ (m1 )          + 1 (m1 − m2 , q) + τ (q) q L .
+                                                   q
+                        m1 ,m2 ∼M
+                         m1 6=m2
+
+By summing over δ = (m1 − m2 , q) and by using m∼M τ (m)2   M L3 we
+                                              P
+finally get
+                                                                   
+      2                  3           2 3 N              2 1/2 2 4
+   W4 (M, N )   N L M N L + τ (q)M L         + 1 + τ (q) q M L
+                                          q
+                   M N 2 L4 + τ (q)q −1 M 2 N 2 L4 + τ (q)2 q 1/2 M 2 N L5 .
+Then summing over all the N ≤ xM −1 and U < M < xU −1 (recall that M
+and N are in geometric progressions) we finally obtain
+          W4   xU −1/2 L2 + τ (q)1/2 q −1/2 xL3 + τ (q)q 1/4 xU −1/2 L5/2 ,
+which simplifies to
+(3.8)            W4   τ (q)1/2 q −1/2 xL3 + τ (q)q 1/4 xU −1/2 L5/2 .
+    For W2 we treat separately two subcases corresponding to the contribu-
+tion of small or large values of n.
+    • By Lemma 2.1 we see that the subsum of W2 corresponding to n ≤ U
+      is
+                  X  x                  
+(3.9)     W2   L           + τ (q)q L   q −1 xL2 + τ (q)q 1/2 U L2 .
+                                   1/2
+                       nq
+                          n≤U
+
+      • For the contribution of the remaining n (with U ≤ n ≤ U 2 ) we follow
+        the same technique as for W4 above, leading to the same inequality
+        as (3.8).
+   The treatment of W3 is the same as of the first subsum of W2 but with
+an extra partial summation to eliminate the log factor. Hence we have
+(3.10)                        W3   q −1 xL3 + τ (q)q 1/2 U L3 .
+                          A ternary quadratic form over primes                       301
+
+Gathering (3.7)–(3.10) in (3.4), we obtain the inequality
+     Seq (a; x)   τ (q)1/2 q −1/2 xL3 + τ (q)q 1/4 xU −1/2 L5/2 + τ (q)q 1/2 U L3
+                τ (q)1/2 q −1/2 xL3 + τ (q)q 1/4 x4/5 L5/2 ,
+
+by the definition of U and the fact that we can suppose that q ≤ x4/5 ,
+otherwise Theorem 3.2 is trivial.
+   By classical techniques of analytic number theory, we pass from this
+inequality to an inequality concerning Sq (a; x) itself.
+
+    3.4. Tiny denominators. In this section, we finish the study of Sq (a; x)
+in the particular case where q is tiny, which means
+(3.11)                                     q ≤ LA ,
+where A is any fixed constant. Our main ingredient is the Siegel–Walfisz
+Theorem that we use in the form
+                                                  e(x)
+                                                  π
+(3.12)          ]{p ∼ x ; p ≡ b mod q} =               + OB (xL−B ),
+                                                  ϕ(q)
+for every B > 0 and every b coprime with q (see [4, p. 133], for instance).
+By trivial transformations we see that (3.12) implies
+                            X   b    π    e(x)
+                                                          
+                                                      −B
+(3.13)          Sq (a; x) =     e a            + O(xL )
+                                    q     ϕ(q)
+                                 (b,q)=1
+                                 µ(q)
+                             =        e(x) + O(ϕ(q)xL−B ).
+                                      π
+                                 ϕ(q)
+                                                             P
+This asymptotic formula is similar to the case of the sum     p∼x e(ap/q)
+which appears in the major arcs in the proof of Vinogradov’s Three Primes
+Theorem by the circle method.
+
+   3.5. Bounds on average. In this section we want to improve the upper
+bound given in Theorem 3.1 on average over q, by replacing Corollary 2.5
+by Corollary 2.6.
+
+   Theorem 3.3. For every ε > 0,
+         X
+             max |Sq (a; x)|   (Q13/10 x3/5 + Q13/12 x5/6 )Qε
+                   (a,q)=1
+             q∼Q
+
+uniformly for Q3/2 ≥ x ≥ 1.
+
+    Proof. Clearly we can assume that x ≥ Q3/4 , otherwise the bound is
+trivial.
+ 302                           É. Fouvry and I. E. Shparlinski
+
+   We follow the steps of the proof of Theorem 3.1 in §3.2. In particular,
+we note that it is enough to estimate
+                               X
+                         Σ :=      max |Seq (a; x)|.
+                                             (a,q)=1
+                                       q∼Q
+
+      Fix
+                           U = Q1/2        and V = x1/2 Q−1/4
+and note that
+                             U V = x1/2 Q1/4 ≤ min{Q, x}.
+Summing the inequality (3.4) over q ∼ Q, we get
+                              Σ ≤ W1 + W2 + W3 + W4 ,
+where
+                                                   
+                     X               X             n
+             W1 :=         max             Λ(n)e a   ,
+                           (a,q)=1                 q
+                     q∼Q             n≤U
+                                                             
+                     X               X                 mn
+                                                       X
+             W2 :=      max          (log n)       e a         ,
+                       (a,q)=1                           q
+                   q∼Q         n≤U V         m≤x/n
+                                                            
+                   X           X X                    mn
+             W3 :=      max                (log m)e a        ,
+                       (a,q)=1                         q
+                   q∼Q         n≤V m≤x/n
+                                                                     
+                   X             X               X               mn
+             W4 :=      max              Λ(n)          βm e a         .
+                       (a,q)=1                                    q
+                     q∼Q             U <n≤x/V          V <m≤x/n
+
+In these expressions the variables of summation m and n are coprime with q,
+and βm is some arithmetic coefficient which satisfies
+                                |βm | ≤ τ (m)          (m ≥ 1).
+Hence it is enough to prove the bounds
+(3.14)            Wi   (Q13/10 x3/5 + Q13/12 x5/6 )Qε             (i = 1, 2, 3, 4),
+under the conditions of Theorem 3.3.
+   We trivially have W1 ≤ Q3/2 , hence (3.14) is satisfied.
+   To treat W2 , we first decompose the range of summation [1, U V ] into
+O(L) dyadic intervals L < n ≤ 2L. We call W2 (L) the corresponding subsum
+and consider the following three cases:
+      • If L ≤ Q−1/5 x3/5 we apply Lemma 2.1 and, as before, we deduce that
+        the corresponding subsum satisfies
+            W2 (L)   xε (Q3/2 L + x)   xε (Q13/10 x3/5 + x)   Q13/10 x3/5+ε .
+                       A ternary quadratic form over primes                     303
+
+   • When Q−1/5 x3/5 < L ≤ Q1/3 x1/3 , since x ≤ Q3/2 , the inequalities
+     n ∼ L imply x/n < Q1/5 x2/5 ≤ Q. Therefore Corollary 2.6 is applicable
+     to W2 (L), giving the upper bound
+(3.15)    W2 (L)   Qε (Q5/4 L1/2 (x/L)3/4 + QL(x/L)3/4 )
+                 = Qε (Q5/4 L−1/4 x3/4 + QL1/4 x3/4 )
+                   Qε (Q5/4 (Q−1/5 x3/5 )−1/4 x3/4 + Q(Q1/3 x1/3 )1/4 x3/4 )
+                 = Qε (Q13/10 x3/5 + Q13/12 x5/6 ).
+   • When Q1/3 x1/3 < L ≤ U V we use Lemma 2.7 (for every q ∼ Q), getting
+(3.16)        W2 (L)   Q1+ε (L(x/L)1/2 + Q1/4 L1/2 (x/L))
+                      = Q1+ε (L1/2 x1/2 + Q1/4 L−1/2 x)
+                      ≤ Q1+ε ((U V )1/2 x1/2 + Q1/4 (Q1/3 x1/3 )−1/2 x)
+                      = Qε (Q9/8 x3/4 + Q13/12 x5/6 )   Q13/12+ε x5/6 ,
+     since Q13/12 x5/6 ≥ Q9/8 x3/4 for x ≥ Q1/2 .
+Thus in all ranges of L the sums W2 (L) are bounded by the expression on
+the right hand side of (3.14). It remains to sum over all the dyadic intervals
+to deduce that W2 satisfies (3.14).
+    For W3 , we use the same technique as for W2 , combined with a partial
+summation to get rid of the log m factor. We directly see that (3.14) is also
+satisfied for W3 .
+    For W4 , we split the interval of summation [U, x/V ] into O(L) dyadic
+subintervals L < n ≤ 2L. Let W4 (L) be the corresponding subsum.
+   • When U < L ≤ Q1/3 x1/3 , since x ≤ Q3/2 , the inequalities n ∼ L
+     imply x/n < x/U = xQ−1/2 ≤ Q. Thus using Corollary 2.6, similarly
+     to (3.15), we derive
+              W4 (L)   (Q5/4 U −1/4 x3/4 + Q(Q1/3 x1/3 )1/4 x3/4 )
+                      = Qε (Q9/8 x3/4 + Q13/12 x5/6 )   Q13/12+ε x5/6 ,
+     since Q9/8 x3/4 ≤ Q13/12 x5/6 for x ≥ Q1/2 .
+   • When Q1/3 x1/3 < L ≤ x/V , we use Lemma 2.7 and, quite similarly
+     to (3.16), we derive
+              W4 (L)   Q1+ε ((x/V )1/2 x1/2 + Q1/4 (Q1/3 x1/3 )−1/2 x)
+                       Qε (Q9/8 x3/4 + Q13/12 x5/6 )   Q13/12+ε x5/6 .
+Again we see that in all ranges of L the sums W4 (L) are bounded by the
+expression on the right hand side of (3.14) and summing over all the dyadic
+intervals we deduce that W4 satisfies (3.14).
+    This completes the proof of Theorem 3.3.
+ 304                            É. Fouvry and I. E. Shparlinski
+
+     For real positive η and x, we say that q is (η, x)-good if for all divisors
+t | q with t ≥ x we have
+(3.17)                max |St (b; x)| ≤ (t3/10 x3/5 + t1/12 x5/6 )tη .
+                     (b,t)=1
+
+Otherwise we say that q is (η, x)-bad.
+      Corollary 3.4. For every positive constant η,
+                        ]{q ∼ Q ; q is (η, x)-bad}  η Qx−η/2
+uniformly for Q ≤ x2 .
+    Proof. Of course, Corollary 3.4 is trivial for Q < x/2, since every t | q
+(∼ Q) is less than x. By Theorem 3.3 (taken with ε = η/3) we see that
+for any x/2 ≤ T ≤ Q there are at most Oη (T 1−2η/3 ) values of t ∼ T for
+which (3.17) does not hold. Now for each t ∼ T there are O(Q/T ) integers
+q ∼ Q with t | q. So there are at most O(Qx−2η/3 ) values of q ∼ Q for
+which (3.17) fails for some divisor t ∼ T . Covering the range x ≤ t ≤ x2 by
+O(L) dyadic intervals, we obtain the result.
+
+      4. Proofs of main results
+   4.1. Proof of Theorem 1.2. It is a game with exponential sums and
+the various estimations of Sq (a; x) given in the previous sections. Let
+(4.1)      A(x; q) := ]{(p1 , p2 , p3 ) ∈ T (x) ; p1 p2 + p2 p3 + p1 p3 ≡ 0 mod q}
+be the cardinality occurring in Theorem 1.2, and
+A∗ (x; q) := ]{(p1 , p2 , p3 ) ∈ T (x) ; (pi , q) = 1, p1 p2 + p2 p3 + p1 p3 ≡ 0 mod q}
+be the reduced cardinality. We trivially have
+(4.2)                   0 ≤ A(x; q) − A∗ (x; q) ≤ 3ω(q)e
+                                                       π (x).
+Dividing by p1 p2 p3 , we get
+      A∗ (x; q) = ]{(p1 , p2 , p3 ) ∈ T (x) ; (pi , q) = 1, p1 + p2 + p3 ≡ 0 mod q}.
+Expressing A∗ (x; q) via exponential sums leads to
+                                                q
+                                 ∗        1X
+(4.3)                          A (x; q) =    Sq (a; x)3 .
+                                          q
+                                               a=1
+In such an expression, the integers a and q are not necessarily coprime. Let
+a/q = b/t where b and t are coprime. We then have
+                               Sq (a; x) = St (b; x) + O(L),
+the error term coming from the p dividing q but not t. Taking the cube
+yields
+               Sq (a; x)3 = St (b; x)3 + O(L|St (b; x)|2 + L3 ).
+                                A ternary quadratic form over primes                          305
+
+This allows us to transform (4.3) into
+(4.4)                   A∗ (x; q) = MT(x; q) + O(ET(x; q) + L3 ),
+where
+                                 t                                        t
+              1X X                                                     LX X
+  MT(x; q) :=      St (b; x)3 ,                            ET(x; q) :=      |St (b; x)|2 .
+              q                                                        q
+                        t|q     b=1                                      t|q      b=1
+                              (b,t)=1                                           (b,t)=1
+
+We first consider the error term ET(x; q). By enlarging the summation and
+by the Parseval identity we have
+            t
+            X                               t
+                                            X
+(4.5)                |St (b; x)|2 ≤               |St (b; x)|2
+             b=1                            b=1
+           (b,t)=1
+
+        ≤ t]{(p1 , p2 ) ; p1 , p2 ∼ x, (p1 p2 , t) = 1, p1 ≡ p2 mod t}   tx(x/t + 1).
+This shows that the first error term in (4.4) satisfies
+(4.6)                           ET(x; q)   q −1 x(x + q)τ (q)L.
+We are now concerned with the main term MT(x; q) in (4.4). We introduce
+a parameter ∆ to be fixed later to control the size of t. We then have
+                         MT(x; q) = MT≤∆ (x; q) + MT>∆ (x; q),
+where
+                                     t                                                t
+                      1X X                             1X X
+MT≤∆ (x; q) :=             St (b; x)3 , MT>∆ (x; q) :=      St (b; x)3 .
+                      q                                q
+                          t|q b=1                                               t|q b=1
+                         t≤∆ (b,t)=1                                           t>∆ (b,t)=1
+
+By (3.13), we directly get
+                                         X                   
+                    1 X µ(t)      3     1    3 −B  4 3 −3B
+(4.7) MT≤∆ (x; q) =           π
+                              e(x) + O     (x L + t x L    ) .
+                    q   ϕ(t)2           q
+                                      t|q                          t|q
+                                     t≤∆                          t≤∆
+
+The error term of (4.7) simplifies to
+        1 X 3 −B
+(4.8)         (x L + t4 x3 L−3B ) = O(q −1 x3 ∆L−B + q −1 x3 ∆5 L−3B ).
+        q
+              t|q
+             t≤∆
+
+                   e(x)3 in (4.7) is equal to
+The coefficient of π
+                                                  
+             1 X µ(t)        1Y             1
+(4.9)                     =         1−             + O(q −1 ∆−1 ).
+             q      ϕ(t)2    q          (p − 1)2
+                      t|q                     p|q
+                     t≤∆
+ 306                           É. Fouvry and I. E. Shparlinski
+
+For the term MT>∆ (x; q) we use the Parseval identity, as in the proof
+of (4.5):
+                                                                     t
+                        1 X                     X               
+          MT>∆ (x; q)         max |St (b; x)| ·   |St (b; x)|2
+                        q    (b,t)=1
+                                     t|q                         b=1
+                                    t>∆
+                               1 X                   
+                                     max |St (b; x)| · (tx(x/t + 1)).
+                               q    (b,t)=1
+                                     t|q
+                                    t>∆
+
+We apply either Theorem 3.1 for x7/9 < t ≤ x13/12 or Theorem 3.2 for
+∆ < t ≤ x7/9 . The above inequality is transformed into
+                         x2         X
+      MT>∆ (x; q)                          (τ (t)1/2 t−1/2 xL2 + τ (t)t1/4 x4/5 L3/2 )
+                         q
+                                t|q
+                              ∆<t≤x7/9
+                              x2 X                           x X 15/16+ε
+                         +                      x15/16+ε +      tx       .
+                               q                             q
+                                       t|q                     t|q
+                                    x7/9 <t<x                 t≥x
+
+Since (x7/9 )1/4 · x4/5 = x179/180 , the above inequality is simplified into
+
+                            x3 2 X τ (t)1/2         x2+179/180+2ε
+                                                 
+(4.10)    MT>∆ (x; q)          L                  +                 + x31/16+2ε .
+                             q             t1/2            q
+                                            t|q
+                                           t>∆
+
+We now gather (4.2), (4.4) and (4.6)–(4.10) to finally write
+                                              e(x)3
+             Y                               
+                          1             −1    π
+  A(x; q) =       1−              + O(∆    )
+                       (p − 1)2                 q
+                   p|q
+
+              + O(q −1 x(x + q)τ (q)L) + O(q −1 x3 ∆L−B + q −1 x3 ∆5 L−3B )
+                   3  X
+                               τ (t)1/2     x2+179/180+2ε
+                                                                       
+                   x 2                                       31/16+2ε
+              +O       L                  +               +x           .
+                    q             t1/2            q
+                                    t|q
+                                   t>∆
+
+We now impose q ≤ x17/16−3ε and choose ∆ = LA and B = 2A + 3. We get
+                                                   τ (t)1/2     e(x)3
+           Y                                  X                
+                     1            −A         5                  π
+A(x; q) =     1−             + O(L   ) + O  L                         .
+                  (p − 1)2                           t1/2         q
+             p|q                                                  t|q
+                                                                 t>LA
+
+This concludes the proof of Theorem 1.2.
+                           A ternary quadratic form over primes                            307
+
+   4.2. Proof of Theorem 1.5. We see from (1.5) that it is enough to
+show that
+                X
+(4.11)                    ]{(p1 , p2 , p3 ) ∈ T (x) ; A(p1 , p2 , p3 ) ≡ 0 mod q}
+           x≤q≤x14/13−ε
+                                         Y                           e(x)3
+                                                                  
+                                                        1            π
+                                     −     1−                                 e(x)3 L−B
+                                                                            B π
+                                                     (p − 1)2          q
+                                         p|q
+
+uniformly for x ≥ 2. Let
+                                                 169
+                                          η=         ε.
+                                                 672
+Using the bound (1.6), we estimate the contribution to (4.11) from ev-
+ery (η, x)-bad value of q trivially as O(x3+η/3 q −1 ). Thus by Corollary 3.4
+and partial summation we see that their total contribution to the left part
+                    π (x)3 L−B ) for any positive constant B.
+of (4.11) is in OB (e
+    For (η, x)-good values of q, we see from the proof of Theorem 1.2 in §4.1
+that it is enough to estimate MT>∆ (x; q). The contribution to MT>∆ (x; q)
+of the t ≤ x is estimated exactly as before (individually for every q). Thus
+it remains to show the inequality
+                                           t
+                     X        1X X
+(4.12)                                             e(x)3 L−B
+                                   |St (b; x)|3  B π
+                              q
+                x≤q≤x 14/13−ε       t|q b=1
+                 q (η,x)-good      t>x (b,t)=1
+
+(in fact it is easy to see that the lower limit can be taken to be x17/16−ε but
+this does not give any improvements or simplifications).
+    Recalling that for (η, x)-good values of q we have (3.17), and using the
+bound (4.5) (which for t > x simplifies as O(tx)) we derive
+                            t
+         X        1X X
+                       |St (b; x)|3
+                  q
+    x≤q≤x 14/13−ε     t|q b=1
+     q (η,x)-good    t>x (b,t)=1
+                                          X            1 X 3/10 3/5
+                             x                            (t   x + t1/12 x5/6 )t1+η
+                                               14/13−ε
+                                                       q
+                                     x≤q≤x                 t|q
+                                      q (η,x)-good        t>x
+                                         X
+                                ≤x                τ (q)(q 3/10 x3/5 + q 1/12 x5/6 )q η
+                                     q≤x14/13−ε
+                                         X
+                             x                    (q 3/10 x3/5 + q 1/12 x5/6 )q 2η
+                                     q≤x14/13−ε
+ 308                          É. Fouvry and I. E. Shparlinski
+
+        x((x14/13−ε )13/10 x3/5 + (x14/13−ε )13/12 x5/6 )(x14/13−ε )2η
+        x(x2−13ε/10 + x2−13ε/12 )x28η/13   x3−13ε/12+28η/13 = x3−13ε/24
+for the above choice of η. Thus (4.12) holds for any B, which concludes the
+proof of Theorem 1.5.
+    4.3. Proof of Corollary 1.6. Let ϑ ≥ 14/13 be as in the statement
+of this corollary. We use the so called Chebyshev–Hooley technique. First
+consider the sum
+                            X             X
+            CH(A3 (x)) :=         log n =    log(A(p1 , p2 , p3 )).
+                                n∈A3 (x)          pi ∼x
+
+Since all the elements of A3 (x) are in [3x2 , 12x2 ], we deduce that
+(4.13)              CH(A3 (x)) ∼ 2L π  e(x)3 (x → ∞).
+Let
+                        e(x)3 ,
+                   X := π             Y := x14/13−ε ,         Z := xϑ .
+By the identity log = Λ ∗ 1 and the notation (4.1) we deduce the decompo-
+sition
+(4.14)                  CH(A3 (x)) = Σ1 + Σ2 + Σ3 + Σ4 ,
+where
+                  X                                       X
+          Σ1 :=         Λ(q)A(x; q),           Σ2 :=                 Λ(q)A(x; q),
+                  q≤Y                                     q>Y
+                                                       q not prime
+                    X                                     X
+          Σ3 :=             Λ(q)A(x; q),       Σ4 :=             Λ(q)A(x; q).
+                  Y <q≤Z                                 q>Z
+                  q prime                              q prime
+Our plan is to get upper bounds on Σ1 , Σ2 and Σ3 , which together with
+(4.13) give a lower bound on Σ4 .
+    Theorem 1.5 easily implies
+                                     
+                              14
+(4.15)                Σ1 ∼       − ε XL (x → ∞).
+                              13
+By (1.6), we obtain
+                   X             X                 X Λ(q)
+          Σ2             Λ(q)         ρ(n)   x3+ε            ,
+                                    2
+                                                          q
+                     q>Y            n≤12x                           q>Y
+                  q not prime      n≡0 mod q                     q not prime
+
+which finally gives
+(4.16)                                Σ2   x3−ε .
+The most delicate work is to prove a valuable upper bound of Σ3 . In that
+sum, we are counting the 5-tuplets (p1 , p2 , p3 , p, r) satisfying the inequalities
+pi ∼ x, Y < p ≤ Z and the equality A(p1 , p2 , p3 ) = pr. The smooth weight
+                         A ternary quadratic form over primes                    309
+
+log p is harmless. We reinterpret this counting process as searching for primes
+in the multiset A(p1 , p2 , p3 )/r, when this ratio is an integer. The sieve is well
+adapted to this situation via Theorem 1.5. However, the above inequalities
+must be converted into inequalities over the integer variable r. Consider the
+unweighted subsum of Σ3 defined by
+                                          X
+                                Σ3 (P ) =     A(x; p),
+                                          p∼P
+
+where P is a number satisfying Y ≤ P < Z. Thus we have
+                            X
+(4.17)             Σ3 ≤          log(2k+1 Y )Σ3 (2k Y ),
+                             0≤k≤K0
+
+with
+                            K0 := blog(Z/Y )/log 2c.
+Let r := A(p1 , p2 , p3 )/p. Since p ∼ P we deduce that
+                            3 2 −1
+(4.18)                        x P ≤ r ≤ 12x2 P −1 .
+                            2
+Let C (r) be the multiset of elements of the form (A(p1 , p2 , p3 )/r) where the
+pi satisfy pi ∼ x, and r is a fixed integer satisfying (4.18) and dividing
+A(p1 , p2 , p3 ). Let z be a parameter less than x. Then
+                                       X
+(4.19)                    Σ3 (P ) ≤             S(C (r) , z),
+                                  r satisfies (4.18)
+
+where S(C, z) is the sifting function up to the point z, that is, the number
+of elements of C with all prime factors greater than z.
+    To apply sieve methods, we must start from an approximation formula
+for
+                            (r)
+                          Cd := ]{a ∈ C (r) ; d | a},
+where d is a squarefree positive integer. So we introduce the multiplicative
+function ω defined by
+                                  Y
+                        ω(m) :=      (1 − (p − 1)−2 ),
+                                    p|m
+
+and the error term R(x; m) defined by
+                                            ω(m)
+                         R(x; m) := A(x; m) −    X
+                                             m
+(there is no risk to mistake ω(m) for the number of distinct prime factors
+of m). We also have the easy equality
+                                   (r)
+                                 Cd = A(x; dr).
+ 310                            É. Fouvry and I. E. Shparlinski
+
+These considerations show that our approximation formula (see [20, (A1 ),
+p. 205]) naturally is
+                         (r)       ω(dr)/ω(r) (r)
+                     Cd =                    X + R(x; dr),
+                                       d
+with
+                                         ω(r)
+                                     X (r) := X.
+                                          r
+The multiplicative function d 7→ ω(dr)/ω(r) is less than 1, so our sieve
+problem is linear (κ = 1; see [20, (A2 ), p. 205]). We can apply the classical
+formulas of linear sieve (see [20, equations (6), (7) & (9), p. 209]) giving, for
+every D ≥ 1,
+                       Y         ω(pr)/ω(r)
+                                              
+              (r)
+(4.20)   S(C , z) ≤         1−
+                       p<z
+                                      p
+                                                        
+                             log D                                X
+                     × F              + O((log D)−1/3 ) X (r) +       |R(x; dr)|.
+                              log z
+                                                                              d<D
+
+In formula (4.20), the O-symbol is independent of our parameter r, and for
+our application, we only have to know that F (s) = 2eγ s−1 when 0 < s ≤ 3.
+    Actually, we shall sum (4.20) over r satisfying (4.18). We must control
+the error term of this formula up to some point D, as large as possible. Thus,
+we consider
+                                X      X
+                       E(D) :=               |R(x; dr)|.
+                                     d<D r≤12x2 P −1
+
+We have
+      Lemma 4.1. With the above notation, for D ≤ P Y x−2 we have
+                                     E(D)   XL−3 .
+    Proof. Writing |R(x; q)| = |R(x; q)|1/2 |R(x; q)|1/2 , by the Cauchy–
+Schwarz inequality and Theorem 1.5, with B = 100, we have
+                      X
+(4.21)       E(D) ≤         τ (q)|R(x; q)|
+                         q≤12Y
+                         n X                         o1/2 n X           o1/2
+                     ≤               τ (q)2 |R(x; q)|         |R(x; q)|
+                           q≤12Y                            q≤12Y
+                                           n X                       o1/2
+                      e(x)3/2 L−50
+                      π                              τ (q)2 |R(x; q)|     .
+                                             q≤12Y
+
+By (1.6), the inequality τ (km) ≤ τ (k)τ (m) and the classical summation
+                       A ternary quadratic form over primes                            311
+
+formulas for the divisor function (and partial summation), we have
+                                         X                        
+    X
+              2
+                            X
+                                     2               1 X
+         τ (q) |R(x; q)| ≤      τ (q)         ρ(n) +         ρ(n)
+                                            2
+                                                     q     2
+   q≤12Y                  q≤12Y               n≤12x              n≤12x
+                                                q|n
+                                                      X                            
+                                2
+                                     X
+                                                2                     1 X
+                          xL                τ (q)             τ (n) +       τ (n)
+                                                            2
+                                                                      q   2
+                                    q≤12Y           n≤12x              n≤12x
+                                                      q|n
+                                      X τ (q)3
+                          x3 L3                  x3 L11 .
+                                           q
+                                    q≤12Y
+
+Inserting this bound in (4.21) we conclude the proof.
+
+   We remark that the weaker bound ρ(n)   x1+ε would have been too
+weak for our purpose. By (4.19), (4.20) and Lemma 4.1, we get
+                                            X    ω(r)
+(4.22)         Σ3 (P ) ≤ (1 + ε)X
+                                                  r
+                              r satisfies (4.18)
+                           Y                          log(P Y x−2 )
+                                                                     
+                                  ω(pr)/ω(r)
+                         ×   1−                     F                ,
+                                          p               log z
+                           p≤z
+
+which holds for all ε > 0 and all sufficiently large x, and for every z ≤ x.
+   We now simplify (4.22). First of all, an easy computation gives
+       Y        ω(pr)/ω(r)
+                              Y
+                                        1 − 1/p Y
+                                                      
+                                                           ω(p)
+                                                                 
+           1−                 =                        1−
+                      p               1 − ω(p)/p             p
+         p≤z                          p|r              p≤z
+                                     p≤z
+                                                                Y 1 − 1/p
+                                 ≤ (1 + O(z −1 ))C0 V (z)                   ,
+                                                                 1 − ω(p)/p
+                                                                p|r
+
+where C0 is the infinite product
+                                Y   1 − ω(p)/p  
+                          C0 :=                  ,
+                                      1 − 1/p
+                                    p≥2
+
+and V (z) is the classical Euler product
+                           Y               e−γ
+                                       
+                                    1
+                  V (z) :=      1−      ∼                   (z → ∞).
+                                    p     log z
+                          p≤z
+
+If we fix
+                                z := (P Y x−2 )1/2 ,
+ 312                             É. Fouvry and I. E. Shparlinski
+
+the inequality (4.22) simplifies into
+                                     2+ε                      X              ν(r)
+(4.23)             Σ3 (P ) ≤                   C0 X                               ,
+                                 log(P Y x−2 )                                r
+                                                        r satisfies (4.18)
+
+where ν(r) is the multiplicative function
+                                     Y 1 − 1/p
+                        ν(r) = ω(r)                .
+                                        1 − ω(p)/p
+                                               p|r
+
+Consider the Dirichlet series
+                                              ∞
+                                              X
+                                   F (s) :=          ν(r)r−s .
+                                              r=1
+
+Writing F (s) as
+                                   Y    ν(p)
+                                               
+                         F (s) =     1+ s       = ζ(s)G(s),
+                                   p
+                                       p  − 1
+
+we see that G(s) is holomorphic for <s > 1/2.
+    By classical methods from complex analysis, essentially based on the
+computation of the integral (1/2πi) F (s + 1)(Rs /s) ds on a vertical line of
+the complex plane, we see that, as R → ∞,
+                  X ν(r)
+(4.24)                     = G(1) log R + F0 + O(R−δ0 ),
+                        r
+                         r≤R
+
+where δ0 is a positive absolute constant, and F0 is another constant which
+need not be specified. A standard computation gives the identity
+                                       C0 · G(1) = 1.
+Applying (4.24) twice, we simplify (4.23) into
+                                               2+ε
+(4.25)                         Σ3 (P ) ≤                 X log 8.
+                                           log(P Y x−2 )
+By (4.17) and (4.25) we obtain
+                                                      X          log(2k Y )
+                               π (x)3 log 2 ·
+                  Σ3 ≤ (6 + 3ε)e                                                .
+                                                               log(2k Y 2 x−2 )
+                                                     0≤k≤K0
+
+Dividing by L, we write
+                                                                    log Y       log 2
+                 X         log(2k Y )      log 2             X
+                                                                      L +k L
+      log 2 ·                 k  2  −2
+                                       =L·                       log(Y 2 x−2 )
+                                                                                          .
+                         log(2 Y x )         L                                 + k logL 2
+                0≤k≤K0                                    0≤k≤K0      L
+
+The above sum is interpreted as a Riemann sum. Hence, for x sufficiently
+                            A ternary quadratic form over primes                        313
+
+large,
+                                               )/L
+                                        log(Z/Y
+                                                        t + (log Y )/L
+                                    3
+                           π (x) L
+              Σ3 ≤ (6 + 4ε)e                                               dt,
+                                                     t + (log(Y 2 x−2 ))/L
+                                            0
+which finally gives the inequality
+                                                       log(Y Zx−2 )
+                                                                        
+                         3                 2
+      Σ3 ≤ (6 + ε)e π (x) log(Z/Y ) + log(x /Y ) log                    .
+                                                        log(Y 2 x−2 )
+       Combining this with (4.13)–(4.16), we see that
+                                             e(x)3
+                                        Σ4   π
+if Z satisfies the inequality
+                                       log(Y Zx−2 )
+                                                                  
+                              2                            12
+        6 log(Z/Y ) + log(x /Y ) log                    ≤     − ε L.
+                                        log(Y 2 x−2 )      13
+We check that the choice Z = xϑ satisfies this inequality for ϑ < ϑ0 and a
+sufficiently small ε. This completes the proof of Corollary 1.6.
+    Acknowledgements. The authors are very grateful to Alina Ostafe for
+her comments, and also to the referee for a very careful reading of the paper.
+    This work started during a very enjoyable stay by I. S. at the ENS
+(Paris); the hospitality and support of this institution are gratefully ac-
+knowledged. During the preparation of this paper, E. F. was supported by
+Institut Universitaire de France and I. S. was supported by the Australian
+Research Council Grant DP1092835.
+
+
+                                        References
+
+ [1]    V. Blomer, Ternary quadratic forms, and sums of three squares with restricted vari-
+        ables, in: Anatomy of Integers, CRM Proc. Lecture Notes 46, Amer. Math. Soc.,
+        2008, 1–17.
+ [2]    V. Blomer and J. Brüdern, A three squares theorem with almost primes, Bull. Lon-
+        don Math. Soc. 37 (2005), 507–513.
+ [3]    J. Bourgain, More on the sum-product phenomenon in prime fields and its applica-
+        tions, Int. J. Number Theory 1 (2005), 1–32.
+ [4]    H. Davenport, Multiplicative Number Theory, 2nd ed., Grad. Texts in Math. 74,
+        Springer, 1980.
+ [5]    É. Fouvry et Ph. Michel, Sur certaines sommes d’exponentielles sur les nombres
+        premiers, Ann. Sci. École Norm. Sup. (4) 31 (1998), 93–130.
+ [6]    J. B. Friedlander and H. Iwaniec, Incomplete Kloosterman sums and a divisor prob-
+        lem, Ann. of Math. 121 (1985), 319–350.
+ [7]    M. Z. Garaev, An estimate of Kloosterman sums with prime numbers and applica-
+        tion, Mat. Zametki 88 (2010), 365–373 (in Russian).
+ [8]    G. Greaves, A weighted sieve of Brun’s type, Acta Arith. 40 (1982), 297–332.
+ [9]    —, Sieves in Number Theory, Ergeb. Math. Grenzgeb. 43, Springer, 2001.
+ 314                           É. Fouvry and I. E. Shparlinski
+
+[10]   H. Halberstam and H.-E. Richert, Sieve Methods, London Math. Soc. Monogr. 4,
+       Academic Press, 1974.
+[11]   G. H. Hardy and E. M. Wright, An Introduction to the Theory of Numbers, 4th ed.,
+       Clarendon Press, 1960.
+[12]   G. Harman and A. Kumchev, On sums of squares of primes. II, J. Number Theory
+       130 (2010), 1969–2002.
+[13]   D. R. Heath-Brown, Almost-primes in arithmetic progressions and short intervals,
+       Math. Proc. Cambridge Philos. Soc. 83 (1978), 357–375.
+[14]   —, The density of rational points on Cayley’s cubic surface, Proc. Session in An-
+       alytic Number Theory and Diophantine Equations, Bonner Math. Schriften 360,
+       Univ. Bonn, 2003, 33 pp.
+[15]   C. Hooley, Applications of Sieve Methods to the Theory of Numbers, Cambridge
+       Tracts in Math. 70, Cambridge Univ. Press, 1976.
+[16]   L. K. Hua, Some results in the additive prime-number theory, Quart. J. Math. (Ox-
+       ford) 9 (1938), 68–80.
+[17]   —, Additive Theory of Prime Numbers, Transl. Math. Monogr. 13, Amer. Math.
+       Soc., 1965.
+[18]   H. Iwaniec, The half dimensional sieve, Acta Arith. 29 (1976), 69–95.
+[19]   —, Rosser’s sieve, ibid. 36 (1980), 171–202.
+[20]   —, Rosser’s sieve—bilinear forms of the remainder terms—some applications, in:
+       Recent Progress in Analytic Number Theory, Vol. 1 (Durham, 1979), Academic
+       Press, 1981, 203–230.
+[21]   S. V. Konyagin, Estimates for trigonometric sums over subgroups and for Gauss
+       sums, in: IV Internat. Conf. “Modern Problems of Number Theory and Its Applica-
+       tions”: Current Problems, Part III, Mech.–Math. Faculty, Moscow Lomonosov State
+       Univ., 2002, 86–114 (in Russian).
+[22]   J. Liu and P. Sarnak, Integral points on quadrics in three variables whose coordinates
+       have few prime factors, Israel J. Math. 178 (2010), 393–426.
+
+Étienne Fouvry                                                         Igor E. Shparlinski
+Laboratoire de Mathématique                                    Department of Computing
+UMR 8628                                                             Macquarie University
+Université Paris-Sud                                       Sydney, NSW 2109, Australia
+F-91405 Orsay, France                                  E-mail: Igor.Shparlinski@mq.edu.au
+and
+CNRS
+F-91405 Orsay, France
+E-mail: Etienne.Fouvry@math.u-psud.fr
+
+                                  Received on 23.11.2010
+                             and in revised form on 16.2.2011                         (6559)
+ 

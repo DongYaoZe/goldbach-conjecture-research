@@ -1,0 +1,194 @@
+                          A ternary quadratic form over primes                     293
+
+tervals, the value of the exponential sum is the well-known Ramanujan sum
+                       q
+                      X        n           q          ϕ(q)
+                           e a    =µ              ·      q ,
+                               q         (a, q)     ϕ  (a,q)
+                      n=1
+                       (n,q)=1
+
+by [11, Theorem 272]. By a classical method we develop in Fourier series the
+characteristic function of the remaining interval I, leading to the equality
+             X  n 1 X        q−1 X X  q−1
+                                                  m−n          n
+(2.1)             e a      =                  e `          e a
+                      q      q                       q         q
+               n∈I                   `=0 m∈I     n=0
+             (n,q)=1                           (n,q)=1
+                                     q−1
+                                   1X X       `m
+                                 =         e        Kl(−`, a; q),
+                                   q           q
+                                     `=0   m∈I
+
+where Kl(a, b; q) is the Kloosterman sum
+                                            q−1
+                                            X           an + bn
+                         Kl(a, b; q) :=              e           .
+                                                           q
+                                             n=0
+                                           (n,q)=1
+
+In (2.1), we separate the case ` = 0 from the other `, use symmetry ` 7→ q −`
+and appeal to the well-known bound
+                           Kl(a, b; q)  (a, b, q)1/2 τ (q)q 1/2
+to finally write the inequality
+                                  2                          bq/2c
+     X  n
+                             q           ϕ(q)                   X (a, `, q)1/2
+                                                           1/2
+           e a      µ                ·     q    + τ (q)q                     .
+               q           (a, q)       ϕ (a,q)                         `
+     n∈I                                                             `=1
+   (n,q)=1
+
+Summing over the divisors of (a, q), we obtain
+   X  n                    2
+                          q             ϕ(q)                      1/2
+       e a      µ                  ·      q  + τ ((a, q))τ (q)q     log(2q),
+           q            (a, q)        ϕ  (a,q)
+   n∈I
+   (n,q)=1
+
+which concludes the proof.
+   2.2. Cayley’s congruence. An important tool of our proofs will be
+considerations of Cayley’s congruence
+(2.2)                            n1 + n2 ≡ n3 + n4 mod q,
+where the unknowns are the integers ni and (ni , q) = 1. For K ≥ 1, we
+denote by JK (q) the number of solutions of (2.2) with the extra condition
+1 ≤ ni ≤ K.
+294                        É. Fouvry and I. E. Shparlinski
+
+      Lemma 2.2. For every ε > 0, we have
+                         JK (q)  (K 7/2 q −1/2 + K 2 )q ε
+for all q ≥ 1 and K satisfying 1 ≤ K ≤ q.
+    Proof. This is an extension of [7, Lemma 2.3]. Turning to the original
+proof of Heath-Brown ([13, pp. 367–368]), we define m(s) as the number of
+solutions of the congruence n1 + n2 ≡ s mod q, with the constraint 1 ≤ ni
+≤ K and (ni , q) = 1. We trivially have
+                                      q−1
+                                      X
+                            JK (q) =      m(s)2 .
+                                          s=0
+Discussing the respective sizes of (s, q) and q/K, we can prove the inequality
+                       q−1
+                       X
+                             m(s)2  (K 7/2 q −1/2 + K 2 )q ε
+                       s=0
+(see [13, p. 368]). This concludes the proof.
+      Lemma 2.3. For every ε > 0, we have
+                       X
+                           JK (q)  (K 2 Q + K 4 )K ε
+                         q∼Q
+for all K and Q ≥ 1.
+    Proof. Let n = (n1 , n2 , n3 , n4 ) and P (n) = n1 n3 n4 + n2 n3 n4 − n1 n2 n3 −
+n1 n2 n4 . Multiplying by n1 n2 n3 n4 and inverting the summations, we trivially
+have
+           X                                               X
+              JK (q)  Q ]{n ; ni ≤ K, P (n) = 0} +              τ (P (n))
+          q∼Q                                                 n, ni ≤K
+                                                              P (n)6=0
+                             2       4   ε
+                     (K Q + K )K ,
+by appealing, for instance, to the result of Heath-Brown [14, Theorem, p. 2]
+on the number of non-trivial integer points of height at most K on Cayley’s
+cubic surface defined by P (X) = 0, where X = (X1 , X2 , X3 , X4 ).
+    2.3. Double exponential sums. The following estimate is an exten-
+sion of a result of Garaev [7, Lemma 2.4]. For its statement, we consider the
+general double sum
+                                        L     M
+                                        X     X̀           `m
+             S(a, q, β, L, M, (M` )) :=             βm e a       ,
+                                                            q
+                                           `=1    m=1
+                                         (`,q)=1 (m,q)=1
+where
+       (i) a and q are coprime integers with q ≥ 1,
+      (ii) L and M are positive integers,
+                        A ternary quadratic form over primes                         295
+
+   (iii) (M` )1≤`≤L is a sequence of numbers satisfying 1 ≤ M` ≤ M ,
+   (iv) β = (βm )m≤M is a finite sequence of complex numbers of `∞ -
+         norm kβk∞ .
+We now state an estimate of S in terms of JK (q) which is essentially con-
+tained in the proof of [7, Lemma 2.4]; see also [21, Lemma 4] (the fact that
+the modulus is prime in [7, 21] plays no role in the argument).
+    Lemma 2.4. For every positive ε, for every choice of the parameters as
+in (i)–(iv) above, with the extra condition
+                                    L, M ≤ q,
+the following holds:
+(2.3)
+    S(a, q, β, L, M, (M` ))  kβk∞ q ε min{q 1/8 L1/2 M 1/2 JL (q)1/8 JM (q)1/8 ,
+                                          q 1/4 L3/4 JM (q)1/4 , q 1/4 M 3/4 JL (q)1/4 }.
+    The general upper bound of Lemma 2.4 is adapted to the application of
+Lemma 2.3 when we sum over q. Individually, for every q, using Lemma 2.2
+instead of [7, Lemma 2.3] we obtain a full analogue of [7, Lemma 2.4]:
+    Corollary 2.5. For every positive ε, and every choice of the parameters
+as in (i)–(iv) above with the extra condition
+                                    L, M ≤ q,
+the following hold:
+   (a) if q 1/3 ≤ L, M ≤ q, we have
+                    S(a, q, β, L, M, (M` ))  kβk∞ q ε L15/16 M 15/16 ,
+   (b) if L ≤ q 1/3 and M ≤ q, we have
+                   S(a, q, β, L, M, (M` ))  kβk∞ q 1/4+ε L1/2 M 3/4 ,
+   (c) if M ≤ q 1/3 and L ≤ q, we have
+                   S(a, q, β, L, M, (M` ))  kβk∞ q 1/4+ε L3/4 M 1/2 .
+    Similarly, using Lemma 2.3 instead of Lemma 2.2 (and using only the
+last estimate of Lemma 2.4), together with the bound
+                     X                   X        1/4
+                        JK (q)1/4 ≤ Q3/4     JK (q)
+                       q∼Q                    q∼Q
+implied by the Hölder inequality, we obtain:
+    Corollary 2.6. For every positive ε, and every choice of the parameters
+as in (i)–(iv) above with the extra condition
+                                    L, M ≤ Q,
+296                       É. Fouvry and I. E. Shparlinski
+
+we have
+ X
+      max S(a, q, β, L, M, (M` ))  kβk∞ Qε (Q5/4 L1/2 M 3/4 + QLM 3/4 ).
+       (a,q)=1
+ q∼Q
+
+    We note that we formulated Corollary 2.6 in a convenient way for our
+applications; using the full power of Lemma 2.4 one gets a series of other
+estimates.
+    Finally, the bounds of Corollaries 2.5 and 2.6 are complemented by the
+following estimate which is derived directly from Lemma 2.1. In the case
+of prime q this bound is given in the final part of the proof of [7, p. 372]
+and the proof easily extends to arbitrary integers q ≥ 2; in fact an almost
+identical sum is also estimated in [6, §2] (for arbitrary composite q); see also
+our estimate of the sums W4 (M, N ) in §3.3.
+    Lemma 2.7. For every positive ε, and every choice of the parameters as
+in (i)–(iv) above with the extra condition
+                                    L, M ≤ q,
+we have
+           S(a, q, β, L, M, (M` ))  kβk∞ q ε (LM 1/2 + q 1/4 L1/2 M ).
+
+      3. The central exponential sum
+    3.1. Notation and background. This section is devoted to the study
+of the exponential sum
+                                    X  p
+                       Sq (a; x) :=   e a ,
+                                         q
+                                       x<p≤2x
+                                       (p,q)=1
+
+where x ≥ 2 is a real number, q ≥ 2 is an integer, not necessarily prime.
+We have in mind to treat Sq (a; x) when q and x have comparable orders
+of magnitude, with some emphasis on the case x ≤ q. Note that we may
+change the conditions of summations into 2 ≤ p ≤ x, (p, q) = 1, without
+any effort, the upper bounds are the same, up to a constant factor.
+    As far as we know, this problem has a rather short history. Using bounds
+for multidimensional exponential sums coming from algebraic geometry,
+Fouvry and Michel [5, Théorème 1.1] have proved the general upper bound
+                       X  f (p)
+                             e        f q 3/16+ε x25/32
+                                 q
+                      x<p≤2x
+                      (p,q)=1
+
+for every ε > 0, q prime, 2 ≤ x ≤ q, and f (X) a rational function with
+integer coefficients, different from a polynomial of Z[X] with degree 0 or 1.
+Their general method could be even specialized to the case where f (X) is

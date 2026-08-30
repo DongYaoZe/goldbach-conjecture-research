@@ -1,0 +1,7 @@
+uniform first-high permutation identity: PASS
+size-biased/Plackett-Luce first-high collapse: PASS
+fixed-depth one-high tail formula: PASS
+plain-mu product first-crossing identity: PASS
+weighted-Mobius low-prime correction convolution (u=1): PASS
+low-only product crossing example count: 6/24
+ALL G413 EXACT CHECKS PASSED

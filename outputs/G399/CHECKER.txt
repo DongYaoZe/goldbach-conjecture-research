@@ -1,0 +1,3 @@
+OK: mu*log=Lambda formal identity checked for x<= 120
+OK: e>=2 short-collar physical restrictions + exact full=Type-I+Type-II checked on 164 (R,N) pairs
+raw representation instances traversed: 289
