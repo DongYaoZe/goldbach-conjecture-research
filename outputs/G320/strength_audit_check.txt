@@ -1,0 +1,4 @@
+PASS selector support-gap / derivative q=1-zero checks
+PASS D_R support: retained fibers vanish and nonzero support has R < s_R <= R^2
+PASS exact H1 recombination to fixed-target prime-Mobius convolution
+PASS exact b=2 parity-restricted fixed-target two-Mobius specialization

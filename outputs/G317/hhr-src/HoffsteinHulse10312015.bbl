@@ -1,0 +1,241 @@
+\def\cprime{$'$}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{Asa76}
+Tetsuya Asai, \emph{On the {F}ourier coefficients of automorphic forms at
+  various cusps and some applications to {R}ankin's convolution}, J. Math. Soc.
+  Japan \textbf{28} (1976), no.~1, 48--61. \MR{0427235 (55 \#270)}
+
+\bibitem{BR1}
+Joseph Bernstein and Andre Reznikov, \emph{Analytic continuation of
+  representations and estimates of automorphic forms}, Ann. of Math. (2)
+  \textbf{150} (1999), no.~1, 329--352. \MR{1715328 (2001h:11053)}
+
+\bibitem{BR2}
+\bysame, \emph{Sobolev norms of automorphic functionals}, Int. Math. Res. Not.
+  (2002), no.~40, 2155--2174. \MR{1930758 (2003h:11058)}
+
+\bibitem{BR4}
+\bysame, \emph{Estimates of automorphic functions}, Mosc. Math. J. \textbf{4}
+  (2004), no.~1, 19--37, 310. \MR{2074982 (2005f:11097)}
+
+\bibitem{B}
+Valentin Blomer, \emph{Shifted convolution sums and subconvexity bounds for
+  automorphic {$L$}-functions}, Int. Math. Res. Not. (2004), no.~73,
+  3905--3926. \MR{2104288 (2005m:11090)}
+
+\bibitem{BB11}
+Valentin Blomer and Farrell Brumley, \emph{On the {R}amanujan conjecture over
+  number fields}, Ann. of Math. (2) \textbf{174} (2011), no.~1, 581--605.
+  \MR{2811610}
+
+\bibitem{BH}
+Valentin Blomer and Gergely Harcos, \emph{Hybrid bounds for twisted
+  {$L$}-functions}, J. Reine Angew. Math. \textbf{621} (2008), 53--79.
+  \MR{2431250 (2009e:11094)}
+
+\bibitem{BH10}
+\bysame, \emph{Twisted {$L$}-functions over number fields and {H}ilbert's
+  eleventh problem}, Geom. Funct. Anal. \textbf{20} (2010), no.~1, 1--52.
+  \MR{2647133 (2011g:11090)}
+
+\bibitem{Bu}
+Daniel Bump, \emph{Automorphic forms and representations}, Cambridge Studies in
+  Advanced Mathematics, vol.~55, Cambridge University Press, Cambridge, 1997.
+  \MR{1431508 (97k:11080)}
+
+\bibitem{CI}
+J.~B. Conrey and H.~Iwaniec, \emph{The cubic moment of central values of
+  automorphic {$L$}-functions}, Ann. of Math. (2) \textbf{151} (2000), no.~3,
+  1175--1216. \MR{1779567 (2001g:11070)}
+
+\bibitem{DI}
+J.-M. Deshouillers and H.~Iwaniec, \emph{Kloosterman sums and {F}ourier
+  coefficients of cusp forms}, Invent. Math. \textbf{70} (1982/83), no.~2,
+  219--288. \MR{684172 (84m:10015)}
+
+\bibitem{DFI1}
+W.~Duke, J.~B. Friedlander, and H.~Iwaniec, \emph{Bounds for automorphic
+  {$L$}-functions. {II}}, Invent. Math. \textbf{115} (1994), no.~2, 219--239.
+  \MR{1258904 (95a:11044)}
+
+\bibitem{DFI2}
+\bysame, \emph{Bounds for automorphic {$L$}-functions. {III}}, Invent. Math.
+  \textbf{143} (2001), no.~2, 221--248. \MR{1835388 (2003c:11043)}
+
+\bibitem{DFI3}
+\bysame, \emph{The subconvexity problem for {A}rtin {$L$}-functions}, Invent.
+  Math. \textbf{149} (2002), no.~3, 489--577. \MR{1923476 (2004e:11046)}
+
+\bibitem{GGPS}
+I.~M. Gel{\cprime}fand, M.~I. Graev, and I.~I. Pyatetskii-Shapiro,
+  \emph{Representation theory and automorphic functions}, Translated from the
+  Russian by K. A. Hirsch, W. B. Saunders Co., Philadelphia,
+  Pa.-London-Toronto, Ont., 1969. \MR{0233772 (38 \#2093)}
+
+\bibitem{G1}
+I.~M. Gel'fand and G.~E. Shilov, \emph{Generalized functions. {V}ol. {I}:
+  {P}roperties and operations}, Translated by Eugene Saletan, Academic Press,
+  New York-London, 1964. \MR{0166596 (29 \#3869)}
+
+\bibitem{Go1}
+Dorian Goldfeld, \emph{Analytic and arithmetic theory of {P}oincar\'e series},
+  Journ\'ees {A}rithm\'etiques de {L}uminy ({C}olloq. {I}nternat. {CNRS},
+  {C}entre {U}niv. {L}uminy, {L}uminy, 1978), Ast\'erisque, vol.~61, Soc. Math.
+  France, Paris, 1979, pp.~95--107. \MR{556667 (81i:10030)}
+
+\bibitem{Gd1}
+A.~Good, \emph{Beitr\"age zur {T}heorie der {D}irichletreihen, die
+  {S}pitzenformen zugeordnet sind}, J. Number Theory \textbf{13} (1981), no.~1,
+  18--65. \MR{602447 (82i:10034)}
+
+\bibitem{Gd2}
+\bysame, \emph{Cusp forms and eigenfunctions of the {L}aplacian}, Math. Ann.
+  \textbf{255} (1981), no.~4, 523--548. \MR{618183 (82i:10029)}
+
+\bibitem{GR}
+I.~S. Gradshteyn and I.~M. Ryzhik, \emph{Table of integrals, series, and
+  products}, {R}ussian ed., Academic Press Inc., Boston, MA, 1994, Translation
+  edited and with a preface by Alan Jeffrey. \MR{1243179 (94g:00008)}
+
+\bibitem{HI}
+James~Lee Hafner and Aleksandar Ivi{\'c}, \emph{On sums of {F}ourier
+  coefficients of cusp forms}, Enseign. Math. (2) \textbf{35} (1989), no.~3-4,
+  375--382. \MR{1039952 (90k:11055)}
+
+\bibitem{Ha}
+David Hansen, \emph{Test vectors in global trilinear forms and triple product
+  ${L}$-functions (preprint)}.
+
+\bibitem{HK}
+Michael Harris and Stephen~S. Kudla, \emph{The central critical value of a
+  triple product {$L$}-function}, Ann. of Math. (2) \textbf{133} (1991), no.~3,
+  605--672. \MR{1109355 (93a:11043)}
+
+\bibitem{arxiv}
+Jeffrey Hoffstein, \emph{Multiple dirichlet series and shifted convolutions},
+  arXiv:1110.4868.
+
+\bibitem{HLee}
+Jeffrey Hoffstein and Min Lee, \emph{Second moments and simultaneous
+  non-vanishing of {$\mbox{GL}(2)$} automorphic {$L$}-series},
+  arxiv:1308.5980v2.
+
+\bibitem{arxiv2}
+\bysame, \emph{Shifted multiple dirichlet series}, arXiv:1412.5917.
+
+\bibitem{arxiv6}
+Thomas~A. Hulse, Chan~Ieong Kuan, Eren~Mehmet K\i{}ral, and Li-Mei Lim,
+  \emph{Counting square discriminants}, arXiv:1307.6606.
+
+\bibitem{Ich}
+Atsushi Ichino, \emph{Trilinear forms and the central values of triple product
+  {$L$}-functions}, Duke Math. J. \textbf{145} (2008), no.~2, 281--307.
+  \MR{2449948 (2009i:11066)}
+
+\bibitem{IK}
+Henryk Iwaniec and Emmanuel Kowalski, \emph{Analytic number theory}, American
+  Mathematical Society Colloquium Publications, vol.~53, American Mathematical
+  Society, Providence, RI, 2004. \MR{2061214 (2005h:11005)}
+
+\bibitem{J}
+Herv{\'e} Jacquet, \emph{Sur un r\'esultat de {W}aldspurger}, Ann. Sci. \'Ecole
+  Norm. Sup. (4) \textbf{19} (1986), no.~2, 185--229. \MR{868299 (88d:11051)}
+
+\bibitem{KS}
+Henry~H. Kim, \emph{Functoriality for the exterior square of {${\rm GL}\sb 4$}
+  and the symmetric fourth of {${\rm GL}\sb 2$}}, J. Amer. Math. Soc.
+  \textbf{16} (2003), no.~1, 139--183, With appendix 1 by Dinakar Ramakrishnan
+  and appendix 2 by Kim and Peter Sarnak. \MR{1937203 (2003k:11083)}
+
+\bibitem{arxiv4}
+Eren~Mehmet K\i{}ral, \emph{Subconvexity for half integral weight
+  {$L$}-functions}, arXiv:1307.0112, To appear in Mathematische Zeitschrift.
+
+\bibitem{K}
+Emmanuel Kowalski, \emph{Dependency on the group in automorphic sobolev
+  inequalities}, Forum Math., (To Appear).
+
+\bibitem{arxiv5}
+Chan~Ieong Kuan, \emph{Hybrid bounds on twisted {$L$}-functions associated to
+  modular forms}, arXiv:1311.1826.
+
+\bibitem{L}
+Serge Lang, \emph{{${\rm SL}_2({\bf R})$}}, Graduate Texts in Mathematics, vol.
+  105, Springer-Verlag, New York, 1985, Reprint of the 1975 edition. \MR{803508
+  (86j:22018)}
+
+\bibitem{LLY2}
+Yuk-Kam Lau, Jianya Liu, and Yangbo Ye, \emph{Shifted convolution sums of
+  {F}ourier coefficients of cusp forms}, Number theory, Ser. Number Theory
+  Appl., vol.~2, World Sci. Publ., Hackensack, NJ, 2007, pp.~108--135.
+  \MR{2364839 (2009b:11078)}
+
+\bibitem{Lo}
+Hung~Yean Loke, \emph{Trilinear forms of {$\mathfrak{gl}_2$}}, Pacific J. Math.
+  \textbf{197} (2001), no.~1, 119--144. \MR{1810211 (2002b:22028)}
+
+\bibitem{M}
+Hans Maass, \emph{\"{U}ber eine neue {A}rt von nichtanalytischen automorphen
+  {F}unktionen und die {B}estimmung {D}irichletscher {R}eihen durch
+  {F}unktionalgleichungen}, Math. Ann. \textbf{121} (1949), 141--183.
+  \MR{0031519 (11,163c)}
+
+\bibitem{Mo}
+V.~F. Mol{\v{c}}anov, \emph{Tensor products of unitary representations of the
+  three-dimensional {L}orentz group}, Izv. Akad. Nauk SSSR Ser. Mat.
+  \textbf{43} (1979), no.~4, 860--891, 967. \MR{548507 (80i:22030)}
+
+\bibitem{O}
+A.~I. Oksak, \emph{Trilinear {L}orentz invariant forms}, Comm. Math. Phys.
+  \textbf{29} (1973), 189--217. \MR{0340478 (49 \#5231)}
+
+\bibitem{Pr}
+Dipendra Prasad, \emph{Trilinear forms for representations of {${\rm GL}(2)$}
+  and local {$\epsilon$}-factors}, Compositio Math. \textbf{75} (1990), no.~1,
+  1--46. \MR{1059954 (91i:22023)}
+
+\bibitem{Ra}
+R.~A. Rankin, \emph{Contributions to the theory of {R}amanujan's function
+  {$\tau(n)$} and similar arithmetical functions. {I}. {T}he zeros of the
+  function {$\sum^\infty_{n=1}\tau(n)/n^s$} on the line {${\mathfrak
+  R}s=13/2$}. {II}. {T}he order of the {F}ourier coefficients of integral
+  modular forms}, Proc. Cambridge Philos. Soc. \textbf{35} (1939), 351--372.
+  \MR{0000411 (1,69d)}
+
+\bibitem{Re1}
+Andre Reznikov, \emph{Non-vanishing of periods of automorphic functions}, Forum
+  Math. \textbf{13} (2001), no.~4, 485--493. \MR{1830243 (2002d:11052)}
+
+\bibitem{Sa1}
+Peter Sarnak, \emph{Integrals of products of eigenfunctions}, Internat. Math.
+  Res. Notices (1994), no.~6, 251 ff., approx.\ 10 pp. \MR{1277052 (95i:11039)}
+
+\bibitem{Sa2}
+\bysame, \emph{Estimates for {R}ankin-{S}elberg {$L$}-functions and quantum
+  unique ergodicity}, J. Funct. Anal. \textbf{184} (2001), no.~2, 419--453.
+  \MR{1851004 (2003c:11050)}
+
+\bibitem{S1}
+Atle Selberg, \emph{Bemerkungen \"uber eine {D}irichletsche {R}eihe, die mit
+  der {T}heorie der {M}odulformen nahe verbunden ist}, Arch. Math. Naturvid.
+  \textbf{43} (1940), 47--50. \MR{0002626 (2,88a)}
+
+\bibitem{Se}
+\bysame, \emph{On the estimation of {F}ourier coefficients of modular forms},
+  Proc. {S}ympos. {P}ure {M}ath., {V}ol. {VIII}, Amer. Math. Soc., Providence,
+  R.I., 1965, pp.~1--15. \MR{0182610 (32 \#93)}
+
+\bibitem{W}
+Thomas~Crawford Watson, \emph{Rankin triple products and quantum chaos},
+  ProQuest LLC, Ann Arbor, MI, 2002, Thesis (Ph.D.)--Princeton University.
+  \MR{2703041}
+
+\end{thebibliography}
