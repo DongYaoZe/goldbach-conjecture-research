@@ -1,0 +1,5 @@
+﻿Long-running Goldbach conjecture exploration child G354.
+Durable LWS child task id: goldbach-g354-260830
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G354.md
+Only write under outputs/G354. This task is already completed; do not redispatch unless explicitly requested. Preserve existing frozen RESULT/TRACE. No Lean/lake. No push.
