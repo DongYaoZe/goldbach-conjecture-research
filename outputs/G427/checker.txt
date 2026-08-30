@@ -1,0 +1,7 @@
+phase identity checks: 33120
+Route119 rational residual cells checked: 1594
+Irving Theorem 1.1 middle term is binding throughout Route119: PASS
+Direct Irving 1.1 extends Baker frontier to T + 9S/10 < 1: PASS
+Fixed-cofactor hybrid Irving exponents J1,J2: PASS
+Whole Route119 residual has J1 <= 135/136 and J2 < J1: PASS
+Conductor/frequency exponent cancellation and prime-power ledger: PASS

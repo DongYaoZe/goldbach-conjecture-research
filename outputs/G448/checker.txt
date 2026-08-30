@@ -1,0 +1,4 @@
+Gauss/Ramanujan factorization cases: 4088
+max numerical error: 2.191e-12
+primitive-numerator mu(s) cancellation: verified
+example delta=1/100: moment gain Q^(-3/200), final gain N^(-3/400)

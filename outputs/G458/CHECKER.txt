@@ -1,0 +1,4 @@
+OK: rational Irving polygon checks on 610 strict grid cells
+OK: corner=30/59,2/59; right endpoint=10/19; old/new width=7/627
+OK: witness (13/25,1/100) exponents=79/80,499/500,1789/1800
+OK: exact Route166 main reciprocal phase -> q=s1*p2 Irving orientation on 5000 finite cases

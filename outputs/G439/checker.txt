@@ -1,0 +1,8 @@
+﻿PASS
+closed rectangle rational cells checked: 5151
+strict Route119 sample cells: 2926
+direct Irving subpolygon sample cells: 2441
+post-direct hybrid sample cells: 485
+top hybrid exponents: 135/136 33/34
+low-top hybrid exponents: 397/408 3235/3366
+direct equality hybrid endpoint J1: 301/306 75/76

@@ -1,0 +1,1213 @@
+Rend. Lincei Mat. Appl. 36 (2025), 485–499
+DOI 10.4171/RLM/1079
+© 2026 Accademia Nazionale dei Lincei
+Published by EMS Press
+This work licensed under a CC BY 4.0 license
+
+
+
+
+Number Theory. – On the Bombieri–Davenport large sieve inequalities, by John
+Friedlander and Henryk Iwaniec, accepted on 1 July 2025.
+
+                                           To Enrico, just because!
+
+
+Abstract. – The large sieve inequality, although best possible in general, is subject to improve-
+ments for some basic special sequences. We exemplify how the ideas of Bombieri and Davenport
+can be exploited to this end.
+
+Keywords. – large sieve, characters, primes, residue classes.
+
+Mathematics Subject Classification 2020. – 11N35 (primary); 11L03, 11L07, 11L40,
+11N13 (secondary).
+
+
+
+                              1. Introduction: A bit of history
+
+We are grateful to Umberto Zannier for having invited us to contribute a paper in
+celebration of Enrico Bombieri’s eighty-fifth birthday. As we began the project we
+noted that it was just fifty years ago at the Vancouver ICM that Enrico had received
+the Fields Medal. These anniversaries provoked us to refresh the memory of some of
+Enrico’s early achievements in Analytic Number Theory. We choose to write about the
+large sieve inequalities for Dirichlet characters, in part because they are fundamental
+to the theory of L-functions and in part because Enrico’s role was so central to their
+development.
+    The modern version of the LSI asserts that
+          X q X
+ ˇˇ              X              ˇ2                    X
+                                         an 
+.n/ˇ 6 .N C Q2 /                 jan j2 ;
+                                                ˇ
+(1.1)
+               '.q/
+                            ˇ
+             q6Q          
+ .mod q/ M <n6M CN                         M <n6M CN
+
+the asterisk restricting the summation to primitive characters 
+ .mod q/. This holds
+for all complex numbers an supported on any interval of length N > 1. In numerous
+applications to prime numbers, the LSI serves as a substitute for the Riemann hypothesis
+for L.s; 
+/. In fact, the LSI is found to be quite robust. Using (1.1), one can recover
+territories beyond the threshold of the GRH.
+    The first ideas of the large sieve appear in the short paper of Ju. V. Linnik [6]
+followed by that of A. Rényi [8]. Great innovations began in the 1960s with the works
+
+j. friedlander and h. iwaniec                                                          486
+
+of K. Roth [9] and E. Bombieri [1]. Various conceptual interpretations of the LSI have
+been gradually revealed, the common ground of all lying in the super-orthogonality of
+primitive characters, the pseudo-characters of A. Selberg [10] included.
+    Many results, with N CQ2 in (1.1) replaced by c1 N Cc2 Q2 or by max.c1 N; c2 Q2 /
+for specific constants c1 ; c2 , have been produced by different authors, among them
+Davenport, Halberstam, Gallagher and Elliott. Ultimately, the inequality (1.1), best
+possible in general, was established independently by Montgomery and Vaughan [7]
+and by Selberg [11] using different arguments.
+    For our considerations in this work, especially in Section 3, the value of c1 D 1 is
+crucial while that of c2 is less important. The first LSI of that strength in the literature
+is the following.
+
+Theorem 1.1 (Bombieri–Davenport 1969). For all complex numbers an supported on
+an interval of length N > 1, we have
+               X q X
+ ˇˇX                ˇ2   p         X
+                                  an 
+.n/ˇ 6 . N C Q/2     jan j2 :
+                                         ˇ
+(1.2)
+                    '.q/
+                              ˇ
+              q6Q               n
+                        
+ .mod q/                        n
+                                                          p
+     Because, in these notes, Q will be much smaller than N , the BD inequality (1.2)
+is, for our purposes, as good as the MV-S inequality (1.1). They are essentially sharp
+in general. However, for special coefficients an , some improvements are possible. We
+have the following.
+
+Theorem 1.2 (Bombieri–Davenport 1969). Let Q be a set of positive integers 6 Q
+which have no prime divisors in a set P . Then,
+            X X ˇ
+ .
+/ˇ2 ˇˇX
+                       ˇ      ˇ              ˇ2  p        X
+                                     an 
+.n/ˇ 6 . N C Q/2    jan j2
+                                             ˇ
+(1.3)
+                         '.q/ n
+                                ˇ
+             q2Q 
+ .mod q/                                n
+
+for all complex numbers an supported on an interval of length N > 1 with n being
+free of prime divisors in P .
+
+   Note that in the BD inequality (1.3) we have the Gauss sum
+                                      X
+                           
+ .
+/ D          
+.m/e.m=q/
+                                         m.mod q/
+
+and 
+ ranges over all characters in Q, not only the primitive characters as in (1.2).
+However, every 
+ .mod q/ with 1 6 q 6 Q is induced by a unique primitive character of
+conductor q1 with q D q1 r 6 Q. Taking all these characters into account, one obtains
+          XX q
+2 .r/ X
+ ˇˇ X                 ˇ2    p             X
+                                     an 
+.n/ˇ 6 . N C Q/2            jan j2
+                                             ˇ
+(1.4)
+                   '.qr/
+                                 ˇ
+             qr6Q                  n
+                             
+ .mod q/                            n
+            .q;r/D1
+
+on the bombieri–davenport large sieve inequalities                                   487
+
+for all complex numbers an supported on an interval of length N > 1 with n being
+free of prime divisors 6 Q. Because
+                         X 
+2 .r/   '.q/
+(1.5)                             >      log X;          if X > 1;
+                           '.r/      q
+                         r6X
+                       .r;q/D1
+
+we have
+            X
+                          p
+                    
+
+                  Q X
+ ˇˇX         ˇ2            X
+                            an 
+.n/ˇ 6 . N C Q/2   jan j2 :
+                                   ˇ
+(1.6)         log
+                  q
+                        ˇ
+            q6Q           n
+                          
+ .mod q/              n
+
+See the arguments on p. 21 of [3] and a slightly stronger inequality in [2, Theorem 8],
+wherein the right-hand side is the same as the right-hand side of (1.1).
+    Discarding all but the principal character in (1.6) and taking ap D 1 for M <
+p M C N and zero elsewhere, Bombieri and Davenport show that (choose Q D
+p  6
+   N = log N )
+                                                   
+       
+           
+
+
+                                             2N              log log N
+                
+.M C N / 
+.M / 6                    1CO
+                                           log N               log N
+         p
+if M > N . Recall that the linear sieve (whether Selberg or beta) produces the same
+interesting constant 2 and similar error terms.
+    Our task in these notes is to further exploit the Bombieri–Davenport large sieve
+arguments, first in Section 2 for coefficients which have restricted support. Then, in
+Section 3, we show how an exceptional real character interacts with all of the others.
+Our point of departure for these results is the following specific inequality which occurs
+with a nice proof as Theorem 7A in [2].
+
+Theorem 1.3. For all complex numbers an supported on an interval of length N > 1,
+we have
+        XX q           X
+ ˇˇ X               ˇ2              X
+                                an 
+.n/cr .n/ˇ 6 .N C Q2 /        jan j2 ;
+                                             ˇ
+(1.7)
+               '.qr/
+                            ˇ
+           qr6Q               n
+                        
+ .mod q/                             n
+          .q;r/D1
+
+where cr .n/ is the Ramanujan sum
+                              X
+            X
+(1.8)                cr .n/ D     e.un=r/ D   d
+.r=d /:
+                                 u.mod r/         d j.n;r/
+
+
+
+                    2. The large sieve of restricted support
+
+Our first observation is that (1.7) implies the following.
+
+j. friedlander and h. iwaniec                                                       488
+
+Proposition 2.1. Let R be a set of numbers r 6 R. Put
+                                        q   X 
+2 .r/
+(2.1)                       Lq .R/ D                 ;
+                                       '.q/   '.r/
+                                               r2R
+                                             .r;q/D1
+
+(2.2)                     L.Q; R/ D min Lq .R/:
+                                       q6Q
+
+Then,
+           X X
+ ˇˇ          X              ˇ2 N C Q2 R2              X
+                                    an 
+.n/ˇ 6                             jan j2
+                                           ˇ
+(2.3)
+                                               L.Q; R/
+                 ˇ
+          q6Q
+ .mod q/ M <n6M CN                              M <n6M CN
+
+for sequences an having .n; r/ D 1 for every r 2 R.
+
+Proof. This follows from the fact that cr .n/ D 
+.r/ in this case.
+
+Example 2.1. Taking R to be the set of all numbers r 6 R with R > 2, we get
+
+(2.4)                            L.Q; R/ > log R:
+
+    The number of primitive characters 
+ mod q with q 6 Q is about Q2 so we have
+lost the factor R2 in the second term of N C Q2 in order to gain log R in both terms.
+Although at first glance this seems wasteful, it could be only a minor complication in
+                                                        P
+some important applications when the character sums an 
+.n/ are quite a bit longer
+than Q2 .
+
+    The previous example covers the situation where the an are supported on the primes
+in an interval. With more work we consider what might be regarded as the next natural
+case for study.
+
+Theorem 2.1. Let r.n/ denote the number of representations of n as the sum of two
+co-prime squares. For all complex numbers an supported on odd integers n, we have
+               X X
+ ˇˇ          X                ˇ2
+                                      r.n/an 
+.n/ˇ
+                                                 ˇ
+(2.5)                      ˇ
+               q6Q
+ .mod q/ M <n6M CN
+                      
+     
+
+                          1       
+N                X
+                     6 1C     p                            r 2 .n/jan j2
+                          ˛     log N=Q2       M <n6M CN
+
+if N > Q2 exp.˛ log log Q/3 , where ˛ is any sufficiently large absolute constant and
+                                         Y 
+              
+ 1=2
+                         
+                             1
+(2.6)              
+D       ; !D                  1             :
+                        4!                            p2
+                                      p
+3 .mod 4/
+
+on the bombieri–davenport large sieve inequalities                                             489
+
+Remark 2.1. For n odd we have r.n/ D 0 unless every prime divisor of n satisfies
+p 
+ 1 .mod 4/.
+    Let 
+.n/ D 1 if n is the product of distinct primes p 6
+ 1 .mod 4/ and 
+.n/ D 0
+otherwise. We take R to be the set of integers r 6 R, 
+.r/ D 1. To prove Theorem 2.1
+using Proposition 2.1 we want to show that L.Q; R/ 
+ .log R/1=2 for an appropriate
+choice of R. For this we need estimates for the sum
+                                           X 
+.n/
+(2.7)                           Tq .x/ D               :
+                                           n6x
+                                                  '.n/
+                                                    .n;q/D1
+
+Lemma 2.1. For every q > 1 and x > 1 we have
+                  q                      1
+                     Tq .x/ D 
+q .log x/ 2 C O .log log 3q/3 ;
+                                                            
+
+(2.8)
+                '.q/
+with
+                                  p                           
+            
+ 1
+                                 4 2                 Y                 1
+(2.9)                       
+q D     !                         1                 :
+                                  
+                                    p
+                                                  pjq
+                                               p
+1 .mod 4/
+
+Proof. We apply Theorem A.5 from the appendix in [4] for the multiplicative function
+g.m/ supported on square-free numbers with
+                                       1
+                        g.p/ D                     if p − q; p 6
+ 1 .mod 4/
+                                   p       1
+and g.p/ D 0 otherwise. The formula (A.25) in [4] yields1
+                                             1
+                         Tq .x/ D cg .log x/ 2 C O .log log 3q/3 ;
+                                                                
+
+(2.10)
+
+where
+                                    Y
+                        
+ 21
+                                1                        1                   
+
+                         cg D          1                             1 C g.p/ :
+                              .3=2/ p                   p
+                                               1
+We borrow and return the factor L 2 .1; 
+/ where 
+ D 
+4 is the Dirchlet character
+                                                                             p
+of conductor 4 so L.1; 
+/ D 
+=4 by Leibniz’s formula. We have .3=2/ D 
+= 2.
+Therefore,
+                           
+          
+ 1
+        
+1
+                     4Y          
+.p/ 2         1 2            
+
+                cg D        1               1        1 C g.p/ :
+                     
+ p          p             p
+
+
+
+    (1) Actually, formula (A.25) of [4] is insufficient to give this explicit estimate for the error
+term. We supplement it in the appendix here.
+
+j. friedlander and h. iwaniec                                                                                    490
+
+The product over all pjq is equal to
+      Y
+                  
+ 12 
+        
+                                    
+             
+ 12 
+       
+
+                   
+.p/             1                      1       Y                   1              1
+        1                       1           D .2; q/       2                  1                  1       :
+                    p               p                                                  p              p
+      pjq                                                         pjq
+                                                               p
+3 .mod 4/
+
+The product over all p − q, p 
+ 1 .mod 4/ is equal to 1. The product over all p − q,
+p 
+ 3 .mod 4/ is equal to
+                   
+       
+ 1
+                  
+ 12 
+            
+ 1                          
+         
+ 12
+        Y              
+.p/ 2                1                 1                  Y                  1
+                    1C         1                       1                 D                       1               :
+                        p                    p                 p                                     p2
+       p−q                                                                     p−q
+     p
+3 .mod 4/                                                             p
+3 .mod 4/
+                                      p
+The factor at p D 2, p − q is equal to 2.
+   From the above computations we get
+                                 p                                 
+        
+
+                                4 2!      Y                               1
+                        cg D                                        1        ;
+                               .2; q/
+                                    p
+                                                     pjq
+                                                  p
+3 .mod 4/
+
+so                                    p                            
+             
+ 1
+                            q        4 2!              Y                     1
+                                cg D                                1                  :
+                           '.q/        
+                                     p
+                                                      pjq
+                                                   p
+1 .mod 4/
+
+This completes the proof of Lemma 2.1.
+
+   We can ignore
+          p      the product from (2.9), after which the formula (2.7) with the choice
+x D R D . N =Q/ log N implies
+
+                                      N 1=2
+                                
+         
+
+                            4!
+                                                C O .log log 3Q/3 :
+                                                                   
+
+               L.Q; R/ >          log 2
+                             
+       Q
+Thus, Proposition 2.1 implies Theorem 2.1. The latter has the following corollaries.
+The first of these is the following.
+
+Corollary 2.1. Let bn D 1 if every prime divisor of n satisfies p 
+ 1 .mod 4/ and
+bn D 0 otherwise. Then,
+                 X X
+ ˇˇ        X              ˇ2
+                                        bn 
+.n/ˇ
+                                               ˇ
+(2.11)                     ˇ
+                      q6Q
+ .mod q/ M <n6M CN
+                              
+    
+
+                                  1 
+     N                                  X
+                             6 1C     p                                                    bn
+                                  ˛ 4! log N=Q2
+                                                                        M <n6M CN
+
+if N > Q2 exp.˛ log log 3Q/3 where ˛ is any sufficiently large constant.
+
+on the bombieri–davenport large sieve inequalities                                 491
+
+Proof. Apply (2.5) for r.n/an D bn .
+
+   The second of these is a Brun–Titchmarsh type inequality.
+
+Corollary 2.2. Let " > 0. For all N sufficiently large in terms of ", we have
+                        X                       
+     N
+(2.12)                           bn < .1 C "/      p        :
+                                               8! log N
+                    M <n6M CN
+
+Proof. Take Q D 4. The sum in (2.12) appears (squared) twice on the left-hand side
+of (2.11), once for 
+ D 1 and once for 
+4 while the other term, for 
+3 , can be ignored
+by positivity.
+
+    It is interesting to compare (2.12) with the asymptotic formula for
+                                              X
+(2.13)                               B.x/ D       bn :
+                                                n6x
+
+E. Landau [5] showed that
+                                    X          !   x
+(2.14)                     C.x/ D       c.n/ 
+ p p      ;
+                                    n6x         2 log x
+
+where c.n/ D 1 if n is the sum of two squares and c.n/ D 0 otherwise. Because 2n is
+the sum of two squares equivalent to n being the sum of two squares, we see from (2.14)
+that
+                         X                                 !      x
+(2.15)         C1 .x/ D      c.n/ D C.x/ C.x=2/ 
+ p p                  :
+                         n6x                              2 2 log x
+                           2−n
+
+   Moreover, every odd n which is the sum of two squares factors uniquely into
+n D m`2 where m has only prime factors p 
+ 1 .mod 4/ and ` has only prime factors
+p 
+ 3 .mod 4/. Therefore, C1 .x/ differs from B.x/ asymptotically by the factor
+                                  Y 
+             
+ 1
+                   X
+                          2                    1
+                       ` D                  1         D !2:
+                                               p2
+                       `          p
+3 .mod 4/
+
+Hence, C1 .x/ 
+ ! 2 B.x/ and Landau’s formula for C1 .x/ is equivalent to
+                                         1   x
+(2.16)                           B.x/ 
+ p p       :
+                                       2 2! log x
+This asymptotic formula can also be proved by the beta sieve of dimension 
+ D 1=2,
+see [4, Theorem 14.2].
+                                 p obtained by LSI is worse than the true asymptotic
+   Note that the upper bound (2.12)
+value in (2.16) by the ratio 
+=2 2 D 1:11072 : : : ; which is better than the factor 2
+obtained in the case of primes, the classical Brun–Titchmarsh inequality.
+
+j. friedlander and h. iwaniec                                                   492
+                                             p
+  Next, we consider coefficients an with an n small whenever n has a relatively
+small prime divisor. One may think of n as being almost a prime.
+
+Theorem 2.2. Suppose that an with M < n < M C N satisfy
+
+                                                1 log p 2
+               X                  X              
+      
+
+                       2                     2
+(2.17)            jan j 6 1;            jan j 6
+                n
+                                                p log N
+                                         n
+0 .mod p/
+
+for every prime p. We have
+              X X
+ ˇ
+                         ˇ
+                                   X                  ˇ2
+                                              an 
+.n/ˇˇ 6 24N.log N=Q2 / 1
+                                                      ˇ
+(2.18)                   ˇ
+                         ˇ
+               q6Q
+ .mod q/ M <n6M CN
+
+
+if 8Q2 6 N .
+
+Proof. Let R > 2 and Q2 R3 < N . For the character sums an 
+.n/ running over n
+                                                          P
+
+having no prime divisors 6 R we apply (2.3) and (2.4), obtaining the bound
+                                     2N X             2N
+                            S1 D            jan j2 6       :
+                                    log R n          log R
+                                    P
+Then, we estimate the character sums an 
+.n/ over n having a prime divisor 6 R by
+                              X ˇˇ X               ˇ
+                                          anp 
+.n/ˇ;
+                                                   ˇ
+                                  ˇ
+                              p6R .n;P .p//D1
+
+where P .z/ denotes the product of all primes < z. This part of the sum (2.18) is
+                  P P
+bounded by S2 D p1 p2 S.p1 ; p2 / with p1 ; p2 6 R and
+                    X X
+ ˇˇ        X                  ˇˇ X                  ˇ
+      S.p1 ; p2 / D                        a     
+.n/            a     
+.n/
+                                                      ˇˇ                    ˇ
+                              ˇ              np1      ˇˇ           np2      ˇ
+                    q6Q
+ .mod q/ .n;P .p1 //D1                  .n;P .p2 //D1
+                                  1=2                 1=2
+                  6 S.p1 ; p1 /         S.p2 ; p2 /         :
+
+   Applying (2.3), we get
+                             N=p C Q2 p 2 X            2N log p
+                 S.p; p/ 6                  janp j2 6             :
+                                log p     n
+                                                      .p log N /2
+
+Hence,
+                   
+X         
+2
+            2N        1p
+    S2 6                 log p 6 18N.log N / 2 log R 6 2N.log R/ 1 :
+         .log N /2    p
+                      p6R
+
+
+This completes the proof of Theorem 2.2 on choosing R D .N=Q2 /1=3 .
+
+on the bombieri–davenport large sieve inequalities                                  493
+
+Remark 2.2. We could assume the somewhat stronger bound
+                                   
+.n/
+(2.19)                        an 
+ p ;          16n6N
+                                     n
+with
+                                  Y                      log p
+(2.20)                   
+.n/ D         
+.p/;   
+.p/ D         :
+                                                         log N
+                                  pjn
+
+These coefficients satisfy (2.17) up to a constant. Indeed, we have
+               X 
+.n/2          Y
+        
+.p/2
+                                                
+        
+X
+                                                                
+.p/2
+                                                                      
+
+                            
+        1C            6 exp               ;
+                       n                    p                     p
+               n6N             p6N                         p6N
+               X 
+.p/2         X 1 
+ log p 
+2
+                            
+                     
+ 1:
+                      p             p log N
+              p6N             p6N
+
+The above estimates verify both conditions in (2.17).
+
+Example 2.2. The coefficients
+
+                  an D n 1=2 ƒk .n/.log N / k ;     with 1 6 n 6 N;
+
+satisfy (2.17). Here, ƒk is the generalized von Mangoldt function ƒk D 
+ 
+ logk .
+Apply induction in k using ƒkC1 D ƒk 
+ log Cƒk 
+ ƒ.
+
+
+           3. The large sieve with an exceptional character
+
+Recall that taking only the one term of (1.6) coming from the principal character over
+primes in a segment Bombieri and Davenport obtained a strong Brun–Titchmarsh
+upper bound for the number of primes in an interval. One may additionally extract the
+contribution of a second real character, say 
+D of conductor D, one which amounts to
+                           
+       
+
+                                 Q 
+       X             
+2
+                             log                   
+D .p/ :
+                                 D
+                                        M <p6M CN
+
+In this section, we study some of the effects of doing so. No surprise that this will be
+of greatest interest if the character is exceptional.
+    We put 
+.p/ D 1 C 
+D .p/ and write
+    
+X           
+2 
+ X             X         
+2 
+X 
+2         
+X 
+
+X             
+
+         
+D .p/ D               1C       
+.p/ >        1     2      1        
+.p/ :
+       p                  p         p               p              p       p
+
+j. friedlander and h. iwaniec                                                      494
+
+Hence, Theorem 8 of [2] yields
+       X 
+          
+
+                 Q X
+ ˇˇ X         ˇ2
+                               
+.p/ˇ
+                                   ˇ
+(3.1)        log
+                  q 
+ mod q p
+                            ˇ
+        1<q6Q
+                       
+¤
+D
+                  
+X 
+ 
+    Q2 
+ X 
+2
+                              
+        
+      
+
+               2                            Q 
+ X 
+
+ X     
+
+        6 .N CQ /    1  log        1 C2 log       1    
+.p/ :
+                   p
+                            D    p
+                                            D   p    p
+
+   Note that the last part of (3.1) is negligible if 
+D .p/ D 1 very frequently. We are
+going to use the above arrangement for the coefficients in (1.6) given by
+
+(3.2)                           an D ƒ.n/f .n=N /;
+
+         p is a nice function supported on 0 6 u 6 1 and with 0 6 f .u/ 6 1. Let
+where f .u/
+3 6 Q 6 N . We get
+                  X
+           
+
+                            Q X
+ ˇˇ X                             ˇ2
+                                                 
+.n/ƒ.n/f .n=N /ˇ
+                                                                  ˇ
+(3.3)                   log
+                             q
+                                          ˇ
+                  q6Q           
+ .mod q/    n
+                                      X
+                       6 .N C Q2 /          jan j2 C O.N 7=4 log N /;
+                                        n
+
+where the error term on the right side comes from an estimation of the contribution of
+prime powers p 2 ; p 3 ; : : : 6 N and primes p 6 Q.
+    For q D 1 we have the principal character whose contribution is
+                                            
+ X 
+2
+(3.4)                               .log Q/      an :
+                                                n
+
+    Let 
+D be a primitive real character of conductor D 6 Q. Its contribution is
+                             
+       
+
+                                   Q 
+X               
+2
+(3.5)                          log           
+D .n/an :
+                                   D      n
+
+    Put 
+ D 1 
+ 
+D so 
+D D 
+ 
+ 
+. Note that 
+.p/ D 1 C 
+D .p/. We think of 
+ as
+being lacunary. We write
+                     X               X         X
+(3.6)                    
+D .n/an D       an C    
+.n/an ;
+                        n                   n          n
+
+where 
+.n/ D 1 C 
+D .n/. Hence,
+           
+X            
+2 
+ X 
+2                   
+ X 
+
+ X       
+
+(3.7)           
+D .n/an >      an                  2   an    
+.n/an :
+                n                   n                 n       n
+
+on the bombieri–davenport large sieve inequalities                              495
+
+Summing up the contributions of 
+0 ; 
+D , we obtain from (3.3)
+         X 
+           
+
+                     Q X
+ ˇˇ X                           ˇ2
+                                      
+.n/ƒ.n/f .n=N /ˇ
+                                                         ˇ
+(3.8)            log
+                     q
+                                ˇ
+           1<q6Q                    n
+                             
+ .mod q/
+                              
+¤
+D
+
+                                         Q2 
+ X 
+2
+                                 X 
+        
+
+                             2
+                  6 .N C Q /         logan2        an
+                              n
+                                          D     n
+                       
+      
+
+                            Q 
+ X 
+
+ X            
+
+                    C 2 log       an       
+.n/an C O.N 7=4 log N /:
+                            D   n        n
+
+   Note that we have here replaced 
+.n/ by 
+.n/ by estimating trivially the terms at
+higher prime powers. Next, we estimate as follows:
+    X             X
+        
+.n/an 6      
+.n/ log N D L.1; 
+D /N log N C O.N 1=2 D 1=4 log N /;
+     n                n6N
+
+where L.1; 
+D / is the residue of 
+.s/L.s; 
+D / at s D 1.
+                        P
+    Moreover, we have n an 
+ N , but we need more precise estimations for the
+leading terms. Using the prime number theorem, we get
+              X                                           Z 1
+(3.9)             an D A1 N C O.N= log N /; A1 D              f .u/duI
+                  n                                       0
+                 X                                       Z 1
+(3.10)                an2 D A2 N log N C O.N /;   A2 D         f 2 .u/du:
+                  n                                       0
+                                                         p
+Introducing these estimates into (3.8) and choosing Q D N = log N , we obtain the
+following.
+                                 p
+Lemma 3.1. Let 3 6 D 6 Q D N = log N . We have
+           X 
+          
+
+                      Q X
+ ˇˇ X                        ˇ2
+                                       
+.n/ƒ.n/f .n=N /ˇ
+                                                       ˇ
+(3.11)           log
+                      q
+                                 ˇ
+          1<q6Q                     n
+                            
+ .mod q/
+                             
+¤
+D
+
+   6 .A2 log N A21 log N=D/N 2 C2A1 .log Q=D/N 2 L.1; 
+D / log N CO.N 2 /:
+
+    Choosing f .u/ D 1, we find A1 D A2 D 1. Hence, we have proved the following.
+                                     p
+Proposition 3.1. Let 3 6 D 6 Q D N = log N . We have
+        X 
+          
+
+                   Q X
+ ˇˇ X              ˇ2
+                                  
+.n/ƒ.n/ˇ 6 N 2 log cD CL.1; 
+D /.log N /2 ;
+                                          ˇ                                  
+
+(3.12)         log
+                   q
+                             ˇ
+         1<q6Q                  n
+                         
+ .mod q/
+                          
+¤
+D
+
+where c > 1 is an absolute constant.
+
+j. friedlander and h. iwaniec                                                      496
+
+Proposition 3.2. Let D be larger than a suitable absolute constant. Suppose
+
+(3.13)                            L.1; 
+D / log D 6 "5 :
+
+Then, for every primitive character 
+ .mod q/; 
+ ¤ 
+0 ; 
+D and every N > q 4 with
+     2             3
+D 1=" < N < D 1=" , we have
+                             ˇX             ˇ
+                                   
+.n/ƒ.n/ˇ 6 3"N:
+                             ˇ              ˇ
+(3.14)                       ˇ
+                                 n6N
+
+
+Proof. On the left side of (3.12) we have Q=q > N 1=4 = log N . Hence,
+                            ˇ2 9 
+ log D              
+
+                                              5 log N
+           ˇX
+                 
+.n/ƒ.n/ˇ <               C"          N 2 < .3"N /2
+           ˇ                ˇ
+                                  2 log N       log D
+           ˇ
+              n6N
+
+because D; N are large and 4 < 9=2.
+
+
+                     Appendix: An appendage to the Opera
+
+The following result, a corollary to Theorem A.5 of [4], gives a more explicit error
+term for the sum considered there, as required in the proof of Lemma 2.1 in the current
+paper. For ease of reference we first re-state that theorem here.
+
+Theorem A.1. Suppose g is a multiplicative function supported on square-free numbers
+and satisfying the conditions:
+                          X
+(A.1)                          g.p/ log p D k log x C ı.x/;
+                          p6x
+
+             1
+where k >    2
+               and ı.x/ is bounded for all x > 2,
+                                                  
+           
+jkj
+                           Y                 
+        log z
+(A.2)                              1 C g.p/ 
+
+                         w6p<z
+                                                      log w
+
+for z > w > 2,
+                                 X
+(A.3)                                  g.p/2 log p < 1:
+                                  p
+
+Then,
+                         X
+                                g.m/ D cg .x/.log x/k C O .log x/jkj 1
+                                                                         
+
+(A.4)        Mg .x/ WD
+                         m6x
+
+on the bombieri–davenport large sieve inequalities                                497
+
+for every x > 2, where
+                                  Y
+                        
+k
+                             1                          1                   
+
+(A.5)                cg D            1                           1 C g.p/
+                          .k C 1/ p                    p
+
+and the implied constant depends only on k and the constants implied in (A.1), (A.2)
+and (A.3).
+
+   Now, we have the following.
+
+Corollary A.1. Suppose g satisfies the conditions (A.1), (A.2) and (A.3) of Theo-
+rem A.1. Let h.m/ D g.m/ if .m; q/ D 1 and h.m/ D 0 otherwise. Then, for x > 2
+we have
+                  Mh .x/ D ch .log x/k C O A.q/.log x/jkj 1 ;
+                                                            
+
+
+where                   
+    Xˇ    ˇ       
+Y     ˇ    ˇ
+
+                  A.q/ D 1 C  ˇg.p/ˇ log p    1 C ˇg.p/ˇ
+                                      pjq                    pjq
+
+and ch is given by (A.5). The implied constant depends only on k and the constants
+implied in (A.1), (A.2) and (A.3).
+
+Proof. Let f .d / be the multiplicative function defined by f .p r / D . g.p//r if pjq
+and f .p r / D 0 if p − q for r > 1. Then, we have h D f 
+ g. Hence,
+                        XX
+              Mh .x/ D          f .d /g.m/
+                         d m6x
+                         X
+                                f .d / cg .log x=d /k C O .log 2x=d /jkj 1 :
+                                                                          
+
+
+                    D
+                         d 6x
+
+We have
+                       x k
+                  
+      
+
+                           D .log x/k C O .log 2d /.log x/k 1
+                                                              
+
+                   log
+                       d
+and                             
+       
+
+                                     2x
+                                 log     .log 2d / 
+ log x:
+                                     d
+Hence,                          
+X         
+
+                                     f .d / .log x/k C O B.q/.log x/k 1 ;
+                                                                       
+
+             Mh .x/ D cg
+                                 d
+
+where                           X               Y                  
+ 1
+                                     f .d / D         1 C g.p/
+                                 d              pjq
+
+j. friedlander and h. iwaniec                                                            498
+
+and                   Xˇ      ˇ          Xˇ      ˇ
+        X     
+
+            B.q/ D     ˇf .d /ˇ log 2d 6  ˇf .d /ˇ log 2 C   ƒ.`/ :
+                       d                       d                    `jd
+
+Thus, B.q/ 
+ A.q/, completing the proof of Corollary A.1.
+
+    Note that if 0 6 g.p/p 6 1 C O.1=p/, then 0 6 k 6 1 and A.q/ 
+ .log log 3q/2 .
+In this case, we get (A.4) with the stronger error term
+                      X
+                            g.m/ D c.log x/k C O .log log 3q/2 ;
+                                                              
+
+                      m6x
+                    .m;q/D1
+
+where again c D cg is given by (A.5).
+
+
+Acknowledgments. – We thank the referee for a careful reading.
+
+Funding. – J. Friedlander was supported in part by NSERC grant A5123.
+
+
+                                       References
+
+ [1] E. Bombieri, On the large sieve. Mathematika 12 (1965), 201–225. Zbl 0136.33004
+     MR 0197425
+ [2] E. Bombieri, Le grand crible dans la théorie analytique des nombres. Astérisque 18,
+     Société Mathématique de France, Paris, 1974. Zbl 0292.10035 MR 0371840
+ [3] E. Bombieri – H. Davenport, On the large sieve method. In Number theory and analysis
+     (papers in honor of Edmund Landau), pp. 9–22, Plenum, New York, 1969.
+     Zbl 0207.05702 MR 0260703
+ [4] J. Friedlander – H. Iwaniec, Opera de cribro. Amer. Math. Soc. Colloq. Publ. 57,
+     American Mathematical Society, Providence, RI, 2010. Zbl 1226.11099 MR 2647984
+ [5] E. Landau, Über die Einteilung der positiven ganzen Zahlen in vier Klassen nach der
+     Mindestzahl der zu ihrer additiven Zusammensetzung erforderlichen Quadrate. Arch. Math.
+     Phys. (3) 13 (1908), 305–312. Zbl 39.0264.03
+ [6] U. V. Linnik, The large sieve. C. R. (Doklady) Acad. Sci. URSS (N.S.) 30 (1941), 292–294.
+     Zbl 0024.29302 MR 0004266
+ [7] H. L. Montgomery – R. C. Vaughan, The large sieve. Mathematika 20 (1973), 119–134.
+     Zbl 0296.10023 MR 0374060
+ [8] A. Rényi, On the large sieve of Ju V. Linnik. Compos. Math. 8 (1950), 68–75.
+     Zbl 0034.02403 MR 0034407
+ [9] K. F. Roth, On the large sieves of Linnik and Rényi. Mathematika 12 (1965), 1–9.
+     Zbl 0137.25904 MR 0197424
+
+on the bombieri–davenport large sieve inequalities                                         499
+
+[10] A. Selberg, Remarks on sieves. In Collected papers. Vol. I, pp. 609–615, Springer, Berlin,
+     1989. Zbl 0675.10001 MR 1117906
+[11] A. Selberg, Lectures on sieves. In Collected papers. Vol. II, pp. 65–247, Springer, Berlin,
+     1991. Zbl 0729.11001 MR 1295844
+
+Received 25 October 2024
+
+John Friedlander
+Department of Mathematics, University of Toronto
+Toronto, Ontario M5S 2E4, Canada
+frdlndr@math.toronto.edu
+
+Henryk Iwaniec
+Department of Mathematics, Rutgers University
+Piscataway, NJ 08903, USA
+iwaniec@comcast.net
+
