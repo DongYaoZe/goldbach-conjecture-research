@@ -1,0 +1,267 @@
+# Parent Route 060 — small-factor dilation pairing on the complement divisor lattice
+
+Date: 2026-08-29
+
+Status: **proved algebraic identity / analytic use open; pending independent hostile audit.** Goldbach remains open.
+
+## 1. Sector
+
+Use Route059 with a cutoff `alpha` and consider a squarefree complement
+
+\[
+m=pr,
+\]
+
+where
+
+\[
+p\le\alpha<P^-(r),
+\qquad r>1,
+\qquad (p,r)=1.
+\tag{1.1}
+\]
+
+Thus `p` is the unique prime factor of `m` at or below the hyperbola cutoff. Every nontrivial divisor of `r` is strictly larger than `alpha`.
+
+The low divisor lattice contains only `1,p`, hence
+
+\[
+W_{\rm low}(m)=\log p,
+\qquad
+W_{\rm high}(m)=-\log p.
+\tag{1.2}
+\]
+
+Equation (1.2) is already an exact derivative reduction at the complete fixed-`m` level, but summing it directly is the Route059 low/high tautology. The useful refinement is the following pairing before the whole divisor sum is collapsed.
+
+## 2. Exact dilation pair
+
+Let
+
+\[
+e\mid r,\qquad e>1,
+\qquad h:=r/e.
+\]
+
+Since `P^-(r)>alpha`,
+
+\[
+e>\alpha,
+\qquad pe>\alpha.
+\]
+
+Therefore both high divisors
+
+\[
+d_1=e,
+\qquad d_2=pe
+\]
+
+are genuine Route006 physical terms. Their complementary divisors are
+
+\[
+k_1=\frac{m}{e}=ph,
+\qquad
+k_2=\frac{m}{pe}=h.
+\tag{2.1}
+\]
+
+Thus the two complementary moduli differ by the explicit dilation factor `p`.
+
+The corresponding physical high-divisor coefficients are
+
+\[
+C_1=-\mu(e)\log e,
+\]
+
+and, because `mu(pe)=-mu(e)`, 
+
+\[
+C_2=-\mu(pe)\log(pe)
+=\mu(e)(\log p+\log e).
+\]
+
+Hence
+
+\[
+\boxed{
+C_1+C_2=\mu(e)\log p.
+}
+\tag{2.2}
+\]
+
+This is exact. It uses no estimate and no one-sided sieve certificate.
+
+The exact moving endpoint causes no loss: both ordered terms correspond to the same total complement `m=pr<N`, and the high-divisor conditions are precisely `e>alpha` and `pe>alpha`, already guaranteed by (1.1).
+
+## 3. Complete fixed-m check
+
+As `e` runs over the nontrivial divisors of `r`, (2.2) partitions all high divisors of `m`: every high divisor is either `e` or `pe` with a unique nontrivial `e|r`.
+
+Therefore the total high coefficient is
+
+\[
+\log p\sum_{\substack{e\mid r\\e>1}}\mu(e).
+\]
+
+Since `r>1` is squarefree,
+
+\[
+\sum_{e\mid r}\mu(e)=0,
+\]
+
+so
+
+\[
+\sum_{e\mid r,e>1}\mu(e)=-1.
+\]
+
+Hence
+
+\[
+\boxed{W_{\rm high}(pr)=-\log p,}
+\tag{3.1}
+\]
+
+agreeing with (1.2).
+
+The point of Route060 is not (3.1) itself; it is that the large derivative logarithms cancel **pairwise between moduli `h` and `ph` before the remaining divisor sum is taken**.
+
+## 4. Scale gain
+
+An individual unpaired high coefficient may be `Theta(log N)`. The paired coefficient is only
+
+\[
+|\log p|\le\log\alpha.
+\]
+
+For a fixed-power cutoff `alpha=N^eta`, this gains the factor
+
+\[
+\frac{\log\alpha}{\log N}=\eta.
+\]
+
+This is only a small fixed constant when `eta` is fixed.
+
+If one could legally lower the cutoff to a subpower scale
+
+\[
+\alpha=\exp((\log N)^\beta),
+\qquad \frac12<\beta<1,
+\tag{4.1}
+\]
+
+then the same exact pairing would replace `log N` by at most `(log N)^beta`, a genuine saving
+
+\[
+(\log N)^{-(1-\beta)}.
+\tag{4.2}
+\]
+
+Route059 does **not** presently certify (4.1). The stated Huang–Li coefficient lemmas assume `log N << log R`; however G34's audit of their proof suggests the true contour competition is between a negative `sqrt(log R)` term and `N`-dependent factors of size roughly `exp(O((log N)^{1/4}))`. This heuristically points to the threshold `log R >> (log N)^{1/2}` and motivates a dedicated source-level audit. No subpower cutoff is promoted here.
+
+## 5. Block geometry
+
+If `h` lies in a dyadic block
+
+\[
+h\asymp H,
+\]
+
+its paired complementary modulus lies in
+
+\[
+ph\asymp pH.
+\]
+
+Thus Route060 is a **dilation pairing between two different complementary-modulus scales**. It is not preserved by taking absolute values block-by-block.
+
+A potentially useful configuration is
+
+\[
+pH\ge\sqrt N(\log N)^R,
+\]
+
+where the `ph` block lies in the repaired Route011 maximal-BV wedge while `H` may lie below it. In principle the exact pair can then transport information from a BV-controlled high block toward a lower block, paying only the residual coefficient `log p`. Whether this can be done for the centered scalar with acceptable means is open.
+
+## 6. Centering obstruction
+
+The identity (2.2) is a **physical** identity. The Route006 means attached to moduli `h` and `ph` are not pointwise complementary-divisor terms and do not pair to `log p`.
+
+Even when `(p,h)=1`,
+
+\[
+\frac1{\varphi(ph)}
+=\frac1{(p-1)\varphi(h)},
+\]
+
+so the two mean coefficients are not close, and their moving endpoints are
+
+\[
+N-\alpha h,
+\qquad
+N-\alpha ph.
+\]
+
+Thus there is no exact centered identity
+
+\[
+D_h-D_{ph}=\text{small physical pair}.
+\]
+
+Any analytic use must either:
+
+1. keep a sufficiently large packet of unfiltered means whose Huang–Li constants cancel after summation; or
+2. prove a new estimate for the mean difference generated by the `p`-dilation packet.
+
+A factor-restricted centered mean cannot simply be declared negligible; G91 supplies finite counterexamples to that type of inference.
+
+## 7. Relation to reciprocal pairing
+
+Route053 pairs complementary factors by the involution
+
+\[
+(k,d)\leftrightarrow(d,k)
+\]
+
+and on odd total parity replaces the derivative by `log(k/d)`.
+
+Route060 instead pairs divisor-lattice neighbors
+
+\[
+d=e\leftrightarrow pe,
+\qquad
+k=ph\leftrightarrow h.
+\]
+
+The first is a transpose symmetry near the root. The second is a **small-prime dilation symmetry** available whenever exactly one small complement prime has been isolated.
+
+They are algebraically distinct and may coexist in a larger packetization.
+
+## 8. New analytic target
+
+The clean Route060 target is:
+
+> Control a signed packet obtained by summing Route006 physical terms simultaneously over `h` and `ph`, with `p<=alpha`, before blockwise absolute values, while retaining an unfiltered mean organization. Exploit the exact replacement of the two derivative coefficients by `mu(e) log p` and the fact that one of the two blocks may lie in the Route011 BV wedge.
+
+A theorem for one fixed modulus or one orientation alone will not use the new identity.
+
+## 9. Classification
+
+- unique-small-prime factorization (1.1): **exact sector definition**;
+- both `e` and `pe` are high for every nontrivial `e|r`: **proved**;
+- complementary moduli are `ph` and `h`: **proved**;
+- pair coefficient `mu(e)log p`: **proved exact**;
+- full fixed-`m` coefficient `-log p`: **proved exact**;
+- fixed-power `alpha=N^eta` yields a growing-log saving: **no; only factor eta**;
+- subpower alpha as in (4.1) would yield a genuine log-power saving: **algebraically yes, analytically cutoff not yet certified**;
+- mean terms pair with the same coefficient: **refuted**;
+- pairing survives ordinary dyadic absolute values: **refuted**;
+- pairing may transport Route011 high-block control downward through `k -> k/p`: **concrete open target**;
+- Goldbach conjecture: **open**.
+
+## Bottom line
+
+The least-prime-factor localization in Route059 has an exact pre-Cauchy refinement. In the sector with one small complement prime `p`, every pair of neighboring high divisors `e,pe` collapses its two derivative logarithms to the single short logarithm `log p`, while the associated complementary moduli are related by the dilation `h -> ph`.
+
+This does not by itself control the centered Route006 scalar, because the means at the two moduli do not share the same divisor-lattice symmetry. But it provides a sharper analytic target than the raw statement `P^-(m)<=alpha`: a **dilation-packet dispersion problem** with an explicitly reduced physical coefficient and a possible bridge from high-BV blocks to lower blocks.
