@@ -26,3 +26,6 @@ outputs/**/*.eprint
 
 # Local scratch / transient shell artifacts
 *.log
+
+# Standalone local primary-source cache (contains extracted trees with Windows-hostile names)
+literature/

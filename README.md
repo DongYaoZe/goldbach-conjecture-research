@@ -10,7 +10,7 @@ This is a private, adversarial research notebook for experiments around the bina
 - `outputs/Gxxx/` — child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
 - `synthesis/` — parent integrations and route maps.
 - `audit/` — finite checks and activity/audit utilities.
-- `claims/` and `literature/` — structured claim and literature notes.
+- `claims/` — structured correction/claim notes.`n- `literature/` — local primary-source cache; retained on disk but ignored by Git.
 
 ## Repository policy
 
@@ -21,3 +21,4 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 ## Current status
 
 Goldbach remains **OPEN**. The maintained frontier isolates several certified component deletions and several live theorem deficits; see Route227 for the exact distinction between certified, candidate, and open components.
+
