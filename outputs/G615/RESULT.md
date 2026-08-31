@@ -479,7 +479,7 @@ Thus the exact exponent mismatch is
 
 \[
 \boxed{
-\frac56-\frac{3}{16}=\frac{31}{48}.
+\frac56-rac3{16}=rac{31}{48}.
 }
 \tag{615.11}
 \]

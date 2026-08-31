@@ -1,0 +1,8 @@
+﻿CRT phase identity cases: 1156624
+M2 scale: P=Q^beta, H=Q^(2beta-1), required direct relative saving = H
+Bourgain-Garaev arbitrary-modulus double-prime optimum: k1=k2=1, saving H^(1/2), residual H^(1/2)
+Single-prime required relative P-exponent delta: 1/4 at beta=4/7, 2/7 at beta=7/12
+Korolev-Changa 2020 alpha0=(29-5sqrt(33))/8=0.034648345914; saving H^(alpha0/2), alpha0/2=0.017324172957
+Baker 2012 squarefree Theorem 1 saving is <1e-8 in Q-exponent throughout M2
+Conditional large-prime-factor theorem must satisfy (1-sigma)Delta > 2beta-1 and be stable under the complementary CRT reciprocal weight
+G614 CHECK PASS

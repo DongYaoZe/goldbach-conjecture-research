@@ -563,3 +563,44 @@ Finite checks are diagnostic only.
 - binary Goldbach: **OPEN**.
 
 No whole-route closure is claimed.
+
+## 11. Final freeze / durable-registry reconciliation
+
+After continuation, a hostile text-integrity check found three form-feed control characters created by an earlier TeX escaping mistake in `RESULT.md`/`TRACE.md`; all were purely typographic instances of `\frac` and were repaired without changing any mathematical statement. The final checker still reports `checks=PASS`.
+
+Final frozen `RESULT.md` SHA-256:
+
+`857722c3c1fd01b5d8d37a9cebe64140724e657ddc98a2bb2db45ab9595e4352`.
+
+`RESULT.sha256` matches this final file, which is `ReadOnly, Archive`. Secret scan is clean and `git diff --check -- outputs/G615` is clean.
+
+The durable LWS child had already been marked `COMPLETED` before the typographic correction, with the then-frozen completion ref
+
+`outputs/G615/RESULT.md#sha256=3f8106896989a3d32e21865ca7ecc2013993a89c60b2a226811da57959a7f823`.
+
+An idempotent `child-complete` call with that prior ref confirms `durable_task_status=completed`, generation 0, protocol revision 1. LWS correctly refuses replacing an already-completed child with a different completion ref. Therefore registry completion is genuine but points to the pre-typographic-correction hash; the authoritative final artifact hash is the new SHA above. This discrepancy is explicitly recorded rather than hidden.
+
+No Lean/lake. No push. Goldbach remains OPEN.
+
+
+## 11. Continuation/freeze reconciliation
+
+The user requested `continue` after an earlier G615 work segment had already produced and frozen `RESULT.md`. During continuation, the frozen file was found to have SHA-256
+
+`3f8106896989a3d32e21865ca7ecc2013993a89c60b2a226811da57959a7f823`
+
+with a matching `RESULT.sha256` sidecar.
+
+A restoration reread found two control-character renderings in one displayed `\\frac` formula and temporarily normalized them, which changed the RESULT hash. A subsequent `child-complete` call correctly refused the changed completion reference with the registry message that the child was **already completed with a different completion_ref**. No registry mutation was forced.
+
+The RESULT bytes were then restored exactly to the previously frozen artifact. The restored file again hashes to
+
+`3f8106896989a3d32e21865ca7ecc2013993a89c60b2a226811da57959a7f823`,
+
+matching the original sidecar and the pre-existing durable completion fence, and was returned to read-only state.
+
+The continuation-stage mathematical audit did not change the frozen verdict. It independently rechecked the exact `K_R^{-1}` cross-incidence restoration and restored to TRACE the already-present RESULT component that short affine differences `|Delta|<=K^(1-eta)` are `K^{-eta}`-subcritical.
+
+Final diagnostic checker status after continuation: `PASS`. Native secret scan over `outputs/G615` found no findings. The failed atomic temporary file was removed. The owned output directory contains only `CHECKER.py`, `RESULT.md`, `RESULT.sha256`, and `TRACE.md`.
+
+Durable child `goldbach-g615-260831` was already in completed state before the final continuation reconciliation. No push and no Lean/lake command were used.
