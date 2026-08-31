@@ -1,0 +1,7 @@
+local root-factor checks: 120
+finite singular-series Euler identities and swap symmetry: PASS
+uniform 33/32 lower-gap ledger: PASS
+exact parity residual mode +1 after uniform centering: PASS
+Ramanujan C->-C symmetry and prime-n coherence: PASS
+prime-residual Mobius pair is constant +1: PASS
+normalized Gauss/root-number phase cancels in same-character energy: PASS

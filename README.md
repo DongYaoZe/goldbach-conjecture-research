@@ -4,14 +4,14 @@ This is a private, adversarial research notebook for experiments around the bina
 
 ## Maintained entry points
 
-- `00_RESEARCH_PROTOCOL.md` 閳?fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_312_wave27_maintained_frontier_G644_active.md` 閳?current maintained frontier after full Wave26 G618閳ユ弸633 acceptance.
-- `tasks/` 閳?child task packets and dispatch prompts.
-- `outputs/Gxxx/` 閳?child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
-- `synthesis/` 閳?parent integrations and route maps.
-- `audit/` 閳?finite checks and activity/audit utilities.
-- `claims/` 閳?structured correction/claim notes.
-- `literature/` 閳?local primary-source cache; retained on disk but ignored by Git.
+- `00_RESEARCH_PROTOCOL.md` 闂?fixed-target/adversarial proof discipline.
+- `synthesis/PARENT_ROUTE_325_wave28_partial_maintained_frontier.md` 闂?current maintained frontier after full Wave26 G618闂佺偨鍎插?33 acceptance.
+- `tasks/` 闂?child task packets and dispatch prompts.
+- `outputs/Gxxx/` 闂?child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
+- `synthesis/` 闂?parent integrations and route maps.
+- `audit/` 闂?finite checks and activity/audit utilities.
+- `claims/` 闂?structured correction/claim notes.
+- `literature/` 闂?local primary-source cache; retained on disk but ignored by Git.
 
 ## Repository policy
 
@@ -21,4 +21,4 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 
 ## Current status
 
-Goldbach remains **OPEN**. The maintained frontier isolates hostile-certified component deletions, repaired negative certificates, one-child candidates, and live fixed-target theorem deficits; see Route312 for the current distinction.
+Goldbach remains **OPEN**. The maintained frontier isolates hostile-certified component deletions, repaired negative certificates, one-child candidates, and live fixed-target theorem deficits; see Route325 for the current distinction.
