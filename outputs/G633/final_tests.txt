@@ -1,0 +1,13 @@
+﻿G633 final validation
+RESULT_SHA256=5664463E0CFD3CFB3974DED90FA65C85B8E71FC92897AC4F6273F17BECE745FF
+RESULT_READONLY=True
+checker:
+checked common-reciprocal/CRT identities: 15043
+selector identity and split-discriminant identity: PASS
+secret_scan: PASS (0 findings; run via Local Shell MCP secret_scan)
+markdown_sanity: PASS (UTF-8 readable, no NUL, no trailing whitespace in checked text files)
+git_diff_check: PASS (`git diff --check -- outputs/G633` produced no diagnostics; output tree is untracked)
+scope: only outputs/G633 was written by this child; other workspace untracked outputs appeared concurrently and were not modified by G633
+no Lean/lake; no push
+durable_child_complete: PASS (goldbach-g633-260831, protocol_revision=1, legacy_state=COMPLETED)
+post-completion RESULT_SHA256: 5664463E0CFD3CFB3974DED90FA65C85B8E71FC92897AC4F6273F17BECE745FF (unchanged)
