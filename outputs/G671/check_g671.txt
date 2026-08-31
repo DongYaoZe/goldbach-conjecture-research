@@ -1,0 +1,8 @@
+sign ledger cases: 182; kappa(1)=1
+parity-mode admissible triples: 3552
+Ramanujan C->-C checks: 106560
+prime-n low-mode coherence checks: 9100
+Gauss unit-modulus checks: 28
+linear root-number reassembly checks: 296
+Hermitian swap-orbit checks: 12
+G671 exact diagnostic checks: PASS

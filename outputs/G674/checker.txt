@@ -1,0 +1,8 @@
+legal affine samples: 4
+finite CRT projector identities: PASS [40, 40, 40, 48]
+exact Euler telescoping: PASS
+parity first compensation rung +1: PASS
+conditioned-prime omission: PASS
+finite divisor/Ramanujan Euler split: PASS
+elementary tail-ledger samples: PASS
+G674 DIAGNOSTIC CHECKER: PASS
