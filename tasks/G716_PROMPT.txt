@@ -1,0 +1,9 @@
+﻿Long-running Goldbach conjecture breakthrough child G716.
+Durable LWS child task id: goldbach-g716-260831
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G716.md
+Only write under outputs/G716.
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g716-260831 --session-id <session_id>
+Read protocol/task and relevant project/primary sources. Follow any STRICT BLIND fence exactly. Otherwise unfinished sibling outputs may be used only as explicitly labeled provisional planning evidence. No Lean/lake. No push. Preserve TRACE+RESULT, freeze RESULT read-only, SHA-256, scope-validate, secret-scan, durable-complete.
