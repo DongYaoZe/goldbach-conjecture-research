@@ -1,0 +1,5 @@
+﻿beta 9/16 lambda 1/8 nu 3/8 diag 7/8 c_exp 7/8 dual_exp 5/16 dual/c 5/14 Pascadi_fatal 3/8 BP_term -3/80
+beta 23/40 lambda 3/20 nu 7/20 diag 9/10 c_exp 17/20 dual_exp 11/40 dual/c 11/34 Pascadi_fatal 7/20 BP_term -23/600
+beta 7/12 lambda 1/6 nu 1/3 diag 11/12 c_exp 5/6 dual_exp 1/4 dual/c 3/10 Pascadi_fatal 1/3 BP_term -7/180
+gram_crt_checks 50856
+PASS

@@ -1,0 +1,5 @@
+G558 CHECK PASS
+exact sign/congruence checks: 17184
+gaussian Poisson cases: 4
+max Poisson numerical error: 3.517e-13
+scale ledger: H*U*K = Q^2*H; zero H*U/(Q^2*H)=H/Q; resonance H*D/(Q^2*H)=1/Q
