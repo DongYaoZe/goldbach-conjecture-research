@@ -1,7 +1,7 @@
 ﻿# Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_300_wave26_full_maintained_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_312_wave27_maintained_frontier_G644_active.md`.
 
-Checkpoint: full Wave26 acceptance, G618–G633 all durable-complete / 2026-08-31.
+Checkpoint: Wave27 acceptance with 15/16 final; only G644 remains active / 2026-08-31.
 
-Headline: repaired H4 target-gcd descent with a new target-sieved Möbius BV gap; full coherent `r_g in {1,2}` outer E/L exceptional pole; hostile-certified M1 large-separation/cross-unit cleanup; hostile-certified I30 trims; hostile-certified U1 equality density+ratio hierarchy; and a new candidate M2 grouped-semiprime Bettin–Chandee attachment recovering `H^kappa`, `1/2<=kappa<11/20`, but leaving a fixed residual gap. Goldbach remains OPEN.
+Headline: hostile-certified U1 `B_eq=6` ledger, integrated H4 `h_tau(1)` deletion, H4 bare third exceptional direction/no 2-adic cancellation, M1 common-k determinant selector, I30 split two-spectrum interface, and M2 grouped-semiprime Bettin–Chandee attachment. Candidate next moves include all-positive prescribed-window `J=8`, indefinite proportional dispersion, affine-E2 singular-series cancellation, H4 growing-coefficient two-Mobius, and near-primitive M2 signed-Gauss log saving. Goldbach remains OPEN.
