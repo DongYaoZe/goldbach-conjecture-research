@@ -1,18 +1,20 @@
 # Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_234_wave20_late_return_correction_and_wave21_launch.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_240_wave21_maintained_live_frontier.md`.
 
-Checkpoint: Wave20 late-return corrected / Wave21 launch / 2026-08-31.
+Checkpoint: Wave21 G542–G553 acceptance / 2026-08-31.
 
 Current headline:
 
-- hostile-certified post-`9/16` U1 now includes the sparse fixed-cofactor window `rho < (4-7 beta)/2`, the three-split MPSSh component `68 beta + 69 rho < 39`, and the repaired transition-polylog collar;
-- G526's stronger two-split MPSSh component `68 beta + 30 rho < 39` is parent-checked but awaits an independent duplicate;
-- G531 is the highest-value new M1 candidate: induced low conductors appear removable inside the full covariance before positive Cauchy, potentially moving the true M1 wall to the high-conductor/full-determinant component;
-- M2 nonprimitive-lift algebra is independently certified; G536 may compress the proper-projector difficulty to small polylogarithmic quotients, while the primitive face remains a signed incidence/spectral-covariance problem;
-- H4 is concentrated on a heavy fixed-target Möbius-prime/reflection component with a possible coherent exceptional-character main;
-- I30 remains at the certified aggregate `15/8` wall with no current audited fixed `kappa>0` improvement;
-- late G533 narrows the M1 determinant survivor to `Q/K < |r| << Q`; late G540 independently sharpens the I30 wall to a product-sensitive cross-modulus second-moment target requiring `P^(1/4+delta)` saving from the generic off-diagonal scale;
+- Route235 hostile-certifies the post-`9/16` two-split MPSSh Type-III component `68 beta + 30 rho < 39`;
+- Route236 hostile-certifies the repaired M1 full-covariance low-conductor projection: the former `d<K` spectrum is power-small, and the live M1 wall is high-conductor/full-determinant signed cancellation;
+- Route237 hostile-certifies the repaired M2 proper-projector tail: every `m > (log N)^B` is arbitrary-log negligible, leaving only small/polylog proper quotients plus the primitive face;
+- Route238 hostile-certifies the M1 determinant low-quotient deletion `|r| <= Q/K`; only `R = Q K^{-o(1)}` is fixed-power critical;
+- G549 sharpens that M1 top collar to a `K x K` affine mean-square where any fixed `K`-power off-diagonal saving suffices;
+- G550 localizes the U1 equality sign loss to Irving's opening triangle and isolates a genuinely logarithmic prime-pair / weighted-frequency successor theorem;
+- G551 localizes fixed-small-`m` M2 to the top dual frequency `k ~ Q/H`;
+- G552 shows H4 additionally needs ratio-Mellin stability, not merely cancellation of the completed prime projector;
+- G553 gives a new positive I30 large-cross-product-gcd component candidate, pending independent hostile replay;
 - Goldbach remains **OPEN**.
 
-See Route234 for certification levels, late-return corrections, component-vs-whole boundaries, and the Wave21 promotion/attack gates.
+See Route240 for exact certification levels, component-vs-whole boundaries, parent guardrails, and next theorem targets.
