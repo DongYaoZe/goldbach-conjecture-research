@@ -1,0 +1,14 @@
+﻿beta 4/7 Hexp 1/7 BC1save 2/35 BC2save 1/8 BC_remaining_first 3/35 BC_remaining_second 1/56
+beta 23/40 Hexp 3/20 BC1save 23/400 BC2save 1/8 BC_remaining_first 37/400 BC_remaining_second 1/40
+beta 7/12 Hexp 1/6 BC1save 7/120 BC2save 1/8 BC_remaining_first 13/120 BC_remaining_second 1/24
+induced_gauss_checks 60
+character_expansion_checks 296
+conductor_ratio_exponents beta 4/7 [(Fraction(0, 1), Fraction(-6, 7)), (Fraction(1, 14), Fraction(-25, 28)), (Fraction(4, 7), Fraction(-9, 14)), (Fraction(1, 1), Fraction(0, 1))]
+conductor_ratio_exponents beta 23/40 [(Fraction(0, 1), Fraction(-17, 20)), (Fraction(3, 40), Fraction(-71, 80)), (Fraction(23, 40), Fraction(-51, 80)), (Fraction(1, 1), Fraction(0, 1))]
+conductor_ratio_exponents beta 7/12 [(Fraction(0, 1), Fraction(-5, 6)), (Fraction(1, 12), Fraction(-7, 8)), (Fraction(7, 12), Fraction(-5, 8)), (Fraction(1, 1), Fraction(0, 1))]
+post_unblind_BC 4/7 E 121/56 117/56 309/140 153/70 saving 11/140 Hneed 1/7 deficit 9/140
+post_unblind_BC 23/40 E 87/40 21/10 111/50 879/400 saving 2/25 Hneed 3/20 deficit 7/100
+post_unblind_BC 7/12 E 53/24 17/8 9/4 89/40 saving 1/12 Hneed 1/6 deficit 1/12
+near_primitive_conductor_gain_verified
+unit_mask_mobius_checks PASS
+G648 FINAL CHECK PASS

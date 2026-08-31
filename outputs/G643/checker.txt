@@ -1,0 +1,7 @@
+G643 CHECK PASS
+split-selector checks: 5579
+common-reciprocal CRT checks: 16024 max error 3.980e-13
+DFI phase-separation checks: 1436 max error 2.493e-14
+energy exponents: raw=6 target=11/2-2delta same-b=5; required raw-energy gain=1/2+2delta
+Cauchy: #cells^(1/2)=P, so L1 target 15/4-delta <=> energy target 11/2-2delta
+fixed-c calibration: Blomer-Pascadi=39/16, Pascadi factorable=7/3, direct Weil=2

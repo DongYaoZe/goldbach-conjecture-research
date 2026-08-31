@@ -1,0 +1,7 @@
+affine_pairs=13344
+physical_selector_checks=66720
+projector_checks=120096
+phase_transfer_checks=150534
+noninvertible_qprime_mod_g_pairs=2138
+examples= [(2, 4, 2, 1, 2, 1, 2), (4, 2, 2, 2, 1, 2, 1), (2, 4, 2, 1, 2, 1, 2), (4, 2, 2, 2, 1, 2, 1), (2, 4, 2, 1, 2, 1, 2)]
+ALL G641 FINITE CHECKS PASSED
