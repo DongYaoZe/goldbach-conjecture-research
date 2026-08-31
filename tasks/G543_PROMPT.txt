@@ -1,0 +1,7 @@
+Long-running Goldbach conjecture adversarial child G543.
+Native durable session: s_27626c61887ec8e9a6430788
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G543.md
+Only write under outputs/G543.
+
+Use Local Shell MCP. Resume native durable session `s_27626c61887ec8e9a6430788` with takeover=true and enter Goal mode. Do NOT run git, python, or the Python LWS binding CLI while infrastructure repair is in progress. Perform the primary-source/interface audit independently and preserve the pre-G526 fence stated in the task. Preserve TRACE.md + RESULT.md and any provisional/source memo. No Lean/lake. No push. Freeze RESULT read-only and create RESULT.sha256 using PowerShell Get-FileHash. If LWS registry completion is unavailable, record it as deferred in TRACE and finish the native durable session normally.

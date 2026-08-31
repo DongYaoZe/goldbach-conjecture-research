@@ -1,0 +1,7 @@
+Long-running Goldbach conjecture analytic child G553.
+Native durable session: s_a926b7024ce8fac804b70e30
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G553.md
+Only write under outputs/G553.
+
+Use Local Shell MCP. Resume native durable session `s_a926b7024ce8fac804b70e30` with takeover=true and enter Goal mode. Do NOT run git, python, or the Python LWS binding CLI while infrastructure repair is in progress. Attack the product-sensitive cross-modulus I30 second moment directly and retain the l*m structure through the modulus average. Read G540/G541, Route234 and current primary sources. Preserve TRACE.md + RESULT.md. No Lean/lake. No push. Freeze RESULT read-only and create RESULT.sha256 with PowerShell Get-FileHash. If LWS registry completion is unavailable, record it as deferred in TRACE and finish the native durable session normally.

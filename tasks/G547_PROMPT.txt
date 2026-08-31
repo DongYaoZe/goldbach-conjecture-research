@@ -1,0 +1,7 @@
+Long-running Goldbach conjecture hostile-audit child G547.
+Native durable session: s_4c30a8df3f1973740827bbf1
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G547.md
+Only write under outputs/G547.
+
+Use Local Shell MCP. Resume native durable session `s_4c30a8df3f1973740827bbf1` with takeover=true and enter Goal mode. Do NOT run git, python, or the Python LWS binding CLI while infrastructure repair is in progress. Be hostile to every G536 coefficient-energy, Gauss, large-sieve, family-restoration and range-overlap step. Preserve TRACE.md + RESULT.md and source notes. No Lean/lake. No push. Freeze RESULT read-only and create RESULT.sha256 using PowerShell Get-FileHash. If LWS registry completion is unavailable, record it as deferred in TRACE and finish the native durable session normally.

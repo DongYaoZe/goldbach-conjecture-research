@@ -1,0 +1,7 @@
+Long-running Goldbach conjecture analytic child G551.
+Native durable session: s_e4750b051d0030d4cc50f6bc
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G551.md
+Only write under outputs/G551.
+
+Use Local Shell MCP. Resume native durable session `s_e4750b051d0030d4cc50f6bc` with takeover=true and enter Goal mode. Do NOT run git, python, or the Python LWS binding CLI while infrastructure repair is in progress. Attack the fixed-small proper-projector M2 core, especially m=3, while preserving mu(d), both prime factors, exact fixed-target and family normalization. Preserve TRACE.md + RESULT.md. No Lean/lake. No push. Freeze RESULT read-only and create RESULT.sha256 with PowerShell Get-FileHash. If LWS registry completion is unavailable, record it as deferred in TRACE and finish the native durable session normally.

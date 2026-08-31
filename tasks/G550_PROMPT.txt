@@ -1,0 +1,7 @@
+Long-running Goldbach conjecture analytic child G550.
+Native durable session: s_9f96cf5b53fc1f15070e0eec
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G550.md
+Only write under outputs/G550.
+
+Use Local Shell MCP. Resume native durable session `s_9f96cf5b53fc1f15070e0eec` with takeover=true and enter Goal mode. Do NOT run git, python, or the Python LWS binding CLI while infrastructure repair is in progress. Attack the exact bounded-polylog U1 equality nucleus and preserve the residual Möbius sign before Irving triangle/Cauchy. Read Route228/234, G527–G529 and primary sources. Preserve TRACE.md + RESULT.md. No Lean/lake. No push. Freeze RESULT read-only and create RESULT.sha256 with PowerShell Get-FileHash. If LWS registry completion is unavailable, record it as deferred in TRACE and finish the native durable session normally.
