@@ -236,3 +236,13 @@ A first Local Shell attempt to write a larger combined artifact hit transient HT
 - Scoped git status contains only those four untracked `outputs/G656` files.
 - Final secret scan: clean.
 - No Lean/lake; no push.
+
+## 12. Durable completion reconciliation
+
+A first `child-complete` replay used the verbose ref `sha256:<hash>:outputs/G656/RESULT.md` and LWS reported that the child was already completed with a different ref. Read-only inspection of the actual durable registry (`C:\Users\Administrator\AppData\Local\LocalShellWebSupervisor\registry.sqlite3`, resolved by LWS itself) showed:
+
+- task status: `completed`;
+- bound LSM session: this G656 session;
+- stored completion ref: bare frozen digest `063f38d0f47fe9827224055675f7f4ba24ccc1135036d751887d1d4490412b86`.
+
+Thus there was no artifact/hash conflict; only completion-ref string formatting differed. Replaying `child-complete` with the exact stored bare digest succeeded idempotently and returned durable status `completed`, protocol revision `1`, legacy state `COMPLETED`.

@@ -1,7 +1,7 @@
 ﻿# Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_325_wave28_partial_maintained_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_328_wave28_full_maintained_frontier.md`.
 
-Checkpoint: Wave28 14/16 final; G654 and G664 remain active/unfinalized / 2026-08-31.
+Checkpoint: full Wave28 G650-G665 acceptance / 2026-08-31.
 
-Headline: prescribed-window J=8 U1 equality deleted by positivity; positive proportional projector is impossible and regularized indefinite dispersion returns the J=8 threshold; affine-E2 arithmetic main has no free Möbius/root-number symmetry cancellation; I30 moving-level Hadamard interface and repaired M2 Bettin-Chandee attachment are certified. H4 target-sieved BV awaits its blind gate. Goldbach remains OPEN.
+Headline: prescribed-window J=8 U1 equality is hostile-certified deleted by positivity; target-sieved Möbius BV now unconditionally deletes the H4 large-ratio sector; affine-E2 arithmetic main has no free certified sign cancellation; repaired M2 Bettin-Chandee and I30 moving-level Hadamard interfaces are certified. Remaining walls are signed linear U1 dispersion/arithmetic-main compensation, H4 growing-affine and exceptional-main control, M1 signed determinant covariance, near-primitive M2 signed-Gauss logarithmic saving, and I30 product-spectrum covariance. Goldbach remains OPEN.
