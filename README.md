@@ -5,7 +5,7 @@ This is a private, adversarial research notebook for experiments around the bina
 ## Maintained entry points
 
 - `00_RESEARCH_PROTOCOL.md` — fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_247_wave22_maintained_live_frontier.md` — current maintained frontier after Wave22 G554–G569 acceptance.
+- `synthesis/PARENT_ROUTE_260_wave23_maintained_live_frontier.md` — current maintained frontier after Wave23 G570–G585 acceptance.
 - `tasks/` — child task packets and dispatch prompts.
 - `outputs/Gxxx/` — child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
 - `synthesis/` — parent integrations and route maps.
@@ -21,4 +21,4 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 
 ## Current status
 
-Goldbach remains **OPEN**. The maintained frontier isolates hostile-certified component deletions, one-child candidates, and live fixed-target theorem deficits; see Route247 for the exact distinction.
+Goldbach remains **OPEN**. The maintained frontier isolates hostile-certified component deletions, one-child candidates, and live fixed-target theorem deficits; see Route260 for the exact distinction.
