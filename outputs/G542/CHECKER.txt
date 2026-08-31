@@ -1,0 +1,5 @@
+﻿PASS: claimed two-split S polygon checked on 82 strict rational grid cells
+PASS: polygon implies rho<2beta-1 and all best-assignment sqrt(p) side conditions
+PASS: exact saving inequality is equivalent to 68 beta + 30 rho < 39
+PASS: best restoration exponent is 23/52; long-Y assignment gives weaker 1/2
+PASS: left ceiling rho=1/40 at beta=9/16; right endpoint beta=39/68
