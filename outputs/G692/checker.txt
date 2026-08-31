@@ -1,0 +1,4 @@
+﻿ALL G692 EXACT/ASYMPTOTIC DIAGNOSTICS PASSED
+beta=5, rho=5/2, gamma=15/4, a=1/2000, kappa=73/20
+rho/beta=1/2, gamma/beta=3/4, kappa/beta=73/100, (kappa-rho)/beta=23/100
+direct-shift conflict exponent gamma/rho=3/2 > 1

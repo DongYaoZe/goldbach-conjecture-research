@@ -1,7 +1,7 @@
 ﻿# Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_341_wave29_full_maintained_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_356_wave30_partial_frontier_13of16.md`.
 
-Checkpoint: full Wave29 G666-G681 acceptance / 2026-08-31.
+Checkpoint: Wave30 partial acceptance, 13/16 frozen; G686/G687/G696 still active and intentionally unread.
 
-Headline: H4 target-sieved ratio deletion is now source-hardened and integrated end to end; U1 J=8 remains the first actionable prescribed-window equality component, with exact quadratic/linear/literal-diagonal barriers explaining why J=7 needs a genuinely new signed logarithmic covariance; H4 ordinary is narrowed toward two-Liouville correlations on macroscopic sparse progressions; M1 gains a candidate excess-valuation deletion; M2 and I30 are reduced to precise near-primitive logarithmic and two-spectrum covariance walls. Goldbach remains OPEN.
+Headline: U1 exact affine arithmetic centering, M1 excess-valuation deletion and primitive H4 two-Liouville reduction are independently hardened; I30 p-adic overlap normalization is repaired source-facing. New candidates include explicit H4 exceptional N-to-R synchronization, M2 prescribed composite-conductor deletions and a two-moving Rankin-Selberg product-Gram interface. Goldbach remains OPEN.
