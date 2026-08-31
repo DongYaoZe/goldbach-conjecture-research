@@ -1,0 +1,9 @@
+full M1 polytope vertices: 4
+inf log_N(P/K^2)=1/6: PASS
+inf log_N(T1/K^2)=1/12: PASS
+exact compact-cell margin identities: PASS
+A/P=T1/K^2 and A/T1=P/K^2: PASS
+literal one-j claim needs target-forced r-overlap split: REPAIR WITNESS PASS
+row one-k unit-face claim: PASS
+gcd e-layer outer/diagonal/trivial count algebra: PASS
+common q-L prime is target-forced on every gcd fiber: PASS
