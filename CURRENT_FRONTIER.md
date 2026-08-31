@@ -1,20 +1,20 @@
 # Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_240_wave21_maintained_live_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_247_wave22_maintained_live_frontier.md`.
 
-Checkpoint: Wave21 G542–G553 acceptance / 2026-08-31.
+Checkpoint: Wave22 G554–G569 acceptance / 2026-08-31.
 
 Current headline:
 
-- Route235 hostile-certifies the post-`9/16` two-split MPSSh Type-III component `68 beta + 30 rho < 39`;
-- Route236 hostile-certifies the repaired M1 full-covariance low-conductor projection: the former `d<K` spectrum is power-small, and the live M1 wall is high-conductor/full-determinant signed cancellation;
-- Route237 hostile-certifies the repaired M2 proper-projector tail: every `m > (log N)^B` is arbitrary-log negligible, leaving only small/polylog proper quotients plus the primitive face;
-- Route238 hostile-certifies the M1 determinant low-quotient deletion `|r| <= Q/K`; only `R = Q K^{-o(1)}` is fixed-power critical;
-- G549 sharpens that M1 top collar to a `K x K` affine mean-square where any fixed `K`-power off-diagonal saving suffices;
-- G550 localizes the U1 equality sign loss to Irving's opening triangle and isolates a genuinely logarithmic prime-pair / weighted-frequency successor theorem;
-- G551 localizes fixed-small-`m` M2 to the top dual frequency `k ~ Q/H`;
-- G552 shows H4 additionally needs ratio-Mellin stability, not merely cancellation of the completed prime projector;
-- G553 gives a new positive I30 large-cross-product-gcd component candidate, pending independent hostile replay;
+- Route241 hostile-certifies the I30 large-cross-product-gcd second-moment deletion: `G >= P^(1/6+epsilon)` is subcritical; the balanced small-cross-gcd core remains;
+- Route242 hostile-certifies the prescribed-macroscopic-`J` U1 transition component `N Z^-1/4 (log N)^(C0-J)`; G557 shows no numerical smallest `J` is yet certified because five local normalization budgets remain symbolic;
+- Route243 hostile-certifies the repaired fixed-small-`m` M2 Poisson localization: the live dual set is a near-top `k=(Q/H)N^o(1)` collar, not one literal dyadic block; zero/resonance are absent and principal is power-small;
+- Route244 hostile-certifies the M1 high-`R` affine-grid reduction: only `R=Q K^-o(1)` and small determinant gcd can be hard, and any fixed `K`-power saving over the exact `A R K^2` affine mean square suffices;
+- Route245 records the high-value parent-checked G564 candidate: on the determinant top face primitive conductors appear to form a positive partition with `(q/d)^-2` suppression, potentially forcing the hard M1 survivor to be simultaneously high-`R`, near-full-conductor, and small determinant-gcd; blind replay is still required;
+- G566 is the leading M2 candidate: after `j=mk`, primitive `m=1` and all small proper quotients become gcd strata of one common incidence `q/(q,j) | N-jp1p2`;
+- G567/G568 sharpen H4 to a centered ratio-Mellin fixed-reflection theorem, with the ordinary twisted principal density removable but genuine exceptional/fixed-target correlation still open;
+- G569 gives a candidate I30 close-product deletion and a cross-coupled lcm double-Kloosterman core;
+- U1 equality remains a pre-triangle hard Gram / centered `(h,r,p)` numerator-dispersion problem;
 - Goldbach remains **OPEN**.
 
-See Route240 for exact certification levels, component-vs-whole boundaries, parent guardrails, and next theorem targets.
+See Route247 for exact certification levels, component-vs-whole boundaries, parent guardrails, and next theorem targets.
