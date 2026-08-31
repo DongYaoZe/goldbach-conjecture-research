@@ -4,14 +4,14 @@ This is a private, adversarial research notebook for experiments around the bina
 
 ## Maintained entry points
 
-- `00_RESEARCH_PROTOCOL.md` — fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_274_wave24_full_maintained_frontier.md` — current maintained frontier after full Wave24 G586-G601 acceptance.
-- `tasks/` — child task packets and dispatch prompts.
-- `outputs/Gxxx/` — child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
-- `synthesis/` — parent integrations and route maps.
-- `audit/` — finite checks and activity/audit utilities.
-- `claims/` — structured correction/claim notes.
-- `literature/` — local primary-source cache; retained on disk but ignored by Git.
+- `00_RESEARCH_PROTOCOL.md` 鈥?fixed-target/adversarial proof discipline.
+- `synthesis/PARENT_ROUTE_281_wave25_partial_maintained_frontier.md` 鈥?current maintained frontier after full Wave24 G586-G601 acceptance.
+- `tasks/` 鈥?child task packets and dispatch prompts.
+- `outputs/Gxxx/` 鈥?child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
+- `synthesis/` 鈥?parent integrations and route maps.
+- `audit/` 鈥?finite checks and activity/audit utilities.
+- `claims/` 鈥?structured correction/claim notes.
+- `literature/` 鈥?local primary-source cache; retained on disk but ignored by Git.
 
 ## Repository policy
 
