@@ -1,0 +1,7 @@
+odd local checks: 1016
+mod4 local checks: 12
+mod8 local checks: 96
+fully aligned pointwise identities: PASS
+2-adic D|c counterexamples: PASS (D/(D,2)|c is sharp)
+partial-alignment magnitude checks: PASS
+ALL G610 CHECKS PASSED
