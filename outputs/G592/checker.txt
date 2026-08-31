@@ -1,0 +1,3 @@
+﻿ALL G592 EXACT CHECKS PASSED
+gcd-factorization checks: 4000
+endpoint exponent checks: lambda < nu throughout tested closure endpoints
