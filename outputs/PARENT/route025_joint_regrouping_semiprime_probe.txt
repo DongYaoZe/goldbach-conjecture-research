@@ -1,0 +1,4 @@
+PASS
+nu=2/5,T=1/2 feasible ordered small-factor interval=[1/10,1/5]
+balanced a=b=1/4: all 9 assignments fail
+nu=1/5 balanced boundary: all 9 assignments fail

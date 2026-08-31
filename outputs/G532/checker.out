@@ -1,0 +1,11 @@
+﻿G532 hostile-top exponent checker
+Q=K^6 P=K^4 T=K^3 X=K^7
+theta=1/4: wall=K^3/4, LV6/P=K^-6, LV6/T=K^-4, unary(T)=K^-7/4, unary(P)=K^-11/4, GRH=K^-23/4
+theta=1/2: wall=K^1/2, LV6/P=K^-6, LV6/T=K^-4, unary(T)=K^-3/2, unary(P)=K^-5/2, GRH=K^-11/2
+theta=3/4: wall=K^1/4, LV6/P=K^-6, LV6/T=K^-4, unary(T)=K^-5/4, unary(P)=K^-9/4, GRH=K^-21/4
+theta=9/10: wall=K^1/10, LV6/P=K^-6, LV6/T=K^-4, unary(T)=K^-11/10, unary(P)=K^-21/10, GRH=K^-51/10
+theta=1/4: real-zero danger threshold delta=(1-theta)/14=3/56
+theta=1/2: real-zero danger threshold delta=(1-theta)/14=1/28
+theta=3/4: real-zero danger threshold delta=(1-theta)/14=1/56
+theta=9/10: real-zero danger threshold delta=(1-theta)/14=1/140
+ALL G532 EXPONENT CHECKS PASSED

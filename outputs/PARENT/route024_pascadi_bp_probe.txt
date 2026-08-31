@@ -1,0 +1,5 @@
+Q1 balanced prime exponent 1/4 vs nu 1/5
+Q2Q3 diagonal lhs 23/20 >1
+naive completion BP/trivial exponent gap at T=1/2 1/8
+gap positive iff T<2/3
+PASS

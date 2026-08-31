@@ -1,0 +1,11 @@
+induced Gauss checks: 8, max error=1.010e-14
+exceptional worst exponent <= -5/12
+all d<K worst exponent <= -7/24
+D_lin exponent >= 5/18 > 1/12 >= kappa
+L=1e+06: 2logK/R=0.5024 (b=.45 sanity)
+L=1e+06: (logK+logD)/R=0.4389 (anisotropic sanity)
+L=1e+08: 2logK/R=0.317 (b=.45 sanity)
+L=1e+08: (logK+logD)/R=0.3154 (anisotropic sanity)
+L=1e+10: 2logK/R=0.2 (b=.45 sanity)
+L=1e+10: (logK+logD)/R=0.237 (anisotropic sanity)
+ALL G531 CHECKS PASSED

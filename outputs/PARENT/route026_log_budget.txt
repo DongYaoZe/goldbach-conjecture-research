@@ -1,0 +1,5 @@
+Q=x^(1/2), N=x^(2/5), M=x^(3/5)
+classical: Q*sqrt(NM)=x
+true semiprime family LS: (Q/log^2Q)*sqrt(NM)=x/log^2Q ~ x/log^2x
+Route006 weight log d ~ log x => x/log x
+universal worst dyadic target ~ x/log^2x, so one extra log is still missing
