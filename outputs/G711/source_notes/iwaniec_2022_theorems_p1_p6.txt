@@ -1,0 +1,362 @@
+Rev. Mat. Iberoam. 38 (2022), no. 7, 2337–2354
+DOI 10.4171/RMI/1381
+© 2022 Real Sociedad Matemática Española
+Published by EMS Press and licensed under a CC BY 4.0 license
+
+
+
+
+                        The large sieve with prime moduli
+                                              Henryk Iwaniec
+
+
+         Abstract. The large sieve type estimates of true order of magnitude for character
+         sums to prime moduli are established. The main result holds for coefficients sup-
+         ported on numbers which have no small prime divisors.
+
+
+          Dedicated to Professor Antonio Córdoba Barba, with admiration and friendship.
+
+
+1. Introduction
+The classical large sieve deals with general exponential sums
+                                   X
+                          F .˛/ D      an e.˛ n/; e.x/ D e 2 ix ;
+                                              n
+
+at real points ˛ .mod 1/ in various sets which are well-spaced, but not necessarily regularly
+spaced. In 1966, H. Davenport and H. Halberstam proved that if k˛r ˛s k > ı, with
+0 < ı < 1 for r ¤ s, then
+                      X ˇˇ X               ˇ2                X
+                                 an e.˛r n/ˇ  .ı 1 C N /        jan j2
+                                           ˇ
+                           ˇ
+                             r     n6N                             n6N
+
+for any complex numbers an , where the implied constant is absolute. This covers the case
+of all the rational points ˛ D a=q with 1 6 q 6 Q, a .mod q/, .a; q/ D 1, giving
+                  X X ˇˇ X               an ˇ2             X
+(1.1)                               an e       ˇ  .Q2 C N /      jan j2 :
+                                               ˇ
+                                            q
+                              ˇ
+                     q6Q a .mod q/ n6N                                     n6N
+
+    Expanding the primitive Dirichlet characters  .mod q/ into the additive charac-
+ters e.an=q/ by means of Gauss sums, one derives from (1.1) the following inequality
+(see [2]):
+           X q      X ˇˇ       X              ˇ2                 X
+(1.2)                                   an .n/ˇ  .Q2 C N /              jan j2 :
+                                               ˇ
+              '.q/
+                           ˇ
+             q6Q            .mod q/ M <n6M CN                               M <n6M CN
+                                 P
+Here and thereafter, the              denotes restricted summation over primitive characters.
+
+2020 Mathematics Subject Classification: Primary 11L20; Secondary 11N35.
+Keywords: Large sieve.
+H. Iwaniec                                                                                2338
+
+    The large sieve inequality (1.2) is powerful enough to produce results of the Riemann
+hypothesis quality. Actually, LSI is robust not only due to arbitrary coefficients an but
+also that it holds true for character sums over short segments. A great panorama and nice
+refined large sieve inequalities were presented at the Harish–Chandra Research Institute
+in February 2005 by Olivier Ramaré [3]. Dieter Wolke (1969–1971) established a few
+significant large sieve type estimates with fractions a=q of prime denominators. His best
+results in [4] and [5] show the following.
+Theorem 1 (D. Wolke). For any complex numbers an , 1 6 n 6 N , with N 6 Q2 .log Q/ 8 ,
+we have
+             X X ˇˇ X                an ˇ2  Q2 log log Q X
+(1.3)                           an e       ˇ           p          jan j2 :
+                                           ˇ
+                                        q
+                          ˇ
+            q6Q a .mod q/ n6N
+                                               log.Q=     N / n6N
+              q prime
+
+    Our goal is to remove the factor log log Q in (1.3) subject to some usable restrictions
+for the coefficients an . We do not know if the bound (1.3) holds true without the factor
+log log Q for general coefficients. Throughout we assume
+                                                                   p
+(1.4)               L D log Q; N 6 Q2 L 8 and D D Q= N :
+
+Theorem 2. For any complex numbers an , 1 6 n 6 N , we have
+              X         X ˇˇ X       an ˇ2  .1 C ı/Q2              X
+(1.5)                           an e       ˇ                                  jan j2 ;
+                                           ˇ
+                                        q         log D
+                            ˇ
+              q6Q a .mod q/   n6N                                     n6N
+             q prime        .n;P /D1                                .n;P /D1
+
+where P is any positive integer and
+                                                 Y      1 1=2
+(1.6)                       ı D .log log Q/5=2      1           :
+                                                         p
+                                                 pjP
+                                                 p<D
+
+The implied constant in (1.5) is absolute.
+    Note that one needs a few small prime divisors of P to kill the factor .log log Q/5=2
+in (1.6). For example, if P D P .z/ is the product of all primes p 6 z and N 6 Q2 z 2
+with z D exp.log log Q/5 , then (1.5) holds with ı D 1.
+Remarks. Some sequences an are naturally supported on numbers free of prime divisors
+in a set P of positive density . For example, the numbers of type n D u2 C v 2 with
+.u; v/ D 1 have no prime divisors p  3 .mod 4/, so  D 1=2. Letting P be the product
+of p 2 P , p < z, we get
+                               Y       1
+                                    1       .log z/  ;
+                                        p
+                                 pjP
+
+which kills .log log Q/5=2 in (1.6) if z D exp.log log Q/5= . Therefore (1.5) holds for
+N 6 Q2 z 2 with ı D 1, and the restriction .n; P / D 1 for these numbers an is redundant.
+The large sieve with prime moduli                                                       2339
+
+    Note that for every complex numbers an we have the formula
+                    X ˇˇ X           an ˇ2               X
+                               an e       ˇ D .q C O.N //      jan j2 ;
+                                          ˇ
+                                       q
+                          ˇ
+                  a .mod q/ n6N                                          n6N
+
+which yields more precise estimates than (1.3) and (1.5) if N 6 Q.
+   In our applications (a work in progress), the coefficients an satisfy
+                               1 log p
+(1.7)                    an  p         ;           if p j n; 1 6 n 6 N:
+                                n log N
+Hence
+                  X                     X 1  log p 2           X       1    log z
+                             jan j2                                               
+                                        p<z
+                                            p log N                      n   log N
+                  n6N                                        n<N
+               .n;P .z//¤1                                .n;P .p//D1
+
+We do not need (1.7), but only the following weaker condition:
+                                        X                      log z
+(1.8)                                            jan j2 6 A          ;
+                                                              log N
+                                      n6N
+                                   .n;P .z//¤1
+
+where A is a positive constant. Now applying (1.5) twice with P D 1 and P D P .z/, we
+derive the following.
+Theorem 3. Let N 6 Q2 z 2 with z D exp.log log Q/5 . Suppose (1.8) holds with some
+A > 0. Then
+           X X ˇˇ X            an ˇ2    Q2  X                     
+(1.9)                     an e       ˇ                jan j2 C A".Q/ ;
+                                     ˇ
+                                  q       log D
+                    ˇ
+            q6Q a .mod q/ n6N                                      n6N
+           q prime
+
+where ".Q/ D .log log Q/8 = log Q and the implied constant is absolute.
+Remarks. A typical sequence, but not the only one, which satisfies (1.8) consists of the
+coefficients of a mollified L-function. For example, one can apply Theorem 3 to show that
+the mollified Dirichlet L-functions
+                                         X              log m  .m/
+                    L.s; / D L.s; /        .m/ 1                   ;
+                                                        log M     ms
+                                            m<M
+
+with M D Q1=8 and Re s D 1=2, satisfy
+                               X        X                        jsj2 Q2
+                                               jL.s; /j6               ;
+                                                                  log Q
+                               q6Q  .mod q/
+                              q prime
+
+where the implied constant is absolute.
+    In our applications, we can reduce the coefficient an by the slowly vanishing crop
+factor 1 log n= log N for 1 6 n 6 N D Q2 . We take advantage of this factor to replace
+log D by log Q. Precisely, we deduce from Theorem 2 the following.
+H. Iwaniec                                                                               2340
+
+Theorem 4. Let an be complex numbers for 1 6 n 6 N D Q2 which satisfy (1.8) with
+z D exp.log log Q/8 . Then
+         X       X ˇˇ X                log n   an ˇˇ2   Q2  X               
+(1.10)                  an 1                    e       ˇ          jan j2 C A".Q/ ;
+                                        log N       q       log Q
+                     ˇ
+          q6Q a .mod q/ n6N                                           n6N
+         q prime
+             X       X ˇˇ X                 log n      ˇ2   Q2  X               
+(1.11)                      an 1                      .n/ˇ          jan j2 C A".Q/ ;
+                                                          ˇ
+                                             log N            log Q
+                         ˇ
+              q6Q  .mod q/ n6N                                       n6N
+             q prime
+
+
+where ".Q/ D .log log Q/8 = log Q and the implied constant is absolute.
+Proof. The contribution of terms an .1         log n= log N / in (1.10) with M < n < N , M D
+Q2 z 2 and N D Q2 , is bounded by
+                                           log z 2 X
+                                       Q               jan j2
+                                           log Q
+                                                      n6N
+
+on using (1.1). For 1 6 n 6 M , we write
+                                                  Z N
+                                           N              du
+                                       log   D               ;
+                                           n          n    u
+so the corresponding part of (1.10) is estimated as follows:
+                    X X ˇˇ Z N        X                an  du ˇ2
+                2
+     .log N /                                   an e
+                                                                 ˇ
+                                                          q u
+                          ˇ                                      ˇ
+                    q   a     1
+                                  n<min.u;M /
+                                       Z N    N  1=2 du 
+                        6 .log N / 2            log
+                                     1          u        u
+                              Z N
+                                       N   1=2 X  X  ˇ
+                                                        ˇ    X              an ˇ2 du
+                                  log                                an e
+                                                                                 ˇ
+                                       u                                      q      u
+                                                        ˇ                        ˇ
+                                1                q  a     n<min.u;M /
+                           Q Z N          N  1=2 du 2  X                      
+                                      log                       jan j2 C A".Q/
+                            log N 1          u       u       n
+                              2 X
+                           2Q                       
+                        D           jan j2 C A".Q/
+                          log Q n
+
+on using (1.9) for sums of length min.u; M /. Adding the above estimates, we get (1.10).
+Then (1.11) follows from (1.10) by means of Gauss sums.
+Remarks. For technical simplifications, we replace the range of moduli 1 6 q 6 Q in
+every statement above by the dyadic segment Q < q 6 2Q. It is clear that the results so
+modified are sufficient for deriving the primary ones.
+The large sieve with prime moduli                                                      2341
+
+2. First estimation of S.Q; N / and of S [ .Q; N /
+For the proof of Theorem 1 and Theorem 2, we need to estimate
+                                  X X ˇˇ X             an ˇ2
+(2.1)                 S.Q; N / D                  an e       ˇ :
+                                                             ˇ
+                                                          q
+                                             ˇ
+                                   q           n
+                                            a .mod q/
+
+Here and thereafter, q runs over primes in the segment Q < q 6 2Q, an are complex
+numbers supported on n 6 N , .n; P / D 1, with
+
+                           Q 6 N 6 Q2 L 8 ; L D log Q:
+                   p                 p
+Recall that D D Q= N , so L4 6 D 6 Q. By the duality principle it suffices to estimate
+                               X       ˇ X X             an ˇ2
+                 S  .Q; N / D   f .n/ ˇ       .q; a/ e
+                                       ˇ                         ˇ
+                                                            q
+                                                                 ˇ
+                               n         q          a .mod q/
+
+for any complex numbers .q; a/ with q prime, Q < q 6 2Q and a .mod q/, .a; q/ D 1.
+Here f .x/ is the majorizing function given by (A.3). Squaring out, we write
+                 X X X X                                                     a a  
+                                                                                         1
+                                                                  X
+   S  .Q; N / D                              .q; a/ .q1 ; a1 /     f .n/ e              n
+                  q a .mod q/ q1 a1 .mod q1 /                     n
+                                                                                   q   q 1
+                 X X                   X X X                        a a  
+                                                                                 1
+               6             j.q; a/j2                      f .n/ e                 n ;
+                  q                      q               n
+                                                                         q     q1
+                     a .mod q/               1   a1 .mod q1 /
+
+where (see (A.2) and (A.3))
+                      X
+                          f .n/ e.˛ n/ D 6N max.1               2k˛kN; 0/:
+                         n
+
+Hence
+                                            X X
+(2.2)                S  .Q; N / 6 6N                     j.q; a/j2 .q; a/;
+                                            q a .mod q/
+
+
+where .q; a/ is the number of fractions a1 =q1 .mod 1/ such that
+                                        a        a1    1
+(2.3)                                               <    
+                                        q        q1   2N
+To estimate .q; a/, we approximate a=q by a fraction b=c with 1 6 c 6 C , .b; c/ D 1,
+such that
+                         a   b                            1
+                            C  .mod 1/ with jj 6          ;
+                         q   c                           cC
+where C is at our disposal, C < Q. Then (2.3) becomes
+                                    b       a1       1
+(2.4)                                          C <    
+                                    c       q1      2N
+H. Iwaniec                                                                            2342
+
+Take h  bq1     ca1 .mod cq1 /, jhj 6 cq1 =2 so (2.4) becomes
+                                   ˇ h       ˇ     1
+(2.5)                                    C ˇ <       
+                                   ˇ         ˇ
+                                     cq1         2N
+                                   ˇ
+
+Note that  D `=cq, with 1 6 j`j 6 q=C , .`; c/ D 1. If h D 0, then q1 j c, c j q1 and q1 D
+c 6 C < Q, contradiction. If .h; c/ ¤ 1, then .h; c/ D q1 6 c, contradiction. Therefore
+we have
+                                                                      1
+(2.6)             .h; c/ D 1;     1 6 jhj 6 H D .1 C 2jjN / c QN
+
+by (2.5). Given h as above, the prime number q1 lies in the intersection of the segments
+                         ˇ       h ˇˇ    Q
+                         ˇq1 C      ˇ<      ; Q < q1 6 2Q;
+                         ˇ
+                                 c    jjN
+so q1 is in a segment of length
+
+                                  Y D 5Q=.1 C 2jjN /
+
+and in the residue class q1  hb .mod c/. Now we choose
+                                            p
+                                       C D N
+                           p             p
+so that Y > 5Q.1 C 2c= N / 1 > cQ= N D cD. By the Brun–Titchmarsh theorem
+(see (A.9)), we find that the number of primes q1 is  Y ='.c/ log D. Multiplying this
+by 2H , we get
+
+                                    c     Q2      Q2 log log Q
+(2.7)                 .q; a/                                
+                                   '.c/ N log D   N log D
+Finally, introducing (2.7) into (2.2), we obtain
+                                           X X
+                          S  .Q; N /          j.q; a/j2 ;
+                                             q a .mod q/
+
+
+with   Q2 .log log Q/.log D/ 1 . This completes the proof of Theorem 1 by duality.
+Remarks. We lost the factor log log Q in (2.7) after applying the maximum bound for
+c='.c/. Although the average value of c='.c/ is bounded, it does not apply here. However,
+we have not exploited fully the properties (2.6). If H is relatively large, we can save the
+factor '.c/=c from the condition .h; c/ D 1, see Lemma A.3. Unfortunately, if H is small,
+then this coprimality condition does not help to recover '.c/=c. This case occurs when
+many rationals a=q are very close to the same point b=c. Recall that
+                           a      b    `                      q
+(2.8)                                       with 1 6 j`j 6     
+                           q      c   cq                      C
+Hence
+                                           cQ       2Q
+                                   H D        C j`j    
+                                           N         q
+

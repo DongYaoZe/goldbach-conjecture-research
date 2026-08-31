@@ -1,0 +1,10 @@
+side_gram= [[2, -1], [-1, 5]] rank= 2 det= 9
+product_gram_rank= 4
+single_RS_p2_rank_upper=2; therefore no universal single-RS PSD cover can dominate this rank-4 product Gram
+natural_tensor_p2: product= 10 pair_RS= 2
+p= 3 parseval= 1 sum_A2_w= 5/2 ratio_to_p= 0.8333333333333334
+p= 5 parseval= 1 sum_A2_w= 19/4 ratio_to_p= 0.95
+p= 7 parseval= 1 sum_A2_w= 41/6 ratio_to_p= 0.9761904761904762
+p= 11 parseval= 1 sum_A2_w= 109/10 ratio_to_p= 0.990909090909091
+p= 101 parseval= 1 sum_A2_w= 10099/100 ratio_to_p= 0.9999009900990099
+PASS

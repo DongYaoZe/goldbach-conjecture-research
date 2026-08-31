@@ -1,0 +1,11 @@
+﻿PASS canonical giant-prime uniqueness and Iwaniec D>=Q^eta margins
+beta=0.57142857: integral int dσ/(1-beta-σ) = 3.94019388 (constant)
+beta=0.57500000: integral int dσ/(1-beta-σ) = 3.93182563 (constant)
+beta=0.58333333: integral int dσ/(1-beta-σ) = 3.91202301 (constant)
+PASS global vector-Iwaniec ledger: pre-physical Q^2 H / L, post-physical Q^2 H
+PASS primitive-character cofactor Euler factor: (1-1/p)(1+b(p)/p)=1-2/p^2
+PASS exact common-frequency r <-> (v,d) conductor reassembly: 31506 states
+PASS composite-Omega Mellin polynomial identity: 16 cases
+At factor-scale frequency t=0, composite-only Mobius sum = omega_eligible(M)-1 (not zero).
+PASS all-Omega zero mode vanishes; removing prime sector leaves the omega-1 obstruction
+ALL G711 DIAGNOSTIC CHECKS PASSED

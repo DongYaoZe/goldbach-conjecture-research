@@ -1,0 +1,17 @@
+﻿beta=5
+rho=5/2
+gamma=15/4
+a=1/2000
+kappa=73/20
+gamma-200a-rho=23/20
+rho/beta=1/2
+gamma/beta=3/4
+kappa/beta=73/100
+(kappa-rho)/beta=23/100
+gamma/rho=3/2
+sample epsilon_b compatibility=PASS
+logL= 20 sync_ratio~8.307191e-02 direct_base_ratio~2.202647e+04
+logL= 40 sync_ratio~1.015725e-04 direct_base_ratio~4.851652e+08
+logL= 80 sync_ratio~1.020896e-08 direct_base_ratio~2.353853e+17
+logL=160 sync_ratio~1.042229e-16 direct_base_ratio~5.540622e+34
+ALL G699 EXACT/ASYMPTOTIC DIAGNOSTICS PASSED
