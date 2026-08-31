@@ -1,0 +1,9 @@
+Long-running Goldbach conjecture exploration child G564.
+Durable LWS child task id: goldbach-g564-260831
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G564.md
+Only write under outputs/G564.
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g564-260831 --session-id <session_id>
+Read protocol/task and cited project/primary sources independently. Preserve TRACE.md + RESULT.md and every blindness fence. No Lean/lake. No push. Freeze RESULT read-only, SHA-256, scope-validate, secret-scan, durable-complete.
