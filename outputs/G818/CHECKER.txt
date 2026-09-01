@@ -1,0 +1,7 @@
+beta= 17/30
+lambda= 2/15 nu= 11/30 eta= 1/120
+Type-II margins: 1/40 1/480
+Type-I margin: 1/120
+proper-power exponent: 53/60
+balanced residual prime exponent: 2/105
+G818 rational diagnostics: PASS

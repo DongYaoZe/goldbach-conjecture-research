@@ -1,0 +1,8 @@
+G817_DIAGNOSTICS_PASS
+beta= 4/7
+lambda= 1/7 nu= 5/14
+u_opt= 8/5
+TypeI_log= -7/5
+TypeII_log= -7/5
+old_u_TypeI_log= -1/5
+proper_power= 25/28

@@ -1,0 +1,40 @@
+G841 SOURCE MANIFEST
+Date: 2026-09-01
+
+Frozen/hash-validated local evidence
+1412C4308DD9515A0A5BFCD5D7814CB57CDFA2408B55ED8F248ABCD2FAB3DE6C  .\tasks\G841.md
+67FAC6D6AC80DD8BA8158A0B240474D182701BCBE4B7FBC4E40EE5D4687E7AD3  .\00_RESEARCH_PROTOCOL.md
+584A9B3E454E69F7D3DEFA759B10C93EE956BCBA56C5F4DC1D016CA558A6BD36  .\outputs\G563\RESULT.md
+21D599EC4CFD706E3FC5E9E79F8F9111F3F0A5C0AAF2AD074B4DE365C611B334  .\outputs\G738\RESULT.md
+7A8A09179D8DC6272E8E522C18A0BCFD94F138A3CD06DCBE02067426C147FDD9  .\outputs\G757\RESULT.md
+C529DE082A7E59211C2E23A0102B2B4A67E414A1CD088D950083EB0F2E30FAF3  .\outputs\G786\RESULT.md
+
+Primary external source used positively
+1. Pierre Dusart,
+   "Estimates of Some Functions Over Primes without R.H.",
+   arXiv:1002.0442v1 [math.NT], submitted 2 Feb 2010.
+   Primary arXiv HTML checked directly 2026-09-01.
+   Relevant displayed bounds:
+     pi(x) >= x/(log x - 1) for x >= 5393;
+     pi(x) <= x/(log x - 1.1) for x >= 60184.
+   Use in G841: only to deduce # {p in [A,2A]} >> A/log A for large A.
+   Status check: arXiv record lists v1 only; no withdrawal/correction notice observed.
+
+Primary/current source checked for theorem-strength comparison only
+2. Michael J. Mossinghoff, Timothy S. Trudgian, Andrew Yang,
+   "Explicit zero-free regions for the Riemann zeta-function",
+   Research in Number Theory 10, Article 11 (2024).
+   DOI: 10.1007/s40993-023-00498-y
+   Publisher version of record checked directly 2026-09-01.
+   Relevant regions include
+     sigma >= 1 - 1/[55.241 (log|t|)^(2/3)(loglog|t|)^(1/3)] for |t|>=3,
+     sigma >= 1 - 1/[5.558691 log|t|] for |t|>=2.
+   Use in G841: comparison/status only; not a proof input.
+   Status check: version of record present; no correction/withdrawal notice observed.
+
+Inherited source audits (through frozen G786; not used positively by G841)
+- Klurman--Mangerel--Teräväinen, "Multiplicative functions in short arithmetic progressions", Proc. London Math. Soc. 127 (2023), arXiv:1909.12280v5.
+- Matomäki--Radziwiłł--Shao--Tao--Teräväinen, "Higher uniformity of arithmetic functions in short intervals II. Almost all intervals", Invent. Math. 244 (2026), DOI 10.1007/s00222-026-01408-6.
+Frozen G786 records the direct primary-source theorem-interface checks and the logarithmic/mismatched no-go conclusions.
+
+Positive G841 algebraic lemmas use finite Fourier/Ramanujan identities, Cauchy-Schwarz, elementary fixed-target divisor counting, and the above Dusart dyadic prime supply.

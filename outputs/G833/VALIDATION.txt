@@ -1,0 +1,14 @@
+﻿G833 FINAL VALIDATION
+timestamp_local=2026-09-01T11:02:59+08:00
+write_scope=PASS (all produced artifacts under outputs/G833; git status shows ?? outputs/G833/)
+checker=PASS (38636 prime kernel/centering checks; Fourier inversion PASS)
+fixed_target=PASS (no target averaging used positively)
+physical_sign_lifecycle=PASS (lambda(M)lambda(M+c2s) and W_phys retained through centering)
+zero_salie_mode=PASS (K_q,0=1 carried; centered zero mode becomes 0 only after explicit physical-branch subtraction)
+result_read_only=True
+result_sha256_match=True
+RESULT_SHA256=d47ed4a73133b8a59696daacc422729d885a0ebebc65a7e47cf4612bf2b0cea4
+TRACE_SHA256=f8698e37c4d565de408c741aad3c19096c2da85dcced3505598511f4a71d4244
+CHECKER_SHA256=01f95a5a35f9218ad6c790db93ac6b21d91743a55134d43b706260ae7848715b
+goldbach_open_marker=True
+secret_scan=PASS (0 findings)

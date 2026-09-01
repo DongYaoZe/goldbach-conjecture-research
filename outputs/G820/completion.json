@@ -1,0 +1,18 @@
+﻿{
+    "child_task_id":  "goldbach-g820-260901",
+    "logical_session_id":  "s_1848aed0091904c1328551cd",
+    "task":  "G820",
+    "date":  "2026-09-01",
+    "status":  "complete",
+    "verdict":  "structural_positive_constant_gauge_joint_reduction_analytic_open",
+    "result_sha256":  "09978d9eea25ba27de7dc1d2341d5ee3bd897ef0753dadae709b69cfb25a57fc",
+    "checker":  "PASS",
+    "scope":  "outputs/G820 only",
+    "stageB_status":  "G776 candidate pending G812-G814 audits",
+    "u1_status":  "OPEN",
+    "goldbach_status":  "OPEN",
+    "durable_task_status":  "completed",
+    "completion_ref":  "sha256:09978d9eea25ba27de7dc1d2341d5ee3bd897ef0753dadae709b69cfb25a57fc",
+    "lws_generation":  0,
+    "lws_protocol_revision":  1
+}

@@ -1,0 +1,16 @@
+﻿G808 diagnostic grid (NON-PROOF)
+points=1002001
+rho range=[96/221,0.5]
+s range=[max(1/9,2L-1),19/96]
+max theta(s)+rho/2 = 0.847656250000 at (0.5, 0.1953125, 0.59765625) (must be <1 for crude prime-power repair)
+max theta(s)+(1-rho)/2 = 0.880461679864 at (0.4343891402714932, 0.1953125, 0.59765625) (must be <1)
+min theta(s)/s-1 = 2.000000000000 at (0.4343891402714932, 0.19791666666666666, 0.59375)
+min theta(s)-L = 0.000000000000 at (0.4343891402714932, 0.13122171945701355, 0.5656108597285068) (boundary can be 0 before endpoint margins)
+final rational upper=182658044/92726625=1.969855411000
+target=1233/625=1.972800000000
+gap=1365209/463633125=0.002944589000
+freeze-lemma worst illustrative residual sieve parameter at L=1/2,s=19/96: 0.526315789474 = 10/19
+log inequalities used by Bado:
+ log(23/18)-6/25 = 0.005122458032984917
+ log(89/74)-9/50 = 0.004571276527970042
+ log(125/96)-33/125 = -3.445416553515823e-05

@@ -1,0 +1,24 @@
+G797 Bado 2026 source identity snapshot
+
+Title: Restricted almost-prime representations in the binary Goldbach problem
+Author: Idriss Olivier Bado
+ResearchGate publication id: 412685441
+DOI: 10.13140/RG.2.2.17384.64003
+ResearchGate canonical landing: https://www.researchgate.net/publication/412685441_Restricted_almost-prime_representations_in_the_binary_Goldbach_problem
+DOI landing: https://doi.org/10.13140/RG.2.2.17384.64003
+ResearchGate full-text linkId observed via DOI redirect: 6a8576645c2ae2061e8f2192
+Displayed type/status: Preprint PDF Available; ResearchGate warning says preprints/early-stage research may not have been peer reviewed.
+Displayed month: August 2026
+Author-content upload date: 2026-08-19
+Document internal date: 2026-08-19
+DataCite DOI created: 2026-08-19T09:25:05Z
+DataCite DOI registered: 2026-08-19T09:25:06Z
+DataCite DOI updated: 2026-08-19T09:25:06Z
+DataCite resourceType: Preprint; publisher: Unpublished; version: null; versions/versionOf relationships: empty.
+OpenAlex work: https://openalex.org/W7203731732; publication_date 2026-08-19; indexed_in datacite; one DOI location; is_accepted false; is_published false; pdf_url null; is_retracted false.
+arXiv exact-title query at 2026-09-01T02:39:38Z: totalResults=0.
+Crossref exact DOI query: HTTP 404 (DOI is DataCite/ResearchGate-registered, not a Crossref work).
+ResearchGate landing page says Public Full-text 1.
+No revision/correction/withdrawal string or second public full text was found on the current ResearchGate record; targeted web/status searches found no journal or arXiv manifestation.
+
+PDF-byte retrieval note: direct noninteractive retrieval of the ResearchGate author-uploaded PDF was blocked by ResearchGate (HTTP 403); therefore no PDF-byte SHA-256 is asserted. This is deliberately left as an integrity gap rather than fabricating a hash.

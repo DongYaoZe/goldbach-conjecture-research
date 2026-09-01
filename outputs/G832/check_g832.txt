@@ -1,0 +1,3 @@
+support factorization PASS 272016 cases 30808 nonempty
+Walsh normal form PASS 300 trials
+G832 STRICT-BLIND DIAGNOSTIC PASS
