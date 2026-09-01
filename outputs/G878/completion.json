@@ -1,0 +1,18 @@
+{
+  "child_task_id": "goldbach-g878-260901",
+  "logical_session_id": "s_92fa54891238ae7abc292554",
+  "status": "complete",
+  "verdict": "exact_fourth_moment_shifted_product_reduction_with_diagonal_saturation_analytic_open",
+  "result_sha256": "4e578f8c328948d680f18ee08266aef2ab5ae68c5f1651456721a4b5070704f1",
+  "checker": "PASS: 36 finite identities, max error 7.461e-14",
+  "scope": "outputs/G878 only",
+  "dependency_gate": {
+    "G828": "frozen/hash-valid positive input",
+    "G844": "frozen/hash-valid positive input",
+    "G824": "frozen/hash-valid before gate; not needed positively",
+    "G830": "unfinished final RESULT at gate; not used positively",
+    "G869": "provisional when read; not used positively"
+  },
+  "m2": "OPEN",
+  "goldbach": "OPEN"
+}

@@ -1,0 +1,7 @@
+﻿affine_identity_checks 5000
+eta=1/10: worst V/Y exponent=59/120
+eta=1/4: worst V/Y exponent=23/48
+eta=1/2: worst V/Y exponent=11/24
+eta=1: worst V/Y exponent=5/12
+support_separation_checks 60000
+G892_DIAGNOSTICS_PASS

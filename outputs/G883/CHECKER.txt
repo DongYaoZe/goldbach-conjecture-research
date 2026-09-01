@@ -1,0 +1,9 @@
+﻿label_partition=PASS ['nonexceptional', 'outer-only', 'projector-only', 'matched']
+nonprincipal_mask_matched_exclusion=PASS
+sign_identity=PASS cases= 4096
+target_valuation_forcing=PASS {0: [(0, 0)], 1: [(0, 1), (1, 0)], 2: [(1, 1)]}
+shared_singleton_walsh_zero=PASS
+primitive_g_walsh_no_free_zero=PASS
+forced_optional_cube_factorization=PASS
+principal_conductor_convention_checks=PASS
+ALL_G883_DIAGNOSTICS_PASSED

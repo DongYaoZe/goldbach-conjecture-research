@@ -1,0 +1,10 @@
+﻿G859 scope validation
+Root: outputs/G859
+
+outputs\G859\checker.py	2023 bytes
+outputs\G859\CHECKER.txt	916 bytes
+outputs\G859\PROVISIONAL.md	3272 bytes
+outputs\G859\RESULT.md	11890 bytes
+outputs\G859\TRACE.md	2987 bytes
+
+PASS: all enumerated G859 artifacts are under outputs/G859.

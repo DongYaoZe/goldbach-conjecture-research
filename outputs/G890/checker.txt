@@ -1,0 +1,6 @@
+ALL G890 DIAGNOSTIC CHECKS PASSED
+crt_bijection_checks 2320
+phase_congruence_checks 11600
+ramanujan_identity_checks 11600
+primitive_zero_mode_exclusions 189312
+top_shell_normalization_checks 4

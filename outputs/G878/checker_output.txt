@@ -1,0 +1,3 @@
+ALL G878 FINITE IDENTITIES PASSED
+checks 36
+max_abs_identity_error 7.461e-14

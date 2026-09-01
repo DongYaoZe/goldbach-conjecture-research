@@ -1,0 +1,7 @@
+PASS Walsh constant cancellation 9
+PASS top Walsh finite-difference identity 3
+PASS lower-degree assignment annihilation 3
+PASS two-dimensional divisor Gram row 5
+PASS common-P Gram invariance
+PASS finite-box pair-lattice intersections 4
+G885_CHECKER=PASS

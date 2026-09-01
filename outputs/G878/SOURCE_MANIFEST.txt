@@ -1,0 +1,10 @@
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+b8ac5a1e522de625b92816b540db265a9b6d50add1a3d8f28bced748d165c872  tasks/G878.md
+b0d6fe8a3d7028510e50b5d7b4147b1ea2d889d74777ba45e14bcc0328d6dba9  outputs/G828/RESULT.md  FROZEN_POSITIVE
+1cdc60f71bf29d5738e612eb835fc4e650d6fc8597fd3c936c143f633eec4f94  outputs/G844/RESULT.md  FROZEN_POSITIVE
+728d4ac9eed486b5eaafb108ea69fe9577a28405186248b08361e3f6df35e045  outputs/G824/RESULT.md  FROZEN_AT_DEPENDENCY_GATE_NOT_NEEDED_POSITIVELY
+408b5db7dee69b4ce8052cda5b201d367076011b3cae30938877b66db47de57b  outputs/G869/RESULT.md  PROVISIONAL_WHEN_READ_NOT_USED_POSITIVELY
+c954a2a6243e3f25e20c601c09cd17e73ed481edfdb54b0e6acc52d769f6676f  outputs/G450/sources/matomaki_teravainen_products_primes_2301.07679.txt  PRIMARY_SOURCE_RANGE_DIAGNOSTIC_ONLY
+
+G830 chronology at G878 dependency gate: outputs/G830/RESULT.md was not read-only and no final outputs/G830/RESULT.sha256 existed. It was not used positively.
+Matomaki--Teravainen arXiv:2301.07679 current arXiv record rechecked 2026-09-01; no withdrawal/correction affecting the cited range comparison was found.

@@ -1,0 +1,17 @@
+G870 FINAL VALIDATION
+write_scope=PASS (all produced artifacts under outputs/G870; git status shows ?? outputs/G870/)
+checker=PASS (9859 finite identity checks; 2784 unit Ramanujan checks; 1184 nonunit counterexamples to omitted-mask baseline)
+git_diff_check=PASS
+fixed_target=PASS (no target averaging used positively)
+physical_sign_lifecycle=PASS (spectral Cauchy applied only after exact cell transform; no spent Möbius/root-number sign reused)
+unit_mask_repair=PASS (inherited (Nh,r)=1 => (h,d)=1 made explicit)
+scale_repair=PASS (physical P^2=QH retained; P^2=dH rejected as global exact identity)
+primary_source=PASS (Drappeau cached primary TeX read directly; current PLMS/arXiv status checked)
+G824_dependency_gate=PASS (frozen/hash-valid before positive use; scale cross-check only)
+G830_dependency_gate=PASS (no RESULT.sha256; not used positively)
+RESULT_READ_ONLY=True
+RESULT_SHA256=578f5c1f9eb2880c01ae3d06c134f4f5b951531396b9b9351856afedfe7ef4cf
+TRACE_SHA256=1ff86e50137d6c03a470bb1d3a72ac938accaf2c20bc7b22c46de0f57c7a98a3
+CHECKER_SHA256=a66ea99ce03f4bd7b4d66e002d90a98e9f457c59a7b9b7b9bd575d3961da59dd
+goldbach_open_marker=PASS
+secret_scan=PASS (0 findings)

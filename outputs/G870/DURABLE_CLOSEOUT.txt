@@ -1,0 +1,21 @@
+G870 DURABLE CLOSEOUT
+
+Original logical session: s_0778c0bcf1c7e472830bb693
+Original session state on continuation: supervisor-reclaimed / Unknown logical session; no resume or finish possible.
+Replacement closeout logical session: s_90188ef4ed112baeff3c38a7
+
+Independent frozen-artifact recheck:
+RESULT_READ_ONLY=True
+RESULT_SHA256=578f5c1f9eb2880c01ae3d06c134f4f5b951531396b9b9351856afedfe7ef4cf
+RESULT_SIDECAR_MATCH=True
+TRACE_SHA256=1ff86e50137d6c03a470bb1d3a72ac938accaf2c20bc7b22c46de0f57c7a98a3
+CHECKER_SHA256=a66ea99ce03f4bd7b4d66e002d90a98e9f457c59a7b9b7b9bd575d3961da59dd
+CHECKER_RERUN=PASS (9859 finite identity checks; 2784 unit Ramanujan checks; 1184 diagnostic nonunit counterexamples)
+GIT_DIFF_CHECK=PASS
+WRITE_SCOPE=PASS (outputs/G870 only)
+RESULT_MODIFIED_DURING_CLOSEOUT=False
+
+Mathematical terminal verdict unchanged:
+REPAIR-PASS for G828 level-d spectralization.
+Core bound |T_d^circ(C)| << (log N)^O(1) sqrt(d H V_d) is certified after the explicit inherited unit-mask repair and P^2=QH scale repair.
+M2 remains OPEN. Binary Goldbach remains OPEN.

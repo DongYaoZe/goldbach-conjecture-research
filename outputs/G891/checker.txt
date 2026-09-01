@@ -1,0 +1,5 @@
+PASS reduced-rational orbit reindexing 3006
+PASS full orbit coefficient formula 796
+PASS Y-rough central identity 42
+PASS Farey separation 2252
+G891 DIAGNOSTIC PASS

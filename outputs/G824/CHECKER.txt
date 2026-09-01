@@ -1,0 +1,41 @@
+eta: 1/7 = 0.142857143
+  sharp BC top shell E=1:
+    BC1: 1/56 = 0.017857143
+    BC2: -3/56 = -0.053571429
+    BC3: 9/140 = 0.064285714
+    BC4: 3/70 = 0.042857143
+  sharp BC deletion threshold rho*: 3/35 = 0.085714286
+  headline-BC threshold (G823 comparison): 4/35 = 0.114285714
+  BG frontier rho=eta/3: 1/21 = 0.047619048
+  BG/BC3 crossover rho: 1/105 = 0.009523810
+  BG top excess: 1/14 = 0.071428571
+  sharp-BC top residual delta: 9/140 = 0.064285714
+  H exponent recovered relative to pointwise H-loss: 11/140 = 0.078571429
+  Wright I d=R*n, E=1, after LEGAL L1 restoration: sigma slopes
+    W1: intercept 1/56 = 0.017857143; sigma slope 3/8 = 0.375000000
+    W2: intercept -1/56 = -0.017857143; sigma slope 1/4 = 0.250000000
+    W3: intercept 1/10 = 0.100000000; sigma slope 1/4 = 0.250000000
+    W4: intercept 3/70 = 0.042857143; sigma slope 1/10 = 0.100000000
+    W5: intercept -3/56 = -0.053571429; sigma slope -1/8 = -0.125000000
+
+eta: 1/6 = 0.166666667
+  sharp BC top shell E=1:
+    BC1: 1/24 = 0.041666667
+    BC2: -1/24 = -0.041666667
+    BC3: 1/12 = 0.083333333
+    BC4: 7/120 = 0.058333333
+  sharp BC deletion threshold rho*: 1/9 = 0.111111111
+  headline-BC threshold (G823 comparison): 13/90 = 0.144444444
+  BG frontier rho=eta/3: 1/18 = 0.055555556
+  BG/BC3 crossover rho: 0 = 0.000000000
+  BG top excess: 1/12 = 0.083333333
+  sharp-BC top residual delta: 1/12 = 0.083333333
+  H exponent recovered relative to pointwise H-loss: 1/12 = 0.083333333
+  Wright I d=R*n, E=1, after LEGAL L1 restoration: sigma slopes
+    W1: intercept 1/24 = 0.041666667; sigma slope 3/8 = 0.375000000
+    W2: intercept 0 = 0.000000000; sigma slope 1/4 = 0.250000000
+    W3: intercept 1/8 = 0.125000000; sigma slope 1/4 = 0.250000000
+    W4: intercept 7/120 = 0.058333333; sigma slope 1/10 = 0.100000000
+    W5: intercept -1/24 = -0.041666667; sigma slope -1/8 = -0.125000000
+
+PASS

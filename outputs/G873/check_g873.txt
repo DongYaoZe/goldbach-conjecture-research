@@ -1,0 +1,11 @@
+eta= 1/7
+  prime-prime frontier delta < 20/21 = 0.9523809523809523
+  top exponent deficit = 1/14 (Q-power), i.e. H^(1/2)
+  prime-complement component frontier delta < 27/28 = 0.9642857142857143
+eta= 1/6
+  prime-prime frontier delta < 17/18 = 0.9444444444444444
+  top exponent deficit = 1/12 (Q-power), i.e. H^(1/2)
+  prime-complement component frontier delta < 23/24 = 0.9583333333333334
+general marked-prime criterion: rho > eta - 3 xi
+equivalently Pplus(e) > H/E^3 on a fixed dyadic prime-factor component
+G873 EXACT EXPONENT / PARAMETER OPTIMIZATION PASS
