@@ -1,7 +1,7 @@
 # Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_380_wave32_maintained_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_395_wave33_full_maintained_frontier.md`.
 
-Wave32 G714-G745 is fully frozen and integrated. G686/G687/G696 remain unfinished legacy children; their artifacts may inform planning only as provisional evidence.
+Wave33 G746-G793 is 48/48 frozen and integrated. Frozen parallel hostile G794 supplies the controlling repair of G790. G795 is an active parallel successor and is provisional only.
 
 Goldbach remains OPEN.
