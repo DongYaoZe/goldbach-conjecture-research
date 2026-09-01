@@ -1,0 +1,18 @@
+﻿alpha=0.075471698113208
+tau0=0.473684210526316
+retained_integral=2.400165421332910
+balanced_integral=0.105360515657827
+total_integral=2.505525936990736
+balanced_fraction=0.042051257224010
+LiLiu_G3_upper_constant=8*log(10/9)=0.842884125262612
+heuristic_retained_pair_constant=2*I_retained=4.800330842665820
+test_cell_integral=1.791759469228055
+test_cell_triple_constant=0.017917594692281
+even_target_base_constant=0.130000000000000
+average_nogo_limsup_lower_constant=0.137827651479081
+ratio_to_0.0004=344.569128697703036
+mean_C_local_identity_p=3: 1.00000000000000000
+mean_C_local_identity_p=5: 1.00000000000000000
+mean_C_local_identity_p=7: 0.99999999999999989
+mean_C_local_identity_p=11: 1.00000000000000000
+mean_C_local_identity_p=101: 0.99999999999999989

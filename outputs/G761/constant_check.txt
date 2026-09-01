@@ -1,0 +1,13 @@
+﻿alpha=0.075471698113208
+beta=0.121212121212121
+gamma=0.272727272727273
+tau0=0.473684210526316
+unit corridor HL comparison constant=4.800330842666
+four-base-weight aggregate HL comparison constant=11.478123553595
+D-normalized weighted comparison constant=2.869530888399
+box integral log(9/4)=0.810930216216
+unweighted selected triple-sum coefficient=0.008109302162
+divide-by-4 selected coefficient=0.002027325541
+summed 0.0004 target coefficient=0.000044000000
+unweighted average-no-go ratio=184.302322
+divide-by-4 average-no-go ratio=46.075580

@@ -1,0 +1,4 @@
+﻿G774 exact exponent ledger: PASS
+Vaughan second-opening finite convolution diagnostic: PASS
+BC exponents at beta=4/7: 73/70 113/112
+G774_DIAGNOSTICS_PASSED

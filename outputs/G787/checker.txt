@@ -1,0 +1,4 @@
+ALL G787 DIAGNOSTIC CHECKS PASSED
+inverse_fourier_kloosterman_checks 418
+kloosterman_parseval_checks 156
+two_modulus_tensor_lift_checks 177

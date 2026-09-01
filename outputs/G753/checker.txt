@@ -1,0 +1,7 @@
+﻿PASS F(G)=mu(G)/phi(G) and clean S_G(d) incidence coefficients
+PASS descendant boundary shift: S_{G,B}(d) classified by omega(B*d)
+PASS clean d-shell Z_G(M)=omega(M)-F(G)
+PASS fixed-R0 sign recombination mu(w)mu(d)=mu(R0)
+PASS scope guardrail: fixed-(q,j) full w-sum != clean d-shell zero mode -103/60 2
+PASS exact convolution mu/phi=(mu/n)*g through n<500
+G753 EXACT DIAGNOSTICS PASS

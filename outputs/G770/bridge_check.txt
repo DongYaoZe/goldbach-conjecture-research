@@ -1,0 +1,5 @@
+﻿N=30: P=6 S=0 contrast=6 PASS
+N=42: P=8 S=2 contrast=6 PASS
+N=60: P=12 S=3 contrast=9 PASS
+N=84: P=16 S=4 contrast=12 PASS
+G770_BRIDGE_DIAGNOSTIC=PASS

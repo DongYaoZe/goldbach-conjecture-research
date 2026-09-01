@@ -1,0 +1,24 @@
+G786 SOURCE MANIFEST
+
+Frozen/local evidence
+8B05EAFFACD69A6D785A12CA0E347974242A67D29BD6C9D0F8F758163FAF3B96  .\tasks\G786.md
+67FAC6D6AC80DD8BA8158A0B240474D182701BCBE4B7FBC4E40EE5D4687E7AD3  .\00_RESEARCH_PROTOCOL.md
+21D599EC4CFD706E3FC5E9E79F8F9111F3F0A5C0AAF2AD074B4DE365C611B334  .\outputs\G738\RESULT.md
+7A8A09179D8DC6272E8E522C18A0BCFD94F138A3CD06DCBE02067426C147FDD9  .\outputs\G757\RESULT.md
+584A9B3E454E69F7D3DEFA759B10C93EE956BCBA56C5F4DC1D016CA558A6BD36  .\outputs\G563\RESULT.md
+
+Primary external sources checked directly (negative/no-match theorem audit; not used positively for G786's new lemmas)
+1. Oleksiy Klurman, Alexander P. Mangerel, Joni Teräväinen,
+   "Multiplicative functions in short arithmetic progressions",
+   Proc. London Math. Soc. 127 (2023), 366-446.
+   DOI: 10.1112/plms.12546
+   arXiv: 1909.12280v5
+   Checked: theorem/hybrid parameter range and Section 3.5 remarks, including the stated Möbius-specialized logarithmic saving.
+
+2. Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao, Joni Teräväinen,
+   "Higher uniformity of arithmetic functions in short intervals II. Almost all intervals",
+   Invent. Math. 244 (2026), 967-1091.
+   DOI: 10.1007/s00222-026-01408-6
+   Checked: Theorem 1.1(i), Möbius/nilsequence discorrelation on almost all consecutive short intervals.
+
+Positive G786 lemmas use only finite Fourier orthogonality, Cauchy-Schwarz, and elementary totient/divisor-product estimates, together with the hash-validated frozen G738/G757/G563 project inputs.

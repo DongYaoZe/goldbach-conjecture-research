@@ -1,0 +1,5 @@
+G769_CONGRUENCE_CHECK=PASS
+primitive_forward_cases= 56748
+primitive_converse_cases= 56748
+zero_mode_cases= 12672
+diagonal_cases= 17305

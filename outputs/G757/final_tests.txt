@@ -1,0 +1,11 @@
+G757 final validation
+RESULT_SHA256=7A8A09179D8DC6272E8E522C18A0BCFD94F138A3CD06DCBE02067426C147FDD9
+RESULT_READONLY=True
+checker: PASS (local factor; 60 randomized all-mode Gram cases maxerr 4.83e-13; pre-determinant factorization; exact tail-double-count bookkeeping witness)
+secret_scan: PASS (0 findings before completion; final rescan follows)
+markdown_sanity: PASS (UTF-8 readable, no NUL, no trailing whitespace in RESULT.md)
+git_diff_check: PASS (git diff --check -- outputs/G757 produced no diagnostics; output tree is untracked)
+scope: only outputs/G757 was written by this child
+no Lean/lake; no push
+durable_child_complete: PASS (goldbach-g757-260901, protocol_revision=1, generation=0, legacy_state=COMPLETED)
+principal hostile finding: G738 tail estimate is valid, but with R_L:=physical-C_L the exact decomposition is physical=C_L+R_L; adding a separate tail double-counts it. A three-piece split requires R_full:=physical-(C_L+T_L).

@@ -1,0 +1,10 @@
+﻿K=8 admissible_toy_cells=1295 upper=4251528
+K=10 admissible_toy_cells=3586 upper=14172488
+K=12 admissible_toy_cells=8500 upper=38614472
+K=14 admissible_toy_cells=18002 upper=91125000
+lambda+nu identity: PASS
+Type-II safe-window identities: PASS
+Type-I frontier beta=4/7: PASS
+prime-power exponents: PASS
+O(K^6) toy entropy diagnostic: PASS
+ALL_G775_DIAGNOSTICS_PASSED

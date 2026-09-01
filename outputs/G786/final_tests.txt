@@ -1,0 +1,39 @@
+G786 FINAL VALIDATION
+Date: 2026-09-01
+
+Finite diagnostic:
+PASS — checker.py
+- Parseval randomized cases: 250; max abs discrepancy 7.276e-12
+- Prime-variance randomized cases: 250; max abs discrepancy 1.546e-11
+- Affine-refinement integer cases: 1000 PASS
+- Energy-bound randomized cases: 250; max lhs/rhs 0.961538
+
+Frozen input hash checks:
+PASS tasks/G786.md 8B05EAFFACD69A6D785A12CA0E347974242A67D29BD6C9D0F8F758163FAF3B96
+PASS 00_RESEARCH_PROTOCOL.md 67FAC6D6AC80DD8BA8158A0B240474D182701BCBE4B7FBC4E40EE5D4687E7AD3
+PASS outputs/G738/RESULT.md 21D599EC4CFD706E3FC5E9E79F8F9111F3F0A5C0AAF2AD074B4DE365C611B334
+PASS outputs/G757/RESULT.md 7A8A09179D8DC6272E8E522C18A0BCFD94F138A3CD06DCBE02067426C147FDD9
+PASS outputs/G563/RESULT.md 584A9B3E454E69F7D3DEFA759B10C93EE956BCBA56C5F4DC1D016CA558A6BD36
+
+RESULT structure:
+PASS required OPEN-status markers present
+PASS exact Fourier/CRT refinement marker present
+PASS fixed-power component classification present
+
+Whitespace validation:
+PASS git diff --check -- outputs/G786
+
+Secret scan before freeze:
+PASS — no findings
+
+Final secret scan after all task-owned files were written:
+PASS — no findings
+
+Scope validation:
+PASS — task-owned file listing contains only outputs/G786 files; scoped git status is `?? outputs/G786/`.
+
+RESULT freeze:
+PASS RESULT.md read-only = True
+SHA-256 C529DE082A7E59211C2E23A0102B2B4A67E414A1CD088D950083EB0F2E30FAF3
+
+Finite checks are diagnostic only and are not evidence for an infinite Goldbach proof.
