@@ -4,11 +4,11 @@ This is a private, adversarial research notebook for experiments around the bina
 
 ## Maintained entry points
 
-- `00_RESEARCH_PROTOCOL.md` ? fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_395_wave33_full_maintained_frontier.md` ? current maintained frontier after full Wave33 G746?G793 acceptance plus hostile G794 repair; G795 is an active provisional parallel successor.
-- `tasks/` ? child task packets and dispatch prompts.
-- `outputs/Gxxx/` ? child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
-- `synthesis/` ? parent integrations and route maps.
+- `00_RESEARCH_PROTOCOL.md` -- fixed-target/adversarial proof discipline.
+- `synthesis/PARENT_ROUTE_405_wave34_partial_46of48_maintained_frontier.md` -- current maintained frontier after 46/48 Wave34 acceptance; G824 and G830 remain active and excluded from frozen evidence; parallel G795/G844 are integrated.
+- `tasks/` -- child task packets and dispatch prompts.
+- `outputs/Gxxx/` -- child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
+- `synthesis/` -- parent integrations and route maps.
 
 ## Repository policy
 
