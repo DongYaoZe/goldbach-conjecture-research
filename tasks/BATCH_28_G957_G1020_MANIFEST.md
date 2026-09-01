@@ -1,0 +1,68 @@
+# Batch 28 - Wave37 G957-G1020 manifest
+
+64-child concentrated theorem-gate wave.
+
+- G957: Strict-blind duplicate of G901 second-Buchstab theorem. Prompt SHA-256 `14d5a95fd572ec324a0020521b3ae4593cb17acf3ad4b0317b878d597cb3992b`
+- G958: Hostile source/interface audit of G901. Prompt SHA-256 `f26605a4b9e7813804246378ee7c9ee0b3eb3eb6f86f1ce156aa6a7a15aba6b9`
+- G959: Independent interval certificate for the G901 gain. Prompt SHA-256 `cadee6d21c646f4dd0506732aecdeabee992824ed9d1c3a5be0489fbfd7cc9f3`
+- G960: Independent end-to-end fixed-N gate for 1.7510548. Prompt SHA-256 `2fbffa438bf67c0b77e3d631ba9c20f86ef164c89ffdd13c8ec0d75a4decb517`
+- G961: Optimize the full source-legal two-Buchstab polytope. Prompt SHA-256 `109c21021f5d7b4c9f9da78c4538a0a364acd999eeea36063a3ba5b56639126d`
+- G962: Third-Buchstab source-legal extension. Prompt SHA-256 `0d0c5e945568f3a405e5f0e91edff0ed7030fa5c056a926fe52a7e88b6d531b8`
+- G963: Hostile duplicate of G898 second-correction root. Prompt SHA-256 `abf621cdd3c9c6c7b17ed898109e257d76acdaeedbc26dde002d53f9e4535858`
+- G964: Concrete theorem target at a=1.7510. Prompt SHA-256 `13ff908a6f3b4ad4d75b9f19f1aefea7d9aced9cdcc2b0b5b262729e46f01d16`
+- G965: Concrete theorem target at a=1.7509. Prompt SHA-256 `98ae4703c72e0016f5fb7870abe54d6424d4a7364fcc80b7ba603bb0d148fefc`
+- G966: Reverse-sequence double-sieve successor theorem. Prompt SHA-256 `d5b0c6bf2867b5be3845cf69fc35bdf2a2ea64581e852ce7351d62bcac5fe7c8`
+- G967: Large-residue transfer below 1.751. Prompt SHA-256 `2aeda22f821e81e34a166eb143b4eab445de7740a7684dacd441fd24a67a370a`
+- G968: Signed parity-breaking bad-semiprime covariance. Prompt SHA-256 `81ca0fd52916f33e8d64c1aeb392cb0317cdea9cac5f1d4276695d185055280d`
+- G969: Iterated Buchstab Bellman optimization. Prompt SHA-256 `291a6947c713874380c217208e445779de6fd8482b44ea3d9fbac96177964eec`
+- G970: Restricted-Goldbach wildcard below the repaired sieve wall. Prompt SHA-256 `38993223c081ac2cb13f0c9429534cdd5f2b935884f5c9a3ffc3cf60ea17bab3`
+- G971: Hostile audit of the G861 physical Stage-B extraction. Prompt SHA-256 `1bfc65537ed7373808911a60435f4707ae9553a5973895f9808944ccc7bda2e0`
+- G972: Strict-blind Stage-B physical selector reconstruction. Prompt SHA-256 `dc7e024b276ab09ff580c9c6377b1269adaf85ae003661179b8665d8179cada4`
+- G973: Hostile end-to-end audit of Stage-B closure. Prompt SHA-256 `c4cb55e467718bf1e37c0f5a80c66eb3af517e94e0fb50cc9dcbc9b882aeab79`
+- G974: Spectral attack on the literal U1 A0 determinant shell. Prompt SHA-256 `f8322507c461b4ef855ceefa61b0729645f3aedb33fe6b3aae730b0699a87e58`
+- G975: Pre-Cauchy half-material theorem for U1 A0. Prompt SHA-256 `b5de9d50efc5a9ae77d02b719fc8e3382829df674869351933647711090ea90b`
+- G976: Arithmetic local-density covariance theorem for U1 A0. Prompt SHA-256 `5c7796fbb210b261040ebb15d1d06284ffcc0948ec7691f05b544979df3b782e`
+- G977: Poisson large-sieve theorem for the A0 physical coefficient. Prompt SHA-256 `641d096b5a22646332356f72cbd89f029d25d523983a124d24216d87058a4749`
+- G978: Coherent unrestricted Omega=7 beta=4/7 endpoint. Prompt SHA-256 `e2366ea0476c712381d435c8c1fd12d43a294793769ce89e3de2c94b9063ea88`
+- G979: Mellin scale-coupling for the U1 endpoint entropy. Prompt SHA-256 `0b4d387a7cc62c9e80f12ab567d28c88e335f55731e7d22c645673facf7bdbb5`
+- G980: Post-4/7 Blomer-Pascadi coherent completion for U1. Prompt SHA-256 `523b883c2864100981fe065e4e6889ac563b297822c4d865b59f45042f22d6d5`
+- G981: Unified A0 and post-4/7 pretrace theorem. Prompt SHA-256 `3bb950486cf87f7c0f83590d68000847870102d3174c368fc41d52c41403af96`
+- G982: Hostile reconciliation of G915 and G916 A1 proofs. Prompt SHA-256 `71bb1671d8f90bc3a34da93c0b030e4ad86ca6a394edf8ba4f67bd7564c2c95c`
+- G983: U1 A0 wildcard. Prompt SHA-256 `c43528732df35725e4ef7141505d52bdcf2f72423f19bddb0ee752bbf51a6ec5`
+- G984: Canonical U1 closure audit after Wave36. Prompt SHA-256 `22dbef6401283792fe1a12b1fedb1605e1a989ef1fdb04e378431ea5eea44acb`
+- G985: Hostile audit of G926 bounded-Omega M2 log. Prompt SHA-256 `38780ec62df019b4334ff5fa78ee883f76a1e43433bc5d34995a0fdd98dd4513`
+- G986: Strict-blind bounded-factor-count M2 top theorem. Prompt SHA-256 `6ebb4247bdbce6b15f89072a3ac48d81a665f11d56db10bbf0f59dce897b83bd`
+- G987: High-Omega factor-entropy decomposition for M2. Prompt SHA-256 `1599d7bc0df78ec2c9afde8d48fb56486c163895c6554138a9dfa18258f32972`
+- G988: Semiprime-modulus Mobius reciprocal theorem for M2. Prompt SHA-256 `44d273cf5c1f1a0a2edef89488ee644a7fc7a43d58248ea565857d4bb2ef646c`
+- G989: Centered restricted-Parseval matrix covariance theorem. Prompt SHA-256 `2e7ea720384abe166b4f4d4dca1064f3ab3da382d7d071e77c46029e94a56374`
+- G990: Spectral large sieve for inverse-prime sampling discrepancy. Prompt SHA-256 `3930408bac3834f8e8b7d7f728cfc3f136d65ccf96ed8be2e8e74eaa4c3e43d0`
+- G991: Signed D-level cross-covariance after Parseval. Prompt SHA-256 `8d7f2c9d47102a2cd9c27f4e245e23b27725d91220b9c5629878c19fc1daa614`
+- G992: High-Omega smooth-number complement theorem. Prompt SHA-256 `991e4f87b493aabe629f7fd9028e8411201136b747128281c0395054303c083b`
+- G993: Bourgain-Garaev factor-block attachment for M2. Prompt SHA-256 `2062598dc5bdc98b598e101690eace0d45904bb50fac1f2c7ecd7dc038b253d4`
+- G994: Additive energy of inverse prime samples modulo d. Prompt SHA-256 `e9aeecda7ea35f62a84091602a08e090569e37c6570c90a77c0fd5cb82fd9179`
+- G995: Character/moment route to the M2 sampling matrix. Prompt SHA-256 `81b97e709d4aa534cd9ca5362cb65846b3b9ec31d299e2e34ad5c4ce2172bdea`
+- G996: 2026 source raid for restricted-Parseval matrix theorems. Prompt SHA-256 `fd201ef7c7c58199624bd0240de4fed0b82745369d730b6907f0ae2980567c39`
+- G997: M2 top-collar wildcard. Prompt SHA-256 `4f988a73a4e407e44dd98748836b357ee4aa6ce4a7d9db571d0878c6ec537eaf`
+- G998: Canonical M2 survivor and theorem-equivalence audit. Prompt SHA-256 `c0f9746ce6d6533daa7f8316a6c58cad2ccaf1e33861e2165e27d63d864e0ee2`
+- G999: Hostile audit of the G940 Burgess H4 deletion. Prompt SHA-256 `6eb7c7a12e627c9bafcd7e81f37c2da04fdd703e3f6765ee3149d0d64d76cb7f`
+- G1000: Quarter-power endpoint for matched exceptional k. Prompt SHA-256 `207b0a399f80f6465db193c9453367f73af3c1e59148f14803d2d80e3a0571d0`
+- G1001: Sub-quarter matched short-k theorem. Prompt SHA-256 `cd062f245d749a402722efa73e4774dba5ebe0d95fecb12e183d6844a12307eb`
+- G1002: Matched short-v low-complexity core. Prompt SHA-256 `8f2e767a23e174a70a79d3e2a85226caba593e957e0ac7fac2f81a76ff276f34`
+- G1003: H4 q=1 master-lattice theorem. Prompt SHA-256 `a85f8f1d8b5ad57c70ff335eff9d6f2398ef99f58b58c4e54760a37a97cf1de6`
+- G1004: H4 small-prime q commutator theorem. Prompt SHA-256 `0d17e78929ff3caaedf8777e28fdd892f94c83b68cbafedbd447878881555928`
+- G1005: H4 small-composite-q Walsh theorem. Prompt SHA-256 `09f758ba74a68576b36be48c7144dda0b14752e46280478c47236a805b0e41d7`
+- G1006: Physical determinant-slice energy deficit for H4. Prompt SHA-256 `3c54494ec72fdb0a20ff07af36ed5b2d3e24f5ccfb71ca7d5df704f01c5b24f1`
+- G1007: Canonical hostile repair of the I30 q-channel ledger. Prompt SHA-256 `671dfb7ff0ed174663a6cd06d5cdddd1054d36e5dafc1d30810c895b66932e5f`
+- G1008: Physical q-Hilbert baseline calibration theorem for I30. Prompt SHA-256 `bd3c5fb96b7ad96078f2be044c3e4d32ab718d20bbe531e192aa754d65e49495`
+- G1009: Common integer discriminant extraction across I30 cells. Prompt SHA-256 `a730f54bf90d87d1b24ef3c7c4aa77b56be30198bbac5c8e73eeb34e1ce98353`
+- G1010: Two-spectrum effective transverse support for I30. Prompt SHA-256 `551aea8abbfa6b2476254d9f091126b1c2ef2d6ccb9786925ae0910a523a20a5`
+- G1011: Quarter-conductor composite quadratic trace theorem. Prompt SHA-256 `66b458bf8a58b0c14f46c0afa8bfbf78689c0a18925391d27e8be59567362430`
+- G1012: I30 cross-conductor relative-trace theorem. Prompt SHA-256 `07ad95c4aa918c72b119cd631037959144df2ceea4354cfaff48d62751ff4e2c`
+- G1013: Hostile audit of G950 h-weight coherence. Prompt SHA-256 `61360c997620d132ea7457102ef4b7a1487c5304220d5e228ec1d50c2b1a70b8`
+- G1014: I30 wildcard after the quantitative repair. Prompt SHA-256 `0ef95ff44a70962ad45d45ea1759b4b006e8b67797bfdf227673e58e79a2b204`
+- G1015: Strict-blind M1 high-shell duplicate retry without broad search. Prompt SHA-256 `0cf6adb495832dc4c45a436b514a81a6e395f42c72bd847c7ef4d83737bcd673`
+- G1016: Hostile mathematical audit of G842/G955 high-shell theorem. Prompt SHA-256 `9ad9cdb889a729905c509693278c031f64c2e24e991542648a4507cc9dbc3b5d`
+- G1017: M1 low-shell four-structure local-density covariance. Prompt SHA-256 `12c27be1f288893855729b9a50832a83adf7307f018602237752c45599d0a4eb`
+- G1018: Restore non-favorable M1 circle sectors. Prompt SHA-256 `fb4a0fc050879d2ce8fc23bc4891f533fa0c85a4afc951b7f218dc9c16563ae7`
+- G1019: M1 low-shell theorem without fixed-power Mertens. Prompt SHA-256 `c2c0fe0e51500e4d95656c9a362135de3491da9dd9e8e1c058baecda262f8396`
+- G1020: M1 wildcard final-core attack. Prompt SHA-256 `47d6fd32df2d730cd346b708c1a4247f8083ed202e0fbf8b546437b8e64715eb`
