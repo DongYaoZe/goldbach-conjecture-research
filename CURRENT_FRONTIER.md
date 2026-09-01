@@ -1,7 +1,7 @@
-﻿# Current frontier pointer
+# Current frontier pointer
 
-Maintained synthesis: `synthesis/PARENT_ROUTE_367_wave31_full_breakthrough_frontier.md`.
+Maintained synthesis: `synthesis/PARENT_ROUTE_380_wave32_maintained_frontier.md`.
 
-Wave31 G698-G713 is fully frozen and integrated. Wave30 G686/G687/G696 remain unfinished; their intermediate artifacts may inform planning but are not promotion evidence.
+Wave32 G714-G745 is fully frozen and integrated. G686/G687/G696 remain unfinished legacy children; their artifacts may inform planning only as provisional evidence.
 
 Goldbach remains OPEN.
