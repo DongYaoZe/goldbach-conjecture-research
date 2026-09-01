@@ -1,0 +1,6 @@
+ALL G736 DIAGNOSTIC CHECKS PASSED
+physical_two_delta_checks 4725
+two_circle_phase_checks 5000
+dual_congruence_checks 1706
+near_resonance_count_cases 10000 max_ratio 0.946237
+scale_exponent_checks 6

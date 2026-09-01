@@ -1,0 +1,6 @@
+﻿one-modulus Gauss/root-number cases 326 maxerr 3.000e-15
+distinct-modulus CRT kernel cases 3504 maxerr 2.038e-15
+complete CRT/Ramanujan cases 40 maxerr 0.000e+00
+low-mode coherence cases 4928 maxerr 2.802e-15
+critical-scale identity sqrt(P^2)=P: PASS
+ALL G726 CHECKS PASS

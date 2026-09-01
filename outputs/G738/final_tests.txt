@@ -1,0 +1,11 @@
+G738 final validation
+RESULT_SHA256=21D599EC4CFD706E3FC5E9E79F8F9111F3F0A5C0AAF2AD074B4DE365C611B334
+RESULT_READONLY=True
+checker: PASS (all-r Ramanujan Gram/PSD 40 cases; pre-determinant factorization 65856 cases; local-factor identity 600 cases)
+secret_scan: PASS (0 findings in final outputs/G738 rescan)
+markdown_sanity: PASS (UTF-8 readable, no NUL, no trailing whitespace in checked text files)
+git_diff_check: PASS (git diff --check -- outputs/G738 produced no diagnostics; output tree is untracked)
+scope: only outputs/G738 was written by this child; concurrent workspace outputs were not modified
+no Lean/lake; no push
+durable_child_complete: PASS (goldbach-g738-260831, protocol_revision=1, generation=0, legacy_state=COMPLETED)
+post-completion RESULT_SHA256=21D599EC4CFD706E3FC5E9E79F8F9111F3F0A5C0AAF2AD074B4DE365C611B334 (unchanged)

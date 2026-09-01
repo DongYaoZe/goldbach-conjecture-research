@@ -1,0 +1,6 @@
+﻿squarefree-g parametrization cases: 24960
+non-squarefree gcd(B,C) empty cells checked: 598
+character-argument compression cases: 199680
+target-factor Liouville/Mobius switch cases: 199680
+average row/raw-complexity bounds checked: 22206
+G733 CHECK PASS
