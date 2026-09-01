@@ -5,7 +5,7 @@ This is a private, adversarial research notebook for experiments around the bina
 ## Maintained entry points
 
 - `00_RESEARCH_PROTOCOL.md` -- fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_416_wave35_full_maintained_frontier.md` -- current maintained frontier after full Wave35 mathematical harvest; administrative incompleteness is separated from mathematical status.
+- `synthesis/PARENT_ROUTE_425_wave36_maintained_frontier.md` -- current maintained frontier after Wave36 mathematical harvest and promotion audit; administrative incompleteness is separated from mathematical status.
 - `tasks/` -- child task packets and dispatch prompts.
 - `outputs/Gxxx/` -- child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
 - `synthesis/` -- parent integrations and route maps.
