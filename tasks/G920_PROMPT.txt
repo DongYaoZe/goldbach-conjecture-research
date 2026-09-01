@@ -1,0 +1,9 @@
+Long-running Goldbach conjecture aggressive Wave36 child G920.
+Durable LWS child task id: goldbach-g920-260901
+Workspace: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture
+LWS repo: D:\Documents\tools\localshell-web-supervisor
+Task packet: D:\Documents\董耀择\dyz电子资料\2.1数学\5数论\Goldbach conjecture\tasks\G920.md
+Only write under outputs/G920.
+Use Local Shell MCP. Start a NEW durable logical session in Goal mode and bind it:
+  $env:PYTHONPATH='src'; python -m lws child-bind-session goldbach-g920-260901 --session-id <session_id>
+Read protocol/task and relevant project/primary sources. Follow STRICT BLIND fences exactly. Otherwise final returned sibling artifacts may be used only with explicit provenance/status. No Lean/lake. No push. Preserve TRACE+RESULT, freeze RESULT read-only, SHA-256, scope-validate, secret-scan, durable-complete.

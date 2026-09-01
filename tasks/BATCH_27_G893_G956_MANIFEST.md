@@ -1,0 +1,68 @@
+# Batch 27 - Wave36 G893-G956 manifest
+
+64-child aggressive theorem-gate wave.
+
+- G893: G893 - Strict-blind reconstruction of the G856 support extension. Prompt SHA-256 `5ec42398b0216fcb4b6c9ef901002e5f888571df2683da9718eb554cc5561d4d`
+- G894: G894 - Hostile source audit of the a*=1.7510558 support extension. Prompt SHA-256 `f09a3be8394c3a876292d6b11081393b0e905384fc36882f61c268e034edc755`
+- G895: G895 - Independent end-to-end gate for Proposition (1+a), a>a*. Prompt SHA-256 `54eb89c7e24ca1f5af987f1b42e105f20bd3c12f30f3b434610d89b009c445a4`
+- G896: G896 - Rigorous independent interval certificate for a* and coefficient. Prompt SHA-256 `6376241b5dbfc768ee4a496f67c2c36ca5c6d51376ad012cf1bfbd564ceabead`
+- G897: G897 - Independent reconstructed proof of (1+1.768) without G856. Prompt SHA-256 `a0f85e0833ce68988d271612efc0e7489fddef6c270bf79308a91b3e88b68cae`
+- G898: G898 - Second Buchstab correction beyond the a* barrier. Prompt SHA-256 `90c7b66bb3f41086a2300f1fb518102ea7172474f0842d8b484fb25ad859509f`
+- G899: G899 - Two-stage switching refinement of the bad-semiprime count. Prompt SHA-256 `aa6daa90a9742e5aeb59a01ca9e8f8622aaf6b8ccd89bf1a417e563ec3ca9f61`
+- G900: G900 - Chen double-sieve branch-sensitive refinement below 1.751. Prompt SHA-256 `d5df02b4e24dd74fb491c1857222dcf50450c84c08b7c565c671c89baab4424d`
+- G901: G901 - Full-range multi-Buchstab anatomy theorem. Prompt SHA-256 `b4d4f2f69fbc67ab8a3f4843e31af91d2fcba774fe72193b68b2c98ca7bee007`
+- G902: G902 - Parity-sensitive signed perturbation of the repaired sieve. Prompt SHA-256 `f62574f8b5ff621b18a18c5e69099d19fd785266dc3dc6826f8640c5fe0ef94a`
+- G903: G903 - Hybrid classical-BV and repaired-switching sieve. Prompt SHA-256 `4dc6535954e1082a7db3a8cf17949b1234ed14f5ab3e0c2ef37ccda031d6b296`
+- G904: G904 - Hostile endpoint and exceptional-set audit of the repaired sieve chain. Prompt SHA-256 `5479b5ba92136a8fbd04a058fbad45b5051897db9501b1ee143b8ce3d4c1aea7`
+- G905: G905 - Limiting coefficient functional for iterated corrections. Prompt SHA-256 `41de1e1bd65924a5e0434b995a5959a6fd612f82bf171a4969214e6c100ad109`
+- G906: G906 - Concrete attack on a fixed (1+1.70) theorem. Prompt SHA-256 `5f0fdf65c764d1350a401479889620d458f3c73c3e6b835839011449ba385ec0`
+- G907: G907 - 2026 literature raid for restricted Goldbach below 1.751. Prompt SHA-256 `87e994fd1499c9a27bf851e62ac447bec224f5823b882b0fc2a7cdac288be26b`
+- G908: G908 - Restricted-Goldbach wildcard toward the parity wall. Prompt SHA-256 `ec542c8716040e3805791bd152bb5f98a9126f326d1b6b1410fe4655d0e1ec9a`
+- G909: G909 - Hostile endpoint integration for U1 beta=4/7. Prompt SHA-256 `63cf079183a930ea19e0a8e7da327baa38a4329bd8b2b6cb19ad5096e6478088`
+- G910: G910 - Strict-blind beta=4/7 U1 endpoint derivation. Prompt SHA-256 `4e8784e965e2dd2817c50b1b954395522739219684cf264dc232a750d391bdc6`
+- G911: G911 - Unrestricted Omega(r)=7 coherent beta=4/7 endpoint. Prompt SHA-256 `f8f08d2493c0b6c4658e12985e98846568cc1b13ad6d3e303f71c3a8c8e25414`
+- G912: G912 - Hostile integration of unrestricted Omega=7 strict interior. Prompt SHA-256 `83bd8abc4e945ae9781a76eb76b87767f6d8e70bed81494ddb76cfec9d5a881a`
+- G913: G913 - End-to-end physical Stage-B closure after G861. Prompt SHA-256 `a9400a75150a3272d32dfe943c12c29903cad6165da1fedcd8c89b3a01453045`
+- G914: G914 - Strict-blind Stage-B packet reconstruction. Prompt SHA-256 `638092bcba73d488470e68bede8a67bf0094d112e20463e195cd76f56934aadd`
+- G915: G915 - Hostile audit of G865 centered Stage-A A1 saving. Prompt SHA-256 `b88b041bf6cc5d1e2597faeb72d85f5809ffbe0ae95ede2661121df94a9bc182`
+- G916: G916 - Strict-blind duplicate of Stage-A A1 cancellation. Prompt SHA-256 `d106f1e859c876cb40f7b867d8d181ecad58aed25f7ee906778349b4a368c6ca`
+- G917: G917 - Exact theorem-facing formula for Stage-A constant mode A0. Prompt SHA-256 `fd94e3f36ff40ac89c24d3a2bcd1cc9ff1babeaba074033a0b77bbca67e0c974`
+- G918: G918 - Attack Stage-A A0 by Poisson/Ramanujan resonance cancellation. Prompt SHA-256 `9dcb2817b36f60beea4c5cdfb28b36d7a53ebd6338279b2ce6854ab424c9760c`
+- G919: G919 - Joint Stage-A/Stage-B theorem before Archimedean volume. Prompt SHA-256 `f581bbd41463b3c3bdcfda5ba6d0628defeaa15a7956f18c6d27c2a4eec7ac02`
+- G920: G920 - Stage-B major-arc main-functional compatibility audit. Prompt SHA-256 `dc2d863fa7ae2ec3e25ccb6ea9a20eea52369e8fa9c02994043263a2a1252e9c`
+- G921: G921 - Physical Stage-B prime-indexed BV norm. Prompt SHA-256 `6dbbceb4dca2ef8310f11585b58f66272195730908327eaaaecebcf8e1f32c99`
+- G922: G922 - Unsplit A0+A1+StageB constant-gauge cancellation. Prompt SHA-256 `da89271ee51cd0b04b8342b92e521572ccafb65fd0b09e4f3f79a50e7f396fb9`
+- G923: G923 - U1 beyond beta=4/7 without Irving Type-I. Prompt SHA-256 `1154f3f3f30a10aca1e6ee2b96da0e7996284d1df83a457070922c58bfb1a6ba`
+- G924: G924 - U1 global wildcard after Wave35. Prompt SHA-256 `293e327d3b1f44b459cd31dbef47deafe77aa9c561b1cc518a1f848a97474ea4`
+- G925: G925 - Strict-blind localization of the M2 missing log to top v. Prompt SHA-256 `d29bf4db7d1744d40043f0da2823d080917962742e90328329d1811a3e2dc0af`
+- G926: G926 - M2 top v=1 signed cross-level Mobius theorem. Prompt SHA-256 `d67056340e694fd74bcaca5fc410ff5aa7549257cce8711ff3189492e2e83a6d`
+- G927: G927 - M2 top v=1 centered semiprime fourth-moment theorem. Prompt SHA-256 `7ca5b0b61022263a1eb4e167e7d3cb54d7b7aeaed221089b240d445e8d4839c6`
+- G928: G928 - Hostile audit of G874 composite-D coherence transfer. Prompt SHA-256 `2512f3b695e7d7b65a31a6ba2e8b5eac6a4135fbfc9b3d1c8ced786398d878fd`
+- G929: G929 - Canonical M2 survivor after G873/G874/G875. Prompt SHA-256 `d8087ea49358444e60a465a57f4d12f943a086a9ddf3dbfb642223072d332ea6`
+- G930: G930 - Arithmetic cancellation in the G876 cross-modulus operator. Prompt SHA-256 `06f45b866c4584193b5791326a9193475fc96cf0f0cfb164a0eda6c2464e4aff`
+- G931: G931 - Concrete signed relative trace for G872. Prompt SHA-256 `fb8cb8459d04456475c1d0d52d1c99dab4590ea0d34530d13cf42eb7486cc89d`
+- G932: G932 - Shifted-product proof of the M2 centered fourth moment. Prompt SHA-256 `e210b3519da7cf8e22f316ed380534b6b727a593bb8186fe8af6fb37a43a1905`
+- G933: G933 - Recover a second prime-density log inside Parseval M2. Prompt SHA-256 `29a6d821bd7c1fd769ae922805a3fbc4f82b209b6fc86e11ee2105e4cee26ab0`
+- G934: G934 - Hybrid Bettin-Chandee plus Parseval on the M2 top shell. Prompt SHA-256 `0890cf571e873adf0ab51706c067c3e0c78d3713c5a35b239719aad752297afc`
+- G935: G935 - Additive-energy attack on the M2 semiprime residue variance. Prompt SHA-256 `630105089c0d0c4cfe4cf396c405012a9f71fe317c033841ebf9b41c1e86e9ca`
+- G936: G936 - Literature raid for M2 fourth moments and cross-level Kloosterman covariance. Prompt SHA-256 `b43a21269f89b185ea71f2b21876f16ce48e7965021fc312cc79ce5ab78314b7`
+- G937: G937 - Direct mask-aware h-Poisson attack on M2 top v=1. Prompt SHA-256 `36f92357460e37b7e39f3071fac272e4ef4fca0123cce338d1d7e1e0149593da`
+- G938: G938 - M2 wildcard one-log theorem. Prompt SHA-256 `d99aba1e89ab1d614a3a4e240f5bd54a84edb4ba0466bd48ff960277728839fe`
+- G939: G939 - Hostile audit of G880 long-k matched-residue deletion. Prompt SHA-256 `6dd313c3146f4316b76ac5e6712dd2b042cb275101f456bc1d6c370355f2b6f0`
+- G940: G940 - H4 matched short-k residue theorem. Prompt SHA-256 `5691c11ad28b8edab4e32b8272dc27268f29b0221b05d55f500afd65b964d494`
+- G941: G941 - H4 middle/upper matched-short branch. Prompt SHA-256 `21ebcb2bfa3f3b04757321a1c9a7b59153dd81652d73fbb1f2a54270b7ff8c8c`
+- G942: G942 - H4 high-actual-conductor matched-long branch. Prompt SHA-256 `f329ae8a8de92c58be4cbc9e4dde85773d497fdc13efcb7770fe9161d960e3f4`
+- G943: G943 - Canonical hostile integration of the new H4 exceptional deletions. Prompt SHA-256 `78dd83ffd9c5c1e3d56fc6330acaba7a0eaced5b24588d254e5db369a2331b0a`
+- G944: G944 - H4 outer-only long-v residue and centered core. Prompt SHA-256 `5ac5a74ef6be34a8f22e23fed5bacd479ea5e71c618250fb050abc939c91ba16`
+- G945: G945 - H4 projector-only pole-centered fixed-reflection core. Prompt SHA-256 `48cb336e68ce15e5ab8f530cc48784ffcc1282b86eea8b9fe48043ed87172c83`
+- G946: G946 - H4 determinant-slice restriction theorem. Prompt SHA-256 `83e29ffdf942c05caf739d50239c4d404e1e858f366b856dabc2284acc56bd40`
+- G947: G947 - H4 top-Walsh d/e assignment covariance. Prompt SHA-256 `2e1b08e1211c1ffeaab9436b0b3f572f251311b8293354ea30d65837335bfeb2`
+- G948: G948 - H4 wildcard fixed-target parity-breaking. Prompt SHA-256 `3c1a672628b88ae57ebadcb65bb50b59f857e185cf05386cd9a18b4017074405`
+- G949: G949 - Hostile audit of G887 full-Q I30 factorization. Prompt SHA-256 `07aa16532e2a637ec557d6c6dddb99eba865bee07d2e0f82710ac908b1c98129`
+- G950: G950 - Attach the actual I30 h-weight to G888 discriminant Bessel. Prompt SHA-256 `4ef5363e516a7506b50faa278ef304ad6f994faeac5f86fb22a67a6cc84a61a2`
+- G951: G951 - I30 moving-conductor discriminant transversality theorem. Prompt SHA-256 `8c34757efd4666929de135fb2fe864a8b4fc04f28ba22ae67dbe538ad4628b24`
+- G952: G952 - Composite-conductor quadratic-character autocorrelation for I30. Prompt SHA-256 `51f0a2028160eb7b8550317508a3a13a344e61fdd9fdf3071b5584a4c3b1189b`
+- G953: G953 - New nonseparable I30 relative-trace operator theorem. Prompt SHA-256 `4c8d4576b612322a1a3955287b047a2d5d602bde0f03b268977077fc8aa1fee9`
+- G954: G954 - 2026 literature raid for the exact I30 quadratic-trace target. Prompt SHA-256 `f295c2141682895724e6cf3d134d100dfc185be288c4484bb709b2c21ebbef7a`
+- G955: G955 - Strict-blind duplicate of G842 M1 high-shell deletion retry. Prompt SHA-256 `edd0e893e5b576978fc6205774dc7dca2c48e958ba0ab13addf871cd0c980b2a`
+- G956: G956 - M1 small-shell truncated-divisor four-structure covariance. Prompt SHA-256 `fc557ea4550227539aebf7b4709e73808b49d71f0992f111db3b298c41c51deb`
