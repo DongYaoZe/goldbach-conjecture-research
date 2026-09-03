@@ -5,10 +5,11 @@ This is a private, adversarial research notebook for experiments around the bina
 ## Maintained entry points
 
 - `00_RESEARCH_PROTOCOL.md` -- fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_433_wave37_maintained_frontier.md` -- current maintained frontier after Wave37 mathematical harvest and promotion audit; administrative incompleteness is separated from mathematical status.
+- `synthesis/PARENT_ROUTE_441_wave38_maintained_frontier_and_manuscript_checkpoint.md` -- current maintained frontier after Wave38 mathematical harvest and promotion audit.
 - `tasks/` -- child task packets and dispatch prompts.
 - `outputs/Gxxx/` -- child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
-- `synthesis/` -- parent integrations and route maps.
+- `synthesis/` -- parent integrations, route maps, theorem catalog, result genealogy, and open-theorem targets.
+- `manuscripts/` -- arXiv-style writing-phase drafts and static validation report.
 
 ## Repository policy
 
@@ -18,4 +19,4 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 
 ## Current status
 
-Goldbach remains **OPEN**. The maintained frontier isolates hostile-certified component deletions, repaired negative certificates, one-child candidates, and live fixed-target theorem deficits; see Route395 for the current distinction.
+Goldbach remains **OPEN**. Route434 is the maintained literature-dependent restricted theorem at exponent `1.75105467531`; the stronger `1.75103497` and `1.75099` results remain candidates pending independent hostile review. Route441 is the canonical full frontier. The project-wide theorem catalog is `synthesis/PROJECT_THEOREM_CATALOG_2026-09-03.md`, and the writing-phase entry point is `manuscripts/README.md`.

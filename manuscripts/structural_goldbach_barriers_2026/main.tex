@@ -1,0 +1,507 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink,capitalize,noabbrev]{cleveref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{problem}[theorem]{Open problem}
+
+\newcommand{\eps}{\varepsilon}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cQ}{\mathcal Q}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\1}{\mathbf 1}
+
+\title{Structural Reductions and Barrier Theorems\\
+in Fixed-Target Goldbach Decompositions}
+\author{Working research draft}
+\date{3 September 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extract a collection of reusable analytic and arithmetic results from a large fixed-target exploration of binary Goldbach decompositions.  The statements do not prove the Goldbach conjecture.  Their purpose is to identify exact normal forms and proof-order barriers which survived repeated adversarial audit.  The main results are: (i) a pre-Cauchy U1 normal form in which the old Type-I $4/7$ wall disappears and the full historical half-material loss is recovered exactly, reducing the problem to any positive coefficient-specific covariance gain; (ii) an explicit large-deviation theorem which makes ultra-high-factor-count M2 conductors arbitrarily logarithmically small, together with a canonical decomposition of the remaining M2 analysis into signed cross-level and restricted-sampling branches; (iii) a logarithmic cancellation theorem for the synchronized exceptional character at the exact Burgess quarter-power H4 endpoint, and target-gcd tail reductions to polylogarithmic prime factors; (iv) a physical-first M1 circle reconstruction which repairs an unfolded-to-physical normalization error and deletes all geometric off-identity descendants by a $Q^{-1+o(1)}$ factor; and (v) a corrected I30 normalization showing that coherent $q$-summation avoids a blind $Q$ tax but does not itself furnish a physical $Q^{-1}$ gain.  We also formulate the small family of coefficient-specific covariance estimates which remain open after these reductions.
+\end{abstract}
+
+\begin{center}
+\fbox{\parbox{0.93\textwidth}{\textbf{Status notice.}  These are project-internal structural/component theorems and theorem-class no-go statements.  Some use published external estimates as inputs.  They are intended as a technical working manuscript and have not undergone external peer review.  Binary Goldbach remains open.}}
+\end{center}
+
+\tableofcontents
+
+\section{Introduction}
+
+Long analytic attacks on a fixed-target Goldbach problem generate many superficially different expressions.  Without a careful chronology, it is easy to mistake a change of variables for a saving, to reuse a sign after positivity, or to import the cardinality of a physical family into an independently unfolded transform.  The goal of this paper is to record the normal forms which remain after those errors are excluded.
+
+We organize the results by five labels inherited from the exploration: U1, M2, H4, M1 and I30.  These labels do not denote standard objects in the literature; they are route names for different hard packets obtained after sieve decomposition.  Each section is self-contained at the level of the theorem interface: we state the normalized packet, the exact reduction, the obstruction to generic black-box estimates, and the smallest new theorem that would give further progress.
+
+A common theme emerges.  Earlier stages of the project often appeared to need a large fixed power saving.  After correct normalization, that power was frequently recoverable by exact geometry or Parseval.  The true final problem then became a much thinner coefficient-specific covariance at critical scale.  Conversely, generic coefficient-uniform operator norms are often saturated.  Thus the remaining arithmetic must be used before destructive positivity.
+
+\section{General proof-order principles}
+
+\subsection{Signs are resources}
+
+Suppose a signed family has coefficients $\mu(d)a_d$.  Once one passes to the positive energy $\sum_d|a_d|^2$, multiplication by $\mu(d)$ is unitary.  It does not create cancellation.  Therefore a later argument which claims a M\"obius saving after levelwise Parseval is invalid unless it introduces a genuinely new cross-level coupling before positivity.
+
+\begin{proposition}[Sign-gauge principle]\label{prop:sign-gauge}
+Let $\mathcal H=\bigoplus_d\mathcal H_d$ be an orthogonal direct sum and let $U$ be the diagonal operator $(Ux)_d=\omega_d x_d$ with $|\omega_d|=1$.  Then
+\[
+\|Ux\|_{\mathcal H}=\|x\|_{\mathcal H}.
+\]
+Consequently no saving in a positive direct-sum norm can be attributed solely to the signs $\omega_d$.
+\end{proposition}
+
+This trivial Hilbert-space fact is load-bearing in M2.
+
+\subsection{Physical one-count versus unfolded transforms}
+
+A second principle concerns delta-method unfoldings.  Let a physical family be defined by two equations $E_1=E_2=0$.  Replacing the indicator by two Fourier or circle resolutions produces an independent box of variables.  The physical cardinality is recovered only after the complete resolution is recombined.  If one splits the transform into shells and takes absolute values shell by shell, the original two-delta density is no longer automatically available.
+
+\begin{proposition}[Unfolded transfer barrier]\label{prop:unfolded}
+A relative estimate for one shell of an independently unfolded two-delta transform does not by itself imply the same relative estimate against the original physical one-count envelope.  Such an implication requires either a positive shellwise transfer theorem or a proof ordering in which the state is kept physical before the shell is introduced.
+\end{proposition}
+
+The positive M1 theorem in \cref{sec:m1struct} uses the second option.
+
+\section{U1: a pre-Cauchy normal form}\label{sec:u1struct}
+
+\subsection{Normalized scales}
+
+Fix a compact interval
+\[
+K_\beta\Subset(9/16,7/12).
+\]
+Let
+\[
+P=N^\beta,\qquad Q=N^{1/2},\qquad H=P/Q=N^{\beta-1/2}.
+\]
+In the prime-residual U1 packet, later Stage-B and centered Stage-A terms have already been closed by separate arguments.  The historical difficulty is the constant Stage-A resonance $A_0$ and, beyond $\beta=4/7$, a Type-I/Type-II balance which previously appeared to lose $H^{1/2}$.
+
+\subsection{Moving the Vaughan cutoff}
+
+Choose Vaughan cutoff
+\[
+U_0=H.
+\]
+Since $H\le P^{1/3}$ throughout $K_\beta$, this is legal.  In the resulting Type-I estimate the largest exponent is $5/6$ rather than the old post-$4/7$ critical expression.  Thus the Type-I $4/7$ wall is a proof-order artifact in this normalization.
+
+For Type II, orient $uv\asymp P$ so that
+\[
+H\le U\le P^{1/2},\qquad V=P/U\le Q.
+\]
+Complete only the $v$ variable.  The fixed-modulus packet becomes
+\begin{equation}\label{eq:u1Tq}
+T_q=\frac1{Hq}\sum_{z,k\bmod q}\Gamma_q(z)\widehat B_q(k)S(z,k;q).
+\end{equation}
+The physical ratio vector has collision equation
+\[
+h_1u_2=h_2u_1
+\]
+after a power-harmless target-gcd cleanup.  Hence
+\begin{equation}\label{eq:u1norms}
+\|\Gamma_q\|_2^2\ll HU N^{o(1)},
+\qquad
+\|\widehat B_q\|_2^2\ll qV N^{o(1)}.
+\end{equation}
+
+\subsection{The complete Kloosterman matrix is exactly saturated}
+
+Let $K_q$ be the matrix
+\[
+K_q(z,k)=S(z,k;q).
+\]
+Finite Fourier orthogonality gives the exact operator norm.
+
+\begin{theorem}[Complete Kloosterman operator norm]\label{thm:kloosterman-norm}
+On the primitive fixed-modulus space relevant to \cref{eq:u1Tq},
+\[
+\|K_q\|_{2\to2}=q.
+\]
+The bound is attained by additive-character eigenvectors.
+\end{theorem}
+
+\begin{corollary}[No coefficient-uniform power saving]\label{cor:u1-nogeneric}
+There is no estimate
+\[
+\|K_qc\|_2\ll q^{1-\delta}\|c\|_2
+\]
+uniformly for all coefficient vectors $c$ and any fixed $\delta>0$.
+\end{corollary}
+
+Combining \cref{eq:u1norms} with \cref{thm:kloosterman-norm}, and using
+\[
+UV=P=Hq,
+\]
+recovers the whole missing material factor and yields the neutral fixed-modulus scale
+\[
+|T_q|\ll qN^{o(1)}.
+\]
+The global packet therefore reaches $N^{1+o(1)}$ rather than losing $H^{1/2}$.
+
+\begin{theorem}[Pre-Cauchy U1 reduction]\label{thm:u1-reduction}
+On every compact $K_\beta\Subset(9/16,7/12)$ the prime-residual U1 packet can be organized so that all generic Type-I and complete-vector Type-II costs are neutral or power-harmless.  The only missing analytic input is a coefficient-specific covariance gain in the physical aggregate \cref{eq:u1Tq} before the Stage-A/Stage-B positive split.
+\end{theorem}
+
+A convenient sufficient target is
+\begin{equation}\label{eq:u1-target}
+\left|\frac1H\sum_{q\in\cQ_{\rm phys}}
+\frac{b_q}{q}\sum_{z,k}\Gamma_q(z)\widehat B_q(k)S(z,k;q)\right|
+\ll_{K_\beta}NH^{-\theta}N^{o(1)}
+\end{equation}
+for any fixed $\theta>0$.
+
+\begin{remark}
+The importance of \cref{eq:u1-target} is logical as well as quantitative.  If proved before the destructive Stage-A split, it simultaneously avoids creating the constant $A_0$ resonance and bypasses the post-$4/7$ wall.  It is therefore a strictly cleaner target than proving a post-projection estimate for $A_0$ alone.
+\end{remark}
+
+\section{M2: high factor count and two canonical covariance branches}\label{sec:m2struct}
+
+\subsection{The large-deviation factor-count theorem}
+
+Write $L=\log N$.  After the full material $H$ recovery, the coherent M2 conductor has a positive shell with a fixed finite restoration exponent $C_{\rm rest}$.  The large-factor-count tail can be controlled by an elementary moment optimization.
+
+\begin{theorem}[M2 high-$\omega$ deletion]\label{thm:m2omega}
+For every fixed $a>1$, the fully restored coherent M2 large-divisor contribution with
+\[
+\omega(d)\ge a\log L
+\]
+satisfies
+\[
+\cB_{\omega(d)\ge a\log L}^{\rm full}
+\ll_a Q^2L^{C_{\rm rest}-I(a)},
+\qquad
+I(a)=a\log a-a+1.
+\]
+Consequently, for every fixed $A>0$ there exists $a(A)>1$ such that this component is $O_A(Q^2L^{-A})$.
+\end{theorem}
+
+\begin{proof}
+For $z>1$, squarefreeness gives
+\[
+z^{\omega(n)}=\sum_{d\mid n}\mu^2(d)(z-1)^{\omega(d)}.
+\]
+Summing on the dyadic conductor shell and using the reciprocal-prime majorant gives an $L^{z-1+o(1)}$ moment.  Markov's inequality for $\omega(n)\ge a\log L$ contributes $z^{-a\log L}=L^{-a\log z}$.  The exponent is therefore
+\[
+z-1-a\log z.
+\]
+It is minimized at $z=a$, giving $-I(a)$.  Inserting this count into the exact coherent positive shell and restoring the finite fixed logarithmic budget yields the theorem.
+\end{proof}
+
+The quantifier matters: $a$ depends on the desired $A$.  Combining \cref{thm:m2omega} with a separate polylogarithmic complementary-factor collar, the hard conductor has
+\[
+\omega(r)=O_A(\log\log N)
+\]
+and a largest prime factor satisfying
+\[
+P^+(d)\ge\exp\!\left(c_A\frac{\log N}{\log\log N}\right).
+\]
+
+\subsection{Why the positive fixed-level route saturates}
+
+At one level $d$, several apparently different positive arguments are equivalent to a centered variance/fourth moment.  Call this class $P$.  On symmetric legal prime cells, exact nonprincipal orthogonality gives a lower floor of order
+\[
+\frac{P^2}{\log^2P}.
+\]
+Since the physical restoration takes a square root of this variance gain and also carries fixed logarithmic costs, a generic $P$-class theorem cannot deliver the robust second logarithm required on the whole strip.
+
+Thus only two earlier operations remain nonredundant.
+
+\begin{definition}
+The \emph{R branch} keeps the sparse inverse-prime sample before completing it to all additive residues.  The \emph{S branch} keeps the outer conductor sign and couples different levels before placing them into a positive direct sum.
+\end{definition}
+
+\begin{proposition}[Canonical M2 branch decomposition]\label{prop:m2branches}
+Modulo exact coordinate changes and fixed dyadic logarithms, every maintained M2 theorem proposal after the full-$H$ recovery belongs to one of:
+\begin{enumerate}[label=(\roman*)]
+\item the positive fixed-level class $P$, which is logarithmically saturated;
+\item the restricted-sampling class $R$;
+\item the signed cross-level class $S$.
+\end{enumerate}
+Only $R$ and $S$ are live minimal theorem classes.
+\end{proposition}
+
+\subsection{The signed cross-level normal form}
+
+After a global prime Cauchy step, the signed level energy contains a kernel $\mathcal K(D_1,D_2)$.  Complete cross-Parseval is exactly level-diagonal.  The diagonal contribution is power-smaller, and all distinct-level pairs with
+\[
+[D_1,D_2]\le P^2L^C
+\]
+are fixed-power deletable.  Hence the S branch may be restricted to
+\begin{equation}\label{eq:superlcm}
+D_1\ne D_2,
+\qquad
+[D_1,D_2]>P^2L^C.
+\end{equation}
+On this family the remaining kernel is purely the centered discrepancy of the restricted inverse-prime sample; the physical prime length is below the square root of the common lcm modulus.
+
+A scalar M\"obius reciprocal theorem at the composite modulus is not enough.  Such a theorem already provides an almost-full logarithm, but applying it coordinatewise loses the coherent material/prime geometry that had recovered the full $H$ power.  A routine Hilbert-valued extension is therefore not a new shortcut; it is essentially the S covariance itself.
+
+\subsection{Prime-level determinant factorization on the R branch}
+
+On a prime hard level, multiplicative Fourier analysis turns one fixed shifted covariance into a character of
+\[
+\Delta=hp_1'-h'p_1.
+\]
+A published quadrilinear character-sum theorem of Fouvry--Shparlinski--Xi \cite{FSX} gives a genuine fixed-shift relative saving $H^{-3/4}$.  This proves that the determinant geometry contains real oscillation.  The all-shift restoration, however, is still too costly.
+
+Let $m$ be the physical $(h,p_1)$ support size and $E$ its coefficient energy.  The clean sufficient theorem is
+\begin{equation}\label{eq:m2-balanced}
+\cE_{\rm bal}\ll E^2m^{1/2}d^{o(1)}.
+\end{equation}
+More generally $E^2m^\alpha$ suffices for
+\[
+\alpha<\frac{1-\beta}{3\beta-1}.
+\]
+
+\begin{problem}[Balanced determinant covariance]
+Prove \cref{eq:m2-balanced}, or an equivalent physical quadratic-form estimate, uniformly on compact strict M2 cells.
+\end{problem}
+
+\section{H4: exceptional quarter-power and polylogarithmic target gcds}\label{sec:h4struct}
+
+\subsection{Exceptional conductor anatomy}
+
+After exact primitive-projector reduction, a coherent real exceptional character $\chi_*$ of conductor $q_*$ may occur.  The outer coefficient has the same reciprocal $L$-function pole; a bare local sign does not cancel it.  The matched long-$k$ region above quarter power is handled by Burgess:
+\[
+K\ge q_*^{1/4+\eta},\qquad \eta>0.
+\]
+At the endpoint $K\asymp q_*^{1/4}$, ordinary fixed-$r$ Burgess has a positive conductor defect and cannot give a power saving.
+
+\begin{theorem}[Exceptional endpoint logarithmic gain]\label{thm:h4log}
+Let $\chi_*$ be the synchronized primitive real exceptional character.  On the matched H4 physical cell with $K\asymp q_*^{1/4}$ and a fixed smooth weight of the project form,
+\[
+\sum_{k\asymp K}\chi_*(k)(\log k)k^{-\beta_*}
+F\!\left(\log\frac{k^2}{m}\right)
+\ll
+(\log q_*)^{-1/100}
+\times(\text{natural weighted size}).
+\]
+\end{theorem}
+
+\begin{proof}[Mechanism]
+If a partial sum of $\chi_*$ at $x\asymp q_*^{1/4}$ exceeded the stated threshold, the printed Granville--Soundararajan zero-forcing theorem \cite{GS}, used within its allowed amplitude $\mathcal N\le(\log x)^{1/100}$, would force too many zeros near $1$.  The explicit Deuring--Heilbronn theorem \cite{BGTZ} for the already-present exceptional zero excludes all but that simple zero in a larger disk.  Abel summation transfers the prefix estimate to the physical smooth weight.
+\end{proof}
+
+The theorem is deliberately weaker than a previously conjectured iterated-log exponent.  The source range only certifies the exponent $1/100$ in the present argument.
+
+Because $\log q_*$ is itself only an iterated-logarithmic scale relative to $N$ in the H4 corridor, \cref{thm:h4log} does not pay the full fixed powers of $\log N$ in the physical restoration.  The natural next theorem is a fixed conductor-power saving.
+
+\subsection{Ordinary target-gcd tails}
+
+The prime target-gcd branch satisfies a positive tail theorem.
+
+\begin{theorem}[Prime target-gcd tail]\label{thm:h4prime}
+For every $A>0$ there exists a fixed $B_A$ such that the complete physical prime target-gcd contribution with
+\[
+p\mid c,\qquad p\ge(\log N)^{B_A}
+\]
+is $O_A(XY(\log N)^{-A})$.
+\end{theorem}
+
+\begin{proof}[Idea]
+The exact positive state envelope carries reciprocal weight $1/p$.  A polynomial-size fixed target $c$ has at most $\log|c|/\log P$ prime divisors at least $P$, hence
+\[
+\sum_{\substack{p\mid c\\p\ge P}}\frac1p
+\ll \frac{\log|c|}{P\log P}.
+\]
+Take $P=(\log N)^{B_A}$ after the fixed restoration exponent is known.
+\end{proof}
+
+For squarefree composite target-gcd states, an exact second-order prime-transfer identity removes the standalone degree-one logarithmic defect.  The same reciprocal envelope deletes all composite states with
+\[
+P^+(q)\ge(\log N)^{B_A}.
+\]
+Thus the unresolved ordinary commutator involves only polylogarithmically small target primes.
+
+\subsection{Heavy/light determinant energy}
+
+An abstract weighted diagonal can be concentrated, so a generic diagonal-deficit theorem is false.  The physical H4 packet has more structure.
+
+\begin{proposition}[Heavy/light diagonal reduction]\label{prop:h4-heavy}
+Split determinant packets according to their actual positive mass.  Light packets are arbitrarily logarithmically small by absolute summation.  On heavy packets, the combination of a fixed-polylog pointwise coefficient bound, only $O(T)$ determinant-difference slices, and a macroscopic $T^2$ physical envelope forces the diagonal contribution to be an arbitrary fixed logarithmic fraction of the packet mass after the threshold is chosen.  Hence no independent coefficient-diffuseness theorem is required.
+\end{proposition}
+
+The determinant-energy branch is therefore reduced to the signed off-diagonal shared-displacement covariance on heavy packets.
+
+\section{M1: the physical-first circle theorem}\label{sec:m1struct}
+
+\subsection{The failed proof order}
+
+The favorable-coprime circle transform has an exact primitive relative-trace formula.  M\"obius opening and Poisson produce a divisor-shell decomposition, and a fixed unfolded state gains a factor $K^{-\eta}$ on high divisor shells.  What fails is the subsequent transfer: after shellwise positivity, the original physical common-one-count density cannot be imported from the fully recombined two-delta packet.  This is an instance of \cref{prop:unfolded}.
+
+An all-sector Ramanujan transform has the same issue if used in that order.  The local finite Fourier identity is correct; the physical envelope is not available shellwise.
+
+\subsection{The corrected order}
+
+Fix the state physical first.  Insert redundant delta/circle resolutions only in a dummy common-quotient variable.  Then split the geometric trace before any physical outer positivity.
+
+\begin{theorem}[Physical-first circle deletion]\label{thm:m1circle}
+For one physical M1 state, the off-identity circle remainder satisfies
+\[
+\mathcal R_{\rm off}(\omega)\ll RQ^{-2}N^{o(1)}=Q^{-1+o(1)}
+\]
+relative to the normalized physical state.  Consequently the full physical packet obeys
+\[
+\boxed{\cM_{\rm off}\ll ARK^2Q^{-1+o(1)}}.
+\]
+\end{theorem}
+
+\begin{proof}[Sketch]
+The redundant circle variables are introduced after the common quotient is fixed, so there is no independent unfolded state whose density must later be reconstructed.  For $x\ne r_0$, each Ramanujan/circle factor is bounded by its gcd with a nonzero defect.  Summing the two circle moduli gives $Q^2N^{o(1)}$ rather than the identity scale $Q^4$, and there are only $O(R)$ material defects.  Dividing by the normalized two-circle scale yields $RQ^{-2}$.  Only then do we restore the genuine physical envelope $ARK^2$.
+\end{proof}
+
+On strict M1 cells $K=N^{\kappa+o(1)}$ with $\kappa<1/12$, the $Q^{-1}$ factor is stronger than a fixed negative power of $K$.
+
+The identity part is not another theorem target: full circle recombination is an exact reproducing operator.  After a separate $K^{-1/2+o(1)}$ deletion of semiprime-square insertions, define
+\[
+\gamma_K=\beta_K^{\ne}-\lambda_K.
+\]
+The final packet is
+\begin{equation}\label{eq:m1final}
+\cC_{\rm phys}=
+\sum_{\omega\in\cP_{\rm hard}}
+\Omega_\omega\mu(q_{1,\omega})\mu(q_{2,\omega})
+\gamma_K(b_{1,\omega})\overline{\gamma_K(b_{2,\omega})}.
+\end{equation}
+The actual--actual part admits crossed products $x_1=q_2b_1$, $x_2=q_1b_2$ with a fixed-target affine shift and exact M\"obius parity preservation.
+
+\begin{problem}[M1 prime-product covariance]
+Prove for some fixed $\delta>0$
+\[
+|\cC_{\rm phys}|\ll ARK^{2-\delta}N^{o(1)}.
+\]
+The proof must keep the centered prime-product coefficient coherent until the saving is obtained.
+\end{problem}
+
+A termwise expansion of $\gamma_1\overline{\gamma_2}$ before the gain recreates an untwisted affine Mertens-type channel and is not an acceptable shortcut.
+
+\section{I30: coherent q is a no-tax frame}\label{sec:i30struct}
+
+The I30 route contains a product-character $q$ transform.  An earlier normalization mistake interpreted the removal of a blind q-Cauchy factor as a new physical $Q^{-1}$ saving.  The full frame calculation shows otherwise.
+
+\begin{theorem}[I30 q-frame normalization]\label{thm:i30frame}
+The coherent product-character q frame has constant-scale positive energy over a dyadic q family.  It removes the factor $Q$ which a blind q-Cauchy step would pay relative to the same diagonal Hilbert mass, but it does not supply an additional physical factor $Q^{-1}$ below the hostile $P^6$ baseline.
+\end{theorem}
+
+A sufficient new physical calibration is of the form
+\begin{equation}\label{eq:i30cal}
+M_Q\mathcal D_Q^{I30}\ll P^6/Q,
+\end{equation}
+but \cref{eq:i30cal} is a genuine restriction theorem for the actual I30 coefficient image.
+
+The transverse geometry also admits a clean no-go.  After the repaired pair parametrization, formal cusp/spectral/source labels which do not change the actual discriminant cannot be counted as new fibers.  Equal-slope common-integer-discriminant families remain only critical size $P^{1+o(1)}$, even after compatible polynomial lifts.  Moving the product conductor alone is likewise insufficient if one freezes it before positive Bessel.
+
+The most faithful open theorem therefore fuses q calibration and transverse spreading.
+
+\begin{problem}[Fused I30 physical graph restriction]\label{prob:i30}
+Prove a weighted restriction/relative-trace theorem on the actual physical graph in $(q,d,C,\Delta,h)$ which simultaneously gives the calibration \cref{eq:i30cal} and a positive moving conductor/discriminant power before positivity.
+\end{problem}
+
+\section{A common pattern: critical positivity versus physical covariance}
+
+The five routes above share a recurring architecture.
+
+\begin{enumerate}
+\item Exact transformations recover a large apparent power loss: the U1 half-material factor, the M2 material $H$, M1's circle-sector geometry, or I30's blind q tax.
+\item A positive coefficient-uniform norm then reaches a critical line but cannot cross it.  In U1 the Kloosterman matrix norm is exactly saturated.  In M2 the self-fourth class has a diagonal floor.  In I30 the q frame has constant-scale energy.
+\item The remaining saving must exploit the actual arithmetic coefficient before that coefficient is flattened into a generic Hilbert vector.
+\end{enumerate}
+
+This suggests a useful research heuristic: when a route has reached a positive critical norm, the next step should not automatically be ``a stronger large sieve.''  One should first identify the lowest-dimensional physical relation which the generic norm forgot.  In the present project those relations are a ratio collision, a determinant $hp_1'-h'p_1$, a target-gcd transfer commutator, a prime-product centered coefficient, or a moving discriminant/conductor graph.
+
+\section{Summary of theorem-strength outputs}
+
+\begin{center}
+\small
+\begin{tabular}{p{0.17\textwidth}p{0.28\textwidth}p{0.43\textwidth}}
+\toprule
+Route & Proved structural result & Remaining theorem \\
+\midrule
+U1 & Exact pre-Cauchy normal form; Type-I $4/7$ wall removed; full half-material loss recovered; Kloosterman norm exactly saturated & any fixed physical $H^{-\theta}$ covariance before Stage A/B \\
+M2 & high-$\omega$ arbitrary-log deletion; P/R/S canonicalization; fixed-shift determinant saving & balanced restricted-sampling energy or signed super-lcm covariance \\
+H4 & Burgess above quarter; exact-quarter $(\log q_*)^{-1/100}$; large target-gcd tails deleted; heavy/light diagonal reduction & quarter-power power saving, polylog-prime commutators, heavy offdiagonal covariance \\
+M1 & physical-first $Q^{-1+o(1)}$ offidentity circle deletion; square layer deleted & circle-free centered distinct-semiprime insertion covariance \\
+I30 & q frame no-tax normalization; false entropy sources removed & fused physical graph restriction-relative trace \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Conclusion}
+
+The results in this paper are deliberately structural.  They do not amount to a proof of binary Goldbach, but they turn several broad analytic obstacles into specific theorem statements and eliminate a number of tempting false shortcuts.
+
+The most striking positive lesson is that exact proof order matters as much as raw exponent strength.  Moving a Cauchy step, retaining a sparse sample before Parseval, or fixing the physical state before an auxiliary circle transform can recover a factor which looked inaccessible in a later positive normalization.  The most important negative lesson is complementary: once a physical sign, one-count, or discriminant coordinate has been erased by positivity, it cannot be restored for free.
+
+The current frontier is therefore dominated by coefficient-specific covariance theorems.  Establishing even one of them in its physical form would represent a qualitatively new step beyond the generic large-sieve and moment inputs currently available.
+
+\begin{center}
+\textbf{Binary Goldbach remains open.}
+\end{center}
+
+\begin{thebibliography}{99}
+
+\bibitem{Lichtman}
+J.~D.~Lichtman,
+\newblock Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier,
+\newblock arXiv:2309.08522 (2023).
+
+\bibitem{Maynard}
+J.~Maynard,
+\newblock Primes in arithmetic progressions to large moduli II: well-factorable estimates,
+\newblock \emph{Mem. Amer. Math. Soc.} 306 (2025), no.~1543.
+
+\bibitem{HeathBrownCircle}
+D.~R.~Heath-Brown,
+\newblock A new form of the circle method, and its application to quadratic forms,
+\newblock \emph{J. Reine Angew. Math.} 481 (1996), 149--206.
+
+\bibitem{HeathBrownBurgess}
+D.~R.~Heath-Brown,
+\newblock Burgess's bounds for character sums,
+\newblock arXiv:1203.5219v2 (2012).
+
+\bibitem{GS}
+A.~Granville and K.~Soundararajan,
+\newblock Large character sums: Burgess's theorem and zeros of $L$-functions,
+\newblock arXiv:1501.01804v2 (2017).
+
+\bibitem{BGTZ}
+K.~Benli, S.~Goel, H.~Twiss, and A.~Zaman,
+\newblock Explicit Deuring--Heilbronn phenomenon for Dirichlet $L$-functions,
+\newblock arXiv:2410.06082v3 (2026).
+
+\bibitem{Irving}
+A.~J.~Irving,
+\newblock Average bounds for Kloosterman sums over primes,
+\newblock arXiv:1301.6372 (2013).
+
+\bibitem{BP}
+V.~Blomer and A.~Pascadi,
+\newblock Bilinear forms with Kloosterman sums via quadratic characters,
+\newblock arXiv:2607.24311 (2026).
+
+\bibitem{FSX}
+E.~Fouvry, I.~E.~Shparlinski, and P.~Xi,
+\newblock Quadrilinear character-sum estimates used in the determinant covariance interface,
+\newblock \emph{Rev. Mat. Iberoam.} 41 (2025), Theorem~2.7.
+
+\end{thebibliography}
+
+\end{document}

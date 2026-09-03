@@ -1,0 +1,608 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink,capitalize,noabbrev]{cleveref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PP}{\mathbb P}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\e}{\mathrm e}
+
+\title{A Fixed-Target Restricted Goldbach Theorem\\
+with Factor-Ratio Exponent $0.75105467531$}
+\author{Working research draft}
+\date{3 September 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give an internally audited fixed-target restricted Goldbach argument.  For every sufficiently large even integer $N$ we obtain primes $P,q$ and $r\in\{1\}\cup\PP$ such that
+\[
+N=P+rq,\qquad r\le q^{0.75105467531}.
+\]
+The result is much weaker than binary Goldbach.  It is obtained by comparing a published fixed-target Chen-type lower count with a repaired upper bound for the bad semiprime complements $rq$ satisfying $r>q^{a-1}$.  The new ingredient beyond an earlier repaired one-Buchstab threshold is a source-legal three-exposed-prime Buchstab correction using the top-three-prime well-factorable anatomy in Lichtman's large-modulus distribution theorem.  We isolate a rational box on which the nonconsecutive distinguished product $pq$ is the unique source winner, prove the old two-exposed level first covers every physical third prime, freeze the running third Buchstab cutoff in the sign-safe direction, and preserve exact one-count.  The third-layer saving is combined with a disjoint two-prime core and an independently interval-certified base coefficient.  At $a=1.75105467531$ the normalized bad upper coefficient lies below the fixed-target lower coefficient $1.9728$ by more than $4.2486\cdot10^{-11}$.  The source geometry, numerical certificate, and full fixed-$N$ endgame were separately reconstructed in strict-blind, hostile, interval, and end-to-end audits inside the project.  This manuscript records that maintained theorem chain; it does not claim external peer review or a proof of binary Goldbach.
+\end{abstract}
+
+\begin{center}
+\fbox{\parbox{0.93\textwidth}{\textbf{Scope.}  The theorem below is literature-dependent.  We use current primary versions of the well-factorable distribution results and a published fixed-target lower theorem.  The contribution of this draft is the repaired source attachment, explicit two-/three-Buchstab cells, exact sign/one-count ledger, and certified coefficient comparison.  Binary Goldbach remains open.}}
+\end{center}
+
+\section{Statement of the theorem}
+
+\begin{definition}
+For $1<a<2$, call a semiprime complement $rq$ with $r,q\in\PP$ and $r\le q$ \emph{$a$-bad} if
+\[
+r>q^{a-1}.
+\]
+Let $B_a(N)$ be the once-counted number of representations
+\[
+N=P+rq,
+\qquad P,r,q\in\PP,
+\qquad r\le q,
+\qquad r>q^{a-1}.
+\]
+\end{definition}
+
+\begin{theorem}\label{thm:main}
+Let
+\[
+a_0=1.75105467531.
+\]
+For every sufficiently large even integer $N$, there exist primes $P,q$ and $r\in\{1\}\cup\PP$ such that
+\[
+N=P+rq,
+\qquad r\le q^{a_0-1}=q^{0.75105467531}.
+\]
+\end{theorem}
+
+The proof compares $B_{a_0}(N)$ with a fixed-target count $D_{1,2}(N)$ of prime plus $P_2$ representations.  In the normalization used here, Li's published lower theorem gives
+\begin{equation}\label{eq:li-lower}
+D_{1,2}(N)\ge \frac{1233}{625}C(N)\frac{N}{(\log N)^2}
+=1.9728\,C(N)\frac{N}{(\log N)^2}
+\end{equation}
+for every sufficiently large fixed even $N$.  Here $C(N)$ is the common Goldbach singular-series factor.
+
+We shall prove
+\begin{equation}\label{eq:bad-main}
+B_{a_0}(N)
+\le \left(1.9728-\delta_0+o(1)\right)
+C(N)\frac{N}{(\log N)^2},
+\qquad
+\delta_0>4.2486\times10^{-11}.
+\end{equation}
+After removing $O(1)$ endpoints, \cref{eq:li-lower,eq:bad-main} imply that at least one $P_2$ complement is not $a_0$-bad.
+
+\section{External analytic interfaces}
+
+The proof uses three primary external interfaces.
+
+\subsection{Large-modulus distribution}
+
+At Goldbach residue exponent one and spectral exponent $7/32$, the load-bearing one-factor anatomy from Lichtman's large-modulus distribution theorem \cite{Lichtman} is
+\begin{equation}\label{eq:theta}
+\vartheta(t)=
+\min\left\{
+\frac{1+t}{2},
+\frac{32-34t}{39},
+\frac{57}{64}-\frac{3t}{2}
+\right\}.
+\end{equation}
+The theorem is used with three well-factorable modulus blocks $Q_1,Q_2,Q_3$ and literal negative $\eps$ reserves.  We therefore introduce a fixed source shrink
+\begin{equation}\label{eq:theta-star}
+\eps=10^{-10},
+\qquad
+\vartheta_*(t)=\vartheta(t)-20\eps.
+\end{equation}
+
+For the top three exposed primes $t_1\ge t_2\ge t_3$, the source contains ordinary subset terms, two greedy terms $w$, and two gated nonconsecutive terms.  On the branch relevant here,
+\begin{align}\label{eq:three-source}
+\vartheta(t_1,t_2,t_3)=\max\{&
+\vartheta(t_1),\vartheta(t_2),\vartheta(t_1+t_2),\vartheta(t_1+t_2+t_3),
+\nonumber\\
+& w(t_1,t_2,t_3),w(t_1,t_3,t_2),
+\nonumber\\
+& \psi(\vartheta(t_1+t_3),t_1+2t_2+t_3),
+\nonumber\\
+& \psi(\vartheta(t_2+t_3),2t_1+t_2+t_3)\},
+\end{align}
+where $\psi(X,Y)=X$ if $X\ge Y$ and $0$ otherwise.  The last term is the primary-source nonconsecutive case in which the product of the second and third exposed primes is the distinguished block.
+
+Maynard's triply well-factorable framework \cite{Maynard} supplies the underlying three-block convolution architecture.  We use the sharper source anatomy \cref{eq:theta,eq:three-source} from Lichtman's primary source \cite{Lichtman}.
+
+\subsection{Linear sieve}
+
+Let $F,f$ be the standard dimension-one upper and lower linear-sieve functions and normalize
+\[
+\Phi(u)=\frac{F(u)}{2\e^\gamma},
+\qquad
+\phi(u)=\frac{f(u)}{2\e^\gamma}.
+\]
+The standard differential system gives
+\begin{equation}\label{eq:dde}
+(u\Phi(u))'=\phi(u-1).
+\end{equation}
+On $2\le u\le4$,
+\begin{equation}\label{eq:lower-branch}
+\phi(u)=\frac{\log(u-1)}u.
+\end{equation}
+This explicit branch is the only lower-sieve formula needed for the new third-prime core; we use the published formulation in \cite{MZ}.
+
+\subsection{The fixed-target lower theorem}
+
+We use the published fixed-target lower theorem of Li \cite{Li}, recorded in \cref{eq:li-lower}.  The $P_2$ convention counts integers with at most two prime factors with multiplicity, so prime squares are included.  This will match the canonical orientation $r\le q$ exactly; no factor of two is introduced.
+
+\section{The repaired one-Buchstab coefficient}
+
+The previously audited fixed-target upper architecture produces a normalized coefficient
+\begin{equation}\label{eq:K417}
+K_{417}(a)=K_0(a)-E_+(a)+E_-(a),
+\qquad
+K_0(a)=4\bigl(2-a-\log(a-1)\bigr).
+\end{equation}
+The correction $-E_++E_-$ is the sum of six explicit one-dimensional integrals, with fixed rational branch points
+\[
+\frac19,\quad \frac{25}{128},\quad \frac{19}{96},\quad
+\frac15,\quad \frac29,\quad \frac13
+\]
+and moving endpoints $2/a-1$ and $2-a$.
+
+The exact integral list is encoded in the accompanying interval certificate used for the maintained Route417 theorem.  For the present theorem we need two facts already independently established and then rechecked in the Wave38 interval gate:
+
+\begin{enumerate}
+\item $K_{417}(a)$ is strictly decreasing on a fixed neighborhood of $a_0$;
+\item at $a_0$ its excess above $1.9728$ has the rigorous enclosure
+\begin{equation}\label{eq:K417-target}
+K_{417}(a_0)-1.9728
+\in
+[0.0000102782736166089817\ldots,
+ 0.0000102782736166089818\ldots].
+\end{equation}
+\end{enumerate}
+
+The role of the Buchstab refinements is therefore to construct physically disjoint safe subtractions whose total exceeds the number in \cref{eq:K417-target}.
+
+\section{The promoted two-prime core}
+
+The first additional subtraction comes from an explicit source-shrunk two-exposed-prime core.  Its physical exponent cell lies in
+\[
+\frac19\le s\le\frac{147}{1280},
+\qquad
+\frac{1-s}{11}\le v\le\frac{25}{128}-s,
+\]
+with a finite rational inscribed partition used for the interval certificate.
+
+The independent Wave38 scalar reconstruction gives
+\[
+E_{2,\rm core}
+\in
+[0.0000102473827162711022\ldots,
+ 0.0000102473853546621272\ldots].
+\]
+For the end-to-end theorem we deliberately use the slightly smaller rational value inherited from the earlier promoted gate,
+\begin{equation}\label{eq:S2}
+S_2=
+\frac{25618356351569}{2500000000000000000}
+=1.02473425406276\times10^{-5}.
+\end{equation}
+This core is source-shrunk and its moving second cutoff has already been frozen in the sign-safe direction.
+
+\section{The third-prime source box}
+
+Let
+\begin{equation}\label{eq:box}
+\cB=\left\{(s,v,w):
+\frac{223}{2000}\le s\le\frac9{80},
+\quad
+\frac{997}{10000}\le v\le\frac{1001}{10000},
+\quad
+\frac{947}{10000}\le w\le\frac{951}{10000}
+\right\}.
+\end{equation}
+The ordering is strict.  In particular $s>v>w$ throughout $\cB$.
+
+Let
+\[
+\mu=\frac{25}{128}.
+\]
+The box is chosen so that $v+w<\mu<s+v$.  Hence the source anatomy in \cref{eq:theta} is on fixed affine branches:
+\begin{align*}
+\vartheta(s)&=\frac{1+s}{2},
+&\vartheta(v)&=\frac{1+v}{2},
+&\vartheta(v+w)&=\frac{1+v+w}{2},
+\\
+\vartheta(s+v)&=\frac{57}{64}-\frac32(s+v),
+&\vartheta(s+w)&=\frac{57}{64}-\frac32(s+w),
+&\vartheta(s+v+w)&=\frac{57}{64}-\frac32(s+v+w).
+\end{align*}
+The greedy terms are also on fixed branches, and both $\psi$ gates are active on the entire rational box.
+
+\begin{lemma}[Unique three-prime source winner]\label{lem:winner}
+On $\cB$, the unique maximum in the complete source formula \cref{eq:three-source} is
+\[
+\psi(\vartheta(v+w),2s+v+w)=\vartheta(v+w).
+\]
+Equivalently, the distinguished nonconsecutive source factor is $Q_2=pq$.  The minimum gap from the winner to every competitor is at least
+\[
+\frac{127}{8000}.
+\]
+\end{lemma}
+
+\begin{proof}
+Once all branches are proved affine on $\cB$, it is legitimate to evaluate extrema at the rational vertices.  The exact minimum winner-minus-competitor gaps are
+\[
+\frac{819}{20000},\quad
+\frac{947}{20000},\quad
+\frac{187}{8000},\quad
+\frac{6617}{40000},\quad
+\frac{5609}{160000},\quad
+\frac{5909}{160000},\quad
+\frac{127}{8000}.
+\]
+The last value is the smallest.  The source gate itself has still larger room:
+\[
+\vartheta(v+w)-(2s+v+w)\ge\frac{887}{5000}.
+\]
+\end{proof}
+
+The literal source shrink \cref{eq:theta-star} is tiny compared with these rational margins.  If the distinguished exponent is $t$ and a medium factor has exponent $\nu$, we choose
+\[
+A=\nu-2\eps,
+\qquad B=t,
+\qquad C=\vartheta_*(t)-t-\nu+2\eps.
+\]
+Direct substitution into the load-bearing distribution proposition leaves positive reserves, including $28\eps$, $22\eps$, and $(247/8)\eps$.  The total level also stays a fixed distance below the relevant factorization ceilings.
+
+\section{The old level must cover every third prime first}
+
+Let
+\[
+\Theta_2^*=\vartheta(s+v)-20\eps,
+\qquad
+\Theta_3^*=\vartheta(v+w)-20\eps.
+\]
+A sign-safe third-layer replacement is legal only if the old second-layer coefficient is first reconstructed on the \emph{complete} physical family of third primes $0<w<v$.
+
+Put $\ell p$ in the old distinguished source block.  A third prime may be assigned to a complementary source factor if
+\[
+\Theta_2^*>s+v+2w.
+\]
+The worst case is $w=v$.  Exact rational arithmetic on $\cB$ gives
+\begin{equation}\label{eq:old-cover}
+\Theta_2^*-(s+3v)
+\ge\frac{79462499}{500000000}>0.
+\end{equation}
+Thus the old source level covers every physical third-prime state before any favorable local replacement is made.
+
+On the retained box the new $Q_2=pq$ source gate gives
+\begin{equation}\label{eq:new-gate}
+\Theta_3^*-(2s+v+w)
+\ge\frac{88699999}{500000000}>0,
+\end{equation}
+and the source-level improvement is
+\begin{equation}\label{eq:level-gain}
+\Theta_3^*-\Theta_2^*
+=\vartheta(v+w)-\vartheta(s+v)
+\ge\frac{187}{8000}>0.
+\end{equation}
+
+The order of \cref{eq:old-cover,eq:new-gate} is the main sign firewall: the old coefficient is first valid everywhere; only then is it improved on a disjoint subbox.
+
+\section{Moving-cutoff freezing and Buchstab signs}
+
+The running third Buchstab cutoff requires $S(\cA_{\ell pq},q)$.  Partition $q$ into multiplicative packets
+\[
+Y<q\le Y(1+\eta_B),
+\qquad
+\eta_B=(\log N)^{-B}.
+\]
+Then
+\[
+S(\cA_{\ell pq},q)
+=
+S(\cA_{\ell pq},Y)
+-
+\sum_{Y\le r<q}S(\cA_{\ell pqr},r).
+\]
+We need a lower bound for the left side.  Therefore the frozen first term is lower-sieved and the positive correction is upper-bounded.  This is the unfavorable direction.  After dropping residual sifting restrictions only inside this positive error,
+\[
+E_{\rm freeze,3}
+\ll \eta_BN+\eta_BN^{s+v+2w+o(1)}.
+\]
+On $\cB$,
+\[
+s+v+2w\le\frac{1007}{2500}<1,
+\]
+so for every prescribed $A$ one chooses fixed $B$ large enough to obtain
+\[
+E_{\rm freeze,3}\ll_A N(\log N)^{-A}.
+\]
+
+The physical bad-semiprime Buchstab chronology is
+\begin{equation}\label{eq:buchstab-sign}
+\boxed{-S_\ell+S_{\ell p}-S_{\ell pq}.}
+\end{equation}
+The old level first rebuilds the complete $S_{\ell p}$ coefficient.  On $\cB$, the stronger third-prime source level increases a lower bound for $S_{\ell pq}$; since this term is subtracted in \cref{eq:buchstab-sign}, the final bad upper coefficient decreases.
+
+No M\"obius, Heath--Brown, spectral, $\kappa$, or root-number sign is reused after an absolute discrepancy estimate.  The only favorable sign used by the new correction is the physical Buchstab sign still visible in \cref{eq:buchstab-sign}.
+
+\section{Exact one-count and disjointness}
+
+After freezing the third cutoff, the residual lower-sieve modulus $d$ satisfies
+\[
+P^+(d)<Y<q<p<\ell.
+\]
+Thus the largest three prime factors of $\ell pqd$ are exactly $\ell,p,q$.  The map
+\[
+(\ell,p,q,d)\longmapsto \ell pqd
+\]
+is injective on the physical support.  There is no factor $2$, $3$, or $3!$.
+
+The promoted two-prime core satisfies
+\[
+v\le\mu-s.
+\]
+Our third-prime box begins strictly above that wall:
+\begin{equation}\label{eq:disjoint}
+\frac{997}{10000}+\frac{223}{2000}-\frac{25}{128}
+=\frac{1271}{80000}>0.
+\end{equation}
+Hence the safe two-prime saving $S_2$ and the third-prime saving below are physically disjoint and may be added without double counting.
+
+\section{The third-prime coefficient}
+
+For fixed $(s,v,w)$ define
+\[
+u_0=\frac{\Theta_2^*-s-v-w}{w},
+\qquad
+u_1=\frac{\Theta_3^*-s-v-w}{w}.
+\]
+Exact corner arithmetic gives
+\[
+2<u_0<u_1<4
+\]
+throughout $\cB$.  Therefore the lower-sieve function is explicitly \cref{eq:lower-branch}.
+
+The derivative identity \cref{eq:dde} gives
+\[
+\frac{d}{dw}\left[\frac{\Phi(D/w)}{w}\right]
+=-\frac{\phi((D-w)/w)}{w^2},
+\]
+which explains the physical $w^{-2}$ third-Buchstab density.
+
+The exact three-dimensional integral over $\cB$, with the source-shrunk old and new levels, was independently evaluated by monotone endpoint bounds and outward interval arithmetic.  The enclosure is
+\[
+E_{3,\cB}
+=3.0973591954777532721\ldots\times10^{-8}
+\]
+with rigorous lower and upper endpoints agreeing far beyond the displayed precision.  We use the strict downward rational truncation
+\begin{equation}\label{eq:S3}
+S_3=
+\frac{3097359195477}{10^{20}}
+=3.097359195477\times10^{-8}.
+\end{equation}
+
+Combining \cref{eq:S2,eq:S3} and the exact disjointness \cref{eq:disjoint},
+\begin{equation}\label{eq:Stotal}
+S_2+S_3
+=1.027831613258237\times10^{-5}.
+\end{equation}
+
+\section{Certified coefficient sign at the target}
+
+Substituting $a_0=1.75105467531$ into an independent outward interval engine for \cref{eq:K417}, the repaired base excess is enclosed as in \cref{eq:K417-target}.  Subtracting the rational safe constants \cref{eq:Stotal} gives
+\[
+K_{417}(a_0)-S_2-S_3-1.9728
+\in
+[-4.2515973389,-4.2486071709]\times10^{-11}.
+\]
+In particular
+\begin{equation}\label{eq:delta0}
+1.9728-\{K_{417}(a_0)-S_2-S_3\}
+>4.2486071709\times10^{-11}.
+\end{equation}
+The gap is small but fixed independently of $N$.
+
+A separate interval reconstruction of the same explicit cores gives the root bracket
+\[
+1.75105467530<a_{23,\rm core}<1.75105467531,
+\]
+and, with a finer panelization,
+\[
+1.7510546753009446<a_{23,\rm core}<1.7510546753009447.
+\]
+We do not use the tighter decimal in the theorem statement because the complete independent end-to-end audit was deliberately run at $a_0=1.75105467531$.
+
+\section{Fixed-target cleanup}
+
+We record the parts of the proof which are easy to lose when only the main coefficient is displayed.
+
+\subsection{Proper analytic prime powers}
+
+After Abel/partial summation, replacing $\Lambda/\log$ weights by prime indicators creates terms with at least one proper analytic prime power.  The audited AP-specific cleanup gives
+\[
+o_A\!\left(N(\log N)^{-A}\right)
+\]
+for every fixed $A$.  The physical square semiprime $r=q$ is not discarded by this step.
+
+\subsection{Integer endpoints}
+
+The fixed-target $P_2$ count may contain the endpoint $N-P=1$; removing it costs at most one representation.  The terminal value $N-rq=1$ likewise contributes only $O(1)$.
+
+\subsection{False composite terminal survivors}
+
+The terminal sieve omits primes dividing the fixed target $N$.  If a positive composite $m=N-rq$ survives, its least prime factor divides $N$.  That prime also divides $rq$, hence is $r$ or $q$.  Thus every false composite survivor lies in the positive error family
+\[
+\{r\mid N\}\cup\{q\mid N\},
+\]
+which is negligible after the fixed-target divisor count and dyadic normalization.
+
+\subsection{Singular-series normalization}
+
+The lower theorem and upper bad count use the same $C(N)$ normalization.  No ordered/unordered conversion is required because the bad semiprime is canonically oriented by $r\le q$.  A square $r=q$ is counted once.  Prime complements correspond to $r=1$ and are automatically good.
+
+\section{Proof of \cref{thm:main}}
+
+Combining the repaired base upper coefficient with the disjoint safe subtractions yields
+\[
+B_{a_0}(N)
+\le
+\left(K_{417}(a_0)-S_2-S_3+o(1)\right)
+C(N)\frac{N}{\log^2N}.
+\]
+By \cref{eq:delta0}, the main coefficient is below $1.9728$ by the fixed amount $\delta_0>4.2486\times10^{-11}$.
+
+Fix all source-shrink, packet, compact-support and cleanup parameters first.  Then take the fixed adversarial even $N$ sufficiently large that the normalized total $o(1)$ error is below $\delta_0/3$, while the $O(1)$ endpoint contribution is below another $\delta_0/3$ main-scale unit.  We obtain
+\[
+B_{a_0}(N)
+<
+\frac{1233}{625}C(N)\frac{N}{\log^2N}-1
+\le D^*_{1,2}(N),
+\]
+where $D^*_{1,2}(N)$ is the lower count with the possible complement $1$ removed.
+
+Therefore at least one $P_2$ complement is not $a_0$-bad.  If it is prime, take $r=1$.  If it is composite, write it uniquely as $rq$ with $r\le q$; then non-badness gives
+\[
+r\le q^{a_0-1}.
+\]
+This proves \cref{thm:main}.  \qed
+
+\section{Audit and reproducibility ledger}
+
+The theorem was not promoted from a single discovery calculation.  The project required the following independent gates.
+
+\begin{enumerate}
+\item A strict-blind child independently recovered a legal third-prime action without reading the discovery result before freezing its provisional analysis.
+\item A hostile child re-read the primary source and found a genuine presentation gap: corner evaluation is not enough until all piecewise source branches are proved fixed.  It repaired this gap and proved the unique $pq$ winner on the whole box.
+\item A separate interval child rebuilt the base, two-prime, and third-prime numerical certificates from formulas rather than importing the earlier numerical scripts.
+\item An end-to-end child rechecked source shrink, old-family coverage, signs, moving cutoff, one-count, disjointness, proper prime powers, terminal survivors, singular series, and the fixed-target lower comparison.
+\end{enumerate}
+
+The finite computations certify only explicit constants after the analytic reduction.  They do not replace the distribution theorems or asymptotic sieve arguments.
+
+\section{Unpromoted further improvements}
+
+We record two stronger candidates because they indicate that the maintained decimal is not obviously the limit of the present source theorem.
+
+\subsection{Candidate $a=1.75103497$}
+
+A larger third-prime source enumeration gives an explicit physically disjoint subfamily with
+\[
+E_3>0.00018
+\]
+and a conservative crossing
+\[
+1.75103496<a<1.75103497.
+\]
+The child proving this statement also warns that it has not globally optimized the complete two-/three-prime source polytope.  An independent hostile reconstruction is required before this decimal is promoted.
+
+\subsection{Candidate $a=1.75099$}
+
+A separate discovery finds a disjoint post-peak two-Buchstab region with
+\[
+E_{\rm post}\ge0.0006434415127279316\ldots
+\]
+while
+\[
+K_{417}(1.75099)-1.9728
+\le0.0006007536584346179\ldots.
+\]
+The resulting internal margin exceeds $4.26\times10^{-5}$, much larger than \cref{eq:delta0}.  This is a strong candidate theorem, but it is not used in the proof above and has not yet received the required independent hostile duplicate.
+
+\section{Concluding remarks}
+
+The numerical improvement from $1.7510548$ to $1.75105467531$ is small, but its conceptual content is useful.  It verifies that the top-three-prime well-factorable anatomy can be inserted into a fixed-target Buchstab chain without losing one-count or sign chronology, and that nonconsecutive source factors such as $pq$ can give a genuine local improvement after the old family is first reconstructed everywhere.
+
+The stronger unpromoted cells suggest that a full finite-dimensional optimization of all source-legal two-, three-, and possibly four-exposed-prime actions may yield a more visible improvement.  That optimization should be treated as a separate theorem project with the same hostile audit standard.
+
+Binary Goldbach is not proved here.
+
+\appendix
+
+\section{Exact rational margins on the third-prime box}
+
+For reference, the hostile source audit establishes the following whole-box inequalities before any numerical quadrature is used:
+\begin{align*}
+\mu-(v_1+w_1)&=\frac9{80000}>0,\\
+(s_0+v_0)-\mu&=\frac{1271}{80000}>0,\\
+\vartheta(v+w)-(2s+v+w)&\ge\frac{887}{5000}>0,\\
+\Theta_2^*-(s+3v)&\ge\frac{79462499}{500000000}>0,\\
+\Theta_3^*-(2s+v+w)&\ge\frac{88699999}{500000000}>0,\\
+\Theta_3^*-\Theta_2^*&\ge\frac{187}{8000}>0.
+\end{align*}
+The unique-source-winner minimum gap is $127/8000$.  These fixed rational gaps are enormously larger than the chosen $20\eps=2\times10^{-9}$ source shrink.
+
+\section{Claim-status table}
+
+\begin{center}
+\small
+\begin{tabular}{p{0.53\textwidth}p{0.37\textwidth}}
+\toprule
+Claim & Status in this draft \\
+\midrule
+Lichtman/Maynard well-factorable distribution interface & external literature input, primary-source audited \\
+Linear-sieve differential formulas & external standard/published input \\
+Li fixed-target coefficient $1.9728$ & external published input \\
+Repaired Route417 coefficient and monotonicity & internally maintained prior theorem \\
+Two-prime subtraction $S_2$ & internally promoted prior theorem \\
+Whole-box $Q_2=pq$ source winner & proved here from audited source formula \\
+Old-level complete third-prime coverage & proved here \\
+Moving third cutoff error & proved here, arbitrary-log \\
+Exact one-count/disjointness & proved here \\
+Third-prime integral $S_3$ & finite-verified after analytic reduction \\
+Final coefficient gap at $a_0$ & independent outward interval certificate \\
+Fixed-$N$ representation consequence & internally end-to-end audited \\
+Candidate $1.75103497$ & not promoted \\
+Candidate $1.75099$ & not promoted \\
+Binary Goldbach & open \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{99}
+
+\bibitem{Chen}
+J.~R.~Chen,
+\newblock On the representation of a large even integer as the sum of a prime and the product of at most two primes,
+\newblock \emph{Sci. Sinica} 16 (1973), 157--176.
+
+\bibitem{Lichtman}
+J.~D.~Lichtman,
+\newblock Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier,
+\newblock arXiv:2309.08522 (2023).
+
+\bibitem{Maynard}
+J.~Maynard,
+\newblock Primes in arithmetic progressions to large moduli II: well-factorable estimates,
+\newblock \emph{Mem. Amer. Math. Soc.} 306 (2025), no.~1543.
+
+\bibitem{MZ}
+K.~Matom\"aki and S.~Zuniga-Alterman,
+\newblock Weighted sieves with switching,
+\newblock \emph{Math. Proc. Cambridge Philos. Soc.} 179 (2025), 351--372.
+
+\bibitem{Li}
+R.~Li,
+\newblock On Chen's theorem, Goldbach's conjecture and almost prime twins II,
+\newblock \emph{Mathematical Reports} 28(78) (2026), nos.~1--2.
+
+\end{thebibliography}
+
+\end{document}
