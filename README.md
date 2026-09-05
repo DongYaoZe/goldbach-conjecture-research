@@ -5,7 +5,8 @@ This is a private, adversarial research notebook for experiments around the bina
 ## Maintained entry points
 
 - `00_RESEARCH_PROTOCOL.md` -- fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_444_U1_buffered_Vaughan_and_projected_additive_uniformity.md` -- current continuation: buffered physical U1 reduction and actual unit-projected coefficient.
+- `synthesis/PARENT_ROUTE_445_tapered_moment_and_full_prime_weight_ledger.md` -- current continuation: completed taper moment and full prime-weight ledger.
+- `synthesis/PARENT_ROUTE_444_U1_buffered_Vaughan_and_projected_additive_uniformity.md` -- buffered physical U1 reduction and actual unit-projected coefficient.
 - `synthesis/PARENT_ROUTE_443_source_transfer_and_robust_shrink_repair.md` -- complete declared-input source assembly and robust old-point scalar repair.
 - `synthesis/PARENT_ROUTE_442_postpeak_independent_certificate_and_shrink_repair.md` -- independent post-peak coefficient certificate and explicit shrink repair.
 - `synthesis/PARENT_ROUTE_441_wave38_maintained_frontier_and_manuscript_checkpoint.md` -- detailed inherited Wave38 frontier.
@@ -24,6 +25,6 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 
 Goldbach remains **OPEN**. Route443 assembles the two-Buchstab source insertion under explicit inputs and repairs the old a=1.75105467531 coefficient with margin >1.638481e-6. Route442's stronger a=1.750984 point has margin >4.0278e-6 and an assembled insertion argument; the new parent assembly awaits independent adversarial review.
 
-Route444 gives an exact buffered asymmetric Vaughan reduction of the physical U1 packet: all Type I and proper-prime-power descendants are power-small; the remaining actual prime/b_Z reciprocal covariance is explicitly isolated. Additive uniformity including the large-modulus unit projector is proved, but the reciprocal covariance remains open. The active Goal continuation and fine-step records are in `outputs/PARENT_2026-09-05_U1BUFFER/NEXT.md` and `TRACE.md`.
+Route444 gives the buffered asymmetric Vaughan reduction and unit-projected additive uniformity. Route445 completes the tapered-cutoff investigation: the long complementary second moment is M/D+O((M+Z1^2)/D^2), but its logarithmic gain is consumed by the prime weight. The lowest short-coefficient interval is treated exactly; its signed ratio energy and the full reciprocal covariance remain open. The active Goal continuation and new fine-step records U016--U026 are in `outputs/PARENT_2026-09-05_U1TAPER/NEXT.md` and `TRACE.md`.
 
 Route441 retains the detailed full frontier. The project-wide theorem catalog is `synthesis/PROJECT_THEOREM_CATALOG_2026-09-03.md`, and the writing-phase entry point is `manuscripts/README.md`.

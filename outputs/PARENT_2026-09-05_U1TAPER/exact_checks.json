@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "finite exact algebra and exponent audits; no numerical claim about infinite covariance",
+  "arithmetic": "integer polynomial coefficients in formal log(prime), plus Fraction exponent arithmetic",
+  "counts": {
+    "formal_log_vaughan": 10800,
+    "support_zero": 60,
+    "boundary_formula": 60,
+    "large_prime_coefficient": 308,
+    "interval_quadratic_expansions": 20,
+    "exponent_checks": 84
+  }
+}
