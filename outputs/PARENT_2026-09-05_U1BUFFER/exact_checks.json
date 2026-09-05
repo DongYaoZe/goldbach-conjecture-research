@@ -1,0 +1,41 @@
+{
+  "status": "EXACT_IDENTITY_AND_SUPPORT_CHECKS_PASS",
+  "formal_log_Vaughan_cases": 50400,
+  "truncated_divisor_support_cases": 16724,
+  "unit_projector_identity_cases": 14400,
+  "asymmetric_parameters": [
+    {
+      "eta": "1/36",
+      "Z_exponent": "1/9",
+      "R_exponent": "1/9",
+      "error_exponent": "35/36"
+    },
+    {
+      "eta": "1/72",
+      "Z_exponent": "7/72",
+      "R_exponent": "5/36",
+      "error_exponent": "71/72"
+    },
+    {
+      "eta": "1/1000",
+      "Z_exponent": "253/3000",
+      "R_exponent": "247/1500",
+      "error_exponent": "999/1000"
+    }
+  ],
+  "ratio_lift_configurations": 40,
+  "injective_ratio_edges": 2238,
+  "exponents": {
+    "full_type_I": "35/36",
+    "minimum_ratio_denominator_margin": "1/36",
+    "maximum_V_over_Q_exponent": "-1/36",
+    "short_proper_power": "35/36",
+    "long_proper_power": "15/16",
+    "bad_target_gcd": "23/24"
+  },
+  "generic_composite_collision": [
+    "2/10",
+    "3/15"
+  ],
+  "scope": "finite identity checks and exact exponent algebra; asymptotic proofs are in RESULT.md"
+}
