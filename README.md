@@ -5,7 +5,8 @@ This is a private, adversarial research notebook for experiments around the bina
 ## Maintained entry points
 
 - `00_RESEARCH_PROTOCOL.md` -- fixed-target/adversarial proof discipline.
-- `synthesis/PARENT_ROUTE_441_wave38_maintained_frontier_and_manuscript_checkpoint.md` -- current maintained frontier after Wave38 mathematical harvest and promotion audit.
+- `synthesis/PARENT_ROUTE_442_postpeak_independent_certificate_and_shrink_repair.md` -- current continuation: independent post-peak coefficient certificate and explicit shrink repair.
+- `synthesis/PARENT_ROUTE_441_wave38_maintained_frontier_and_manuscript_checkpoint.md` -- detailed inherited Wave38 frontier.
 - `tasks/` -- child task packets and dispatch prompts.
 - `outputs/Gxxx/` -- child artifacts (`RESULT.md`, `TRACE.md`, checkers, hashes, source notes).
 - `synthesis/` -- parent integrations, route maps, theorem catalog, result genealogy, and open-theorem targets.
@@ -19,4 +20,4 @@ Child outputs are append-only in spirit. Do not rewrite a frozen `RESULT.md`; su
 
 ## Current status
 
-Goldbach remains **OPEN**. Route434 is the maintained literature-dependent restricted theorem at exponent `1.75105467531`; the stronger `1.75103497` and `1.75099` results remain candidates pending independent hostile review. Route441 is the canonical full frontier. The project-wide theorem catalog is `synthesis/PROJECT_THEOREM_CATALOG_2026-09-03.md`, and the writing-phase entry point is `manuscripts/README.md`.
+Goldbach remains **OPEN**. Route434 is the maintained literature-dependent restricted theorem at exponent `1.75105467531`; the stronger `1.75103497` and `1.75099` results remain candidates pending independent hostile review. Route442 is the current continuation; Route441 retains the detailed full frontier. Route442 proves the real-coefficient point `1.750984` with explicit shrink payment, while its full restricted representation remains candidate/conditional; the older tiny-margin shrink bookkeeping is flagged for a separate review. The project-wide theorem catalog is `synthesis/PROJECT_THEOREM_CATALOG_2026-09-03.md`, and the writing-phase entry point is `manuscripts/README.md`.
