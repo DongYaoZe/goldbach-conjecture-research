@@ -1,0 +1,355 @@
+\section{A direct U1 reduction by exact conductor blocks}\label{sec:u85}
+
+This section records Routes447--448 (U85). Its analytic input is the
+separated physical atom stated below. The finite-group lemmas and the
+restoration estimate are proved here; the upstream construction of every
+atom from the original sieve is not asserted anew. In particular, the
+two-modulus quadratic form in this section is not identified with a
+fixed-modulus Vaughan pretrace by a change of notation.
+
+\subsection{The fixed atom and the first centering}
+
+Fix a compact $K\Subset(9/16,7/12)$, $\beta\in K$, and a sufficiently large
+even integer $N$. Put
+\[
+ P=N^\beta,\quad Q=N^{1/2},\quad H=P/Q,\quad R_{\rm res}=H^2,\quad
+ G=Q/R_{\rm res}.
+\]
+Thus $PG=N/H$, $G^2H^4=N$, and $G/H^4=N^{7/2-6\beta}$ tends to infinity
+uniformly on $K$. The physical residual length $R_{\rm res}$ is unrelated
+to the Vaughan cutoff used elsewhere in the paper.
+
+\begin{definition}[Declared physical atom]\label{def:u85-atom}
+Let $\mathcal Q_{\rm phys}$ be a once-counted family of
+$q=r\pi\asymp Q$, where $r\asymp R_{\rm res}$ is squarefree with
+$\Omega(r)=7$, and $\pi\asymp G$ is prime and exceeds every residual in
+the cell. Assume that
+\begin{equation}\label{eq:u85-atom}
+ T=\frac1H\sum_{n\in I_P}\Lambda(n)
+ \sum_{\substack{q\in\mathcal Q_{\rm phys}\\h\ne0}}
+ a_{q,h}\mathbf1_{(n,q)=1}e_q(Nh\bar n),\qquad I_P\subset(P,2P],
+\end{equation}
+where $e_m(x)=\exp(2\pi i x/m)$ and
+\[
+ |a_{q,h}|\le M_Nw(|h|/H),\qquad
+ M_N=N^{o(1)},\qquad w(t)=(1+t)^{-s},\quad s>2.
+\]
+The coefficients are independent of $n$. They retain the physical masks,
+one-count convention, signs and joint $(q,h)$ dependence; rank-one
+factorization in $(q,h)$ is not assumed.
+\end{definition}
+
+The elementary bound
+\begin{equation}\label{eq:u85-divmass}
+ \sum_{\substack{h\ne0\\d\mid h}}w(|h|/H)\ll H/d\qquad(d\ge1)
+\end{equation}
+follows by comparison with the integral of the decreasing function $w$.
+It includes $d>H$ and has no additional constant term.
+Proper prime powers in \cref{eq:u85-atom} cost
+$QP^{1/2}N^{o(1)}$. We may therefore use
+$\vartheta_P(n)=(\log n)\mathbf1_{\{n\in I_P,\ n\ {\rm prime}\}}$
+below. Since $P/Q\to\infty$, these $n$ exceed every prime divisor of
+every physical modulus. All original unit conditions, including factors
+later removed from an effective conductor, then hold automatically.
+
+CRT gives
+\[
+ e_{r\pi}(Nh\bar n)
+ =e_r(Nh\bar\pi\bar n)e_\pi(Nh\bar r\bar n).
+\]
+The mean of the second factor over the unit group is
+$m_\pi(a)=1$ if $\pi\mid a$, and $-1/(\pi-1)$ otherwise.
+The centered factor $e_\pi(a\bar n)-m_\pi(a)$ is identically zero
+when $\pi\mid a$. Thus the centered atom is supported on
+$\pi\nmid Nh$, without any separate small-target-gcd assumption.
+
+\begin{lemma}[All first-centering costs]\label{lem:u85-centering}
+For \cref{def:u85-atom}, the giant-prime mean contributes
+$PR_{\rm res}N^{o(1)}$. All centering cross terms and the full
+shared-giant quadratic block restore at $P^{3/2}H^{1/2}N^{o(1)}$.
+Consequently
+\begin{equation}\label{eq:u85-first-restore}
+ |T|\ll N^{o(1)}
+ \left[QP^{1/2}+PR_{\rm res}+P^{3/2}H^{1/2}
+       +\sqrt{\frac P{H^2}|\mathcal C_{\ne}|}\right],
+\end{equation}
+where $\mathcal C_{\ne}$ uses ordered pairs with distinct giants and
+$\pi_i\nmid Nh_i$, and retains the coefficients
+$a_{q_1,h_1}\overline{a_{q_2,h_2}}$.
+\end{lemma}
+
+\begin{proof}
+If $\pi\nmid N$, \cref{eq:u85-divmass} bounds its normalized mean
+coefficient by $O(M_N/\pi)$. If $\pi\mid N$, it is $O(M_N)$.
+There are $O_K(1)$ primes $\pi\asymp G$ dividing $N$, while
+$\sum_{\pi\asymp G}1/\pi=O(1)$ even after enlargement to all integers.
+Summing $r$ and $n$ proves the first assertion.
+
+On the active support, write the inner centered sum as $X(n)+Y(n)$,
+where $X$ contains the original reciprocal phases and $Y$ the
+$1/(\pi-1)$ compensators. The bounds
+$|X|\ll HQN^{o(1)}$ and $|Y|\ll HR_{\rm res}N^{o(1)}$ give
+\[
+ \sum_n\vartheta_P(n)
+ \bigl||X+Y|^2-|X|^2\bigr|
+ \ll P^2H^3N^{o(1)}.
+\]
+This includes both cross terms and $|Y|^2$.
+For each giant, the absolute coefficient mass is $O(R_{\rm res}H
+N^{o(1)})$. Hence the shared-giant block is at most
+$PG(R_{\rm res}H)^2N^{o(1)}=P^2H^3N^{o(1)}$.
+Weighted Cauchy--Schwarz on the genuine-prime $n$ variable proves
+\cref{eq:u85-first-restore}.
+\end{proof}
+
+\subsection{Effective conductors and exact character projections}
+
+For an active pair set
+\[
+ g=(r_1,r_2),\quad r_1=ga,\quad r_2=gb,\quad (a,b)=1,\quad
+ L_0=[r_1,r_2],\quad \Pi=\pi_1\pi_2,
+\]
+\[
+ E=b\pi_2h_1-a\pi_1h_2,\quad A=NE,\quad z=(A,L_0),\quad
+ c=L_0/z,\quad C=c\Pi,\quad A_*=A/z.
+\]
+Modulo $\pi_1$, the numerator $A$ is
+$Nh_1b\pi_2\ne0$; similarly $\pi_2\nmid A$.
+Thus $(A_*,C)=1$, the phase is nonresonant, and
+\[
+ C\ge\Pi\asymp G^2,\qquad C/P\gg N^{3-5\beta}.
+\]
+Large conductor alone supplies no cancellation.
+Because $L_0$ is squarefree, if $L_1=L_0/(N,L_0)$ then
+\begin{equation}\label{eq:u85-c}
+ c=L_1/(E,L_1).
+\end{equation}
+With $A_c=A_*\bar\Pi\pmod c$ and
+$A_{\pi_i}=A_*\overline{C/\pi_i}\pmod{\pi_i}$, the pair phase is
+\[
+ e_c(A_c\bar n)
+ e_{\pi_1}(A_{\pi_1}\bar n)e_{\pi_2}(A_{\pi_2}\bar n).
+\]
+The sign of the second original side is already included in these
+numerators. For $c=1$ the residual factor is defined to be 1.
+
+\begin{theorem}[Exact-conductor block identity]\label{thm:u85-block}
+Let $c$ be squarefree and $(A_c,c)=1$. For $p\mid c$ set
+$a_p=A_c\overline{c/p}\pmod p$. For each $f\mid c$, the projection of
+$e_c(A_c\bar n)$ onto all multiplicative characters of primitive
+conductor exactly $f$ is
+\begin{equation}\label{eq:u85-block}
+ B_{c,f,A_c}(n)=
+ \frac{\mu(c/f)}{\varphi(c/f)}
+ \prod_{p\mid f}\left(e_p(a_p\bar n)+\frac1{p-1}\right),
+ \qquad(n,c)=1.
+\end{equation}
+In particular
+\begin{equation}\label{eq:u85-block-bound}
+ e_c(A_c\bar n)=\sum_{f\mid c}B_{c,f,A_c}(n),\qquad
+ |B_{c,f,A_c}(n)|\le \frac f{\varphi(c)}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+At each prime coordinate the principal projection is $-1/(p-1)$ and
+the complementary projection is $e_p(a_p\bar n)+1/(p-1)$.
+CRT and character orthogonality identify the product choosing the
+complementary projection precisely at $p\mid f$ with conductor $f$.
+Every nonprincipal character modulo a prime is primitive
+\cite{NISTCharacters}. Expanding the local products proves the
+decomposition, and
+$|e_p(a_p\bar n)+1/(p-1)|\le p/(p-1)$ proves the bound.
+At $p=2$ the complementary projection is zero, as required; empty
+products cover $c=f=1$.
+\end{proof}
+
+Writing $B_{\le Y}=\sum_{f\mid c,\ f\le Y}B_{c,f,A_c}$, we obtain
+\begin{equation}\label{eq:u85-low-sup}
+ |B_{\le Y}(n)|\ll \frac Yc N^{o(1)},\qquad
+ \sum_{f\mid c}|B_{c,f,A_c}(n)|
+ \le\frac{\sigma(c)}{\varphi(c)}\le3^{14}.
+\end{equation}
+The exponent $3/2$ in the older bound $Y^{3/2}/c$ arose from summing
+individual Gauss-coefficient absolute values. It is unnecessary for
+the complete exact-$f$ projection. The new bound is not asserted for
+an arbitrary character subset or for arbitrary weights inserted
+inside that projection.
+
+\subsection{Exact-layer mass and the residual outer sum}
+
+\begin{lemma}[Mass of an effective residual conductor]\label{lem:u85-mass}
+For fixed $r_1,r_2$ and $c\mid L_1$, the absolute taper mass of pairs
+with effective residual conductor exactly $c$ is at most
+\begin{equation}\label{eq:u85-mass}
+ M_c(r_1,r_2)\ll
+ \frac{G^2H^2c}{L_1}\tau(L_1/c).
+\end{equation}
+Moreover, over all squarefree residual pairs in the physical ranges,
+\begin{equation}\label{eq:u85-harmonic}
+ \sum_{r_1,r_2\asymp R_{\rm res}}\frac1{L_1}\ll N^{o(1)}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $d=L_1/c$. The exact layer forces $d\mid E$. Set
+$u=bh_1$, $v=ah_2$, $d_0=(d,u,v)$ and $d_1=d/d_0$.
+At a prime dividing exactly one of $u,v$, the congruence has no
+giant-prime solution. At a prime dividing both it is automatic.
+All other primes give
+$\pi_2\equiv vu^{-1}\pi_1\pmod{d_1}$.
+Since $d\ll H^4\ll G$, its integer pair count is
+$O(G^2/d_1)=O(G^2d_0/d)$, including endpoints.
+
+Expand $d_0=\sum_{e\mid d_0}\varphi(e)$.
+As $(a,b)=1$, the conditions $e\mid bh_1$ and $e\mid ah_2$ impose
+at least one factor $p$ of divisibility on $h_1,h_2$ for each $p\mid e$.
+Equation \cref{eq:u85-divmass} therefore gives
+$\sum_{h_1,h_2}w_1w_2d_0\ll H^2\tau(d)$.
+This proves \cref{eq:u85-mass}. It is valid for the infinite taper,
+not merely a hard frequency cutoff.
+
+For \cref{eq:u85-harmonic}, write $L_0=gab$ with $g,a,b$ pairwise
+coprime. Expand $(N,gab)=\sum_{d\mid N,\ d\mid gab}\varphi(d)$
+and distribute the prime factors of $d$ among $d_g,d_a,d_b$.
+Writing $g=d_gg'$, $a=d_aa'$, $b=d_bb'$, the two dyadic harmonic
+sums over $a',b'$ are $O(1)$; the $g'$ sum is $O(\log R_{\rm res})$.
+The coefficient is $\varphi(d)/d\le1$, and the number of assignments
+is bounded by $\sum_{d\mid N}3^{\omega(d)}=N^{o(1)}$.
+This pays the entire outer residual sum.
+\end{proof}
+
+\begin{theorem}[Low-conductor quadratic contribution]\label{thm:u85-low}
+In $\mathcal C_{\ne}$ replace each residual factor by $B_{\le Y}$,
+and denote the resulting exact quadratic contribution by
+$\mathcal C_{\le Y}$. Then
+\begin{equation}\label{eq:u85-low}
+ |\mathcal C_{\le Y}|\ll PG^2H^2Y\,N^{o(1)}
+ =PN\frac Y{H^2}N^{o(1)}.
+\end{equation}
+Its contribution to \cref{eq:u85-first-restore} is bounded by
+$(N/H)\sqrt Y\,N^{o(1)}$.
+\end{theorem}
+
+\begin{proof}
+Use the prime-length bound $PN^{o(1)}$, multiply
+\cref{eq:u85-low-sup} by \cref{eq:u85-mass}, sum all $c\mid L_1$,
+and apply \cref{eq:u85-harmonic}. Since $\omega(L_1)\le14$,
+the divisor sums cost only bounded factors. This also includes $c=1$.
+The square-root restoration follows from $PG=N/H$.
+\end{proof}
+
+The notation concerns a piece of a quadratic form. Its conductor
+depends on a pair of labels; no corresponding linear subseries
+$T_{\le Y}$ is being asserted.
+
+\subsection{The remaining physical kernel and its normalization}
+
+For a full pair label $\lambda=(q_1,h_1,q_2,h_2)$ and $f\mid c$, define
+on the unit group modulo $C=c\Pi$
+\begin{align}\label{eq:u85-W}
+ W_{\lambda,f}(n)
+ ={}&\frac{\mu(c/f)}{\varphi(c/f)}
+ \prod_{p\mid f}
+ \left(e_p(A_*\overline{C/p}\bar n)+\frac1{p-1}\right)\nonumber\\
+ &{}\times
+ \prod_{i=1}^2
+ \left(e_{\pi_i}(A_{\pi_i}\bar n)+\frac1{\pi_i-1}\right).
+\end{align}
+Let $\mathcal C^\circ_{>Y}$ be the ordered active distinct-giant
+quadratic form with the original coefficients, prime weight
+$\vartheta_P$, and kernel $\sum_{f\mid c,\ f>Y}W_{\lambda,f}(n)$.
+Replacing the two pure giant factors by their centered versions
+costs $O(1/G)$ per pair by \cref{eq:u85-low-sup}. Its full quadratic
+error is $P(QH)^2/G\,N^{o(1)}=P^2H^3N^{o(1)}$.
+
+\begin{theorem}[Direct restored high-conductor reduction]\label{thm:u85-main}
+Under \cref{def:u85-atom}, for every $Y\ge1$,
+\begin{equation}\label{eq:u85-restoration}
+ |T|\ll N^{o(1)}
+ \left[
+ QP^{1/2}+PR_{\rm res}+P^{3/2}H^{1/2}
+ +\frac NH\sqrt Y
+ +\sqrt{\frac P{H^2}|\mathcal C^\circ_{>Y}|}
+ \right].
+\end{equation}
+For any fixed $0<\theta<1$, taking $Y=H^{2-2\theta}$ pays all
+terms except the last within $NH^{-\theta}N^{o(1)}$.
+\end{theorem}
+
+\begin{proof}
+Combine \cref{lem:u85-centering,thm:u85-low} with the complete
+giant-centering error just estimated. The first three exponents in
+$N$ are $1/2+\beta/2$, $3\beta-1$ and $2\beta-1/4$.
+They are at most $19/24$, $3/4$ and $11/12$ at the closed upper
+endpoint, and are power-smaller than $NH^{-\theta}$ on each fixed
+compact cell for $\theta<1$. The fourth term is exactly
+$NH^{-\theta}$.
+\end{proof}
+
+Each $W_{\lambda,f}$ contains only multiplicative characters of
+primitive conductor $f\Pi$. After extension by zero to nonunits,
+CRT Fourier orthogonality gives
+\begin{equation}\label{eq:u85-support}
+ \widehat W_{\lambda,f}(t)=0\quad\text{if }(t,f\Pi)>1.
+\end{equation}
+Indeed, a prime $p\mid(t,f\Pi)$ produces the zero complete local
+mean of its centered factor. Thus on the surviving support
+\[
+ f>H^{2-2\theta},\qquad (t,f\Pi)=1,\qquad
+ (t,c)\mid c/f\ll H^{2+2\theta}.
+\]
+These conditions arise from the one exact tensor; no unproved
+commutation of additive and multiplicative cutoffs is needed.
+
+\begin{problem}[Actual high-conductor covariance]\label{prob:u85}
+Prove, for the actual coefficients of \cref{def:u85-atom} and some
+fixed $0<\theta<1$,
+\[
+ |\mathcal C^\circ_{>H^{2-2\theta}}|
+ \ll PN H^{-2\theta}N^{o(1)}.
+\]
+This would close the stated fixed atom, subject to its declared
+upstream separation and restoration inputs. It does not by itself
+prove the other Goldbach-directed branches of this project.
+\end{problem}
+
+For $\theta=1/10$ the deleted range improves from $f\le H^{6/5}$
+in U82 to $f\le H^{9/5}$ at the same restoration scale.
+The remaining covariance is unproved.
+
+\subsection{Exact energy and scope of the obstruction}
+
+Orthogonality of the local principal/complementary projections gives
+\[
+ \frac1{\varphi(c)}\sum_{(n,c)=1}|B_{c,f,A_c}(n)|^2
+ =\frac{f\prod_{p\mid f}(p-2)}{\varphi(c)^2}.
+\]
+The blocks are mutually orthogonal and their total energy is 1.
+Thus deleting low-conductor blocks need not substantially lower
+the high-conductor energy. A complete-period identity alone neither
+proves a prime short-interval bound nor rules out every estimate
+which uses additional arithmetic structure.
+
+The U84 multiplier
+$e_{r_1\pi_1}(Nh_1\bar n)
+ \overline{e_{r_2\pi_2}(Nh_2\bar n)}$
+already contains the residual phase. Multiplying it once more by a
+residual projection does not describe the projected original kernel.
+Its abstract unit-modulus isometry remains valid, but its physical
+interface is replaced here by \cref{eq:u85-W,eq:u85-restoration}.
+For $N=2$, $(r_1,r_2)=(3,5)$, $(\pi_1,\pi_2)=(17,19)$,
+$h_1=h_2=1$ and $n=23$, the duplicated residual phase is exactly
+$e(7/15)$. In the primitive coprime-residual case the correct CRT
+period is $c\Pi$, rather than a period with $c$ repeated.
+
+\subsection{Proof and diagnostic provenance}
+
+The input atom is A016/G923 as stated in Route447. The mass and
+harmonic arguments descend from U72/U76 and U70 and are reproduced
+above. U85's checker independently enumerates characters to verify
+14,682 block values and 424 block energies, checks 5,000 exact
+CRT/conductor instances, and tests the divisibility/frequency formulas.
+Its floating-point finite-group diagnostics are not interval
+certificates. The asymptotic claims rely on the proofs above.
+

@@ -1,0 +1,40 @@
+G1084 source manifest
+Date: 2026-09-02
+Durable child: goldbach-g1084-260901
+Logical session: s_885c81474647666423c67dbe
+
+Protocol/task
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+59c2779c35b85a87effbfc097f7515650c27ba8bcfa2fdcd3a5b769241138bda  tasks/G1084.md
+b260a1225d8596e0ac3947afb688e7c3a21ffdda4cdf2e2815508de70950d475  tasks/G1084_PROMPT.txt
+
+Frozen/read-only project inputs used positively or as binding hostile context
+89455220c28f216b87849f4989eb9f89be303fac41f4b4f117ffdd3ace7181fa  outputs/G1016/RESULT.md
+c2f245649a32b28e94f8e1ff2ea04996bd4be29c37df6d23548396901512fbd8  outputs/G736/RESULT.md
+dcf11f16183736e70989dece76f124759060ab5781dda4f9a7fc0335ddd2262f  outputs/G1018/RESULT.md
+810d7d6cf67736884a55579c2806b57688dd610f6ab801085e5694204481da34  outputs/G1020/RESULT.md
+dc5d86b00a3027ddddb649877597f228b5ff3b067f58557d242b7d8cef1fafef  outputs/G1017/RESULT.md
+13758a89e846565f65adafff6e891692e3c360124c07e3df0f309ed6fac2bb86  outputs/G1019/RESULT.md
+2474605b822623300e4341b6fe3b8171071609eebda950b36e024c49780f690b  outputs/G841/RESULT.md
+584a9b3e454e69f7d3defa759b10c93ee956bcba56c5f4dc1d016ca558a6bd36  outputs/G563/RESULT.md
+1bbdb38021c22dc22eb5b509f0be5ba466512b0b560d2dd5fefa16738d50874d  outputs/G1078/RESULT.md
+0389541c8600af0ad85b36e43c06f1b83b17f0033c391051a4e8b374cd6926ef  outputs/G1079/RESULT.md
+4fb8d61506738bb6109bcb5e45f1e74863f17fe4ad44872ec9b305b92bd2a225  outputs/G1081/RESULT.md
+32db0e94701821f14b7b2d80bb603c2c361738fbcc60fe33ac155e56a11a7ec2  outputs/G1083/RESULT.md
+
+Parent frontier context
+d77990de79585ef9ec291ecf9710009803c02f4056aa83513cdca7f5cd46147a  synthesis/PARENT_ROUTE_432_M1_wave37_hostile_downgrade_and_candidate_bypass.md
+1cafbec8ebfed389930d784aa7e5a3082505848018ebfb24d2eb980bb8b0d910  synthesis/PARENT_ROUTE_433_wave37_maintained_frontier.md
+
+Unfinished/current sibling read only as corroboration, never used as a positive premise
+675cf303e248feb021f29dfb612a9d3e02bab29519e0731fbb6177e9f5b4e9e8  outputs/G1080/RESULT.md  [writable, no RESULT.sha256 at G1084 continuation gate]
+
+Primary external source read directly
+1183e4e349e80e8e3c7e0a99dc13d4c234ab609c9fcf1b85a00f4da8519d6814  outputs/G736/sources/heath_brown_circle.pdf
+9b919e2d452bd3a4cd22de57f5e630cf4a9bf139856dd57ab096a795a732df38  outputs/G736/sources/heath_brown_circle.txt
+D. R. Heath-Brown, A new form of the circle method, and its application to quadratic forms, J. Reine Angew. Math. 481 (1996), 149-206, Theorem 1.
+Primary text directly checked for delta normalization c_Q Q^{-2}, c_Q=1+O_N(Q^{-N}), and h(x,y) << x^{-1}.
+Current-status check on 2026-09-02: Oxford Research Archive still lists the published article; targeted current search found no correction, withdrawal, or retraction affecting Theorem 1.
+
+No other external theorem is used positively by G1084.
+No target averaging. No Lean/lake. No push.

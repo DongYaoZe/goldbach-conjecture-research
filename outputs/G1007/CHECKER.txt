@@ -1,0 +1,5 @@
+﻿PASS one-active principal q: no universal E <= H/Q
+PASS coherent-output bound cannot reverse-calibrate direct-sum mass
+PASS top exponents: P^6/Q=P^(11/2), C^-delta=P^-2delta
+PASS direct-sum calibration: no-loss Q^-2 vs physical-Q-saving Q^-3
+G1007 CHECKER PASS

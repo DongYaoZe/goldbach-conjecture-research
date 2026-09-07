@@ -1,0 +1,12 @@
+G1041 SOURCE MANIFEST
+Date: 2026-09-01
+
+Project inputs read directly:
+- 67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+- 13b89e93fec1071a2ac4942e81341c1126470af3bad83cc2b102eb3e4fc5728d  tasks/G1041.md
+- a526fdaee6c200bb2030a71942e4c110340edbd5692dc7dae81392d58b6b508b  outputs/G979/RESULT.md
+- e18ff922a54b989a5945c0d7b7a23128230bdb34071ba94603449026ad12f507  outputs/G911/RESULT.md
+
+External literature used positively by G1041: NONE.
+All new promoted claims are proved directly by finite-dimensional projection/Fourier algebra.
+G979's prior primary-source audit is inherited as context only, not used to import a new endpoint saving.

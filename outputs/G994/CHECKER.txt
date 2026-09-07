@@ -1,0 +1,8 @@
+G994_CHECKER_PASS
+energy-floor exponent endpoints: 0 1/12
+Schatten-r=2 operator exponent endpoints: 0 1/24
+Schatten-r=3 operator exponent endpoints: -2/21 -1/18
+r=3 singular-tail count exponent endpoints: -2/7 -1/6
+finite (1009, 53, 2, 12, 24, 140, 808, 4)
+finite (10007, 199, 3, 33, 99, 1160, 18858, 6)
+centered inverse-prime Parseval/L4 identities: PASS

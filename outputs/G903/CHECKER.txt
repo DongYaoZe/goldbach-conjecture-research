@@ -1,0 +1,13 @@
+﻿rho0 = 21/50 0.42
+a0 = 50/29 1.7241379310344827
+tau(a0)=rho0: PASS
+a_minus 1.7510558011
+  tau-rho0 = 7806182319/875527900550 0.008915972082781389
+  29/50-1/a = 7806182319/875527900550 0.008915972082781389
+a_plus 1.7510558012
+  tau-rho0 = 1951545587/218881975150 0.008915972115395085
+  29/50-1/a = 1951545587/218881975150 0.008915972115395085
+local dominance identity: PASS exact rational samples + algebra in source
+zero-correction repaired/classical ratio = 1/2: PASS
+classical antiderivative derivative diagnostic: PASS
+ALL_G903_DIAGNOSTICS_PASSED

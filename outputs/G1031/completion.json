@@ -1,0 +1,23 @@
+{
+    "child_task_id":  "goldbach-g1031-260901",
+    "logical_session":  "s_d9ef1a9aa6a773a90b34c3e3",
+    "date":  "2026-09-02",
+    "result_sha256":  "7ef4a5d971d2f87e7584d1fa98da4b5c66d922ae4669661726c3217ce42f1f5d",
+    "verdict":  "NO_CURRENT_SOURCE_LEGAL_REVERSE_SEQUENCE_SAVING; SHARP_RBDS_SUCCESSOR_QUANTIFIED",
+    "goldbach_status":  "OPEN",
+    "validation":  {
+                       "checker":  "PASS_17",
+                       "trailing_whitespace":  "PASS",
+                       "git_diff_check":  "PASS",
+                       "secret_scan":  "PASS",
+                       "scope":  "outputs/G1031 only"
+                   },
+    "files":  {
+                  "TRACE.md":  "4d180426ea04a512323f8fa110f9b87fdb53659bbda74d818c8cb345f5ce3e04",
+                  "checker.py":  "b0a29e7b0e76e4780589ac9c0d281d88fd89d6d1def38a13a8480ae0bcf5c90d",
+                  "checker_output.txt":  "fab5e0cbe2b02bc562df371328f5a94b76f7f5bee46d2e4975598df2ce733b32",
+                  "SOURCE_MANIFEST.txt":  "b52fe57df55afc68469cc1742b310a4a001b58270740f561517bb3f64a180965",
+                  "RESULT.sha256":  "877aa319459a936ce695aea3307fa74d4697f6a4bfac66c2128dd844565481d5",
+                  "RESULT.md":  "7ef4a5d971d2f87e7584d1fa98da4b5c66d922ae4669661726c3217ce42f1f5d"
+              }
+}

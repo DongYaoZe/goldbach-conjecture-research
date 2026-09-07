@@ -1,0 +1,12 @@
+﻿beta=0.571428571429 Hexp=0.142857142857 alpha_threshold=0.600000000000 alpha_half_ratio_exp=-0.035714285714 fsx_shift_saving=0.107142857143 fsx_covariance_excess=0.392857142857
+beta=0.583333333333 Hexp=0.166666666667 alpha_threshold=0.555555555556 alpha_half_ratio_exp=-0.020833333333 fsx_shift_saving=0.125000000000 fsx_covariance_excess=0.416666666667
+D_shifted_character 1.991e-14
+D_gauss_twist 2.306e-14
+T_principal_zero 1.216e-14
+T_parseval 7.859e-16
+K_factorization 5.500e-14
+K_HS_balanced 1.073e-14
+W_balanced 9.507e-16
+Q_energy 3.183e-15
+corr_formula 1.996e-14
+G1051_SHIFTED_COVARIANCE_DIAGNOSTICS_PASS

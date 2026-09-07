@@ -1,9 +1,9 @@
-# Goldbach exploration manuscript
+# 总述稿
 
-Entry point: `main.tex`.
+更新至 2026-09-07 / Route448 / U85。
+入口 main.tex，另需同目录 u1_current.tex。
 
-Status: long-form synthesis draft after Route441/Wave38. This manuscript is intentionally broader than a theorem paper. It records the maintained restricted-Goldbach theorem, the five hard analytic families U1/M2/H4/M1/I30, certified component theorems, hostile repairs, barrier/no-go results, and the current list of coefficient-specific covariance targets.
-
-The manuscript does **not** claim binary Goldbach and does not promote the stronger G1026/G1032 decimal candidates.
-
-Compilation was intentionally not run locally at this checkpoint. Static consistency results are recorded one directory above in `STATIC_CHECK_REPORT_2026-09-03.md`.
+已同步受限表示的 0.7509823 点及其解析输入边界；补入 U85、
+缓冲与 taper 结果、A028、A045–A048，以及影响前线的修正。
+旧候选点保留为历史阶段；G1026 的独立构造仍保留自身验收边界。
+高导子协方差及其他分支核心仍开放。未编译。

@@ -40,3 +40,17 @@
 for fixed `1<a<2`, fixed sufficiently large even `N`.  True-bad `r<N^beta` contributes only `O_a(C(N)N/log^3N)`.  This is not binary Goldbach; Goldbach remains OPEN.
 
 15. **PRECOMPARISON FREEZE GATE PASSED.** Frozen INDEPENDENT_RESULT.md read-only before opening G805; SHA-256: $h.  CHECKER.py passed all threshold/Euler/integral diagnostics.  All subsequent G805 reading is post-freeze comparison only.
+
+## Post-freeze comparison and finalization
+
+16. After the independent freeze hash `20adb76f979c3ea7049d4047e7b3356357c3800ada2e7bbfa32c8cec9bbfc43c`, opened frozen G805.  Exact agreement: same physical B_a, same threshold beta=(a-1)/a, same lower-order true-bad sub-threshold branch, same local factor, same kernel 1/[t(1-t)^2], same coefficient `8(2-a-log(a-1))`.
+17. Read frozen hostile G846.  Verdict `REPAIR — coefficient survives unchanged`.  Its substantive source repair is to use Iwaniec's original Omega_1 product condition instead of a stronger convenient density-equality statement for G805.  This does not alter the coefficient.  G849's direct Selberg denominator handles the deleted-prime dependence explicitly instead.
+18. Read frozen strict-blind G845 selected comparison.  Its own provisional coefficient was corrected after freeze; corrected final coefficient is again `8(2-a-log(a-1))`.
+19. Strengthened the final G849 writeup's Selberg-denominator uniformity by factoring the Dirichlet series as a deleted-prime zeta factor times an absolutely convergent Euler product, and by recording the coprime harmonic inclusion-exclusion estimate.  This is a proof clarification, not a change to the frozen coefficient or route.
+20. Detected that the attempted local Bombieri 1965 PDF snapshot was truncated (`pdfinfo` could not read xref/trailer).  Removed it from the final packet and explicitly declared it inadmissible.  The direct primary MathNet full text read earlier is the source actually used.
+21. Wrote final self-contained `RESULT.md`.  Next: rerun checker, scope validation, secret scan, freeze/hash RESULT, complete Goal plan and durable child.
+22. Re-checked primary source status/current access on 2026-09-01. MathNet current record identifies Bombieri, *On the large sieve*, Mathematika 12 (1965), 201--225; opened the full primary PDF and visually inspected the page containing Theorem 5A, whose statement has arbitrary fixed A and modulus cutoff `sqrt(z)/(log z)^B` with maximum over reduced residues. JSTOR's current Annals issue record identifies Selberg's 1949 PNT paper, and a JSTOR scan was opened/visually inspected at its first theorem statement `theta(x)/x -> 1`. No correction/withdrawal notice was found for these standard sources.
+23. Strengthened `CHECKER.py` with exact Fraction-based finite diagnostics for the Selberg quadratic diagonalization, exact optimizer `Q_min=1/L`, `|lambda_d|<=1`, and the `3^omega(m)` lcm pair count. All checks passed.
+24. Final RESULT freeze completed. `RESULT.md` set read-only. SHA-256 `1abd115f4060411dd32ccdcd91310bb983396ea2a09da6b693a3c0e1855703c5`; sidecar `RESULT.sha256` written in project format.
+25. Final secret scan over `outputs/G849/**`: no findings.
+26. Official LWS durable completion succeeded: child `goldbach-g849-260901`, durable status `completed`, generation 0, protocol revision 1, legacy state `COMPLETED`, completion ref `sha256:1abd115f4060411dd32ccdcd91310bb983396ea2a09da6b693a3c0e1855703c5`.

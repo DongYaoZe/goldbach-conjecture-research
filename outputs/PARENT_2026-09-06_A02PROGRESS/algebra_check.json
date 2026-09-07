@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "crt": 7010,
+    "conductor": 10821,
+    "inactive": 1179,
+    "prime_mean": 918
+  },
+  "scope": "exact finite algebra and rational endpoint checks only"
+}

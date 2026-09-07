@@ -1,5 +1,14 @@
 # Goldbach conjecture research protocol
 
+## 当前执行方式（2026-09-06 用户最新指示）
+<!-- PARENT_DIRECT_NO_NEW_DISPATCH_2026_09_06 -->
+
+A025–A048 已全部返回并完成有范围的父级验收，记录见 synthesis/PARENT_ROUTE_447_A02_acceptance_and_direct_progress.md。用户本轮明确要求暂不派发新任务，由父会话自己继续推进证明。后续 continue 默认继续父级直接研究；在用户改变此指示前，不创建下一批分发任务，也不启动子代理。
+
+A 系列的一次性 Chat 规则继续保留在 tasks/A_CHAT_RULES.md，供以后用户重新授权手工分发时使用：约18分钟有效研究、15分钟整理、最晚约20分钟完成工具调用，一批最多30项；用户手工粘贴到普通Chat。Work的额度节省仍是调度目标。
+
+只保留必要数学记录。不做 SHA-256 或其他哈希，不做 LWS 注册/绑定/lease/mark-complete、Goal、watchdog、自动分发或续跑。旧第1条共享流水日志和第10–11条旧分发/续跑流程不适用于当前工作。数学严谨性、fixed-target、来源与依赖、独立审计、输出隔离、禁止 Lean/lake 与本机 TeX 编译仍保留。父级只在自己的输出和共享总结中整合，旧子任务结果保持原样。
+
 ## Scope
 
 Target: the strong/binary Goldbach conjecture: every even integer N >= 4 is the sum of two primes.

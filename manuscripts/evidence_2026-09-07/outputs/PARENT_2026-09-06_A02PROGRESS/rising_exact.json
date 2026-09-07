@@ -1,0 +1,12 @@
+{
+  "kind": "exact rational lower sum",
+  "lower": "5963553645639223043392051/500000000000000000000000000000",
+  "decimal": "0.000011927107291278446086784102",
+  "old_imported_lower": "11927107/1000000000000",
+  "strictly_exceeds_old": true,
+  "used": 16256,
+  "dropped": 0,
+  "min_derivative_lower": "262610181279080990149/200000000000000000000000",
+  "H5_gt_one_over_32": true,
+  "seconds": 3.375
+}

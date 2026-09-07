@@ -1,0 +1,8 @@
+PASS one-prime full finite-Euler divisor ratio
+PASS full finite-Euler closure = constant projection x primitive baseline
+PASS D=5 hostile truncation mismatch = -41/1440
+PASS exact factorization restored at D=15
+PASS Abel progression discrepancy diagnostics
+PASS H-exponent ledger: binding power = H^-1/20
+ALL G982 DIAGNOSTICS PASSED
+checks 51

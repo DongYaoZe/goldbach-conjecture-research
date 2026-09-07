@@ -1,0 +1,4 @@
+square_hit_divisor_budget_checks 4000
+cross_product_mobius_normal_form_checks 12000
+centered_square_split_checks 10000
+G1020_DIAGNOSTICS_PASS

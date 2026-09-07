@@ -1,0 +1,6 @@
+G1049_RANK_ONE_FOURTH_MOMENT_CHECK_PASS
+D 307 R 2 prime_count 3
+phi4 190.918300653595
+Efull 3019.751633986936 bound 27492.235294117650
+theta_margin_beta_4_7 1/7
+theta_margin_beta_7_12 1/12

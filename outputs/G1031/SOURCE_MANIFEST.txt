@@ -1,0 +1,43 @@
+G1031 SOURCE MANIFEST
+Date: 2026-09-02
+Durable child: goldbach-g1031-260901
+Logical session: s_d9ef1a9aa6a773a90b34c3e3
+
+TASK / PROTOCOL
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+3aad786aeeaf50ca44969fde3126d7a1bfde31ba315c99178e514f3758e299d1  tasks/G1031.md  [current on-disk packet]
+d0f32d32f3aeac92aa1074de474ea00dab7fa87ba5f03ac86bad044cda7d5690  tasks/BATCH_29_G1021_G1084_MANIFEST.md
+608287ca2eda2fecf0dce2ceb90fc437574d9a36f30d6973bad0acf5a1dc1229  tasks/G1031.md  [dispatch-time prompt SHA asserted by Batch 29 manifest; differs from current on-disk packet, so both are recorded]
+
+MAINTAINED SYNTHESIS / STATUS
+87feb55d255e410d2ef988c36e41457c90d4dc38e01090ef8ea262f736d551e9  synthesis/PARENT_ROUTE_426_promoted_two_Buchstab_1p7510548.md  [maintained promotion statement]
+1cafbec8ebfed389930d784aa7e5a3082505848018ebfb24d2eb980bb8b0d910  synthesis/PARENT_ROUTE_433_wave37_maintained_frontier.md  [status/context]
+
+FROZEN / HASH-VALID POSITIVE PROJECT INPUTS
+e6535774dd57ab973894e5416cbdd3306cd30704e1e1c1e45c8aafb47220d7c1  outputs/G802/RESULT.md  [readonly, sidecar matched at G1031 gate]
+3a12773e7c60147f621b204856dac0af206bc7e659e10b2edef8c54a5d9ea988  outputs/G851/RESULT.md  [readonly, sidecar matched]
+a1db4be693bfca3c0415b50025757d42c9120470f53b9b906a92ada6ba89f8e5  outputs/G856/RESULT.md  [readonly, sidecar matched]
+2e14631bd7ebf1df08aab299ff99a62f075f17f7f0af78568d581691f3c08e96  outputs/G900/RESULT.md  [readonly, sidecar matched]
+d8aa90ac9d0e78caa78bd653fbae34f8f42906129b7524408b46e7739124f0d4  outputs/G959/RESULT.md  [readonly, sidecar matched]
+988b1620eac3984d4b6335545f518d1c3655785b21f79851dc7edd86d1557d52  outputs/G960/RESULT.md  [readonly, sidecar matched; promotion-grade Route426 core]
+65b4c4a6079ce344d69e2453d8dae65107a01629c538bb3cb37bb7c0841c4c7d  outputs/G965/RESULT.md  [readonly, sidecar matched; diagnostic/context only]
+84d46f6b10bf861b2d241ddd9bb7216c744e7a16ecd06ee502d8cbf5ff08bfa1  outputs/G970/RESULT.md  [readonly, sidecar matched; diagnostic/context only]
+
+READ AS STRUCTURAL CONTEXT, NOT LOAD-BEARING POSITIVE PREMISES
+f75979043408a3363bf70b2a2da1bf4cc2e3bc540d2f39638292778cfc4dd983  outputs/G899/RESULT.md  [not readonly at G1031 status check]
+0ce29ae114793055b8c185d04aac5148e4bb28cd3f0c1bcab73a979bbcd22fb8  outputs/G969/RESULT.md  [not readonly at G1031 status check]
+
+PRIMARY / CURRENT-SOURCE CACHED COPIES
+2e6bd146e686a5f263e5a8a024dc949b33c116036843814004290a802cd218ec  outputs/G900/sources/wu_0709.3764.txt
+6715a00765161e566df6cf12a8155474e9bcb07a3b2f198395a8334e35a42392  outputs/G900/sources/wu_0709.3764.pdf
+17a05ccb05624c8e81461c5a172cf12f3616c35c2c692ef7f54dd6c8a13cc407  outputs/G900/sources/matomaki_zuniga_2405.19063.txt
+d647614df18640e77156c0b2c89cce15024ee4db30aead5b205d565d05f47e12  outputs/G900/sources/matomaki_zuniga_2405.19063.pdf
+
+DEPENDENCY ABSENCE / NON-PROMOTION CHRONOLOGY
+- outputs/G966: no usable RESULT artifact at the G1031 dependency gate; not used.
+- outputs/G1029: no RESULT artifact at the initial G1031 gate; not used.
+- outputs/G1030: no RESULT artifact at the initial G1031 gate; not used.
+- No later-wave sibling candidate is silently promoted in G1031.
+
+EXTERNAL STATUS SEARCH
+A targeted current-source search was performed during G1031 for the Wu/MZA interfaces and for a theorem directly covering the reverse switched family. No correction/withdrawal affecting the cited interfaces and no direct theorem supplying the required reverse-family MZA (A4)/(A5) obligations was found. This is a bounded negative status search, not a universal literature impossibility claim.

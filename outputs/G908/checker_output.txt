@@ -1,0 +1,7 @@
+﻿identity_cases=4999 max_identity_error=4.619e-14
+distinct_semiprime_cases=1346 square_cases=19
+HL_sigma=0.294895665936749 HL_a=1.418229830239982
+BV_sigma=0.468336451249030 BV_a=1.880888773265133
+HL_kappa=0.820417336253005 requirement=0.820417336253004
+BV_kappa=0.982444219091362 requirement=0.982444219091361
+checks=PASS

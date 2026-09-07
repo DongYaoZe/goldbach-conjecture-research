@@ -1,0 +1,6 @@
+﻿PASS ratio finite-difference identity cases=108
+PASS Fourier factorization cases=120
+PASS composite center vanishing and q=6 material obstruction |C_6(1;1)|=2.584730996292
+PASS exact two-prime grouping cases=1200
+PASS harmonic restoration identity and finite upper bound
+G1005_CHECKER=PASS

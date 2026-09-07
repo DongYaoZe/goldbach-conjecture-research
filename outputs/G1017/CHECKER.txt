@@ -1,0 +1,5 @@
+euler_divisor_identity_checks 1199
+high_prime_tail_checks 9592
+resonance_transform_checks 200
+short_shift_count_checks 16
+G1017_DIAGNOSTICS_PASS

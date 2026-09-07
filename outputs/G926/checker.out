@@ -1,0 +1,7 @@
+﻿PASS additive reciprocity exact identity
+beta 4/7 X=U^ 7/8 margin over 3/4= 1/8
+beta 7/12 X=U^ 6/7 margin over 3/4= 3/28
+PASS reciprocity length is U^(6/7..7/8), safely above U^(3/4)
+PASS BG necessary worst-strip condition gamma*k < 6/7
+PASS fixed-omega squarefree Mobius sign is constant parity sign
+G926 CHECK PASS

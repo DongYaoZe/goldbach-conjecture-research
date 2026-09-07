@@ -1,0 +1,7 @@
+﻿target dephasing sign checks: 500
+Euler local-factor identities: PASS
+simple-pole x projector double-residue bookkeeping: PASS
+tau=0 nonzero scalar check: PASS
+(e,y)<->(e,z) pair-bijection checks: PASS
+singleton recombination obstruction checks: PASS
+G1066 DIAGNOSTIC PASS

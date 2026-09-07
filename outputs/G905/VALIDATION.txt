@@ -1,0 +1,18 @@
+G905 VALIDATION
+Date: 2026-09-01
+
+PASS task/protocol recovered; writes confined to outputs/G905.
+PASS frozen input hashes/read-only status rechecked for G796,G798,G801,G803,G805,G856.
+PASS hostile source correction: final RESULT withdraws provisional C_m=C_1 fixed-point claim.
+PASS Runbo Li Section 2 multi-exposed r=2 / b=p1p2 source interface audited.
+PASS exact CHECKER.py rational arithmetic, including Theta2=19101/32000 and margin 1821/32000.
+PASS CHECKER.txt contains G905_EXACT_CHECK=PASS.
+PASS hostile sign audit: second-generation child remains positive; Delta is not double-subtracted.
+PASS one-count/fixed-N caveats explicit.
+PASS no NUL bytes and no trailing whitespace in G905 files before freeze.
+PASS git scope view: only ?? outputs/G905/ for this child scope.
+PASS secret_scan findings: none.
+PASS full RESULT.md reread after hostile correction.
+PASS no Lean/lake and no push.
+
+Mathematical status: no new numerical exponent below frozen G856 is certified; attachment/Bellman evaluation remains open; Goldbach remains OPEN.

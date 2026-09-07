@@ -1,0 +1,12 @@
+G955 scope validation
+Root: outputs/G955
+
+CHECKER.py
+RESULT.md
+TRACE.md
+SCOPE_CHECK.txt
+SECRET_SCAN.txt
+RESULT.sha256
+SHA256SUMS.txt
+
+PASS: all G955 artifacts created by this child are under outputs/G955; no shared synthesis/audit file was modified by this child.

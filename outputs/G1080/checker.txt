@@ -1,0 +1,8 @@
+﻿G1080 DIAGNOSTIC CHECK PASS
+coprime_divisor_split_checks 3026
+modular_shell_equivalence_checks 214846
+finite_detector_checks 6204
+exact_support_compensation_checks 500
+extreme_d_equals_C_checks 1200
+rough_principal_shadow_checks 108
+finite checks are diagnostic only

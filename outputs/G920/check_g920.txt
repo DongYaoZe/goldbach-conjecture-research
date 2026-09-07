@@ -1,0 +1,6 @@
+local-factor exact checks: 32
+generic odd factor = l(l-2)/(l-1)^2
+one coefficient divisible factor = l/(l-1)
+parity factor on admissible cell = 2
+short-prime prime-power L2 error gains G^{-1/4}
+G920 diagnostic checks: PASS

@@ -1,0 +1,8 @@
+﻿squarefree identity cases=18242
+coprime omega-additivity cases=9143
+shell relation cases=54768
+v-tail ledger: C_rest-B/2
+high-omega ledger: C_rest+1-a*log(2)
+Route125: +1 log exponent cancels clean -1/logP, leaving the Markov +1
+super-polylog consequence: exp(c logN/loglogN) dominates every fixed log power
+G1046_G997_AUDIT_DIAGNOSTICS=PASS

@@ -1,0 +1,11 @@
+G954 scope validation
+Root: outputs/G954
+
+RESULT.md
+TRACE.md
+SCOPE_CHECK.txt
+SECRET_SCAN.txt
+RESULT.sha256
+SHA256SUMS.txt
+
+PASS: all G954 artifacts are under outputs/G954; no shared synthesis/audit file was modified by this child.

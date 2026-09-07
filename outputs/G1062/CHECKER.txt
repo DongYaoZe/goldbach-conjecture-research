@@ -1,0 +1,7 @@
+﻿PASS one-residue q=1 identities states=40343
+PASS Gram/dispersion determinant pairs=98263
+PASS nonmultiplicativity witness a,c,u,v,F(uv),F(u)F(v)= (1, 30, 2, 11, -1, 1)
+constant-sequence saturation Y,K,moduli,ratio= (2000, 30, 31, 0.510915)
+constant-sequence saturation Y,K,moduli,ratio= (5000, 46, 46, 0.49888288000000003)
+constant-sequence saturation Y,K,moduli,ratio= (12000, 68, 69, 0.5057844722222221)
+G1062_CHECKER=PASS

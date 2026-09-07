@@ -1,0 +1,8 @@
+﻿entropy_ledger=PASS
+sparse_projection_restoration=PASS
+block_exponent_uniform=PASS
+pointwise_tau_thresholds=PASS lower=1/8 upper=1/7
+BG_bilinear_is_one_eighth_of_H_deficit=PASS
+dense_projection_not_rectangular=PASS
+interval_fiber_asymptotic=PASS
+G1054_DIAGNOSTICS=PASS

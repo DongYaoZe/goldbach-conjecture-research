@@ -1,0 +1,5 @@
+﻿G909_DIAGNOSTICS_PASS
+endpoint_scales: H=1/14 R=1/7 G=5/14 P=4/7
+TypeII powers: term1=N^25/28 S^1/2 term2=N^1 S^-1/4
+asymmetric optimum: u=12/5 v=4/5 max_log_exp=-8/5
+margin beyond N/L: 3/5 log power

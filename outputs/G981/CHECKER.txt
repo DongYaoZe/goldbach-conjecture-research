@@ -1,0 +1,8 @@
+G981_DIAGNOSTICS=PASS
+exact_completion_and_ratio_grouping=PASS
+multiplicative_energy_lift=PASS
+typeI_cutoff_H_top_exponent=5/6
+bad_target_gcd_top_exponent=23/24
+full_vector_operator_scale=NEUTRAL_q
+BP_headline_critical_length=sqrt(q)
+naive_sqrtq_block_restore_exponent=47/32>1

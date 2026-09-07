@@ -1,0 +1,22 @@
+{
+  "status": "FINITE_DIAGNOSTICS_PASSED_NOT_AN_ASYMPTOTIC_PROOF",
+  "counts": {
+    "character_block_values": 14682,
+    "block_energy_checks": 424,
+    "full_reconstructions": 1872,
+    "crt_conductor_cases": 5000,
+    "congruence_cases": 139356,
+    "projected_frequency_checks": 57
+  },
+  "max_floating_errors": {
+    "block_max_abs": 2.0380985511143445e-15,
+    "energy_max_abs": 6.661338147750939e-16,
+    "sum_max_abs": 1.3230562068383787e-15,
+    "frequency_max_abs": 5.111850690840453e-15
+  },
+  "u84_extra_residual_phase": "7/15",
+  "cutoff_old": "H^(6/5)",
+  "cutoff_new": "H^(9/5)",
+  "restored_bound_both": "N H^(-1/10+o(1))",
+  "scope": "Full arguments and input assumptions are in RESULT.md; Fourier diagnostics use ordinary complex arithmetic."
+}

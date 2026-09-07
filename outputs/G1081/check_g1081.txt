@@ -1,0 +1,7 @@
+﻿rho_divisor_identity_cases 5000
+summatory_rearrangement_checks 7
+dyadic_mean_constant_checks 5
+positive_density_fraction_at_threshold_0.30 0.9396
+centered_four_level_identity_checks 3969
+delta_zero_projector: analytic exact consequence of Heath-Brown Theorem 1 at n=0
+G1081 CHECK PASS

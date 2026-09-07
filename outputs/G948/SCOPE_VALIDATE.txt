@@ -1,0 +1,9 @@
+PASS: G948 owned artifacts are confined to outputs/G948.
+Owned entries at final validation:
+- CHECKER.py
+- CHECKER.txt
+- RESULT.md
+- RESULT.sha256
+- SCOPE_VALIDATE.txt
+- SECRET_SCAN.txt
+- TRACE.md

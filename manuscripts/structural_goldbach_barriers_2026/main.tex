@@ -31,13 +31,26 @@
 \title{Structural Reductions and Barrier Theorems\\
 in Fixed-Target Goldbach Decompositions}
 \author{Working research draft}
-\date{3 September 2026}
+\date{7 September 2026; revised through Route448/U85}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We extract a collection of reusable analytic and arithmetic results from a large fixed-target exploration of binary Goldbach decompositions.  The statements do not prove the Goldbach conjecture.  Their purpose is to identify exact normal forms and proof-order barriers which survived repeated adversarial audit.  The main results are: (i) a pre-Cauchy U1 normal form in which the old Type-I $4/7$ wall disappears and the full historical half-material loss is recovered exactly, reducing the problem to any positive coefficient-specific covariance gain; (ii) an explicit large-deviation theorem which makes ultra-high-factor-count M2 conductors arbitrarily logarithmically small, together with a canonical decomposition of the remaining M2 analysis into signed cross-level and restricted-sampling branches; (iii) a logarithmic cancellation theorem for the synchronized exceptional character at the exact Burgess quarter-power H4 endpoint, and target-gcd tail reductions to polylogarithmic prime factors; (iv) a physical-first M1 circle reconstruction which repairs an unfolded-to-physical normalization error and deletes all geometric off-identity descendants by a $Q^{-1+o(1)}$ factor; and (v) a corrected I30 normalization showing that coherent $q$-summation avoids a blind $Q$ tax but does not itself furnish a physical $Q^{-1}$ gain.  We also formulate the small family of coefficient-specific covariance estimates which remain open after these reductions.
+We consolidate structural results for five fixed-target Goldbach
+routes, labelled U1, M2, H4, M1, and I30. The principal new component is
+an exact-conductor character decomposition of a declared U1 atom with
+squarefree residual moduli and a large prime factor. Combining characters
+within each conductor before taking absolute values permits deletion of
+all residual conductors at most $Y$ with fully restored cost
+$(N/H)\sqrt Y\,N^{o(1)}$. We give the exact block formula, the full residual
+modulus summation, the large-prime centering errors, and the remaining
+high-conductor covariance. Buffered Vaughan and tapered second-moment
+reductions, a unit-projected additive M\"obius estimate, and the accepted
+local refinements in the other four routes are recorded with their input
+boundaries. Earlier single-modulus normal forms and positive-norm barriers
+are retained in their own normalization. The high-conductor covariance
+still requires a new estimate; the reductions do not prove binary Goldbach.
 \end{abstract}
 
 \begin{center}
@@ -80,7 +93,15 @@ A relative estimate for one shell of an independently unfolded two-delta transfo
 
 The positive M1 theorem in \cref{sec:m1struct} uses the second option.
 
-\section{U1: a pre-Cauchy normal form}\label{sec:u1struct}
+\section{U1: the inherited single-modulus pre-Cauchy form}\label{sec:u1struct}
+
+This section records the G981-era single-modulus interface. Its material
+preparation, target-gcd cleanup, and coefficient energies are inherited
+project inputs. The new direct atom in \cref{sec:u85} has a separate,
+explicit definition and a pair modulus after Cauchy--Schwarz. Savings and
+norm obstructions cannot be transferred between these normalizations
+without proving the corresponding coefficient identity.
+
 
 \subsection{Normalized scales}
 
@@ -130,12 +151,22 @@ K_q(z,k)=S(z,k;q).
 Finite Fourier orthogonality gives the exact operator norm.
 
 \begin{theorem}[Complete Kloosterman operator norm]\label{thm:kloosterman-norm}
-On the primitive fixed-modulus space relevant to \cref{eq:u1Tq},
+On the full space $\ell^2(\mathbb Z/q\mathbb Z)$,
 \[
 \|K_q\|_{2\to2}=q.
 \]
-The bound is attained by additive-character eigenvectors.
+The nonzero singular values are $q$, with multiplicity $\varphi(q)$;
+the remaining singular values are zero.
 \end{theorem}
+
+\begin{proof}
+With $S(z,k;q)=\sum_{x\bmod q}^{*}e_q(zx+k\bar x)$, write the matrix as
+$qFJP F$, where $F$ is the normalized additive Fourier matrix,
+$P$ is projection onto the unit residues and $J$ inverts those residues.
+Both Fourier factors are unitary and $JP$ is a partial isometry of
+rank $\varphi(q)$. This gives the stated singular values.
+It does not identify a norm for an arbitrary restricted coefficient image.
+\end{proof}
 
 \begin{corollary}[No coefficient-uniform power saving]\label{cor:u1-nogeneric}
 There is no estimate
@@ -147,13 +178,15 @@ uniformly for all coefficient vectors $c$ and any fixed $\delta>0$.
 
 Combining \cref{eq:u1norms} with \cref{thm:kloosterman-norm}, and using
 \[
-UV=P=Hq,
+UV\asymp P\asymp Hq,
 \]
 recovers the whole missing material factor and yields the neutral fixed-modulus scale
 \[
 |T_q|\ll qN^{o(1)}.
 \]
-The global packet therefore reaches $N^{1+o(1)}$ rather than losing $H^{1/2}$.
+In this inherited normalization the global packet reaches $N^{1+o(1)}$.
+The complete-space norm does not by itself give a sharp restriction
+bound for the high-conductor coefficient image in the direct atom below.
 
 \begin{theorem}[Pre-Cauchy U1 reduction]\label{thm:u1-reduction}
 On every compact $K_\beta\Subset(9/16,7/12)$ the prime-residual U1 packet can be organized so that all generic Type-I and complete-vector Type-II costs are neutral or power-harmless.  The only missing analytic input is a coefficient-specific covariance gain in the physical aggregate \cref{eq:u1Tq} before the Stage-A/Stage-B positive split.
@@ -170,6 +203,8 @@ for any fixed $\theta>0$.
 \begin{remark}
 The importance of \cref{eq:u1-target} is logical as well as quantitative.  If proved before the destructive Stage-A split, it simultaneously avoids creating the constant $A_0$ resonance and bypasses the post-$4/7$ wall.  It is therefore a strictly cleaner target than proving a post-projection estimate for $A_0$ alone.
 \end{remark}
+
+\input{u1_conductor_blocks.tex}
 
 \section{M2: high factor count and two canonical covariance branches}\label{sec:m2struct}
 
@@ -414,6 +449,8 @@ The most faithful open theorem therefore fuses q calibration and transverse spre
 Prove a weighted restriction/relative-trace theorem on the actual physical graph in $(q,d,C,\Delta,h)$ which simultaneously gives the calibration \cref{eq:i30cal} and a positive moving conductor/discriminant power before positivity.
 \end{problem}
 
+\input{additional_results.tex}
+
 \section{A common pattern: critical positivity versus physical covariance}
 
 The five routes above share a recurring architecture.
@@ -434,11 +471,11 @@ This suggests a useful research heuristic: when a route has reached a positive c
 \toprule
 Route & Proved structural result & Remaining theorem \\
 \midrule
-U1 & Exact pre-Cauchy normal form; Type-I $4/7$ wall removed; full half-material loss recovered; Kloosterman norm exactly saturated & any fixed physical $H^{-\theta}$ covariance before Stage A/B \\
-M2 & high-$\omega$ arbitrary-log deletion; P/R/S canonicalization; fixed-shift determinant saving & balanced restricted-sampling energy or signed super-lcm covariance \\
-H4 & Burgess above quarter; exact-quarter $(\log q_*)^{-1/100}$; large target-gcd tails deleted; heavy/light diagonal reduction & quarter-power power saving, polylog-prime commutators, heavy offdiagonal covariance \\
-M1 & physical-first $Q^{-1+o(1)}$ offidentity circle deletion; square layer deleted & circle-free centered distinct-semiprime insertion covariance \\
-I30 & q frame no-tax normalization; false entropy sources removed & fused physical graph restriction-relative trace \\
+U1 & Exact-conductor blocks and full low-conductor deletion; buffered Vaughan and tapered norms & high-conductor covariance in \cref{prob:u85}; inherited pre-Cauchy target remains separate \\
+M2 & high-$\omega$ deletion; P/R/S canonicalization; fixed-shift and prime-level low-order deletion & balanced restricted-sampling energy or signed super-lcm covariance \\
+H4 & Burgess and target-gcd reductions; exact small-modulus transfer algebra & quarter-power power saving, polylog-prime commutators, heavy offdiagonal covariance \\
+M1 & physical-first offidentity deletion; square and target-prime insertion components deleted & circle-free centered distinct-semiprime insertion covariance \\
+I30 & q frame normalization; proper-conductor deletion on the balanced semiprime shell & fused physical graph restriction-relative trace \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -449,7 +486,11 @@ The results in this paper are deliberately structural.  They do not amount to a 
 
 The most striking positive lesson is that exact proof order matters as much as raw exponent strength.  Moving a Cauchy step, retaining a sparse sample before Parseval, or fixing the physical state before an auxiliary circle transform can recover a factor which looked inaccessible in a later positive normalization.  The most important negative lesson is complementary: once a physical sign, one-count, or discriminant coordinate has been erased by positivity, it cannot be restored for free.
 
-The current frontier is therefore dominated by coefficient-specific covariance theorems.  Establishing even one of them in its physical form would represent a qualitatively new step beyond the generic large-sieve and moment inputs currently available.
+The current U1 frontier is \cref{prob:u85}, with the exact restoration
+formula in \cref{eq:u85-restoration}. It is a sufficient target for the
+declared atom, not a completed estimate. The other four branches retain
+the separate open interfaces listed above. No count of closed components
+gives a probability that the full Goldbach conjecture will be proved.
 
 \begin{center}
 \textbf{Binary Goldbach remains open.}
@@ -499,8 +540,23 @@ V.~Blomer and A.~Pascadi,
 
 \bibitem{FSX}
 E.~Fouvry, I.~E.~Shparlinski, and P.~Xi,
-\newblock Quadrilinear character-sum estimates used in the determinant covariance interface,
-\newblock \emph{Rev. Mat. Iberoam.} 41 (2025), Theorem~2.7.
+\newblock Estimates for trilinear and quadrilinear character sums,
+\newblock \emph{Rev. Mat. Iberoam.} 41 (2025), no.~5, 1925--1956,
+Theorem~2.7. \url{https://doi.org/10.4171/RMI/1530}.
+
+
+\bibitem{NISTCharacters}
+National Institute of Standards and Technology,
+\newblock Digital Library of Mathematical Functions, Section~27.8:
+Dirichlet characters.
+\newblock \url{https://dlmf.nist.gov/27.8}.
+
+\bibitem{MurtyBV}
+V.~Kumar Murty,
+\newblock The Barban--Vehov theorem in arithmetic progressions,
+\newblock \emph{Hardy--Ramanujan Journal} 41 (2018), 157--171.
+Introduction (restatement of Graham) and Proposition~2.4.
+\newblock \url{https://hrj.episciences.org/5118/pdf}.
 
 \end{thebibliography}
 

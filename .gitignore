@@ -29,3 +29,7 @@ outputs/**/*.eprint
 
 # Standalone local primary-source cache (contains extracted trees with Windows-hostile names)
 literature/
+
+*.sha256
+
+SHA256SUMS.txt

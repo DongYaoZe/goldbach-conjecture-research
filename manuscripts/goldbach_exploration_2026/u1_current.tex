@@ -1,0 +1,125 @@
+\subsection{The current direct atom: centering and exact conductor blocks}
+\label{sec:u85-overview}
+
+The current U1 result (Route448/U85) starts afresh from the stated
+A016/G923 fixed atom, with
+\[
+ T=\frac1H\sum_{n\in I_P}\Lambda(n)
+ \sum_{q=r\pi,\ h\ne0}a_{q,h}\mathbf1_{(n,q)=1}e_q(Nh\bar n),
+\]
+where $P=N^\beta$, $Q=N^{1/2}$, $H=P/Q$, $r\asymp H^2$ is squarefree
+with seven prime factors, and $\pi\asymp G=Q/H^2$ is the unique giant
+prime. Coefficients are independent of $n$ but retain their joint
+$(q,h)$ dependence and satisfy
+$|a_{q,h}|\le N^{o(1)}(1+|h|/H)^{-s}$, $s>2$.
+This separation and envelope are explicit upstream inputs.
+
+Exact giant-prime centering removes its complete principal sector
+at cost $N^{3\beta-1+o(1)}$.
+All centering cross terms and shared-giant pairs restore at
+$N^{2\beta-1/4+o(1)}$. After paying the proper-prime-power term
+$QP^{1/2}N^{o(1)}$, every remaining hard variable is prime and all
+original modulus-unit restrictions hold.
+
+For distinct giants, put
+\[
+ L_0=[r_1,r_2],\quad E=h_1(r_2/g)\pi_2-h_2(r_1/g)\pi_1,\quad
+ g=(r_1,r_2),\quad c=\frac{L_0}{(NE,L_0)}.
+\]
+Both giants survive in the effective conductor $C=c\pi_1\pi_2$,
+so $C/P\gg N^{3-5\beta}$. No zero-phase or short-effective-modulus
+class remains in this particular atom.
+
+\begin{proposition}[Joint exact-conductor projection]\label{prop:ex-block}
+For squarefree $c$ and $(A,c)=1$, the full character projection of
+$e_c(A\bar n)$ onto primitive conductor exactly $f\mid c$ is
+\[
+ B_{c,f,A}(n)=\frac{\mu(c/f)}{\varphi(c/f)}
+ \prod_{p\mid f}\left(e_p(A\overline{c/p}\bar n)+\frac1{p-1}\right),
+ \qquad (n,c)=1.
+\]
+It satisfies $|B_{c,f,A}(n)|\le f/\varphi(c)$.
+\end{proposition}
+\begin{proof}
+On each prime unit group the principal projection is $-1/(p-1)$.
+Choosing the complementary projection precisely at the primes dividing
+$f$ gives the asserted conductor by CRT and character orthogonality
+\cite{NISTCharacters}. The local bound is $p/(p-1)$.
+\end{proof}
+
+For $L_1=L_0/(N,L_0)$, the condition $c=L_1/(E,L_1)$ forces
+$L_1/c\mid E$. The exact-layer giant/frequency mass is bounded by
+\[
+ G^2H^2\frac c{L_1}\tau(L_1/c),
+\]
+while $\sum_{r_1,r_2}L_1^{-1}\ll N^{o(1)}$.
+Combining this with \cref{prop:ex-block} yields the quadratic estimate
+\[
+ |\mathcal C_{\le Y}|\ll PG^2H^2Y\,N^{o(1)}.
+\]
+All residual pairs are included. The proof, the divisibility count,
+and the harmonic outer sum are written out in the companion structural
+paper, in its section on exact conductor blocks.
+
+Let $\mathcal C^\circ_{>Y}$ retain the actual pair coefficients,
+the exact residual blocks $f>Y$, and both centered giant factors.
+Then the full restored inequality is
+\begin{equation}\label{eq:ex-u85-restoration}
+ |T|\ll N^{o(1)}
+ \left[
+ QP^{1/2}+PH^2+P^{3/2}H^{1/2}
+ +\frac NH\sqrt Y
+ +\sqrt{\frac P{H^2}|\mathcal C^\circ_{>Y}|}
+ \right].
+\end{equation}
+The new tensor's multiplicative character conductor is precisely
+$f\pi_1\pi_2$. Its additive Fourier support has
+$(t,f\pi_1\pi_2)=1$ and $(t,c)\mid c/f$.
+
+\begin{conjecture}[Current high-conductor U1 target]\label{conj:u85-current}
+For the actual fixed atom and some fixed $0<\theta<1$,
+\[
+ |\mathcal C^\circ_{>H^{2-2\theta}}|
+ \ll PN H^{-2\theta}N^{o(1)}.
+\]
+\end{conjecture}
+This is unproved. It would close this atom under its declared
+restoration inputs, not all five program branches at once.
+At the already-paid scale $NH^{-1/10}$, U85 expands the deleted
+character-conductor range from $H^{6/5}$ to $H^{9/5}$.
+The improvement is in the combined character block, not an improved
+pointwise Gauss bound.
+
+\subsection{Buffered coefficients, additive tests, and logarithmic limits}
+
+Route444 supplies, under its stated physical inputs, a buffered
+asymmetric Vaughan identity with
+$Z=N^{1/12+\eta}$, $R_V=N^{1/6-2\eta}$ and error
+$N^{1-\eta+o(1)}$, $0<\eta\le1/36$.
+The surviving complementary coefficient is
+$b_Z=(\mu_{>Z}*\mathbf1)$, with a fixed-power lower buffer on ratio
+denominators. In particular the choice $\eta=1/36$ pays
+$N^{35/36+o(1)}$.
+
+Route445 and A007/A011 identify the logarithmic taper with a
+Barban--Vehov weight. Its dyadic second moment is
+$O(M/\log N)$, including the short complementary range by the
+classical full-prefix result restated in \cite{MurtyBV}.
+On the long side the mixed-moment calculation has main term $M/D$,
+$D=\log(Z_1/Z_0)$, and error $O((M+Z_1^2)/D^2)$.
+Unit deletion preserves the upper bound but not an asserted
+projected main term. In the complete norm argument, the short-prime
+squared logarithmic weight consumes this gain.
+
+A028 proves from the ordinary Davenport input that
+\[
+ \sum_{\substack{n\le X\\(n,q)=1}}\mu(n)e(\xi n)
+ \ll_{A,C,\rho}X(\log N)^{-A},
+ \qquad q\le N^C,\quad X\ge\exp((\log N)^\rho),
+\]
+for every fixed $\rho>0$, uniformly in real $\xi$.
+The companion paper gives its semigroup/Rankin proof.
+This controls additive tests. The corresponding joint ray
+variation and reciprocal covariance are not thereby proved;
+A025/A026 leave that attachment conditional.
+

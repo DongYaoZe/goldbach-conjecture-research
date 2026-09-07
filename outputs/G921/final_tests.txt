@@ -1,0 +1,41 @@
+G921 FINAL VALIDATION
+Date: 2026-09-01
+
+Mathematical verdict
+PASS — physical Stage-B minor arcs close at arbitrary fixed logarithmic precision without low-rank assumptions.
+Guardrail — whole Stage B remains OPEN because G814 major/main-functional compatibility is separate.
+Binary Goldbach remains OPEN.
+
+Finite diagnostic
+PASS — CHECKER.py
+smooth prime-BV: discrete=1.559580360767, C1-variation proxy=1.862132541087
+direct kernel variation=3.640222173374, projective-BV upper=10.211560746662
+log ledger checked A=1..30, C=0..40; spare log exponent=6
+Finite checks are diagnostic only.
+
+Frozen dependency hashes
+PASS tasks/G921.md 669D010454B75405C55762FDCC622E347C7B37E1B15B3FD553EAD733F452BD92
+PASS 00_RESEARCH_PROTOCOL.md 67FAC6D6AC80DD8BA8158A0B240474D182701BCBE4B7FBC4E40EE5D4687E7AD3
+PASS outputs/G861/RESULT.md 7382E5F6385FD0D8ADF5991937FB38C17434AAE2D1404C94728C9E2251B1A8F0
+PASS outputs/G863/RESULT.md 47323B01213EFB29C31489DBBA3057DE0C5CEA9D93354946FBDE371D2A642277
+PASS outputs/G814/RESULT.md 7C1E8419C993D7DC83414B101F52CE86A6390102E08ED99116BBCEC33C467E11
+
+RESULT structure
+PASS equation tags unique (36 tags)
+PASS required minor-closure marker
+PASS low-rank nonrequirement marker
+PASS G814 major/main guardrail marker
+PASS whole Stage B OPEN marker
+PASS binary Goldbach OPEN marker
+
+Whitespace/scoped status before freeze
+PASS git diff --check -- outputs/G921
+PASS scoped git status: ?? outputs/G921/
+
+Secret scan before freeze
+PASS — no findings (first transport attempt returned 502; immediate retry succeeded with zero findings)
+
+RESULT freeze
+PASS RESULT.md read-only = True
+SHA-256 A201233233B3B3E74683355D7F6AEF90CF26A6842F4881DB225F3A885F13BA68
+Sidecar RESULT.sha256 written in sha256sum style.

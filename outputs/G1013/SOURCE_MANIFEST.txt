@@ -1,0 +1,26 @@
+G1013 source manifest — 2026-09-01
+
+AUDIT TARGET (not frozen at G1013 dependency gate)
+9bd48bee632b1ad35bacb2fc77de6b00a7dde1f70c4ca0aa31d72db88d27d305  outputs/G950/RESULT.md  [writable; no RESULT.sha256 at gate]
+77851935e0c2bf8bae30cc02749ad119542fb08b4a95921f3979f9fb8e958c30  outputs/G950/TRACE.md   [writable at gate]
+fa83ac9248f319a6a02e1ebe8e0ebfd7bc9ef08fca7090ab621dc044f26a885e  outputs/G950/CHECKER.py
+
+FROZEN PROJECT ANCESTRY USED POSITIVELY
+4ffc021ef9e3dc7ee88a426ffa07aa1e1febad1a0859afaae03d494e6e9620b7  outputs/G582/RESULT.md
+ce2e96c314aeb988fa6e7c3e33dd68741bff8b1bf165fa6bfc8940db3714f78a  outputs/G616/RESULT.md
+a59965281746b5a68728cf99ae2b7fb56403fea673ad270b859aa93d76fe0569  outputs/G624/RESULT.md
+01ac68604d66a586a18c5d0d99f553868e6923794412924848a25b0625b22493  outputs/G649/RESULT.md
+c4a669e680c4f5c2a0c391a7adfe65b69a70259a4f7d2805d2925d3f85a3050a  outputs/G684/RESULT.md
+8031405dbbefa700a07f460d5320c2698e28ef0d7dfd8dfe114365a7205e09f1  outputs/G838/RESULT.md
+b871ee884723054d42eee77839d03057051dd39e31b5e76154f3a50246b629c6  outputs/G886/RESULT.md
+09d93ed8515933cb9826eae8d1a12c4f946a781b5318b032c121e8d9f888f181  outputs/G887/RESULT.md
+350ee22211aebc0590471b10d0017291595dc75cb6720d8b7c1a17a94066401a  outputs/G888/RESULT.md
+
+PRIMARY SOURCE DIRECTLY READ
+871f1f293d2a72d940e8660804ff000b2a64de87d0098ba2aafcb5eccf69b763  outputs/G56/drappeau_src/divtm-siegel.tex
+Sary Drappeau, “Sums of Kloosterman sums in arithmetic progressions, and the error term in the dispersion method”, arXiv:1504.05549 / Proc. LMS 114 (2017), 684–732. Directly inspected scaling matrices, singular-cusp criterion, generalized Kloosterman definition, same-cusp formula eq:expr-Saa with eq:Saa-cond-delta / eq:Saa-cond-alpha, and Kuznetsov kernel. Current arXiv record rechecked 2026-09-01; no withdrawal/correction marker affecting these formulas was found.
+
+TASK / PROTOCOL
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+9d47428a9cf4779e3cf6d6f8e94e24ed21023c24a0854b468e32470e6ccd1928  tasks/G1013.md
+39d19c6f16bd447823e2ac616369dc4d81336da1d9fe486ff6e600f542d596f0  tasks/G1013_PROMPT.txt

@@ -1,0 +1,4 @@
+﻿ridge SVD PASS rank=6 entry-reconstruction-error=1.511e-14 singular-action-error=3.107e-14 op=48.447817 nuclear=252.539375
+arithmetic singular-direction saturation PASS projection-error=2.123e-13 two-spectrum-error=2.644e-14
+Schatten transfer tax PASS local threshold gamma>1/4; 1/32 and 1/12 insufficient product threshold gamma>1/8; 1/32 insufficient
+G1073 CHECKER PASS

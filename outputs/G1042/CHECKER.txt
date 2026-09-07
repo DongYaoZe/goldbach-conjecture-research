@@ -1,0 +1,8 @@
+﻿beta_interval=(4/7,7/12)
+neutral_endpoints= 29/28 25/24
+KC_global_endpoints= 29/28 67/64
+KC_vs_neutral_ratio_N_exponent_endpoints= 0 1/192
+required_q_saving_endpoints= 1/14 1/12
+KC_q_saving_endpoints= 1/14 7/96
+Pascadi_7_8_short_variable_best_exponent= 5/32
+certified_post_4_7_interval=EMPTY

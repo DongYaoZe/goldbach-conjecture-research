@@ -1,17 +1,13 @@
-# Restricted-Goldbach theorem manuscript
+# 受限表示稿
 
-Entry point: `main.tex`.
+更新至 2026-09-07，主系数结果为 Route447。
+入口 main.tex；本稿为单一 TeX 源文件。
 
-Maintained internal theorem recorded by Route434:
+在明确的项目解析输入 (T1)–(T4) 与引用的外部定理下，
+充分大偶数 N 有 N=P+rq，r=1 或素数，且 r≤q^0.7509823。
+rising/post-peak 两个区域不相交，固定源缩量及外层支撑损失已支付。
+精确系数余量至少为 1.566396678513606195 × 10⁻⁶；
+正文保守采用 1.5 × 10⁻⁶。
 
-\[
-N=P+rq,\qquad r=1\text{ or prime},\qquad r\le q^{0.75105467531}
-\]
-
-for every sufficiently large even integer `N`, with the explicit literature dependencies and fixed-target normalization stated in the draft.
-
-Promotion evidence: G1021 strict-blind duplicate, G1022 hostile source/interface repair, G1023 independent outward interval certificate, and G1024 independent end-to-end fixed-target audit.
-
-The stronger `1.75103497` (G1026) and `1.75099` (G1032) results remain candidate breakthroughs pending independent hostile duplication and are not used in the theorem proof.
-
-No local TeX compilation was run at this checkpoint; static consistency checks are recorded in `../STATIC_CHECK_REPORT_2026-09-03.md`.
+数值证书不代替实际筛权的解析传递；不能由此令 r=1。
+旧稿的 10⁻¹¹ 级余量已改作历史记录。未编译。

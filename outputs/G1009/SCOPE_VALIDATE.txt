@@ -1,0 +1,12 @@
+﻿G1009 SCOPE VALIDATION
+
+Owned write scope: outputs/G1009 only.
+Scoped git status before freeze:
+?? outputs/G1009/
+
+Scoped git diff --check -- outputs/G1009: PASS
+Text scan for trailing whitespace/control characters: PASS
+CHECKER.py final rerun: PASS
+Task packet current SHA-256: 542688034a195575a6cbe96be7b752571356b87a964ffcdfcc85f7c2ee3d703c
+Manifest prompt SHA-256: a730f54bf90d87d1b24ef3c7c4aa77b56be30198bbac5c8e73eeb34e1ce98353 (manifest prompt digest; not treated as the raw task-file digest).
+No Lean/lake. No push.

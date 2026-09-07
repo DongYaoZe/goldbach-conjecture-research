@@ -1,0 +1,5 @@
+weighted_center_witness_checks 5000
+supnorm_checks 5000
+energy_formula_checks 5000
+coherent_centering_algebra_checks 5000
+G1019_DIAGNOSTICS_PASS

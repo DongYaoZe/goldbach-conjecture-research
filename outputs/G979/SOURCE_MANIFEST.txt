@@ -1,0 +1,15 @@
+G979 source manifest — 2026-09-01
+
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+58aef6405aed3d3f93cbe566639f9ad261c92b78f97a8981e437e4463dd4b53d  tasks/G979.md
+2ae7f5193d800badd6132d4a39e58b899e73d06c9f0031e0d19a399215e1c709  outputs/G818/RESULT.md
+48af6d383691d85477691d881a611e46bf0042875b7d05f9fb4b23851e5e32e0  outputs/G860/RESULT.md
+f2318ba20d05e362371472c5653dc464484e08a2ee13c031f1d7042c1a115537  outputs/G909/RESULT.md
+e18ff922a54b989a5945c0d7b7a23128230bdb34071ba94603449026ad12f507  outputs/G911/RESULT.md
+e9d589cd84454a9891bffae1348ddd5c8d7639d7e570fd9deaf48836293d3d31  outputs/G912/RESULT.md
+23b836b587bc53733baa04a97f37615cf9c96ad5095e58e7e00642f9ca2f4c8e  outputs/G483/sources/irving-src/kloost_paper2.tex
+b755de9f04cccda053319ee585ef57f6a73b24b5ff1962217368317c89b7963c  outputs/G979/checker.py
+
+Current-status audit: A. J. Irving, arXiv:1301.6372, checked on 2026-09-01; current arXiv record was live and no withdrawal/correction marker affecting the Type-I interface surfaced.
+
+No external theorem is used positively to claim a new endpoint saving. Irving is used to certify the present Type-I theorem-interface obstruction. The Mellin/Fourier/character identities in G979 are derived directly.

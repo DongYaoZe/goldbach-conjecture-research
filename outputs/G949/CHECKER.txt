@@ -1,0 +1,6 @@
+PASS one-active-q sharpness: no unconditional absolute Q^-1 follows from G837
+PASS distinction: Bessel removes blind q-Cauchy factor but needs baseline calibration
+PASS coherent cusp recombination is one-count and restores unrestricted unit roots
+PASS repaired width does not inflate the material discriminant conductor
+PASS logical guardrail: Q^-1 physical calibration is an additional theorem
+G949 HOSTILE CHECKER PASS

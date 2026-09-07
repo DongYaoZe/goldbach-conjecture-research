@@ -1,0 +1,5 @@
+PASS exact principal R_q Parseval: sum_d |R_q|^2 = phi(q)/q
+PASS dyadic q-family mean-square R budget is constant-scale, not Q^-1
+PASS defect ledger: P layers x P^-1 = 1; P/Q effective layers would give Q^-1
+PASS exponent ledger: q-count P^alpha and R mean square P^-alpha cancel
+G1008 CHECKER PASS

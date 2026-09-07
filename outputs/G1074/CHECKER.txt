@@ -1,0 +1,7 @@
+PASS equal-slope CRT slope cases= 2580
+PASS canonical (C,D) ordered fiber max= 2
+PASS fixed-D congruence/divisibility equivalence cases= 4460
+PASS four-prime ordered semiprime decompositions= 6
+PASS finite arbitrary fixed-D fibers obey divisor envelope; tested D count= 11
+PASS G951 threshold exponent strictly exceeds equal-slope exponent for eta>0
+G1074 CHECKER PASS

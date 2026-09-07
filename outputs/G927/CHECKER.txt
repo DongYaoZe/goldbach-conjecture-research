@@ -1,0 +1,7 @@
+G927_CHECK=PASS
+self_fourth=52.0212873743 self_floor=24.3865190476
+mixed_variance=38.9807008829 mixed_cross_floor=17.9050904762
+restored_exponent_formula=1+C_sp-B/2 verified
+B_needed=2+2(C_sp+delta) verified
+direct_sum_sign_gauge_frobenius_sq=51.25
+diagnostic_only=True

@@ -1,0 +1,13 @@
+﻿G1056 source/dependency manifest — 2026-09-01
+
+67fac6d6ac80dd8ba8158a0b240474d182701bcbe4b7fbc4e40ee5d4687e7ad3  00_RESEARCH_PROTOCOL.md
+57685b2a7636cff2a1ef209fbb72ff3b4c5cf77e3339195f9abc71c8e367aa04  tasks/G1056.md
+4c47a5b181067e17e8de53cbebbed2c3b3e620b4e98ed84adf952902cf725af4  outputs/G933/RESULT.md
+417ef684151c9eb79cdf1c854a100b9fc5302c8c400addde834297899d297c40  outputs/G990/RESULT.md
+783e936ae429ceeb8bb10c8819b1532579c010d58e9c1391612f436864212a46  outputs/G994/RESULT.md
+69d7c4634165c8620565529f8ab1390a1876ef8c7edc9fbd3b81b932caeda9fc  synthesis/PARENT_ROUTE_429_M2_two_branch_wave37_frontier.md
+1cafbec8ebfed389930d784aa7e5a3082505848018ebfb24d2eb980bb8b0d910  synthesis/PARENT_ROUTE_433_wave37_maintained_frontier.md
+
+Primary/current literature audited directly:
+- Y. Hu, I. Petrow, M. P. Young, A generalized PGL(2) Petersson/Bruggeman-Kuznetsov formula for analytic applications, Forum Math. Sigma 14 (2026), e27, DOI 10.1017/fms.2026.10176. Publisher final checked 2026-09-01.
+- A. Knightly, C. Li, Kuznetsov's Trace Formula and the Hecke Eigenvalues of Maass Forms, Memoirs AMS 224 (2013), no. 1055, arXiv:1202.0189. Scope/current-record check 2026-09-01.

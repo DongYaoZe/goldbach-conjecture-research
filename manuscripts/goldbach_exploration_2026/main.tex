@@ -37,25 +37,45 @@
 \title{Fixed-Target Explorations Around the Binary Goldbach Conjecture:\\
 Restricted Theorems, Structural Reductions, and Covariance Barriers}
 \author{Working research draft}
-\date{3 September 2026}
+\date{7 September 2026; revised through Route448/U85}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We report a long-running fixed-target exploration of binary Goldbach-type decompositions, organized around adversarially audited analytic subproblems rather than a claimed proof of the Goldbach conjecture.  The project separates two logically different outputs.  First, a restricted fixed-target Goldbach theorem is obtained: for every sufficiently large even integer $N$ there exist primes $P,q$ and $r\in\{1\}\cup\PP$ such that
-\[
-N=P+rq,\qquad r\le q^{0.75105467531}.
-\]
-This statement is an internally reconstructed, literature-dependent theorem chain using well-factorable distribution estimates, a fixed-target Chen-type lower bound, linear-sieve identities, and two- and three-stage Buchstab refinements.  It has been subjected inside the project to strict-blind reconstruction, hostile source audit, independent interval certification, and an independent end-to-end fixed-$N$ check.  It is still not a claim of external peer review and is much weaker than binary Goldbach.
+We consolidate a fixed-target exploration of restricted Goldbach
+representations and five structural routes toward binary Goldbach.
+The restricted argument now gives $N=P+rq$, with $P,q$ prime,
+$r=1$ or prime and $r\le q^{0.7509823}$, under explicitly declared
+project transfer inputs and cited external distribution and lower-count
+theorems. Two disjoint Buchstab gain regions and a fixed shrink
+allowance give an exact certified coefficient margin exceeding
+$1.5663966\times10^{-6}$. The finite coefficient statement and the
+analytic representation corollary are kept logically separate.
 
-Second, more than one thousand child investigations are compressed into a collection of structural theorems and barrier statements for five hard analytic families, labelled U1, M2, H4, M1, and I30.  Among the most useful reductions are: a pre-Cauchy U1 normal form which exactly recovers a previously missing half-material factor and reduces the remaining obstruction to any positive coefficient-specific covariance saving; an arbitrary-log deletion of ultra-high-factor-count M2 conductors together with a two-branch signed/restricted-sampling canonicalization; a special exceptional-character logarithmic gain at the exact Burgess quarter-power H4 endpoint; a physical-first M1 circle reconstruction which deletes all geometric off-identity descendants without committing an unfolded-to-physical normalization error; and a corrected I30 normalization showing that coherent $q$-summation removes a blind tax but does not itself earn a physical $Q^{-1}$ factor.
+For the U1 route, exact-conductor character blocks improve the fully
+restored low-conductor bound to $(N/H)\sqrt Y\,N^{o(1)}$ for conductors
+at most $Y$. We state the residual modulus summation, centering costs
+and high-conductor covariance still needed. Buffered Vaughan identities,
+tapered second moments and an additive M\"obius estimate provide
+additional reusable components without yet saving in the remaining
+reciprocal-phase covariance. The M2, H4, M1 and I30 branches retain
+their own input boundaries and open targets.
 
-The main purpose of this manuscript is not to advertise an unfinished proof of Goldbach, but to record the mathematical content that survives repeated hostile audits, the claims that were repaired or rejected, and a small list of explicit covariance theorems that now constitute the true frontier of the program.
+The revision records both accepted results and corrections to earlier
+normalizations. The project has not proved binary Goldbach, and the
+number of completed subproblems is not evidence that the remaining
+covariance estimates are easy.
 \end{abstract}
 
 \begin{center}
-\fbox{\parbox{0.93\textwidth}{\textbf{Status notice.}  This is a research draft assembled from a large internal adversarial-exploration project.  The restricted theorem stated above is a project-internal theorem chain whose external inputs and numerical constants have been independently rechecked inside the project.  None of the arguments in this manuscript proves binary Goldbach.  Candidate improvements below $1.75105467531$ are explicitly quarantined from maintained theorems.}}
+\fbox{\parbox{0.93\textwidth}{\textbf{Status notice.}
+This is a working synthesis, not an externally reviewed proof.
+The restricted representation depends on the explicit material transfer
+and cleanup inputs in the companion restricted manuscript.
+The current direct U1 result is a reduction for a declared atom; its
+high-conductor target remains open. Historical statements are retained
+with their original scope. Binary Goldbach remains open.}}
 \end{center}
 
 \tableofcontents
@@ -67,7 +87,8 @@ The binary Goldbach conjecture asks whether every even integer $N>2$ is a sum of
 The answer is more structured than the initial exploration suggested.  A large search tree of decompositions eventually compressed into two outcomes.
 
 \begin{enumerate}[label=(\roman*)]
-\item A restricted Goldbach side theorem can be made genuinely quantitative.  The project first recovered a classical Bombieri--Vinogradov/linear-sieve threshold near $1.8805774$, then repaired a stronger Bado--Lichtman style route, then extended the support to a threshold near $1.7510558$, and finally extracted legal two- and three-exposed-prime Buchstab improvements.  The strongest maintained point is $1.75105467531$.
+\item A restricted Goldbach side theorem can be made genuinely quantitative.  The project first recovered a classical Bombieri--Vinogradov/linear-sieve threshold near $1.8805774$, then repaired a stronger Bado--Lichtman style route, then extended the support to a threshold near $1.7510558$, and finally extracted legal two- and three-exposed-prime Buchstab improvements.  The current point is $a=1.7509823$ under the declared analytic inputs;
+its fixed-shrink coefficient certificate is recorded below.
 \item The routes aimed more directly at binary Goldbach do not currently close.  However, their failure is no longer diffuse.  Repeated audits have localized the remaining difficulty to a handful of coefficient-specific covariance estimates.  Several former ``walls'' were shown to be artifacts of proof order or normalization; conversely, several apparent savings were rejected because they spent signs or one-count density twice.
 \end{enumerate}
 
@@ -78,8 +99,8 @@ The second outcome is scientifically important.  In a problem as resistant as Go
 We highlight six results that are sufficiently stable to organize the discussion.
 
 \begin{itemize}
-\item The restricted fixed-target theorem of \cref{thm:restricted-main} with exponent $0.75105467531$.
-\item The U1 pre-Cauchy normal form of \cref{thm:u1-pretrace}, which removes the old Type-I $4/7$ wall, exactly recovers a historical $H^{-1/2}$ loss, and proves that any further fixed positive $H$-saving in the actual physical covariance would suffice on compact cells.
+\item The restricted fixed-target corollary of \cref{thm:restricted-main} with exponent $0.7509823$ and a fixed-shrink certified margin.
+\item The exact-conductor U1 reduction in \cref{sec:u85-overview}, which deletes the low-conductor quadratic contribution with all residual moduli included. The earlier single-modulus pre-Cauchy form of \cref{thm:u1-pretrace} is retained separately.
 \item The M2 factor-count theorem of \cref{thm:m2-highomega}, which makes ultra-high $\omega(d)$ arbitrary-log negligible with an explicit large-deviation rate $I(a)=a\log a-a+1$.
 \item The H4 exact-quarter exceptional estimate of \cref{thm:h4-quarter}, giving a genuine $(\log q_*)^{-1/100}$ gain at a point where ordinary fixed-$r$ Burgess is non-saving.
 \item The M1 physical-first circle bypass of \cref{thm:m1-physical-first}, which repairs an earlier unfolded-to-physical transfer error and removes every geometric off-identity circle descendant by a fixed power.
@@ -117,7 +138,12 @@ The project used several audit modes.
 \item[End-to-end fixed-$N$ gate.] A theorem is followed through deweighting, endpoints, one-count, singular series, and final fixed-target comparison.
 \end{description}
 
-We use ``maintained theorem'' only after the relevant gates have passed.  This standard is stricter than a single successful symbolic or numerical derivation, but it is not a substitute for conventional external peer review.
+Historical audit labels describe the checks actually performed at the
+time. They do not certify every later assembly or replace the hypotheses
+of an external theorem. In this revision a component is stated together
+with its input boundary; a numerical certificate establishes the sign
+of an explicit coefficient, while the representation additionally
+requires the stated analytic transfer and cleanup.
 
 \section{Notation and the restricted representation problem}
 
@@ -176,67 +202,83 @@ The next gain came not from a new external theorem but from identifying that a p
 \]
 For every fixed $a>a_*$, the repaired one-Buchstab chain proves $\mathsf R(a)$.
 
-\subsection{Two- and three-exposed-prime Buchstab corrections}
+\subsection{The current disjoint two-Buchstab combination}
 
-The decisive observation is that the well-factorable source theorem has a richer exposed-prime anatomy than a single threshold function.  If the first Buchstab prime is $\ell\asymp x^s$ and the second is $p\asymp x^v$, a legal source-level improvement can reduce the positive second-layer upper sieve while preserving the global alternating Buchstab sign.  A moving cutoff must be frozen on sufficiently short multiplicative packets; the error is carried in the unfavorable direction.
-
-This produces the maintained two-prime point $a=1.7510548$.  A third exposed prime $q\asymp x^w$ then creates a genuinely new source action.  At residue exponent one and spectral exponent $7/32$, the load-bearing anatomy is
+The source envelope at residue exponent one and spectral exponent
+$7/32$ is
 \[
-\vartheta(t)=\min\left\{\frac{1+t}{2},\frac{32-34t}{39},\frac{57}{64}-\frac{3t}{2}\right\}.
+ \vartheta(t)=\min\left\{\frac{1+t}{2},
+ \frac{32-34t}{39},\frac{57}{64}-\frac32t\right\}.
 \]
-The three-prime source formula is piecewise and contains ordinary subset terms, greedy terms, and gated nonconsecutive-pair terms.  This is why checking only a few exposed-prime assignments or the corners of a box is not enough; the source winner must be proved on the whole retained region.
+Routes442--443 supplied a post-peak region and the localized old-layer
+coverage argument. Route447 combines that region with a rising region.
+The two regions lie on opposite sides of $s+v=25/128$, with a fixed
+gap, so their positive gains are disjoint in the two-prime plane.
+The first-layer baseline over the union of their $s$ projections is
+reconstructed once. Its source shrink is a fixed cost, not an $o(1)$.
 
-The hostile Wave38 audit performs exactly that proof and identifies the nonconsecutive $Q_2=pq$ action as the unique winner on the certified box.
+The companion restricted manuscript gives the six baseline integrals,
+the rational region endpoints, the local factorization and support
+proof, and the exact certificate. Its declared inputs (T1)--(T4) cover
+material decomposition, actual factorable arrays, cleanup and the
+remaining source margins. These are independent of the finite
+coefficient calculation.
 
-\begin{theorem}[Maintained restricted Goldbach theorem]\label{thm:restricted-main}
-For every sufficiently large even integer $N$, there exist primes $P,q$ and $r\in\{1\}\cup\PP$ such that
+\begin{corollary}[Restricted representation under declared inputs]
+\label{thm:restricted-main}
+Assume (T1)--(T4) of the companion restricted manuscript and its cited
+fixed-target lower-count and distribution inputs.
+For every sufficiently large even integer $N$, there are primes $P,q$
+and $r\in\{1\}\cup\PP$ such that
 \[
-N=P+rq,\qquad r\le q^{0.75105467531}.
+ N=P+rq,\qquad r\le q^{0.7509823}.
 \]
-\end{theorem}
+\end{corollary}
 
-\begin{proof}[Proof architecture]
-The proof is a chain of four independently audited ingredients.
-
-First, the repaired large-modulus transfer and fixed-$N$ cleanup provide a normalized upper coefficient $K_{417}(a)$ for the bad semiprime population.  Second, the promoted two-prime core supplies a safe subtraction $S_2$.  Third, a physically disjoint source-legal third-prime region supplies $S_3$ with exact Buchstab chronology
+\begin{proof}[Coefficient comparison and analytic boundary]
+Set $a=17509823/10^7$, source shrink
+$\lambda=2\cdot10^{-9}$ and geometric margin $\delta=10^{-6}$.
+The combined coefficient is
 \[
--S_\ell+S_{\ell p}-S_{\ell pq}.
+ K(a)+\mathcal L_\lambda-E_{-,\lambda}-E_{+,\lambda}.
 \]
-The old source level is proved to cover the entire physical third-prime family before the new favorable level is inserted, the moving third cutoff is frozen with an arbitrary-log error in the unfavorable direction, and the ordering $\ell>p>q>P^+(d)$ gives exact one-count.
-
-Fourth, independent outward interval arithmetic certifies
+Exact rational certificates give
 \[
-K_{417}(1.75105467531)-S_2-S_3<1.9728
+ 1.9728-\{K(a)+\mathcal L_\lambda
+              -E_{-,\lambda}-E_{+,\lambda}\}
+ \ge \frac{313279335702721239}{200000000000000000000000}
+ =1.566396678513606195\cdot10^{-6}.
 \]
-with a fixed positive gap.  The end-to-end audit then checks proper prime powers, terminal survivors, integer endpoints, the common singular-series normalization, and the canonical semiprime orientation.  The lower fixed-target Chen-type count therefore contains at least one complement outside the bad population, giving the required representation.
+The gain certificates are lower sums; they are not narrow two-sided
+enclosures for the complete integrals. The fixed loss is paid explicitly.
+Under the declared transfer and cleanup, all remaining errors are
+$o(C(N)N/\log^2N)$. Li's lower count then exceeds the once-counted bad
+semiprime upper count by a fixed positive proportion of
+$C(N)N/\log^2N$, proving the representation.
 \end{proof}
 
-\begin{remark}
-The theorem is literature-dependent: the project does not reprove the deep well-factorable distribution theorems or Li's fixed-target lower theorem.  What is new inside the project is the repaired source attachment, explicit Buchstab subregions, one-count/sign audit, and independently certified coefficient comparison.
-\end{remark}
+\subsection{Historical points and their status}
 
-\subsection{Unpromoted stronger points}
+The 3 September draft used $a=1.75105467531$ and a tiny limiting
+coefficient margin. Route443 later paid a fixed shrink at that older
+point with margin exceeding $1.638481\cdot10^{-6}$.
+The new corollary uses the larger disjoint two-Buchstab combination.
+The discovery values $1.75099$ and $1.750984$ are therefore historical
+stages of this geometry, not the current frontier.
 
-Two discovery results are mathematically too important to omit, but they must not be merged into \cref{thm:restricted-main} before independent hostile duplication.
+The distinct G1026 third-prime construction at $a=1.75103497$ is not
+an input to the present argument. A stronger representation bound
+implies the weaker numerical conclusion, but does not validate that
+separate construction. The earlier three-prime proof and its audit
+history are preserved in the archived 3 September source.
 
-\begin{itemize}
-\item A much larger explicit third-layer subfamily gives the candidate point
-\[
-a=1.75103497,
-\]
-with a conservative interval-certified crossing between $1.75103496$ and $1.75103497$.
-\item A disjoint post-peak two-Buchstab region gives the candidate
-\[
-a=1.75099<1.751,
-\]
-with normalized certified gain exceeding the old deficit by about $4.27\times10^{-5}$.
-\end{itemize}
+\section{The U1 route: inherited pre-Cauchy form and current direct atom}\label{sec:u1}
 
-The second margin is far larger than the endpoint margin in \cref{thm:restricted-main}.  The correct next action is therefore not to quote $1.75099$ as a theorem, but to subject that geometry to a blind/hostile independent proof.
-
-\section{The U1 route: equality residues and the pre-Cauchy frontier}\label{sec:u1}
-
-The U1 family was initially one of the most diffuse parts of the project.  It now admits a clean separation between a prime-residual packet and an unrestricted seven-prime residual packet.
+We first retain the historical prime-residual and seven-prime interfaces.
+Their closed-component labels refer to the inherited material and
+coefficient hypotheses. The new direct reduction in
+\cref{sec:u85-overview} is stated for its own explicit atom; it does
+not identify its pair modulus with the earlier single-modulus matrix.
 
 \subsection{What is already closed}
 
@@ -272,7 +314,7 @@ T_q=\frac1{Hq}\sum_{z,k\bmod q}\Gamma_q(z)\widehat B_q(k)S(z,k;q),
 with
 \[
 \|\Gamma_q\|_2^2\ll HU N^{o(1)},\qquad
-\|\widehat B_q\|_2^2\ll qV N^{o(1)},\qquad UV=P=Hq.
+\|\widehat B_q\|_2^2\ll qV N^{o(1)},\qquad UV\asymp P\asymp Hq.
 \]
 The complete Kloosterman matrix $(S(z,k;q))_{z,k}$ has exact $\ell^2$ operator norm $q$.  Consequently the generic complete-vector estimate reaches the neutral line and exactly recovers the historical half-material loss, but no coefficient-uniform power improvement of the full Kloosterman operator is possible.
 \end{theorem}
@@ -289,6 +331,8 @@ For every compact $K_\beta\Subset(9/16,7/12)$ there exists $\theta>0$ such that 
 \end{conjecture}
 
 Any fixed $\theta>0$ gives a fixed power saving on a compact cell.  Because the conjecture acts before the destructive split, it would simultaneously prevent the later $A_0$ main from being created and bypass the post-$4/7$ U1 wall.
+
+\input{u1_current.tex}
 
 \section{The M2 route: from a fixed-power deficit to two covariance branches}\label{sec:m2}
 
@@ -528,10 +572,11 @@ These propositions are theorem-class statements.  They do not assert that the un
 
 \section{A compact current frontier}
 
-After the Wave38 consolidation, the binary-Goldbach-directed part of the project can be summarized by a small list of new theorems that would suffice.
+After the Route448/U85 consolidation, the following targets remain.
+Each is sufficient only for the component and normalization in its statement.
 
 \begin{enumerate}
-\item \textbf{U1:} prove any fixed incremental $H^{-\theta}$ physical covariance in \cref{conj:u1-cov}.
+\item \textbf{U1:} prove \cref{conj:u85-current} for the actual high-conductor coefficients, with \cref{eq:ex-u85-restoration}. The inherited pre-Cauchy target \cref{conj:u1-cov} remains a separate interface.
 \item \textbf{M2-R:} prove the balanced determinant energy \cref{conj:m2-balanced}, or a weaker physical quadratic-form estimate with the same net saving.
 \item \textbf{M2-S:} prove a fixed logarithmic/power saving in the signed super-lcm cross-level covariance before positivity.
 \item \textbf{H4 exceptional:} improve the exact-quarter gain from $(\log q_*)^{-1/100}$ to a factor whose negative logarithm dominates $\log\log N$; $q_*^{-\delta}$ is sufficient.
@@ -543,28 +588,33 @@ After the Wave38 consolidation, the binary-Goldbach-directed part of the project
 
 This is a considerably smaller list than the hundreds of intermediate branches that appeared during the exploration.  The reduction itself is a principal outcome of the project.
 
-\section{Candidate restricted improvements and how they should be tested}
+\section{Further component results and corrected claims}
 
-Because the restricted axis is the only part currently producing complete fixed-$N$ theorems, we record the next two candidates in enough detail to make the required audit obvious.
+A045 deletes low-multiplicative-order shifts on prime M2 hard levels;
+it does not cover the composite level or high-order shift population.
+A046 computes the first target-gcd transfer exactly at moduli 2 and 3
+and the four-corner composition at modulus 6; the resulting defect is
+generally nonzero. A048 removes the target-prime insertion descendants
+of the centered M1 coefficient while retaining the counterterm.
+A047 closes the proper-conductor contribution on the balanced
+semiprime I30 shell under that branch's restoration ledger.
+The actual remaining covariance in each branch is still required.
+The companion structural manuscript gives the formulas and scope.
 
-\subsection{The $1.75103497$ candidate}
+Several U-series corrections constrain all subsequent use.
+A determinant congruence does not have pointwise $O(H/m)$ occupancy
+when $m>H$; U48 replaces the false U46 pointwise step by an aggregate
+count. U58--U59 restore residual outer factors omitted in a conductor
+bound. The U68 threshold can exceed $H^2$, making a nominal residual
+gcd shell empty rather than deleting a populated shell. U85 also
+records that the residual phase in U84 had already included the
+quantity inserted as an extra twist: the physical kernel must not
+receive that phase twice.
 
-The candidate comes from a larger source-legal third-prime winner region.  The discovery child enumerates all five third-dependent source actions but interval-integrates only a rigorous explicit subfamily of the dominant action.  The resulting third-layer saving exceeds $0.00018$, enough to move the conservative crossing to
-\[
-1.75103496<a<1.75103497.
-\]
-A fresh hostile proof should independently reconstruct the source partition, prove the old third-prime family is fully covered before replacement, verify moving-cutoff errors, and rerun the fixed-$N$ endgame.
-
-\subsection{The $1.75099$ candidate}
-
-This candidate is qualitatively different: it uses a disjoint post-peak two-Buchstab region.  Its interval-certified margin is
-\[
-E_{\rm post}-\{K_{417}(1.75099)-1.9728\}
->4.26\times10^{-5},
-\]
-which is much larger than the endpoint margin in \cref{thm:restricted-main}.  The main audit risks are therefore source assignment, recurrence localization, and one-count rather than floating-point sensitivity.
-
-We emphasize that neither candidate is used anywhere in the maintained theorem chain of this manuscript.
+Further improvements on the restricted exponent require a newly
+justified region or analytic input and a fresh fixed-loss comparison.
+A stronger decimal cannot be inferred from an approximate integral
+alone. 
 
 \section{Computational certificates and reproducibility}
 
@@ -577,7 +627,13 @@ Computers are used in the project for finite verification of explicit inequaliti
 \item exponent-ledger scripts which verify symbolic inequalities on compact parameter cells.
 \end{itemize}
 
-For a promoted theorem, a finite certificate is load-bearing only after the analytic reduction to a fixed explicit integral or inequality has been proved.  The strongest example is \cref{thm:restricted-main}: the interval arithmetic certifies a constant sign after the source/legal sieve architecture has been independently established.
+A finite certificate is load-bearing only for the explicit inequality
+it verifies. In \cref{thm:restricted-main}, rational interval arithmetic
+certifies the coefficient sign, while (T1)--(T4) state the separate
+analytic boundary. Small finite-group numerical tests of the U85
+identities are diagnostics; their general validity follows from the
+character projection and counting proofs. The revision distinguishes those diagnostics from exact rational
+certificates and from asymptotic analytic proofs.
 
 The repository also retains a route genealogy.  This is necessary because a large exploratory project inevitably contains provisional statements later repaired or superseded.  New manuscripts should cite the maintained descendant, not merely the first child that suggested the mechanism.
 
@@ -593,15 +649,14 @@ Thus the project supports two simultaneous conclusions.  Considerable genuine ma
 
 \section{Conclusion}
 
-The project began as a broad adversarial search through sieve and spectral decompositions and ended, through repeated independent duplication and hostile repair, with a much more compact mathematical object.
-
-The strongest complete side theorem is the restricted representation
-\[
-N=P+rq,\qquad r\le q^{0.75105467531},
-\]
-for sufficiently large even $N$.  Two stronger decimal points are promising but remain quarantined pending independent hostile audit.
-
-For the binary-Goldbach-directed routes, the most valuable output is a collection of structural theorems and barriers: exact sign and one-count chronologies, component deletions, source-interface corrections, saturated operator norms, and physical normal forms.  The remaining frontier can be stated in a handful of coefficient-specific covariance conjectures.
+The current restricted representation corollary has exponent
+$0.7509823$ under declared analytic inputs and a certified fixed-shrink
+coefficient margin above $1.5663966\cdot10^{-6}$.
+The current direct U1 result deletes low residual conductors by exact
+character blocks and specifies all centering and restoration costs.
+Its remaining high-conductor covariance, and the separate M2, H4, M1
+and I30 targets, are open. The tapered norm and additive cancellation
+components do not yet supply the missing reciprocal-phase gain.
 
 \begin{center}
 \GoldbachOpen
@@ -609,25 +664,29 @@ For the binary-Goldbach-directed routes, the most valuable output is a collectio
 
 \appendix
 
-\section{Maintained result table}
+\section{Current result and input table}
 
 \begin{center}
 \small
-\begin{tabular}{p{0.13\textwidth}p{0.23\textwidth}p{0.51\textwidth}}
+\begin{tabular}{p{0.15\textwidth}p{0.24\textwidth}p{0.48\textwidth}}
 \toprule
 Label & Status & Current statement \\
 \midrule
-Route434 & maintained theorem & $N=P+rq$, $r\le q^{0.75105467531}$ for sufficiently large even $N$. \\
-G1026 & candidate & $a=1.75103497$ from a large explicit third-prime subfamily; hostile duplicate pending. \\
-G1032 & candidate & $a=1.75099$ from a post-peak two-Buchstab region; hostile duplicate pending. \\
-U1 Stage B & hostile-certified closed & Prime-residual Stage B discrepancy closed on compact strict cells. \\
-U1 $A_1$ & closed & Centered Stage-A mode gains a fixed $H$ power after finite-Euler repair. \\
-U1 $A_0$ & open & Finite principal-resonance covariance; pre-Cauchy theorem preferred. \\
-M2 high-$\omega$ & certified component & Arbitrary prescribed log deletion after choosing $a(A)$; survivor has $O_A(\log\log N)$ factors. \\
-H4 Burgess & certified component & $K\ge q_*^{1/4+\eta}$ arbitrary-log negligible for fixed $\eta>0$. \\
-H4 quarter & certified estimate & Exact endpoint has $(\log q_*)^{-1/100}$ relative saving, insufficient for full restoration. \\
-M1 circle offidentity & certified component & Physical-first reconstruction gives $ARK^2Q^{-1+o(1)}$. \\
-I30 q frame & hostile-certified normalization & Removes blind $Q$ tax; no automatic physical $Q^{-1}$ saving. \\
+Route447 restricted & coefficient certificate; analytic-input corollary
+ & $r\le q^{0.7509823}$; fixed-shrink margin $>1.5663966\cdot10^{-6}$. \\
+Route444 & buffered reduction under physical inputs
+ & Type-I and proper-power deletion; the residual coefficient remains explicit. \\
+Route445/A007 & sourced moment estimate
+ & Tapered long-side second moment saves one logarithm, consumed by prime weight. \\
+A028 & theorem under Davenport input
+ & Unit-projected additive M\"obius cancellation at subpower lengths. \\
+Route448/U85 & exact direct-atom reduction
+ & All low conductors at most $Y$ cost $(N/H)\sqrt Y\,N^{o(1)}$; high covariance open. \\
+A045--A048 & scoped branch components
+ & Prime-level low-order shifts, small-modulus transfer algebra, proper I30 conductors and target-prime M1 insertions. \\
+Earlier U1/M2/H4/M1 & inherited component results
+ & Their original packet assumptions and restoration boundaries remain in force. \\
+Binary Goldbach & open & No complete proof follows from this consolidation. \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -661,7 +720,8 @@ K.~Matom\"aki and S.~Zuniga-Alterman,
 \bibitem{LiChen}
 R.~Li,
 \newblock On Chen's theorem, Goldbach's conjecture and almost prime twins II,
-\newblock \emph{Mathematical Reports} 28(78) (2026), nos.~1--2.
+\newblock \emph{Mathematical Reports} 28(78) (2026), nos.~1--2, 39--61.
+\newblock \url{https://doi.org/10.59277/mrar.2026.28.78.1.2.39}.
 
 \bibitem{HeathBrownCircle}
 D.~R.~Heath-Brown,
@@ -695,8 +755,22 @@ V.~Blomer and A.~Pascadi,
 
 \bibitem{FSX}
 E.~Fouvry, I.~E.~Shparlinski, and P.~Xi,
-\newblock Quadrilinear character-sum estimates used in the M2 determinant interface,
-\newblock \emph{Rev. Mat. Iberoam.} 41 (2025), Theorem~2.7.
+\newblock Estimates for trilinear and quadrilinear character sums,
+\newblock \emph{Rev. Mat. Iberoam.} 41 (2025), no.~5, 1925--1956,
+Theorem~2.7. \url{https://doi.org/10.4171/RMI/1530}.
+
+
+\bibitem{NISTCharacters}
+National Institute of Standards and Technology,
+\newblock Digital Library of Mathematical Functions, Section~27.8:
+Dirichlet characters. \url{https://dlmf.nist.gov/27.8}.
+
+\bibitem{MurtyBV}
+V.~Kumar Murty,
+\newblock The Barban--Vehov theorem in arithmetic progressions,
+\newblock \emph{Hardy--Ramanujan Journal} 41 (2018), 157--171.
+Introduction (restatement of Graham) and Proposition~2.4.
+\newblock \url{https://hrj.episciences.org/5118/pdf}.
 
 \end{thebibliography}
 

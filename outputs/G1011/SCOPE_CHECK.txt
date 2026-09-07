@@ -1,0 +1,5 @@
+G1011 scope validation PASS
+Project-scoped git status for outputs/G1011: ?? outputs/G1011/
+All task-authored project files are confined to outputs/G1011.
+No shared synthesis/task/protocol file was edited.
+No Lean/lake command was run. No push was attempted.

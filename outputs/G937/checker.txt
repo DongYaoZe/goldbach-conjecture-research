@@ -1,0 +1,6 @@
+masked_finite_FT_cases 4741 PASS
+ramanujan_opening_cases 7437 PASS
+centering_energy_cases 30 PASS
+centered_incidence_rewrite_cases 6 PASS
+G937 EXACT DIAGNOSTICS PASS
+finite checks are diagnostic only

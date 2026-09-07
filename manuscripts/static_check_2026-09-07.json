@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "papers": [
+    {
+      "paper": "goldbach_exploration_2026",
+      "tex_files": 2,
+      "lines": 901,
+      "labels": 22,
+      "references": 19,
+      "bibliography_keys": 14,
+      "citation_uses": 8,
+      "static_status": "PASS"
+    },
+    {
+      "paper": "restricted_goldbach_2026",
+      "tex_files": 1,
+      "lines": 535,
+      "labels": 15,
+      "references": 22,
+      "bibliography_keys": 5,
+      "citation_uses": 4,
+      "static_status": "PASS"
+    },
+    {
+      "paper": "structural_goldbach_barriers_2026",
+      "tex_files": 3,
+      "lines": 1192,
+      "labels": 54,
+      "references": 37,
+      "bibliography_keys": 11,
+      "citation_uses": 7,
+      "static_status": "PASS"
+    }
+  ],
+  "transcription": {
+    "printed_fraction_margin": "PASS",
+    "fixed_shrink": "PASS",
+    "region_corner_transcription": 12,
+    "U85_restoration_exponents": "PASS",
+    "prior_diagnostic_counts": "MATCH",
+    "certificates_rerun": false
+  },
+  "errors": [],
+  "tex_compiled": false
+}

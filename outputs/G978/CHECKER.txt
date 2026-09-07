@@ -1,0 +1,12 @@
+G978_CHECK_PASS
+beta= 4/7 H= 1/14 lambda= 1/7 nu= 5/14
+direct_TypeII_powers= 25/28 1
+completion_modulus_exp= 6/7 generic_gcd_term_exp= 3/14
+raw_interval_log_exp= -1
+raw_smooth_log_exp= -3/2
+full_smooth_log_exp= 3/2
+fixed_cell_smooth_log_exp= -1/2
+extra_gain_needed_full_strictly_more_than= 5/2
+extra_gain_needed_fixed_cell_strictly_more_than= 1/2
+ideal_six_scale_root_entropy= 3 => full exponent -3/2
+old_G859_unrestricted_positive= 22/5 old_root_only= 7/5

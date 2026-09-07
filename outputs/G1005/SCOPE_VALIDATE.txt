@@ -1,0 +1,10 @@
+G1005 SCOPE VALIDATION
+
+Owned write scope: outputs/G1005 only.
+Observed scoped git status before freeze:
+?? outputs/G1005/
+
+Scoped git diff --check -- outputs/G1005: PASS.
+Text scan for trailing whitespace/control characters: PASS.
+CHECKER.py: PASS.
+No Lean/lake. No push.

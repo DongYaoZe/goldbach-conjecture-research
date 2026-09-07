@@ -1,0 +1,5 @@
+PASS conditioned local-density divisor expansion
+PASS exact finite quotient-resonance moment transform
+PASS Hermitian real resonance moments
+PASS summable generic/variance Euler tails
+G976 EXACT ARITHMETIC COVARIANCE DIAGNOSTICS PASS

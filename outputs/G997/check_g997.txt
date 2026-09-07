@@ -1,0 +1,9 @@
+﻿squarefree tau=2^omega cases: 12160
+divisor-moment finite checks: 20000
+largest-prime product-bound cases: 12159
+squarefree r=v*d omega-additivity cases: 6503
+high-omega Markov exponent: delta(a)=a*log(2)-1
+full-restoration threshold: a*log(2)>C_rest+R+1
+crude complement tail: sum_{v>V} v^(-3/2)/phi(v) = O(V^(-1/2))
+polylog collar threshold: B>2(C_rest+R)
+G997 CHECK PASS

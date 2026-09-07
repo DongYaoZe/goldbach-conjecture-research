@@ -1,0 +1,6 @@
+﻿PASS pair CRT covariance cases=36
+PASS primitive-conductor diagonalization families=3
+PASS dyadic b=1 primitive floor modulus-cases=183
+PASS shared-gcd Mobius cancellation and fixed-Omega sign cases=81
+PASS primitive density factor identity cases=810
+G930 EXACT DIAGNOSTICS PASS (finite checks are diagnostic only)

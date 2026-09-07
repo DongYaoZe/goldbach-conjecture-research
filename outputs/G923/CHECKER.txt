@@ -1,0 +1,11 @@
+beta_front= 4/7
+Irving direct thresholds: 6/11 5/9
+reciprocal Vaughan Type-II lower at 4/7= 2/7
+reciprocal Vaughan Type-I upper= 1/4
+cutoff gap= 1/28
+reciprocal Vaughan compatibility frontier= 9/16
+BC powers at 4/7: 73/70 113/112
+Shen giant factor endpoint exponents: 5/7 2/3
+pointwise q-saving required at 4/7: 1/7
+Certified post-4/7 interval from audited interfaces: EMPTY
+G923 rational diagnostics: PASS

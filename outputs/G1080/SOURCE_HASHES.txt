@@ -1,0 +1,2 @@
+﻿1183e4e349e80e8e3c7e0a99dc13d4c234ab609c9fcf1b85a00f4da8519d6814  sources/heath_brown_circle.pdf
+9b919e2d452bd3a4cd22de57f5e630cf4a9bf139856dd57ab096a795a732df38  sources/heath_brown_circle.txt

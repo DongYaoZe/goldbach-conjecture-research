@@ -1,0 +1,16 @@
+﻿{
+    "task":  "G908",
+    "status":  "complete",
+    "verdict":  "proved_positive_generalized_von_mangoldt_semiprime_projector_and_quantified_fixed_target_successor_theorem_target_no_unconditional_frontier_improvement",
+    "goldbach_status":  "OPEN",
+    "result_sha256":  "84544188944f66cdce88a8f1e4b81805b19b83bfffb3f541d607a71383601d6a",
+    "checker":  "PASS",
+    "scope":  "outputs/G908 only",
+    "durable_session":  "s_924a64aceeeacf48f7e81a04",
+    "durable_child":  "goldbach-g908-260901",
+    "notes":  [
+                  "No target averaging used positively",
+                  "Hardy-Littlewood a~1.41822983024 is heuristic only",
+                  "Classical weighted BV diagnostic a~1.88088877327 gives no gain over raw BV"
+              ]
+}

@@ -1,0 +1,5 @@
+pointwise rank-one / hard-family flattening rank=9: PASS
+rank-two phase-alignment scalar coordinate: PASS
+Mobius coprimality projector: PASS
+bounded-k Taylor mass finite; grid truncation worst=1.457e-11: PASS
+G914 diagnostic checks: PASS

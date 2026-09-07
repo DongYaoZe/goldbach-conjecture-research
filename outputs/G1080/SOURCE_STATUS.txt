@@ -1,0 +1,11 @@
+G1080 external-source status audit
+Date: 2026-09-02
+
+Positive external input:
+D. R. Heath-Brown, A New Form of the Circle Method, and its Application to Quadratic Forms, J. reine angew. Math. 481 (1996), 149-206, Theorem 1.
+
+Primary/current locations checked:
+- Oxford University Research Archive journal record: https://ora.ox.ac.uk/objects/uuid:e83bf697-4baa-4bcd-8e14-84f9754dd149
+- Oxford University Research Archive primary-file record: https://ora.ox.ac.uk/objects/uuid:bbd3c62f-f010-44b5-8be5-87e903fb0084
+
+The ORA records remained live on 2026-09-02 and exposed the bibliographic record / primary PDF. A targeted current search did not locate a correction, erratum, or withdrawal affecting Theorem 1. Absence of a search hit is provenance only, not a mathematical claim.

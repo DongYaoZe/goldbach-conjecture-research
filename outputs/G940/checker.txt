@@ -1,0 +1,5 @@
+G940 DIAGNOSTIC CHECK PASS
+two_adic_residue_split_checks 825
+burgess_exponent_ledger_checks 5
+two_adic_square_subgroup_checks 9
+finite checks are diagnostic only
